@@ -1,0 +1,53 @@
+# USAIPOLITICS.COM Hardened Apache/LiteSpeed Security Configuration
+
+# 1. Disable directory listings (BAD/, data/, html/, cronjob/ must not enumerate)
+Options -Indexes
+
+# 2. Force HTTPS (LiteSpeed honors mod_rewrite)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# 3. Hide internal directories entirely (respond 404 instead of confirming 403)
+RedirectMatch 404 ^/BAD(/|$)
+RedirectMatch 404 ^/backup(/|$)
+RedirectMatch 404 ^/cronjob(/|$)
+
+# 4. Protect sensitive data files (secrets, PII, logs, internal state, server code)
+<FilesMatch "^(subscribers\.csv|\.env|\.env\..*|.*\.log|.*\.lock|.*\.bak|.*\.csv|.*\.py|.*\.sh|.*\.bat|.*\.service|.*\.timer|.*\.md|.*\.sql|.*\.ini|\.git.*|jobs_log\.json|search-history\.json|state-rotation\.json|usaipolitics_login\.md|usAIpolitics\.txt)$">
+    Require all denied
+</FilesMatch>
+
+# 5. Allow Public API / Metadata Files
+<FilesMatch "^(manifest\.json|states\.json|topic-cycle\.json)$">
+    Require all granted
+    Header set Access-Control-Allow-Origin "*"
+    Header set Cache-Control "max-age=300, must-revalidate"
+</FilesMatch>
+
+# 6. Cache static assets
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/html "access plus 5 minutes"
+    ExpiresByType application/json "access plus 5 minutes"
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType image/svg+xml "access plus 1 month"
+    ExpiresByType image/x-icon "access plus 1 month"
+    ExpiresByType text/xml "access plus 1 hour"
+    ExpiresByType application/xml "access plus 1 hour"
+</IfModule>
+
+# 7. Security Headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Strict-Transport-Security "max-age=31536000"
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://get.geojs.io https://api.open-meteo.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+</IfModule>

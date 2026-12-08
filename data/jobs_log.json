@@ -1,0 +1,88 @@
+{
+  "version": "1.0",
+  "runs": [
+    {
+      "timestamp": "2026-10-11T12:02:44.381635+00:00",
+      "status": "SUCCESS",
+      "topic_id": "congressional_ai_bills",
+      "message": "Published dispatch: Sen. Maria Cantwell looks to federal testing role in AI safety framework",
+      "details": {
+        "slug": "sen-maria-cantwell-looks-to-federal-testing-role-in-ai-safet-1791720164",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-10-11T12:02:44.375090+00:00",
+      "status": "WARN",
+      "topic_id": "none",
+      "message": "Corrupt manifest.json quarantined; rebuilding",
+      "details": {
+        "quarantine": "D:\\USAI_Politics\\BAD\\manifest-corrupt-1791720164.json"
+      }
+    },
+    {
+      "timestamp": "2026-10-11T11:41:45.703182+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ohio_ai_politics",
+      "message": "Published dispatch: U.S. Data Center Tracker: Power, Facilities & Growth (2026)",
+      "details": {
+        "slug": "us-data-center-tracker-power-facilities-growth-2026-1791718905",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-10-11T11:29:10.814872+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_uk_ai_policy",
+      "message": "Published dispatch: Voters Want AI Regulated for Jobs, Not Just Safety",
+      "details": {
+        "slug": "voters-want-ai-regulated-for-jobs-not-just-safety-1791718150",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-10-11T09:05:25.886832+00:00",
+      "status": "SUCCESS",
+      "topic_id": "campaign_deepfakes_audio",
+      "message": "Published dispatch: How AI deepfakes threaten the 2024 elections",
+      "details": {
+        "slug": "how-ai-deepfakes-threaten-the-2024-elections-1791709525",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-10-10T08:21:49.161635+00:00",
+      "status": "SUCCESS",
+      "topic_id": "congressional_ai_bills",
+      "message": "Published dispatch: AI Legislative Status",
+      "details": {
+        "slug": "ai-legislative-status-1791620509",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-10-10T08:19:17.283268+00:00",
+      "status": "SUCCESS",
+      "topic_id": "white_house_exec_orders",
+      "message": "Published dispatch: War of words: Newsom orders California to say AI after Trump’s ‘superintelligence’ decree",
+      "details": {
+        "slug": "war-of-words-newsom-orders-california-to-say-ai-after-trumps-1791620357",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-10-10T08:18:49.050002+00:00",
+      "status": "ABORTED_UNDER_SOURCED",
+      "topic_id": "white_house_exec_orders",
+      "message": "Under-sourced (1/2 sources)",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-10-10T08:18:26.478019+00:00",
+      "status": "ABORTED_UNDER_SOURCED",
+      "topic_id": "white_house_exec_orders",
+      "message": "Under-sourced (1/2 sources)",
+      "details": {}
+    }
+  ]
+}
