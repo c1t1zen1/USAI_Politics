@@ -24,11 +24,11 @@ html_template = '''<!DOCTYPE html>
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
     <meta name="keywords" content="AI politics, artificial intelligence legislation, AI regulation news, election deepfakes, AI policy 2026, state AI bills, campaign AI, AI lobbying, data center politics, US AI news">
     <meta name="theme-color" content="#050811">
-    <link rel="icon" href="/favicon.ico" sizes="32x32">
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <link rel="alternate" type="application/rss+xml" title="USAIPOLITICS.COM Dispatch Feed" href="/feed.xml">
+    <link rel="icon" href="favicon.ico" sizes="32x32">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="alternate" type="application/rss+xml" title="USAIPOLITICS.COM Dispatch Feed" href="feed.xml">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -1137,7 +1137,7 @@ html_template = '''<!DOCTYPE html>
                 <span style="color: #fff; font-size: 0.85rem; font-weight: 600;">2026 AI Policy &amp; Campaign Compliance Forum</span>
                 <span style="font-size: 0.8rem; color: var(--text-muted);">&bull; Real-time legal intelligence for campaigns, PACs, and tech leaders.</span>
             </div>
-            <a href="/sponsor.html" class="sponsor-cta">Reserve Sponsor Slot</a>
+            <a href="sponsor.html" class="sponsor-cta">Reserve Sponsor Slot</a>
         </div>
 
         <!-- ========================================================= -->
@@ -1568,12 +1568,12 @@ html_template = '''<!DOCTYPE html>
                             Sponsored Midterm Intelligence
                         </div>
                         <h5 style="font-size: 0.95rem; font-weight: 700; color: #fff; margin-bottom: 0.3rem;">
-                            <a href="/sponsor.html" style="color: #fff; text-decoration: none;">Download the 2026 Federal AI Campaign Compliance Dossier</a>
+                            <a href="sponsor.html" style="color: #fff; text-decoration: none;">Download the 2026 Federal AI Campaign Compliance Dossier</a>
                         </h5>
                         <p style="font-size: 0.8rem; color: var(--text-muted); line-height: 1.4; margin-bottom: 0.4rem;">
                             A practical playbook for general counsels, campaign managers, and tech consultants navigating FEC, FCC, and 50-state synthetic audio statutes.
                         </p>
-                        <a href="/sponsor.html" style="font-size: 0.75rem; color: var(--patriot-gold); font-weight: 700; text-decoration: none;">Read Executive Summary &rarr;</a>
+                        <a href="sponsor.html" style="font-size: 0.75rem; color: var(--patriot-gold); font-weight: 700; text-decoration: none;">Read Executive Summary &rarr;</a>
                     </div>
                     <div class="cards-stream" id="stream-national">
                         <!-- Populated dynamically with no duplicates -->
@@ -1652,7 +1652,7 @@ html_template = '''<!DOCTYPE html>
                         Reach congressional staff, state election directors, campaign consultants, and regulatory attorneys. Leaderboard placements, native sponsored intelligence, and dedicated weekly briefings available.
                     </p>
                     <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
-                        <a href="/sponsor.html" class="sponsor-cta" style="padding: 0.75rem 1.75rem; font-size: 0.9rem;">View 2026 Midterm Rate Card</a>
+                        <a href="sponsor.html" class="sponsor-cta" style="padding: 0.75rem 1.75rem; font-size: 0.9rem;">View 2026 Midterm Rate Card</a>
                         <a href="mailto:sponsor@usaipolitics.com?subject=USAIPOLITICS.COM%20Sponsorship" style="color: var(--text-muted); text-decoration: underline; font-size: 0.85rem; display: flex; align-items: center;">sponsor@usaipolitics.com &rarr;</a>
                     </div>
                 </div>
@@ -1667,10 +1667,10 @@ html_template = '''<!DOCTYPE html>
                     </div>
                 </div>
                 <div class="footer-links">
-                    <a href="/manifest.json" target="_blank">Dispatch Ledger (JSON)</a>
-                    <a href="/data/states.json" target="_blank">50-State Matrix</a>
-                    <a href="/data/topic-cycle.json" target="_blank">Topic Cycle</a>
-                    <a href="/sponsor.html">Sponsorship</a>
+                    <a href="manifest.json" target="_blank">Dispatch Ledger (JSON)</a>
+                    <a href="data/states.json" target="_blank">50-State Matrix</a>
+                    <a href="data/topic-cycle.json" target="_blank">Topic Cycle</a>
+                    <a href="sponsor.html">Sponsorship</a>
                 </div>
             </footer>
         </div>
@@ -2087,8 +2087,8 @@ html_template = '''<!DOCTYPE html>
             // Fetch manifest + states registry in parallel so card pills
             // resolve full state names on the first render
             try {
-                const statesFetch = fetch("/data/states.json").then(r => r.ok ? r.json() : null).catch(() => null);
-                const manifestRes = await fetch("/manifest.json?t=" + Date.now());
+                const statesFetch = fetch("data/states.json").then(r => r.ok ? r.json() : null).catch(() => null);
+                const manifestRes = await fetch("manifest.json?t=" + Date.now());
                 const statesData = await statesFetch;
                 if (statesData) statesRegistry = statesData.states || {};
 
@@ -2264,7 +2264,7 @@ html_template = '''<!DOCTYPE html>
                         </div>
                     </div>
                     <div class="wire-body">
-                        <h3><a href="/html/${item.slug}.html">${escapeHtml(item.title)}</a></h3>
+                        <h3><a href="html/${item.slug}.html">${escapeHtml(item.title)}</a></h3>
                         <p>${escapeHtml(item.summary)}</p>
                         ${item.implications ? `<div class="wire-implication"><span>&#9656;</span> <strong>Strategic Impact:</strong> ${escapeHtml(item.implications)}</div>` : ''}
                     </div>
@@ -2272,7 +2272,7 @@ html_template = '''<!DOCTYPE html>
                         <div style="font-size: 0.72rem; color: var(--neon-green); font-weight: 700; margin-bottom: 0.4rem;">
                             &#10003; ${sourcesCount} Sources
                         </div>
-                        <a href="/html/${item.slug}.html" class="wire-read-btn">Full Record &rarr;</a>
+                        <a href="html/${item.slug}.html" class="wire-read-btn">Full Record &rarr;</a>
                     </div>
                 `;
                 deck.appendChild(row);
@@ -2315,11 +2315,11 @@ html_template = '''<!DOCTYPE html>
                     ${pillHtml}
                     ${stampHtml}
                 </div>
-                <h4><a href="/html/${item.slug}.html">${escapeHtml(item.title)}</a></h4>
+                <h4><a href="html/${item.slug}.html">${escapeHtml(item.title)}</a></h4>
                 <p class="card-summary">${escapeHtml(item.summary)}</p>
                 <div class="card-footer">
                     <span class="verified-src-tag">&#10003; ${sourcesCount} Independent Sources</span>
-                    <a href="/html/${item.slug}.html" style="color: #60a5fa; font-weight: 600; text-decoration: none;">Dossier &rarr;</a>
+                    <a href="html/${item.slug}.html" style="color: #60a5fa; font-weight: 600; text-decoration: none;">Dossier &rarr;</a>
                 </div>
             `;
 
@@ -2405,7 +2405,7 @@ html_template = '''<!DOCTYPE html>
         // -------------------------------------------------------------
         async function refreshManifestIncremental() {
             try {
-                const res = await fetch("/manifest.json?t=" + Date.now());
+                const res = await fetch("manifest.json?t=" + Date.now());
                 if (!res.ok) return;
                 const manifest = await res.json();
                 const fresh = manifest.dispatches || [];
