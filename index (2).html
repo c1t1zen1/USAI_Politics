@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>US AI Politics | Coming Soon</title>
+    <meta name="description" content="The definitive source for AI in American politics. Launching 2026.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #ffffff;
+            color: #2d2d2d;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        #neural-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            opacity: 0.12;
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+        }
+
+        .content {
+            max-width: 720px;
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: #666;
+            border: 1px solid #ddd;
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            margin-bottom: 2.5rem;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            color: #1a1a1a;
+            margin-bottom: 1.5rem;
+        }
+
+        .tagline {
+            font-size: clamp(1.1rem, 3vw, 1.4rem);
+            font-weight: 400;
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 3rem;
+            max-width: 580px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .divider {
+            width: 60px;
+            height: 1px;
+            background: #ccc;
+            margin: 0 auto 3rem;
+        }
+
+        .description {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #666;
+            margin-bottom: 3rem;
+        }
+
+        .signup-form {
+            display: flex;
+            gap: 0.75rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 1rem;
+        }
+
+        .signup-form input[type="email"] {
+            font-family: inherit;
+            font-size: 1rem;
+            padding: 1rem 1.5rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            width: 320px;
+            max-width: 100%;
+            background: rgba(255, 255, 255, 0.9);
+            color: #2d2d2d;
+            transition: border-color 0.2s ease;
+        }
+
+        .signup-form input[type="email"]:focus {
+            outline: none;
+            border-color: #1a1a1a;
+        }
+
+        .signup-form input[type="email"]::placeholder {
+            color: #999;
+        }
+
+        .signup-form button {
+            font-family: inherit;
+            font-size: 1rem;
+            font-weight: 500;
+            padding: 1rem 2rem;
+            background: #1a1a1a;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+
+        .signup-form button:focus {
+            outline: 2px solid #1a1a1a;
+            outline-offset: 2px;
+        }
+
+        .privacy-note {
+            font-size: 0.8rem;
+            color: #999;
+            margin-top: 1rem;
+        }
+
+        .footer {
+            position: absolute;
+            bottom: 2rem;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #999;
+            z-index: 1;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 4rem;
+            text-align: left;
+        }
+
+        .feature {
+            padding: 1.5rem;
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: 8px;
+        }
+
+        .feature h3 {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature p {
+            font-size: 0.85rem;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 768px) {
+            .features {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+
+            .signup-form {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .signup-form input[type="email"],
+            .signup-form button {
+                width: 100%;
+                max-width: 320px;
+            }
+        }
+
+        .success-message {
+            display: none;
+            padding: 1rem 2rem;
+            background: #f5f5f5;
+            border-radius: 4px;
+            color: #1a1a1a;
+            font-weight: 500;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        .error-message {
+            display: none;
+            padding: 0.75rem 1.5rem;
+            background: #fff5f5;
+            border: 1px solid #ffcdd2;
+            border-radius: 4px;
+            color: #c62828;
+            font-size: 0.9rem;
+            margin-top: 1rem;
+        }
+
+        .error-message.show {
+            display: block;
+        }
+
+        button:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body>
+    <div id="neural-bg"></div>
+    
+    <div class="container">
+        <div class="content">
+            <span class="badge">Launching 2026</span>
+            
+            <h1>US AI Politics</h1>
+            
+            <p class="tagline">The definitive source for understanding how artificial intelligence is transforming American democracy.</p>
+            
+            <div class="divider"></div>
+            
+            <p class="description">
+                From deepfakes in campaigns to AI-drafted legislation, we track every development at the intersection of AI and politics. Independent analysis. No spin. Just clarity.
+            </p>
+            
+            <form class="signup-form" id="signup-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Get Notified</button>
+            </form>
+            <p class="privacy-note">Be first to know when we launch. No spam, ever.</p>
+            
+            <div class="success-message" id="success-message">
+                You're on the list. We'll be in touch.
+            </div>
+            
+            <div class="error-message" id="error-message"></div>
+            
+            <div class="features">
+                <div class="feature">
+                    <h3>Incident Tracker</h3>
+                    <p>A comprehensive database of every AI incident in politics worldwide.</p>
+                </div>
+                <div class="feature">
+                    <h3>2026 Election Watch</h3>
+                    <p>Real-time coverage of AI's role in the midterm elections.</p>
+                </div>
+                <div class="feature">
+                    <h3>Policy Analysis</h3>
+                    <p>Clear breakdowns of AI legislation at federal and state levels.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            © 2025 US AI Politics. All rights reserved.
+        </div>
+    </div>
+
+    <script>
+        // p5.js Neural Network Background
+        const neuralSketch = (p) => {
+            let nodes = [];
+            let numNodes = 80;
+            let maxDist = 150;
+
+            class Node {
+                constructor() {
+                    this.x = p.random(p.width);
+                    this.y = p.random(p.height);
+                    this.vx = p.random(-0.3, 0.3);
+                    this.vy = p.random(-0.3, 0.3);
+                    this.radius = p.random(2, 4);
+                    this.pulseOffset = p.random(p.TWO_PI);
+                }
+
+                update() {
+                    this.x += this.vx;
+                    this.y += this.vy;
+
+                    if (this.x < 0 || this.x > p.width) this.vx *= -1;
+                    if (this.y < 0 || this.y > p.height) this.vy *= -1;
+
+                    this.x = p.constrain(this.x, 0, p.width);
+                    this.y = p.constrain(this.y, 0, p.height);
+                }
+
+                display() {
+                    let pulse = p.sin(p.frameCount * 0.02 + this.pulseOffset) * 0.3 + 0.7;
+                    p.noStroke();
+                    p.fill(60, 60, 60, 180 * pulse);
+                    p.ellipse(this.x, this.y, this.radius * 2);
+                }
+            }
+
+            p.setup = () => {
+                let canvas = p.createCanvas(p.windowWidth, p.windowHeight);
+                canvas.parent('neural-bg');
+                
+                for (let i = 0; i < numNodes; i++) {
+                    nodes.push(new Node());
+                }
+            };
+
+            p.draw = () => {
+                p.clear();
+                
+                // Draw connections
+                for (let i = 0; i < nodes.length; i++) {
+                    for (let j = i + 1; j < nodes.length; j++) {
+                        let d = p.dist(nodes[i].x, nodes[i].y, nodes[j].x, nodes[j].y);
+                        if (d < maxDist) {
+                            let alpha = p.map(d, 0, maxDist, 100, 0);
+                            let pulse = p.sin(p.frameCount * 0.015 + i * 0.1) * 0.3 + 0.7;
+                            p.stroke(100, 100, 100, alpha * pulse);
+                            p.strokeWeight(0.5);
+                            p.line(nodes[i].x, nodes[i].y, nodes[j].x, nodes[j].y);
+                        }
+                    }
+                }
+
+                // Update and draw nodes
+                for (let node of nodes) {
+                    node.update();
+                    node.display();
+                }
+            };
+
+            p.windowResized = () => {
+                p.resizeCanvas(p.windowWidth, p.windowHeight);
+            };
+        };
+
+        new p5(neuralSketch);
+
+        // Form submission
+        document.getElementById('signup-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const form = this;
+            const emailInput = form.querySelector('input[type="email"]');
+            const submitBtn = form.querySelector('button');
+            const successMsg = document.getElementById('success-message');
+            const errorMsg = document.getElementById('error-message');
+            const privacyNote = document.querySelector('.privacy-note');
+            
+            // Reset error state
+            errorMsg.classList.remove('show');
+            
+            // Disable form during submission
+            emailInput.disabled = true;
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending...';
+            
+            try {
+                const response = await fetch('subscribe.php', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ email: emailInput.value })
+                });
+                
+                const data = await response.json();
+                
+                if (data.success) {
+                    form.style.display = 'none';
+                    privacyNote.style.display = 'none';
+                    successMsg.classList.add('show');
+                } else {
+                    throw new Error(data.message || 'Something went wrong');
+                }
+            } catch (error) {
+                // Re-enable form
+                emailInput.disabled = false;
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Get Notified';
+                
+                // Show error
+                errorMsg.textContent = error.message || 'Something went wrong. Please try again.';
+                errorMsg.classList.add('show');
+            }
+        });
+    </script>
+</body>
+</html>

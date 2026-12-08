@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "history": [
+    {
+      "id": "white_house_exec_orders",
+      "last_run": 1791620357,
+      "last_query": "White House AI executive order OR federal artificial intelligence directive policy"
+    },
+    {
+      "id": "congressional_ai_bills",
+      "last_run": 1791720164,
+      "last_query": "Senate artificial intelligence bipartisan framework bill OR Congress AI regulation hearing"
+    },
+    {
+      "id": "campaign_deepfakes_audio",
+      "last_run": 1791709525,
+      "last_query": "election deepfake synthetic audio robocall candidate imitation"
+    },
+    {
+      "id": "global_uk_ai_policy",
+      "last_run": 1791718150,
+      "last_query": "UK AI Safety Institute regulation political impact US companies"
+    },
+    {
+      "id": "ohio_ai_politics",
+      "last_run": 1791718905,
+      "last_query": "Ohio legislature artificial intelligence bill OR Ohio AI election deepfake policy"
+    },
+    {
+      "id": "state_capitol_watch",
+      "last_run": 1796734276,
+      "last_query": "Alaska legislature artificial intelligence bill OR Alaska AI election policy"
+    }
+  ]
+}

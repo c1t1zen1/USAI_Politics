@@ -1,0 +1,484 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-10-11T00:00:00Z",
+  "cycle_cooldown_hours": 24,
+  "topic_families": [
+    {
+      "id": "white_house_exec_orders",
+      "name": "White House & Federal AI Directives",
+      "category": "federal",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "White House AI executive order OR federal artificial intelligence directive policy",
+      "adjacent_query": "NIST AI safety institute standards federal agency compliance",
+      "description": "Executive actions, OSTP guidelines, agency procurement mandates, and federal enforcement standards."
+    },
+    {
+      "id": "congressional_ai_bills",
+      "name": "Capitol Hill AI Legislation",
+      "category": "federal",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "Senate artificial intelligence bipartisan framework bill OR Congress AI regulation hearing",
+      "adjacent_query": "House AI committee copyright transparency deepfake legislation",
+      "description": "Federal bills introduced or marked up in the US Senate and House of Representatives."
+    },
+    {
+      "id": "campaign_deepfakes_audio",
+      "name": "Campaign Deepfakes & Synthetic Audio",
+      "category": "campaigns",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "election deepfake synthetic audio robocall candidate imitation",
+      "adjacent_query": "FCC political robocalls artificial intelligence clone voice ban",
+      "description": "Cloned candidate voices, deceptive political robocalls, synthetic media disclosures, and FCC enforcement."
+    },
+    {
+      "id": "midterms_battleground_pa",
+      "name": "Battleground Watch: Pennsylvania AI In Politics",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "PA",
+      "primary_query": "Pennsylvania election AI political ads deepfakes OR PA state legislature AI bill",
+      "adjacent_query": "Pennsylvania Senate race synthetic media voter microtargeting",
+      "description": "Pennsylvania campaign technology, state legislative action, and voter influence campaigns."
+    },
+    {
+      "id": "midterms_battleground_ga",
+      "name": "Battleground Watch: Georgia AI In Politics",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "GA",
+      "primary_query": "Georgia election artificial intelligence campaign ad bill OR GA Secretary of State AI voting",
+      "adjacent_query": "Georgia General Assembly deepfake legislation political campaign fine",
+      "description": "Georgia election integrity, state legislation on synthetic campaign ads, and county election office tech."
+    },
+    {
+      "id": "california_state_ai_acts",
+      "name": "California AI Regulation & SB Fights",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "CA",
+      "primary_query": "California AI bill safety regulation Sacramento legislature OR Governor Newsom AI policy",
+      "adjacent_query": "California AB watermark AI synthetic media election bill",
+      "description": "California landmark frontier model safety legislation, political watermarking bills, and Silicon Valley lobbying."
+    },
+    {
+      "id": "texas_ai_politics",
+      "name": "Texas AI Legislation & Election Rules",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "TX",
+      "primary_query": "Texas legislature artificial intelligence deepfakes election law OR Texas AG AI investigation",
+      "adjacent_query": "Texas state agency AI deployment ethics Austin policy",
+      "description": "Texas statutes regulating deepfakes, state agency algorithmic procurement, and Texas AG actions."
+    },
+    {
+      "id": "fec_political_ads",
+      "name": "FEC & Campaign Finance AI Rules",
+      "category": "campaigns",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "Federal Election Commission AI campaign ads rule petition deepfakes disclosure",
+      "adjacent_query": "FEC fraudulent misrepresentation artificial intelligence election advertising",
+      "description": "Federal Election Commission rulemakings, commissioner debates, and political ad disclosure policies."
+    },
+    {
+      "id": "super_pacs_tech_lobbying",
+      "name": "Tech Super PACs & AI Lobbying",
+      "category": "campaigns",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "artificial intelligence super PAC donations tech lobby campaign spending",
+      "adjacent_query": "OpenAI Anthropic Google tech political donations lobbyists Congress",
+      "description": "Campaign donations, tech industry lobbying disclosures, Super PAC spending, and policy PACs."
+    },
+    {
+      "id": "data_center_energy_politics",
+      "name": "Data Center Politics & Grid Fights",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "VA",
+      "primary_query": "AI data centers electricity grid politics Virginia Georgia local zoning",
+      "adjacent_query": "utility power rates artificial intelligence data center community pushback",
+      "description": "Local zoning battles, environmental opposition, and state public utility commission fights over AI energy."
+    },
+    {
+      "id": "midterms_battleground_mi",
+      "name": "Battleground Watch: Michigan AI In Politics",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "MI",
+      "primary_query": "Michigan election AI deepfakes legislation OR Michigan Secretary of State Benson artificial intelligence",
+      "adjacent_query": "Michigan political campaign AI audio video disclosure law",
+      "description": "Michigan state statutes criminalizing deceptive political media, ballot issue ads, and campaign enforcement."
+    },
+    {
+      "id": "midterms_battleground_wi",
+      "name": "Battleground Watch: Wisconsin AI In Politics",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "WI",
+      "primary_query": "Wisconsin election artificial intelligence campaign disclaimer law OR WI legislature AI ads",
+      "adjacent_query": "Wisconsin Elections Commission deepfake political advertising guidance",
+      "description": "Wisconsin statutory disclaimers on AI-generated campaign communication and state supreme court matters."
+    },
+    {
+      "id": "midterms_battleground_az",
+      "name": "Battleground Watch: Arizona AI In Politics",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "AZ",
+      "primary_query": "Arizona election AI deepfakes bill Maricopa County voting tech",
+      "adjacent_query": "Arizona Secretary of State artificial intelligence election threat tabletop",
+      "description": "Arizona election simulation exercises, Maricopa County safeguards, and state anti-deceptive media laws."
+    },
+    {
+      "id": "defense_pentagon_ai",
+      "name": "Pentagon & National Security AI",
+      "category": "federal",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "DoD Pentagon artificial intelligence contract military autonomous defense budget",
+      "adjacent_query": "National Security Memorandum AI defense procurement oversight",
+      "description": "Department of Defense contracts, Chief Digital & AI Office (CDAO), defense authorizations, and ethical bounds."
+    },
+    {
+      "id": "state_ags_antitrust_ai",
+      "name": "State AGs & Tech Antitrust",
+      "category": "states",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "State Attorneys General bipartisan coalition AI consumer protection investigation",
+      "adjacent_query": "state AGs letter tech companies election artificial intelligence safeguards",
+      "description": "Bipartisan coalitions of state attorneys general probing AI safety, algorithmic pricing, and deceptive claims."
+    },
+    {
+      "id": "voter_targeting_llms",
+      "name": "LLM Voter Microtargeting & Canvassing",
+      "category": "campaigns",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "political campaigns generative AI voter outreach microtargeting chatbot",
+      "adjacent_query": "AI phone canvasser campaign fundraising automated text messages",
+      "description": "Campaign use of generative models for personalized voter mobilization, predictive donor models, and bots."
+    },
+    {
+      "id": "midterms_battleground_nv",
+      "name": "Battleground Watch: Nevada AI In Politics",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "NV",
+      "primary_query": "Nevada legislature artificial intelligence campaign laws OR NV election AI deepfakes",
+      "adjacent_query": "Nevada Secretary of State AI election threats voting tech",
+      "description": "Nevada campaign regulation, state agency procurement policies, and Clark County election security."
+    },
+    {
+      "id": "midterms_battleground_nc",
+      "name": "Battleground Watch: North Carolina AI In Politics",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "NC",
+      "primary_query": "North Carolina General Assembly AI legislation OR NC election deepfakes campaign",
+      "adjacent_query": "North Carolina State Board of Elections AI cybersecurity guidance",
+      "description": "North Carolina election technology directives, state legislative task forces, and campaign disclaimers."
+    },
+    {
+      "id": "new_york_state_ai",
+      "name": "New York State AI Policy & Wall Street",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "NY",
+      "primary_query": "New York State legislature AI bill Governor Hochul Empire AI OR NY deepfake law",
+      "adjacent_query": "New York City automated employment decision tool political impact",
+      "description": "Empire AI consortium funding, Albany legislative packages, and New York state election rules."
+    },
+    {
+      "id": "florida_ai_legislation",
+      "name": "Florida AI Laws & Campaign Regulations",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "FL",
+      "primary_query": "Florida legislature AI political disclaimer bill OR Governor DeSantis artificial intelligence policy",
+      "adjacent_query": "Florida state statute synthetic media candidate deepfakes penalty",
+      "description": "Florida campaign ad disclosure mandates, civil penalties for synthetic media, and state agency guidelines."
+    },
+    {
+      "id": "colorado_ai_act",
+      "name": "Colorado Landmark Consumer AI Act",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "CO",
+      "primary_query": "Colorado Artificial Intelligence Act SB 205 implementation rulemaking",
+      "adjacent_query": "Colorado attorney general algorithmic discrimination consumer protection",
+      "description": "Implementation and industry pushback on Colorado's high-risk AI system disclosure and discrimination statutes."
+    },
+    {
+      "id": "court_challenges_precedents",
+      "name": "Courts & Judicial AI Precedents",
+      "category": "federal",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "federal court ruling AI political speech First Amendment deepfakes",
+      "adjacent_query": "judge preliminary injunction state AI election law free speech",
+      "description": "Constitutional challenges against deepfake bans under the First Amendment and judicial tech orders."
+    },
+    {
+      "id": "foreign_influence_disinfo",
+      "name": "Foreign AI Influence & Election Disinformation",
+      "category": "campaigns",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "foreign election interference artificial intelligence covert influence campaign CISA ODNI",
+      "adjacent_query": "Russia China Iran AI generated political propaganda midterms",
+      "description": "ODNI, FBI, and CISA warnings on adversary deployment of synthetic media to disrupt US elections."
+    },
+    {
+      "id": "global_eu_ai_act_transatlantic",
+      "name": "EU-US Transatlantic AI Regulations",
+      "category": "global",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "primary_query": "EU AI Act Brussels transatlantic compliance US tech companies trade impact",
+      "adjacent_query": "European Commission general purpose AI model systemic risk US firms",
+      "description": "European Union AI Act enforcement impacts on American tech corporations and bilateral tech diplomacy."
+    },
+    {
+      "id": "global_us_china_ai_competition",
+      "name": "US-China Geopolitics & AI Chip Controls",
+      "category": "global",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "primary_query": "US China AI competition export controls Commerce Department semiconductor sanctions",
+      "adjacent_query": "Beijing generative AI regulations military autonomous systems geopolitical tension",
+      "description": "Great power AI rivalry, Bureau of Industry and Security export restrictions, and geopolitical security treaties."
+    },
+    {
+      "id": "global_nato_defense_ai_doctrine",
+      "name": "NATO & Global Autonomous Defense Treaties",
+      "category": "global",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "primary_query": "NATO autonomous weapons defense artificial intelligence treaty Geneva consensus",
+      "adjacent_query": "United Nations AI military ethics lethal autonomous weapons resolution",
+      "description": "Allied military AI integration, autonomous weapons doctrine, and multilateral diplomatic summits."
+    },
+    {
+      "id": "federal_procurement_gov",
+      "name": "Federal AI Procurement & Agency Modernization",
+      "category": "federal",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "OMB memorandum federal agency AI procurement governance requirements",
+      "adjacent_query": "GSA artificial intelligence federal vendor political bias evaluation",
+      "description": "Office of Management and Budget mandates, GSA contracting rules, and agency chief AI officer actions."
+    },
+    {
+      "id": "state_capitol_watch",
+      "name": "State Capitol Watch (50-State Rotation)",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "ROTATE",
+      "state_rotation": true,
+      "primary_query": "",
+      "adjacent_query": "",
+      "description": "Rotates through all 50 states + DC for local AI politics: bills, election rules, AG actions, and county campaigns. Queries are built dynamically from data/state-rotation.json."
+    },
+    {
+      "id": "ohio_ai_politics",
+      "name": "Ohio AI Legislation & Grid Politics",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "OH",
+      "primary_query": "Ohio legislature artificial intelligence bill OR Ohio AI election deepfake policy",
+      "adjacent_query": "Ohio data center power grid AI politics OR Ohio Secretary of State AI",
+      "description": "Ohio manufacturing automation politics, data center power fights, and statehouse AI bills."
+    },
+    {
+      "id": "illinois_ai_politics",
+      "name": "Illinois AI Law & Chicago Tech Policy",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "IL",
+      "primary_query": "Illinois General Assembly AI law OR Chicago artificial intelligence ordinance",
+      "adjacent_query": "Illinois biometric privacy AI algorithmic hiring regulation",
+      "description": "Illinois BIPA enforcement, algorithmic hiring rules, and Chicago AI ordinances."
+    },
+    {
+      "id": "washington_ai_politics",
+      "name": "Washington State AI Task Force & Tech Policy",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "WA",
+      "primary_query": "Washington state legislature AI bill OR Washington AI task force policy",
+      "adjacent_query": "Washington state deepfake election law politics",
+      "description": "Washington state AI task force outputs, election deepfake statutes, and Redmond-area tech politics."
+    },
+    {
+      "id": "maryland_ai_politics",
+      "name": "Maryland AI Policy & Cybersecurity",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "MD",
+      "primary_query": "Maryland General Assembly AI law OR Maryland election deepfakes legislation",
+      "adjacent_query": "Maryland cybersecurity AI policy state procurement",
+      "description": "Maryland deepfake election bills, state AI procurement, and federal-adjacent cybersecurity politics."
+    },
+    {
+      "id": "utah_ai_policy",
+      "name": "Utah AI Policy Act & Government Tech",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "UT",
+      "primary_query": "Utah legislature artificial intelligence law OR Utah AI policy act consumer protection",
+      "adjacent_query": "Utah government AI chatbot transparency politics",
+      "description": "Utah's pioneering AI Policy Act, chatbot disclosure rules, and government efficiency debates."
+    },
+    {
+      "id": "tennessee_ai_politics",
+      "name": "Tennessee ELVIS Act & Media AI Law",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "TN",
+      "primary_query": "Tennessee AI ELVIS Act enforcement OR Tennessee legislature artificial intelligence",
+      "adjacent_query": "Tennessee deepfake election law music voice cloning politics",
+      "description": "Tennessee voice/likeness protection enforcement, election deepfake statutes, and Nashville media AI politics."
+    },
+    {
+      "id": "ai_healthcare_biopolitics",
+      "name": "AI Healthcare Policy & Biopolitics",
+      "category": "federal",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "FDA artificial intelligence medical device regulation OR HHS AI health policy",
+      "adjacent_query": "AI hospital algorithm bias federal investigation patient safety politics",
+      "description": "FDA/HHS AI oversight, algorithmic bias in care, and congressional healthcare AI hearings."
+    },
+    {
+      "id": "ai_antitrust_market_power",
+      "name": "AI Antitrust & Market Power Politics",
+      "category": "federal",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "FTC DOJ AI antitrust investigation chip merger monopoly Capitol Hill",
+      "adjacent_query": "AI market concentration hearing Big Tech competition political",
+      "description": "FTC/DOJ AI antitrust actions, chip deal reviews, and congressional market-power debates."
+    },
+    {
+      "id": "ai_copyright_culture",
+      "name": "AI Copyright, Music & Culture Wars",
+      "category": "federal",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "Copyright Office artificial intelligence ruling Congress music industry politics",
+      "adjacent_query": "AI training data copyright lawsuit lawmakers licensing act",
+      "description": "US Copyright Office AI rulings, training-data litigation politics, and creative-industry lobbying."
+    },
+    {
+      "id": "ai_energy_grid_politics",
+      "name": "AI Energy Demand & National Grid Politics",
+      "category": "federal",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "AI data center electricity demand national energy policy grid reliability Congress",
+      "adjacent_query": "nuclear power AI data centers political debate energy permitting",
+      "description": "Federal energy policy responses to AI power demand, nuclear-for-data-center deals, and permitting fights."
+    },
+    {
+      "id": "social_media_algorithm_politics",
+      "name": "Algorithmic Feeds & Section 230 Politics",
+      "category": "federal",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "Section 230 algorithmic feeds political polarization Congress hearing",
+      "adjacent_query": "recommendation algorithms election misinformation political debate",
+      "description": "Section 230 reform, recommender-system legislation, and platform polarization hearings."
+    },
+    {
+      "id": "ai_culture_entertainment",
+      "name": "AI Culture: Hollywood, Art & Celebrity Politics",
+      "category": "campaigns",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "AI generated art Hollywood actors agreement political backlash OR celebrity deepfake scandal",
+      "adjacent_query": "AI music industry culture war political debate artists rights",
+      "description": "Cultural backlash to generative AI: entertainment labor deals, celebrity deepfake scandals, and the politics of AI art."
+    },
+    {
+      "id": "ai_journalism_media_trust",
+      "name": "AI, Journalism & Media Trust Politics",
+      "category": "federal",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "AI generated news journalism ethics media layoffs politics",
+      "adjacent_query": "local newspapers artificial intelligence political coverage trust",
+      "description": "AI's disruption of newsrooms, synthetic news trust debates, and press-freedom policy responses."
+    },
+    {
+      "id": "ai_labor_automation_politics",
+      "name": "AI Labor & Automation Politics",
+      "category": "federal",
+      "region_scope": "usa",
+      "state_code": "US",
+      "primary_query": "AI automation labor unions strike political response Congress",
+      "adjacent_query": "longshoremen port automation AI political deal election",
+      "description": "Union battles over AI automation, port technology deals, and the political economy of technological displacement."
+    },
+    {
+      "id": "ai_education_curriculum_politics",
+      "name": "AI in Schools & Curriculum Politics",
+      "category": "states",
+      "region_scope": "state",
+      "state_code": "US",
+      "primary_query": "AI in schools ChatGPT curriculum state board education politics",
+      "adjacent_query": "school district AI policy parents political debate",
+      "description": "State school board AI rules, ChatGPT-in-classroom fights, and parent-driven curriculum politics."
+    },
+    {
+      "id": "global_uk_ai_policy",
+      "name": "UK AI Safety Policy & US Tech",
+      "category": "global",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "primary_query": "UK AI Safety Institute regulation political impact US companies",
+      "adjacent_query": "UK government AI deepfake election guidance policy",
+      "description": "UK AI Safety Institute work, transatlantic regulatory spillover, and UK election AI rules."
+    },
+    {
+      "id": "global_un_oecd_governance",
+      "name": "UN & OECD Global AI Governance",
+      "category": "global",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "primary_query": "United Nations AI resolution global governance international coordination",
+      "adjacent_query": "OECD AI principles international standards politics agreement",
+      "description": "UN AI resolutions, OECD standards, and multilateral coordination shaping US policy."
+    },
+    {
+      "id": "global_elections_ai_democracy",
+      "name": "Global Elections & AI Democracy Watch",
+      "category": "global",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "primary_query": "AI election interference global democracy deepfakes world elections",
+      "adjacent_query": "European elections AI disinformation political parties regulation",
+      "description": "AI's impact on elections worldwide: synthetic media in foreign campaigns and democratic responses."
+    },
+    {
+      "id": "global_authoritarian_ai_surveillance",
+      "name": "Authoritarian AI & Surveillance Export",
+      "category": "global",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "primary_query": "AI surveillance authoritarian states export control democracy sanctions",
+      "adjacent_query": "facial recognition political repression export ban coalition",
+      "description": "Authoritarian AI surveillance, export-control coalitions, and democracy-vs-autocracy tech policy."
+    }
+  ],
+  "fallback_queries": [
+    "artificial intelligence politics",
+    "AI regulation news",
+    "AI election deepfake law",
+    "AI government policy"
+  ]
+}

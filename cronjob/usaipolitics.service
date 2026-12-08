@@ -1,0 +1,15 @@
+[Unit]
+Description=USAIPOLITICS.COM Hourly Autonomous Publisher
+After=network.target
+
+[Service]
+Type=oneshot
+User=www-data
+WorkingDirectory=/var/www/usaipolitics.com
+EnvironmentFile=-/etc/usaipolitics/.env
+ExecStart=/usr/bin/python3 /var/www/usaipolitics.com/cronjob/usaipolitics_engine.py --run-once
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

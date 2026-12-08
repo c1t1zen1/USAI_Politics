@@ -1,0 +1,9 @@
+# Protect subscriber data
+<Files "subscribers.csv">
+    Require all denied
+</Files>
+
+# Also protect any backup files
+<FilesMatch "\.(csv|log|bak)$">
+    Require all denied
+</FilesMatch>
