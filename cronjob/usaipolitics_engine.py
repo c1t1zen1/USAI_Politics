@@ -846,11 +846,11 @@ def render_article_html(dispatch, states_map):
 </head>
 <body>
     <header class="top-nav">
-        <a href="/" class="logo">
+        <a href="../" class="logo">
             <span>USAIPOLITICS.COM</span>
             <span class="logo-tag">Dispatch</span>
         </a>
-        <a href="/" style="color: var(--accent-blue); text-decoration: none; font-size: 0.85rem; font-weight: 600;">&larr; Return to Live Desk</a>
+        <a href="../" style="color: var(--accent-blue); text-decoration: none; font-size: 0.85rem; font-weight: 600;">&larr; Return to Live Desk</a>
     </header>
 
     <main class="article-container">
@@ -879,7 +879,7 @@ def render_article_html(dispatch, states_map):
                 <div style="font-weight: 600; color: #fff; margin-top: 0.2rem;">Policy Intelligence for the 2026 Midterm Cycle</div>
                 <div style="font-size: 0.85rem; color: #9ca3af;">Reserve your high-impact political policy sponsorship slot before general election filing.</div>
             </div>
-            <a href="/#sponsor" style="background: var(--accent-blue); color: #fff; text-decoration: none; padding: 0.6rem 1.2rem; border-radius: 4px; font-size: 0.85rem; font-weight: 600;">Sponsor Brief</a>
+            <a href="../#sponsor" style="background: var(--accent-blue); color: #fff; text-decoration: none; padding: 0.6rem 1.2rem; border-radius: 4px; font-size: 0.85rem; font-weight: 600;">Sponsor Brief</a>
         </div>
 
         <div class="sources-card">
