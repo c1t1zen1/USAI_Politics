@@ -8,7 +8,9 @@
 - [x] `.gitignore` **bug fixed**: inline `#` comments silently broke rules — `backup/` (credential backups + `subscribers.csv`) and `usaipolitics_login.md` were almost committed. Now on standalone lines; secrets verified absent from history
 - [x] **Live snapshot pulled into repo**: cPanel manifest (100 dispatches, Dec 4–8) + all 100 article pages downloaded — Pages now has full parity with the live site
 - [x] **SEO regression fixed**: `generate_new_index.py` was missing the entire SEO head (canonical, OG/Twitter, JSON-LD, icons) — restored from live markup + regenerated `index.html`; Pages deploys no longer strip it
-- [x] `.github/workflows/engine.yml` — **hourly topic cycle** (`:07`) + **3-hourly least-covered state sweep** (`:23`, 8 states) that commits fresh `manifest.json`/`html/`/`feed.xml`/`sitemap.xml`/`data/` back to `main`, which triggers Pages deploy
+- [x] `.github/workflows/engine.yml` — **hourly topic cycle** (`:07`) + **3-hourly least-covered state sweep** (`:23`, 8 states) that commits fresh `manifest.json`/`html/`/`feed.xml`/`sitemap.xml`/`data/` back to `main`, which triggers Pages deploy — **verified end-to-end in CI** (`chore(engine): autonomous dispatches`)
+- [x] **GitHub Pages live**: `c1t1zen1.github.io/USAI_Politics` (gh-pages branch, legacy build) — `deploy.yml` needed `permissions: contents: write` (first run 403'd); Pages enabled via API; index + manifest (101 dispatches) + feed all serve 200
+- [x] **Relative-path fix for project URL**: all `href="/..."`/`fetch("/...")` in generator + engine article template + 106 `html/` pages → relative (`html/`, `../`) — absolute paths 404 under the `/USAI_Politics/` project path
 - [x] `ToDo.md` + `USAIPOLITICS_MASTER_ROADMAP.md` checkboxes synced to reality
 
 ### Engine upgrades (state coverage was the complaint)
@@ -25,7 +27,7 @@
 
 ### Needs you (tokens / decisions)
 - [ ] **Add repo secrets** for Actions runs: `OPENAI_API_KEY` (+ optionally `NEWSAPI_KEY`) at github.com/c1t1zen1/USAI_Politics/settings/secrets/actions — without them Actions uses the deterministic fallback (works, but shallow summaries)
-- [ ] **Enable GitHub Pages** on the repo (Settings → Pages → GitHub Actions) if not already — and confirm whether `usaipolitics.com` DNS should point at Pages or stay on cPanel (the cPanel cron is still running and publishes to the *cPanel* manifest — the two will diverge)
+- [ ] **Decide canonical host**: Pages is live at the project URL; `usaipolitics.com` still serves cPanel (which runs its own hourly cron writing the *cPanel* manifest — the two engines now publish independently and will diverge). Options: point DNS at Pages (free hosting, Actions-driven) or keep cPanel canonical
 - [ ] **OpenAI API key** — still 401s on the server; local `.env` blank (same as before)
 - [ ] **Google Search Console** — verify + submit sitemap
 - [ ] **`subscribe-simple.php` won't run on Pages** (static host, no PHP) — the signup form silently fails there. Options: keep cPanel as canonical for the form, or switch to Formspree/Beehiiv embed

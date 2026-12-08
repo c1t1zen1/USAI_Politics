@@ -2,6 +2,13 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-08T12:57:35.445702+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "midterms_battleground_pa",
+      "message": "Sources not AI-politics related",
+      "details": {}
+    },
+    {
       "timestamp": "2026-12-08T12:51:16.193827+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
