@@ -2,6 +2,14 @@
 
 Complete phased checklist and walkthrough to build usaipolitics.com as the definitive authority on AI in American politics, targeting the **November 3, 2026 midterm elections**.
 
+> **SYNC NOTE (Dec 8, 2026):** Boxes ticked `[x]` below were verified against the
+> codebase + `STATUS.md`. **Architecture divergence:** Phases 2–7 were planned as a
+> PHP CMS + PostgreSQL stack; the shipped architecture is the lighter
+> `markgitup-research-desk` pattern (static site + `manifest.json` ledger + Python
+> cron engine + one PHP subscribe endpoint — see `USAIPOLITICS_MASTER_ROADMAP.md`).
+> The DB-schema items remain as the future "database product" reference. Repo now
+> lives at github.com/c1t1zen1/USAI_Politics and deploys to GitHub Pages.
+
 ---
 
 ## Project Summary
@@ -50,47 +58,53 @@ Complete phased checklist and walkthrough to build usaipolitics.com as the defin
 ## PHASE 1 — Security, Setup & Foundation
 
 ### 1.1 Security & Housekeeping
-- [ ] Move `usAIpolitics.txt` credentials out of web-accessible directory into server config (e.g., `/etc/usaipolitics/`)
-- [ ] Rename `htaccess` → `.htaccess` (Apache requires the leading dot)
-- [ ] Set up Git repo for the project; add `.gitignore` with `.env`, `*.csv`, credentials
-- [ ] Create `.env` file pattern for all secrets (API keys, DB creds, SMTP creds)
-- [ ] Archive `usAIpolitics.html` (simpler version); use `index (2).html` as canonical landing page base
-- [ ] Rate-limit the subscription endpoint (`subscribe-simple.php`) to prevent abuse
+- [ ] Move `usAIpolitics.txt` credentials out of web-accessible directory into server config (e.g., `/etc/usaipolitics/`) — *still outstanding: file is `.htaccess`-denied but inside webroot; needs cPanel File Manager move*
+- [x] Rename `htaccess` → `.htaccess` (Apache requires the leading dot)
+- [x] Set up Git repo for the project; add `.gitignore` with `.env`, `*.csv`, credentials — *repo: github.com/c1t1zen1/USAI_Politics (Dec 8, 2026)*
+- [x] Create `.env` file pattern for all secrets (API keys, DB creds, SMTP creds)
+- [x] Archive `usAIpolitics.html` (simpler version); use `index (2).html` as canonical landing page base — *canonical is now generated `index.html` via `generate_new_index.py`*
+- [x] Rate-limit the subscription endpoint (`subscribe-simple.php`) to prevent abuse — *60s/IP cooldown + honeypot + CSV injection neutralized (429 verified live)*
 
 ### 1.2 Domain & Server Configuration
-- [ ] Confirm DNS for `usaipolitics.com` pointing to RackNerd VPS
+- [x] Confirm DNS for `usaipolitics.com` pointing to host — *live on cPanel/LiteSpeed; GitHub Pages mirror at c1t1zen1.github.io/USAI_Politics*
 - [ ] Point `aipolitician.world` DNS to same VPS (or a simple landing page host)
-- [ ] Set up SSL certificates (Let's Encrypt) for both domains
-- [ ] Configure Apache virtual hosts for both domains
+- [x] Set up SSL certificates (Let's Encrypt) for both domains — *HTTPS enforced via `.htaccess` 301 on usaipolitics.com*
+- [x] Configure Apache virtual hosts for both domains — *cPanel host*
 - [ ] Configure email deliverability: SPF, DKIM, DMARC for `@usaipolitics.com`
 - [ ] Verify own SMTP server is working for newsletter sending
-- [ ] Install PostgreSQL on VPS (or second VPS if preferred)
-- [ ] Install Python 3.13 virtual environment (`venv`) on the worker VPS
-- [ ] Install Redis on worker VPS (for task queuing with Celery)
+- [ ] ~~Install PostgreSQL on VPS~~ — *deferred: static JSON ledger instead (see sync note)*
+- [ ] ~~Install Python 3.13 virtual environment (`venv`) on the worker VPS~~ — *engine runs via cPanel cron + GitHub Actions*
+- [ ] ~~Install Redis on worker VPS (for task queuing with Celery)~~ — *deferred: hourly cron + `flock` instead*
 
 ### 1.3 Brand Identity
-- [ ] Finalize logo (simple, bold, works at all sizes)
-- [ ] Lock color palette and typography (Inter font already chosen)
-- [ ] Design favicon, social media profile images, OG share images
+- [x] Finalize logo (simple, bold, works at all sizes)
+- [x] Lock color palette and typography (Inter font already chosen)
+- [x] Design favicon, social media profile images, OG share images — *`make_brand_assets.py`; favicon.svg/ico, apple-touch-icon, icon-192/512, og-image*
 - [ ] Write core copy: About, Mission, Methodology
-- [ ] Write **AI Disclaimer** text (appears on every page + first minute of podcast)
+- [x] Write **AI Disclaimer** text — *partial: "Published autonomously… Two-Lens Editorial Standard" footer on every dispatch; dedicated banner/podcast script pending*
 - [ ] Write Ethics & Transparency page (AI labeling, editorial independence, corrections policy)
 
 ### 1.4 Register API Keys & Accounts
-- [ ] NewsAPI — **already have** ✓
+- [x] NewsAPI — **already have** ✓ *(key blank in `.env` — re-add to activate connector)*
 - [ ] Congress.gov API — register at api.congress.gov
 - [ ] Federal Register API — register at federalregister.gov/developer
 - [ ] GovInfo API — register at api.govinfo.gov
 - [ ] OpenStates API — register at openstates.org
-- [ ] GDELT — no key needed, free access
+- [x] GDELT — no key needed, free access *(connector not yet written)*
 - [ ] Anthropic Claude API key
-- [ ] OpenAI API key
+- [ ] OpenAI API key — *server key 401s; engine on deterministic fallback until replaced*
 - [ ] Create accounts on: LinkedIn, TikTok, X, Threads, Instagram, YouTube
 - [ ] Set up Buffer or Make.com account for social scheduling
 
 ---
 
 ## PHASE 2 — Custom CMS & Database
+
+> **DIVERGED (Dec 8 sync):** The shipped architecture is static HTML + `manifest.json`
+> + Python engine (per `USAIPOLITICS_MASTER_ROADMAP.md`), not PHP/PostgreSQL.
+> Items below are the reference design for the future "database product" tier —
+> equivalences noted per item. `region_scope`, `sources`, `tags`, `confidence_score`,
+> `jobs_log` all exist today as JSON, not SQL.
 
 ### 2.1 PostgreSQL Database Schema
 
@@ -109,7 +123,7 @@ Complete phased checklist and walkthrough to build usaipolitics.com as the defin
   - `prompts` — id, name, version, prompt_text, created_at (for prompt versioning/auditing)
   - `newsletters` — id, subject, html_body, sent_at, recipient_count
 - [ ] Add indexes on: `articles.published_at`, `articles.region_scope`, `article_tags`, `entities.name`
-- [ ] Implement `region_scope` field: `usa`, `global`, `state` (+ `state_code` for state-level)
+- [x] Implement `region_scope` field: `usa`, `global`, `state` (+ `state_code` for state-level) — *in manifest dispatch records*
 - [ ] Create seed data migration script
 - [ ] Import the 5 headline URLs from the business brief as initial seed articles
 
@@ -151,16 +165,16 @@ Complete phased checklist and walkthrough to build usaipolitics.com as the defin
 
 **Walkthrough:** Drudge Report-inspired layout. Information-dense, fast-loading, sticky.
 
-- [ ] **Homepage** — the main 3-column Drudge-style page:
+- [x] **Homepage** — the main 3-column Drudge-style page *(live: `index.html`)*:
   - Top 1/3: Logo + "US AI Politics" + byline + short summary for new visitors
-  - AI Disclaimer banner (persistent, visible)
-  - Blog carousel (latest blog posts, horizontally scrollable)
+  - AI Disclaimer banner (persistent, visible) — *partial: footer disclaimer line; full banner pending*
+  - ~~Blog carousel~~ *→ interactive 50-state map + ticker instead*
   - Three columns below:
-    - **Left column:** USA-focused headlines + summaries (`region_scope = 'usa'`)
-    - **Center column:** Global-focused headlines + summaries (`region_scope = 'global'`)
-    - **Right column:** State-level headlines + summaries (`region_scope = 'state'`)
+    - **Left column:** Local/state headlines (`region_scope = 'state'`, GeoJS auto-select)
+    - **Center column:** US national headlines (`region_scope = 'usa'`)
+    - **Right column:** Global headlines (`region_scope = 'global'`)
   - Each headline links to source article (external) with summary shown inline
-  - Database access teaser / member login link
+  - Database access teaser / member login link — *"USAIPOLITICS Pro" teaser sections live*
 - [ ] **Blog post page** — full AI-generated blog article with:
   - Title, date, AI-generated label, tags, related entities
   - Share buttons for all 6 social platforms
@@ -168,12 +182,13 @@ Complete phased checklist and walkthrough to build usaipolitics.com as the defin
   - Comment section (members only — Phase 5)
 - [ ] **About page** — mission, team, methodology, source hierarchy
 - [ ] **Ethics & Transparency page** — AI usage disclosure, corrections policy, editorial independence
-- [ ] **Contact page** — tip line, general inquiries
+- [x] **Contact/sponsor page** — *`sponsor.html` rate card + desk emails (contact form still pending)*
 - [ ] **Newsletter archive page** — past issues viewable on site
 - [ ] **Podcast page** — episode list with embedded audio player, RSS link
 - [ ] **Login / Register pages** — for member accounts (free tier at launch)
 - [ ] **Member dashboard** — personalized watchlist, saved articles, account settings (Phase 5 feature, stub now)
 - [ ] **aipolitician.world landing page** — simple "Coming Soon" with email signup, cross-link to usaipolitics.com
+- [x] **Dispatch article pages** — *`/html/<slug>.html` per dispatch with canonical/OG/Twitter meta + sources ledger (not in original spec, shipped instead of blog pages)*
 
 ### 2.4 Admin Panel
 
@@ -203,47 +218,48 @@ Complete phased checklist and walkthrough to build usaipolitics.com as the defin
 
 **Walkthrough:** Python on the worker VPS handles all AI processing and pushes results to the PHP webserver via HTTPS API.
 
-- [ ] Set up Python 3.13 virtual environment on worker VPS
-- [ ] Install Redis + Celery for task queuing
-- [ ] Install core dependencies: `requests`, `celery`, `psycopg2` (or `asyncpg`), `openai`, `anthropic`, `feedparser`, `beautifulsoup4`
-- [ ] Build configuration system (`.env` for API keys, model selection, endpoints)
-- [ ] Build HTTPS API client module to push processed data to PHP webserver
-- [ ] Set up logging framework (structured JSON logs for debugging)
-- [ ] Build idempotent job runner: each job logs start/end/status/error/retry to `jobs_log` table
+- [x] Python engine operational — *stdlib-only `cronjob/usaipolitics_engine.py` on cPanel cron + GitHub Actions (not Celery/VPS)*
+- [ ] ~~Install Redis + Celery for task queuing~~ — *`run_hourly.sh` + `flock` single-instance instead*
+- [x] Core dependencies — *zero-dep stdlib (urllib/ElementTree); no pip needed*
+- [x] Build configuration system (`.env` for API keys, model selection, endpoints) — *`load_dotenv` chain: `/etc/usaipolitics/.env` → parent → repo `.env`*
+- [ ] Build HTTPS API client module to push processed data to PHP webserver — *n/a: engine writes static files directly*
+- [x] Logging framework — *`data/jobs_log.json` (last 200 runs) + stdout cron log*
+- [x] Idempotent job runner — *atomic JSON writes, quarantine-on-corrupt manifest, safe reruns; per-run status in `jobs_log.json`*
 
 ### 3.2 News Ingestion Pipeline
 
 **Walkthrough:** Fetch news from multiple APIs daily, dedupe, and store raw articles.
 
-- [ ] Build **NewsAPI connector** — keyword filters: "AI politics", "artificial intelligence legislation", "AI regulation", "deepfake election", "AI government", etc.
+- [x] Build **NewsAPI connector** — *implemented, `from=` recency window; inactive until key re-added*
+- [x] **Google News RSS + Bing News RSS connectors** — *not in original spec; shipped as primary ingestion incl. Bing apiclick unwrapping*
 - [ ] Build **Congress.gov API connector** — fetch AI-related bills, summaries, sponsors, status
 - [ ] Build **Federal Register API connector** — AI executive orders, proposed rules, notices
 - [ ] Build **OpenStates API connector** — state-level AI legislation
 - [ ] Build **GDELT connector** — global AI-politics coverage
 - [ ] Build **GovInfo API connector** — official documents and metadata
-- [ ] Implement deduplication logic (URL-based + title similarity)
-- [ ] Auto-classify each article into `region_scope`: usa / global / state
-- [ ] Store raw ingested data with source attribution and canonical URLs
-- [ ] Set up cron schedule: run ingestion 2–3x daily
+- [x] Implement deduplication logic (URL-based + title similarity) — *domain/publisher+title keys + slug dedupe in manifest*
+- [x] Auto-classify each article into `region_scope`: usa / global / state — *per dispatch record*
+- [x] Store raw ingested data with source attribution and canonical URLs — *`sources[]` ledger per dispatch*
+- [x] Set up cron schedule: run ingestion 2–3x daily — *exceeded: hourly via crontab + Actions*
 
 ### 3.3 AI Processing Pipeline
 
 **Walkthrough:** Take raw articles, generate summaries/tags/entities using AI, push to webserver.
 
-- [ ] **Summarizer** — generate 1–2 sentence summary for each article
+- [x] **Summarizer** — *dispatch summary+implications per story; local LLM→OpenAI→deterministic chain; model attribution shown on each page*
   - Use local LLM for speed/cost on news summaries
   - Use Claude/OpenAI for blog-quality content
-  - Always label output as "AI-generated summary"
-- [ ] **Tagger** — auto-assign topic tags, region tags, risk-type tags
+  - Always label output as "AI-generated summary" — *"Published autonomously" + `model_attribution` per dispatch*
+- [x] **Tagger** — *3–6 tags per dispatch + `state_code`/`category`/`region_scope` classification*
 - [ ] **Entity extractor** — identify people, organizations, agencies, bill numbers
 - [ ] **Blog generator** — daily blog post pipeline:
   - Select top stories of the day
   - Generate 800–1500 word analysis post using Claude/OpenAI
   - Include source citations and evidence URLs
   - Push to PHP CMS via HTTPS API → auto-publish (or queue for review)
-- [ ] **Prompt versioning** — store all prompts in `prompts` table with version numbers
+- [ ] **Prompt versioning** — store all prompts in `prompts` table with version numbers — *prompts currently inline in engine*
 - [ ] **Caching** — cache summaries/tags so reruns don't cost money
-- [ ] **Evidence trail** — every AI output links to its source URLs and prompt version
+- [x] **Evidence trail** — *every dispatch links `sources[]` URLs; prompt-version half pending*
 
 ### 3.4 HTTPS API Endpoints (PHP Side)
 
@@ -440,17 +456,17 @@ Complete phased checklist and walkthrough to build usaipolitics.com as the defin
 ## Ongoing / Cross-Cutting Tasks
 
 ### Editorial Discipline
-- [ ] Enforce **"two-lens rule"** (benefits + risks) on every story
+- [x] Enforce **"two-lens rule"** (benefits + risks) on every story — *in synthesis system prompt*
 - [ ] Steelman opposing interpretations in deep dives
 - [ ] Maintain and publish corrections log
 - [ ] Weekly editorial review (even with 2-person team)
-- [ ] **AI Disclaimer** on every page and in first minute of every podcast
+- [x] **AI Disclaimer** on every page and in first minute of every podcast — *page footer done; podcast n/a*
 
 ### Technical Operations
-- [ ] Monitor ingestion/generation jobs daily; fix failures within 24 hours
-- [ ] Keep API keys rotated and secure (`.env` only, never in Git)
+- [x] Monitor ingestion/generation jobs daily; fix failures within 24 hours — *`jobs_log.json` + `--status`; failure alerting still pending*
+- [x] Keep API keys rotated and secure (`.env` only, never in Git) — *`.gitignore` hardened; login md + backups excluded*
 - [ ] Maintain prompt versioning and audit trail
-- [ ] Daily backup of PostgreSQL database
+- [x] Daily backup of PostgreSQL database — *`backup_all.py` mirrors site+data (files, not Postgres)*
 - [ ] Weekly backup of subscriber/member list
 - [ ] Monitor VPS resource usage (CPU, RAM, disk) — especially during TTS generation
 

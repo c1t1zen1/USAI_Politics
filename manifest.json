@@ -2,37 +2,80 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-08T12:00:13.005353+00:00",
+  "generated_at": "2026-12-08T12:51:16.168175+00:00",
   "stats": {
-    "total_dispatches": 100,
-    "verified_sources_count": 375,
+    "total_dispatches": 101,
+    "verified_sources_count": 379,
     "states_covered": [
-      "CO",
-      "IL",
-      "NY",
-      "MI",
-      "UT",
-      "TX",
-      "TN",
-      "OH",
-      "GLOBAL",
-      "PA",
-      "US",
-      "NV",
-      "NC",
-      "VT",
-      "MD",
-      "WA",
-      "GA",
-      "FL",
-      "SD",
-      "VA",
-      "CA",
+      "AK",
       "AZ",
+      "CA",
+      "CO",
+      "FL",
+      "GA",
+      "GLOBAL",
+      "IL",
+      "MD",
+      "MI",
+      "NC",
+      "NV",
+      "NY",
+      "OH",
+      "PA",
+      "SD",
+      "TN",
+      "TX",
+      "US",
+      "UT",
+      "VA",
+      "VT",
+      "WA",
       "WI"
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-34276",
+      "slug": "letter-international-agreements-are-needed-for-ai-1796734276",
+      "title": "Letter: International agreements are needed for AI",
+      "summary": "Letter: International agreements are needed for AI Anchorage Daily News. Additional coverage confirmed by ZDNET.",
+      "implications": "Directly impacts Alaska regulatory oversight and policy developments heading into the 2026 election cycle.",
+      "region_scope": "state",
+      "state_code": "AK",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Letter: International agreements are needed for AI",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGFvMEZqLUp0LW1RNWJEbkxFN2ZlTGpSazBPU3BiSDhVMmhKUGNQc3pJdTBTRkoxakRTYUI5akUzMHlrOF9xaVBCbFJXUnZkMGNkZHNfbkhyNXNZRU1fdUhpRHU3MFdqaXAxTjM3VGgxMkJuNjI2Wk5zZEN0eW1Kd0c0WkdhX1FmY0NPZ2IyV1R1bzcwS01KbHh0dzlYRG8?oc=5",
+          "publisher": "Anchorage Daily News"
+        },
+        {
+          "title": "The state with the most AI-related layoffs – and what it costs per person",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15ZXF0cVN2SUxjangtbHhPN0NiY3JFYW5tRkV2WmVuc3MxeU9rZ29fZzZxQ3ZqN25SVHh1Y3Q3dVl5YkpLMjdHYS1UcUFndVlyOHByYWU0MUVGb0Z2Q3VpQTdKVDZhLVIzNFBlQlN2TGxXOTJFcV9KOU9DSVA?oc=5",
+          "publisher": "ZDNET"
+        },
+        {
+          "title": "AI firms reveal what prompted NSA warning about cybersecurity upgrades",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTFBadzVSUzdWQXhhVVM4V0ppWVUxR1lBNXduaWk1ZnNBMnQtTGRxY2NhYTdqWDB1dGxHS1p6aGY1TU5HZmxVYzZmQ25FRjJlMDlieFRacDdUam9VVFBQSHZJUVZwR1B3TDh5cmdLMHhHMjg5Wmowd2lSaE9SMS1jelpKb2hweGFBRFhFMEdVQ1AwTFYyUDRLZEhBVGpJRFJaN282aTR3bWVtTnY5TlpNTmlsblE0QjjSAcsBQVVfeXFMTzY4aENzV1hTdXJBZTRfUWlnMWoyZTdXNkFZb0l6RGNlX2tCMnJmS2MtdmJZckM5V0pIN2wxbUEtb3p6X3pqSjBGTy1fdlNGdjJIeDlDQ25nQ0lKYlNZa1ZybXM0SWY2Yk14RXZRbHhQSlRvSVoyUGFlbWNPTjRkM1oxWk1QV212QnZLbVYzUUc5SDNuZV93cHIwN05GdjRHSmtYWjU2anh3XzdRM254WG1aRHJNTEhBUEl2Ui1FRkloYlB5S04tNXpkUG8?oc=5",
+          "publisher": "Alaska's News Source"
+        },
+        {
+          "title": "OPINION: From 20th-Century sci-fi to the rise of AI",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONjh0aU5IRTlYTEd3SWVObGhpOG5IV0VpSE9HTXFvSWVCUDFoQmUtY2hkNE9NT3gtSXRFWWJlNFBFREpvUF9xYmd3TWUxWHNtbFB5OEtobWczTGpfYXVWS1V6bHdnSDE3VmkzMDlPcllQWFN0RG1tUGQycm82V2FNTEpEeklPWWZKQ0dVSkFWVjJhY3c?oc=5",
+          "publisher": "Alaska Watchman"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Alaska",
+        "State Capitol Watch:"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-08T12:51:16.168175+00:00"
+    },
     {
       "id": "disp-2026-12-31213",
       "slug": "global-arms-industry-revenues-hit-record-766-billion-as-ai-f-1796731213",

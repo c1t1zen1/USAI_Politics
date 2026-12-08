@@ -85,3 +85,4 @@ usaipolitics_login.md
 .env.*
 !.env.example
 subscribe-throttle.log
+data/engine.lock

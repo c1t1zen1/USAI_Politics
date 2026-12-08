@@ -11,7 +11,49 @@ html_template = '''<!DOCTYPE html>
     <meta property="og:description" content="Real-time multi-source intelligence on AI policy, campaign deepfakes, federal directives, and state legislative action.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="USAIPOLITICS.COM">
-    
+    <meta property="og:url" content="https://usaipolitics.com/">
+    <meta property="og:image" content="https://usaipolitics.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="USAIPOLITICS.COM — The Premiere Place to Follow AI Politics">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="USAIPOLITICS.COM — The Premiere Place to Follow AI Politics">
+    <meta name="twitter:description" content="Real-time multi-source intelligence on AI policy, campaign deepfakes, federal directives, and state legislative action.">
+    <meta name="twitter:image" content="https://usaipolitics.com/og-image.png">
+    <link rel="canonical" href="https://usaipolitics.com/">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="keywords" content="AI politics, artificial intelligence legislation, AI regulation news, election deepfakes, AI policy 2026, state AI bills, campaign AI, AI lobbying, data center politics, US AI news">
+    <meta name="theme-color" content="#050811">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="alternate" type="application/rss+xml" title="USAIPOLITICS.COM Dispatch Feed" href="/feed.xml">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://usaipolitics.com/#organization",
+          "name": "USAIPOLITICS.COM",
+          "url": "https://usaipolitics.com/",
+          "logo": "https://usaipolitics.com/icon-512.png",
+          "description": "Non-partisan intelligence desk tracking how artificial intelligence is transforming American politics."
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://usaipolitics.com/#website",
+          "url": "https://usaipolitics.com/",
+          "name": "USAIPOLITICS.COM",
+          "alternateName": "US AI Politics",
+          "description": "The Premiere Place to Follow AI Politics",
+          "publisher": { "@id": "https://usaipolitics.com/#organization" }
+        }
+      ]
+    }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;0,6..72,800;1,6..72,400&display=swap" rel="stylesheet">

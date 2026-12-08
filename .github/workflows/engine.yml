@@ -1,0 +1,79 @@
+name: Autonomous Engine Cycles
+
+on:
+  schedule:
+    # Top of every hour: pick the least-recently-used topic family (47 families,
+    # incl. rotating least-covered state watch) and publish one dispatch.
+    - cron: "7 * * * *"
+    # Every 3 hours: sweep the 8 states with the stalest coverage and publish
+    # per-state dispatches where >= 2 fresh sources verify.
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "run-once | states-sweep"
+        required: true
+        default: "run-once"
+      max_states:
+        description: "States to attempt during states-sweep"
+        required: false
+        default: "8"
+
+concurrency:
+  group: engine-cycles
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run-engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Run topic cycle (hourly schedule)
+        if: github.event_name == 'schedule' && github.event.schedule == '7 * * * *'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          NEWSAPI_KEY: ${{ secrets.NEWSAPI_KEY }}
+        run: |
+          python cronjob/usaipolitics_engine.py --run-once || echo "[WARN] cycle exited non-zero"
+
+      - name: Run least-covered state sweep (3-hourly schedule)
+        if: github.event_name == 'schedule' && github.event.schedule == '23 */3 * * *'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          NEWSAPI_KEY: ${{ secrets.NEWSAPI_KEY }}
+        run: |
+          python cronjob/usaipolitics_engine.py --states-sweep --max-states 8 || echo "[WARN] sweep exited non-zero"
+
+      - name: Run manual dispatch
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          NEWSAPI_KEY: ${{ secrets.NEWSAPI_KEY }}
+        run: |
+          if [ "${{ inputs.mode }}" = "states-sweep" ]; then
+            python cronjob/usaipolitics_engine.py --states-sweep --max-states "${{ inputs.max_states }}" || echo "[WARN] sweep exited non-zero"
+          else
+            python cronjob/usaipolitics_engine.py --run-once || echo "[WARN] cycle exited non-zero"
+          fi
+
+      - name: Commit published output
+        run: |
+          git config user.name "usaipolitics-engine[bot]"
+          git config user.email "usaipolitics-engine[bot]@users.noreply.github.com"
+          git add manifest.json feed.xml sitemap.xml data/ html/
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+          else
+            git commit -m "chore(engine): autonomous dispatches"
+            git push
+          fi

@@ -2,6 +2,26 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-08T12:51:16.193827+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Letter: International agreements are needed for AI",
+      "details": {
+        "slug": "letter-international-agreements-are-needed-for-ai-1796734276",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T12:49:30.854253+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: These new housing projects for Indigenous residents put the clinic under the same roof",
+      "details": {
+        "slug": "these-new-housing-projects-for-indigenous-residents-put-the--1796734170",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-10-11T12:02:44.381635+00:00",
       "status": "SUCCESS",
       "topic_id": "congressional_ai_bills",

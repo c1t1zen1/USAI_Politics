@@ -42,4 +42,11 @@ PYTHON_BIN="${PYTHON_BIN:-python3}"
 echo "[$(date -u +"%Y-%m-%dT%H:%M:%SZ")] Executing USAIPOLITICS.COM autonomous cycle..."
 "$PYTHON_BIN" "${SCRIPT_DIR}/usaipolitics_engine.py" --run-once
 
+# Optional least-covered state sweep after each cycle (set USAIPOLITICS_SWEEP_MAX=0 to disable)
+SWEEP_MAX="${USAIPOLITICS_SWEEP_MAX:-2}"
+if [ "${SWEEP_MAX}" -gt 0 ]; then
+  echo "[$(date -u +"%Y-%m-%dT%H:%M:%SZ")] State sweep: up to ${SWEEP_MAX} least-covered states..."
+  "$PYTHON_BIN" "${SCRIPT_DIR}/usaipolitics_engine.py" --states-sweep --max-states "${SWEEP_MAX}" || true
+fi
+
 echo "[$(date -u +"%Y-%m-%dT%H:%M:%SZ")] Cycle complete."

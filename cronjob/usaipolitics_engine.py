@@ -21,7 +21,7 @@ import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
-from email.utils import parsedate_to_datetime
+from email.utils import parsedate_to_datetime, format_datetime
 from html import escape as html_escape
 
 BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -35,6 +35,13 @@ STATES_PATH = os.path.join(DATA_DIR, "states.json")
 JOBS_LOG_PATH = os.path.join(DATA_DIR, "jobs_log.json")
 STATE_ROTATION_PATH = os.path.join(DATA_DIR, "state-rotation.json")
 SITEMAP_PATH = os.path.join(BASE_DIR, "sitemap.xml")
+FEED_PATH = os.path.join(BASE_DIR, "feed.xml")
+
+# Rolling archive size: 300 dispatches ~= 12 days at hourly cadence, which keeps
+# a meaningful back-log of state coverage in the 3-column portal.
+MANIFEST_CAP = int(os.getenv("USAIPOLITICS_MANIFEST_CAP", "300"))
+# Politeness delay between RSS/HTTP fetches during multi-state sweeps.
+SWEEP_FETCH_DELAY = float(os.getenv("USAIPOLITICS_SWEEP_DELAY", "0.35"))
 
 
 def load_dotenv(path):
@@ -195,12 +202,36 @@ def unwrap_bing_redirect(source):
     return source
 
 
+TOPICAL_TERMS = re.compile(
+    r"artificial intelligence|\bAI\b|AI[- ]powered|machine learning|deepfake|"
+    r"chatgpt|openai|anthropic|\bclaude\b|gemini|copilot|\bllm\b|language model|"
+    r"algorithm|automation|robots?\b|facial recognition|surveillance|"
+    r"data cent(er|re)|semiconductor|chip (ban|export|manufactur)|"
+    r"antitrust|section 230|autonomous|generative|synthetic media",
+    re.IGNORECASE,
+)
+
+
+def topical_score(source):
+    """Count AI-politics keyword hits across a source's title + snippet."""
+    text = f"{source.get('title', '')} {source.get('snippet', '')}"
+    return len(TOPICAL_TERMS.findall(text))
+
+
+def is_topical(sources):
+    """True when at least one of the leading sources is actually about
+    AI / AI-politics — guards against fresh-but-off-topic stories leading
+    a dispatch (weak generic queries can surface unrelated local news)."""
+    return any(topical_score(s) > 0 for s in sources[:6])
+
+
 def enforce_recency(source_list):
     """Hard recency gate (defence in depth beyond the when:7d query operator):
     - unwrap Bing redirect URLs
     - drop sources whose parseable pubDate is older than MAX_SOURCE_AGE_DAYS
-    - rank dated-fresh sources (newest first) ahead of undated ones, so a
-      dated article always leads the dispatch when one exists.
+    - rank dated-fresh sources first (topical hits ahead of non-topical, then
+      newest first) ahead of undated ones, so a dated on-topic article always
+      leads the dispatch when one exists.
     Undated sources are kept (some feeds omit dates) but can never rank first."""
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(days=MAX_SOURCE_AGE_DAYS)
@@ -215,7 +246,7 @@ def enforce_recency(source_list):
             fresh.append((dt, s))
         else:
             print(f"[RECENCY] Dropped stale source ({(now - dt).days}d old): {(s.get('title') or '')[:70]}")
-    fresh.sort(key=lambda pair: pair[0], reverse=True)
+    fresh.sort(key=lambda pair: (topical_score(pair[1]) > 0, pair[0]), reverse=True)
     return [s for _, s in fresh] + undated
 
 
@@ -356,6 +387,15 @@ def deduplicate_sources(source_list):
         seen_keys.add(key)
         unique_sources.append(s)
     return unique_sources
+
+
+def norm_title(title):
+    """Normalize a headline for cross-dedupe (same story shouldn't publish twice)."""
+    return re.sub(r"[^a-z0-9]", "", (title or "").lower())[:80]
+
+
+def manifest_title_keys(manifest):
+    return {norm_title(d.get("title")) for d in manifest.get("dispatches", [])}
 
 
 def pick_next_topic():
@@ -906,35 +946,295 @@ def build_sitemap():
     return len(entries)
 
 
+def gather_sources(topic, fetch_delay=0.0):
+    """
+    Shared fetch ladder for any topic:
+      primary -> adjacent -> focus -> generic -> shared umbrella pool.
+    Later angles only fire while unique sources stay under MIN_SOURCES.
+    Returns (deduped, recency-enforced) source list.
+    """
+    fetchers = (fetch_google_news_rss, fetch_bing_news_rss, fetch_newsapi)
+    raw_sources = []
+    unique_sources = []
+    queries = [
+        ("primary", topic.get("primary_query")),
+        ("adjacent", topic.get("adjacent_query")),
+        ("focus", topic.get("focus_query")),
+        ("generic", topic.get("generic_query")),
+    ]
+    for idx, (label, query) in enumerate(queries):
+        if not query:
+            continue
+        if idx > 0 and len(unique_sources) >= MIN_SOURCES:
+            break
+        if idx > 0:
+            print(f"[SEARCH] Under-sourced; trying {label} angle: {query}")
+        for fetch in fetchers:
+            raw_sources.extend(fetch(query))
+            if fetch_delay:
+                time.sleep(fetch_delay)
+        unique_sources = enforce_recency(deduplicate_sources(raw_sources))
+
+    # Last resort: pull from the shared umbrella query pool (topic-cycle.json)
+    if len(unique_sources) < MIN_SOURCES:
+        fallbacks = load_json(TOPIC_CYCLE_PATH, {}).get("fallback_queries", [])
+        for fallback_query in fallbacks[:2]:
+            print(f"[SEARCH] Still under-sourced. Trying fallback query: {fallback_query}")
+            for fetch in fetchers:
+                raw_sources.extend(fetch(fallback_query))
+                if fetch_delay:
+                    time.sleep(fetch_delay)
+            unique_sources = enforce_recency(deduplicate_sources(raw_sources))
+            if len(unique_sources) >= MIN_SOURCES:
+                break
+    return unique_sources
+
+
+def quarantine_undersourced(topic, unique_sources, reason=None):
+    """Write a BAD/ quarantine record (capped at newest 50) for an aborted topic."""
+    bad_record = {
+        "topic": topic,
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+        "sources_found": unique_sources,
+        "reason": reason or f"Under-sourced: found {len(unique_sources)}, required {MIN_SOURCES}"
+    }
+    bad_file = os.path.join(BAD_DIR, f"bad-{topic['id']}-{int(time.time())}.json")
+    save_json(bad_file, bad_record)
+    try:
+        bad_files = sorted(
+            (f for f in os.listdir(BAD_DIR) if f.startswith("bad-")),
+            key=lambda f: os.path.getmtime(os.path.join(BAD_DIR, f)),
+        )
+        for stale in bad_files[:-50]:
+            os.remove(os.path.join(BAD_DIR, stale))
+    except Exception as e:
+        print(f"[WARN] BAD/ retention cleanup skipped: {e}")
+
+
+def publish_dispatch(topic, unique_sources, states_map, defer_rebuild=False):
+    """
+    Synthesize -> render -> prepend to manifest for one verified topic.
+    Skips stories whose normalized headline is already in the manifest
+    (prevents the same top story republishing every cycle).
+    Returns True when a new dispatch was published.
+    """
+    manifest = load_json(MANIFEST_PATH, None)
+    if manifest is None:
+        # Unreadable manifest: quarantine it to BAD/ so operators can restore from a backup
+        if os.path.exists(MANIFEST_PATH):
+            quarantine_path = os.path.join(BAD_DIR, f"manifest-corrupt-{int(time.time())}.json")
+            try:
+                os.replace(MANIFEST_PATH, quarantine_path)
+                print(f"[WARN] manifest.json was unreadable; quarantined -> {quarantine_path}")
+                log_job("WARN", "none", "Corrupt manifest.json quarantined; rebuilding", {"quarantine": quarantine_path})
+            except Exception as e:
+                print(f"[WARN] Could not quarantine corrupt manifest.json: {e}")
+        manifest = {"dispatches": []}
+
+    known_titles = manifest_title_keys(manifest)
+    if norm_title(unique_sources[0].get("title")) in known_titles:
+        print(f"[DEDUP] Lead story already published; skipping topic {topic['id']} "
+              f"({topic.get('state_code', 'US')})")
+        log_job("SKIPPED_DUP", topic["id"], "Lead story already in manifest",
+                {"state": topic.get("state_code")})
+        return False
+
+    # 4. Synthesize with Dual-Inference Chain
+    dispatch = synthesize_dispatch(topic, unique_sources, states_map)
+    print(f"[SYNTH] Generated dispatch: '{dispatch['title']}' using {dispatch['model_attribution']}")
+
+    if norm_title(dispatch.get("title")) in known_titles:
+        print(f"[DEDUP] Synthesized headline already published; skipping.")
+        log_job("SKIPPED_DUP", topic["id"], "Synthesized title already in manifest",
+                {"state": topic.get("state_code")})
+        return False
+
+    # 5. Render deterministic HTML
+    article_path = render_article_html(dispatch, states_map)
+    print(f"[RENDER] Wrote standalone article: {article_path}")
+
+    # 6. Update manifest atomically
+    dispatches = manifest.get("dispatches", [])
+    dispatches.insert(0, dispatch)
+    seen_slugs = set()
+    clean_dispatches = []
+    for d in dispatches:
+        if d.get("slug") not in seen_slugs:
+            seen_slugs.add(d.get("slug"))
+            clean_dispatches.append(d)
+
+    manifest["dispatches"] = clean_dispatches[:MANIFEST_CAP]
+    manifest["generated_at"] = datetime.now(timezone.utc).isoformat()
+    manifest["stats"] = {
+        "total_dispatches": len(manifest["dispatches"]),
+        "verified_sources_count": sum(len(d.get("sources", [])) for d in manifest["dispatches"]),
+        "states_covered": sorted(set(d.get("state_code", "US") for d in manifest["dispatches"])),
+    }
+    save_json(MANIFEST_PATH, manifest)
+
+    if not defer_rebuild:
+        sitemap_count = build_sitemap()
+        feed_count = build_feed()
+        print(f"[SEO] sitemap.xml ({sitemap_count} URLs) + feed.xml ({feed_count} items) regenerated.")
+
+    record_topic_run(topic["id"], topic.get("primary_query", ""))
+    log_job("SUCCESS", topic["id"], f"Published dispatch: {dispatch['title']}",
+            {"slug": dispatch["slug"], "model": dispatch["model_attribution"]})
+    print(f"[SUCCESS] Manifest updated. Total live dispatches: {len(manifest['dispatches'])}")
+    return True
+
+
+def build_state_topic(state_code, states_map):
+    """Construct a per-state pseudo-topic for the capitol watch family, enriched
+    with the state's curated ai_focus beat from states.json."""
+    info = states_map.get(state_code, {})
+    name = info.get("name", state_code)
+    focus = re.sub(r"[^a-zA-Z0-9\s]", " ", info.get("ai_focus", "")).strip()
+    return {
+        "id": "state_capitol_watch",
+        "name": f"State Capitol Watch: {name}",
+        "category": "states",
+        "region_scope": "state",
+        "state_code": state_code,
+        "primary_query": (
+            f"{name} legislature artificial intelligence bill OR {name} AI election policy"
+        ),
+        "adjacent_query": (
+            f"{name} AI deepfakes campaign OR {name} artificial intelligence regulation"
+        ),
+        "focus_query": f"{name} {focus} artificial intelligence" if focus else "",
+        "generic_query": f"{name} artificial intelligence",
+    }
+
+
+def least_covered_states(manifest, states_map):
+    """Order state codes by stalest coverage first: states with no dispatch sort
+    ahead of all covered ones; ties break alphabetically for determinism."""
+    last = {}
+    for d in manifest.get("dispatches", []):
+        if d.get("region_scope") == "state":
+            code = d.get("state_code")
+            ts = d.get("published_at") or ""
+            if code and ts > last.get(code, ""):
+                last[code] = ts
+    return sorted(states_map.keys(), key=lambda c: (last.get(c, ""), c))
+
+
+def run_states_sweep(max_states=8, dry_run=False):
+    """
+    Sweep the N least-covered states in one run: for each, run the state query
+    ladder and publish a dispatch when >= MIN_SOURCES fresh sources verify.
+    Sitemap + feed rebuild once at the end.
+    """
+    states_data = load_json(STATES_PATH, {"states": {}})
+    states_map = states_data.get("states", {})
+    manifest = load_json(MANIFEST_PATH, {"dispatches": []})
+    order = least_covered_states(manifest, states_map)
+    targets = order[:max(1, int(max_states))]
+    print(f"[SWEEP] Least-covered states this run: {', '.join(targets)}")
+
+    rotation = load_json(STATE_ROTATION_PATH, {})
+    coverage = rotation.setdefault("coverage", {})
+    published = 0
+    for code in targets:
+        state_name = states_map.get(code, {}).get("name", code)
+        topic = build_state_topic(code, states_map)
+        print(f"[SWEEP] --- {state_name} ({code}) ---")
+        unique_sources = gather_sources(topic, fetch_delay=SWEEP_FETCH_DELAY)
+        print(f"[SEARCH] {len(unique_sources)} unique sources for {code}")
+        stamp = datetime.now(timezone.utc).isoformat()
+        entry = coverage.setdefault(code, {})
+        entry["last_attempt"] = stamp
+        if len(unique_sources) < MIN_SOURCES:
+            quarantine_undersourced(topic, unique_sources)
+            log_job("ABORTED_UNDER_SOURCED", topic["id"],
+                    f"Sweep: {code} under-sourced ({len(unique_sources)}/{MIN_SOURCES})",
+                    {"state": code})
+            continue
+        if not is_topical(unique_sources):
+            quarantine_undersourced(topic, unique_sources,
+                                    reason="Off-topic: sources lack AI-politics relevance")
+            log_job("ABORTED_OFF_TOPIC", topic["id"],
+                    f"Sweep: {code} sources not AI-politics related", {"state": code})
+            continue
+        if dry_run:
+            print(f"[DRY-RUN] {code}: {len(unique_sources)} sources verified; would publish.")
+            entry["last_dry_run"] = stamp
+            continue
+        if publish_dispatch(topic, unique_sources, states_map, defer_rebuild=True):
+            entry["last_published"] = stamp
+            published += 1
+
+    save_json(STATE_ROTATION_PATH, rotation)
+    if not dry_run and published:
+        sitemap_count = build_sitemap()
+        feed_count = build_feed()
+        print(f"[SEO] sitemap.xml ({sitemap_count} URLs) + feed.xml ({feed_count} items) regenerated.")
+    print(f"[SWEEP] Done: {published} state dispatch(es) published across {len(targets)} attempts.")
+    return published > 0 or dry_run
+
+
+def build_feed():
+    """Regenerate feed.xml (RSS 2.0) from the newest manifest dispatches."""
+    manifest = load_json(MANIFEST_PATH, {"dispatches": []})
+    items = []
+    for d in manifest.get("dispatches", [])[:30]:
+        slug = d.get("slug", "")
+        if not slug:
+            continue
+        link = f"{SITE_URL}/html/{slug}.html"
+        dt = parse_source_date(d.get("published_at")) or datetime.now(timezone.utc)
+        desc = f"{d.get('summary', '')} [{d.get('state_code', 'US')} / {d.get('category', '')}]"
+        items.append(
+            "  <item>\n"
+            f"    <title>{html_escape(d.get('title', ''))}</title>\n"
+            f"    <link>{html_escape(link)}</link>\n"
+            f"    <guid isPermaLink=\"true\">{html_escape(link)}</guid>\n"
+            f"    <pubDate>{format_datetime(dt)}</pubDate>\n"
+            f"    <description>{html_escape(desc)}</description>\n"
+            f"    <category>{html_escape(d.get('category', ''))}</category>\n"
+            "  </item>"
+        )
+    feed = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0">\n<channel>\n'
+        f"  <title>USAIPOLITICS.COM — AI Politics Dispatch Ledger</title>\n"
+        f"  <link>{SITE_URL}/</link>\n"
+        f"  <description>Autonomous multi-source intelligence tracking AI across Congress, "
+        f"the White House, 50 state legislatures, campaign deepfakes, and global geopolitics.</description>\n"
+        f"  <language>en-us</language>\n"
+        f"  <lastBuildDate>{format_datetime(datetime.now(timezone.utc))}</lastBuildDate>\n"
+        + "\n".join(items) +
+        "\n</channel>\n</rss>\n"
+    )
+    tmp_path = FEED_PATH + ".tmp"
+    with open(tmp_path, "w", encoding="utf-8") as f:
+        f.write(feed)
+    os.replace(tmp_path, FEED_PATH)
+    return len(items)
+
+
 def resolve_state_rotation_topic(topic, states_map):
     """
-    Resolve the rotating local-state family: advances a persistent pointer through
-    all 50 states + DC (data/state-rotation.json) so local AI-politics coverage
-    eventually sweeps every state capitol.
+    Resolve the rotating local-state family: picks the LEAST-RECENTLY-COVERED
+    state (from the live manifest) instead of a fixed pointer, so every capitol
+    gets airtime in proportion to how stale its wire is.
     """
-    rotation = load_json(STATE_ROTATION_PATH, {})
-    # Self-heal: if the rotation file is missing/corrupt, derive the sweep from states.json
-    codes = rotation.get("rotation") or sorted(states_map.keys())
-    if not codes:
+    manifest = load_json(MANIFEST_PATH, {"dispatches": []})
+    order = least_covered_states(manifest, states_map)
+    if not order:
         return topic
-    idx = int(rotation.get("next_index", 0)) % len(codes)
-    state_code = codes[idx]
+    state_code = order[0]
     state_name = states_map.get(state_code, {}).get("name", state_code)
 
-    rotation["next_index"] = (idx + 1) % len(codes)
+    rotation = load_json(STATE_ROTATION_PATH, {})
+    rotation["next_index"] = (states_map and sorted(states_map.keys()).index(state_code) + 1) if state_code in states_map else 0
     rotation["last_state"] = state_code
     save_json(STATE_ROTATION_PATH, rotation)
 
-    resolved = dict(topic)
-    resolved["state_code"] = state_code
-    resolved["name"] = f"State Capitol Watch: {state_name}"
-    resolved["primary_query"] = (
-        f"{state_name} legislature artificial intelligence bill OR {state_name} AI election policy"
-    )
-    resolved["adjacent_query"] = (
-        f"{state_name} AI deepfakes campaign OR {state_name} artificial intelligence regulation"
-    )
-    print(f"[ROTATION] State sweep focus this cycle: {state_name} ({state_code})")
+    resolved = build_state_topic(state_code, states_map)
+    resolved["id"] = topic.get("id", "state_capitol_watch")
+    print(f"[ROTATION] Least-covered state this cycle: {state_name} ({state_code})")
     return resolved
 
 
@@ -973,128 +1273,42 @@ def run_cycle(force_topic_id=None, dry_run=False):
 
     print(f"[CYCLE] Starting run for topic: {topic['name']} ({topic['id']})")
 
-    # 2. Retrieve multi-source evidence
-    raw_sources = []
-    # Primary search
-    raw_sources.extend(fetch_google_news_rss(topic["primary_query"]))
-    raw_sources.extend(fetch_bing_news_rss(topic["primary_query"]))
-    raw_sources.extend(fetch_newsapi(topic["primary_query"]))
-
-    # If sources are scarce, try adjacent query
-    if len(raw_sources) < MIN_SOURCES and topic.get("adjacent_query"):
-        print(f"[SEARCH] Primary query had few results. Running adjacent query: {topic['adjacent_query']}")
-        raw_sources.extend(fetch_google_news_rss(topic["adjacent_query"]))
-        raw_sources.extend(fetch_bing_news_rss(topic["adjacent_query"]))
-        raw_sources.extend(fetch_newsapi(topic["adjacent_query"]))
-
-    unique_sources = enforce_recency(deduplicate_sources(raw_sources))
-
-    # Last resort: pull from the shared umbrella query pool (topic-cycle.json)
-    if len(unique_sources) < MIN_SOURCES:
-        fallbacks = load_json(TOPIC_CYCLE_PATH, {}).get("fallback_queries", [])
-        for fallback_query in fallbacks[:2]:
-            print(f"[SEARCH] Still under-sourced. Trying fallback query: {fallback_query}")
-            raw_sources.extend(fetch_google_news_rss(fallback_query))
-            raw_sources.extend(fetch_bing_news_rss(fallback_query))
-            raw_sources.extend(fetch_newsapi(fallback_query))
-            unique_sources = enforce_recency(deduplicate_sources(raw_sources))
-            if len(unique_sources) >= MIN_SOURCES:
-                break
-
+    # 2. Retrieve multi-source evidence via the shared fetch ladder
+    unique_sources = gather_sources(topic)
     print(f"[SEARCH] Discovered {len(unique_sources)} unique sources for {topic['id']} ({topic.get('state_code', 'US')})")
 
-    # 3. Source threshold gate (>= 2 required)
+    # 3. Source threshold gate (>= 2 required) + topical gate
     if len(unique_sources) < MIN_SOURCES:
-        # Quarantine in BAD/ for audit
-        bad_record = {
-            "topic": topic,
-            "timestamp": datetime.now(timezone.utc).isoformat(),
-            "sources_found": unique_sources,
-            "reason": f"Under-sourced: found {len(unique_sources)}, required {MIN_SOURCES}"
-        }
-        bad_file = os.path.join(BAD_DIR, f"bad-{topic['id']}-{int(time.time())}.json")
-        save_json(bad_file, bad_record)
-        # Retention: keep only the newest 50 quarantine records so BAD/ cannot grow unboundedly
-        try:
-            bad_files = sorted(
-                (f for f in os.listdir(BAD_DIR) if f.startswith("bad-")),
-                key=lambda f: os.path.getmtime(os.path.join(BAD_DIR, f)),
-            )
-            for stale in bad_files[:-50]:
-                os.remove(os.path.join(BAD_DIR, stale))
-        except Exception as e:
-            print(f"[WARN] BAD/ retention cleanup skipped: {e}")
+        quarantine_undersourced(topic, unique_sources)
         log_job("ABORTED_UNDER_SOURCED", topic["id"], f"Under-sourced ({len(unique_sources)}/{MIN_SOURCES} sources)")
         print(f"[ABORT] Under-sourced topic {topic['id']}. Public portal left unchanged.")
+        return False
+    if not is_topical(unique_sources):
+        quarantine_undersourced(topic, unique_sources,
+                                reason="Off-topic: sources lack AI-politics relevance")
+        log_job("ABORTED_OFF_TOPIC", topic["id"], "Sources not AI-politics related")
+        print(f"[ABORT] Off-topic sources for {topic['id']}. Public portal left unchanged.")
         return False
 
     if dry_run:
         print(f"[DRY-RUN] Verified {len(unique_sources)} sources for topic {topic['id']}. Halting before synthesis.")
         return True
 
-    # 4. Synthesize with Dual-Inference Chain
-    dispatch = synthesize_dispatch(topic, unique_sources, states_map)
-    print(f"[SYNTH] Generated dispatch: '{dispatch['title']}' using {dispatch['model_attribution']}")
-
-    # 5. Render deterministic HTML
-    article_path = render_article_html(dispatch, states_map)
-    print(f"[RENDER] Wrote standalone article: {article_path}")
-
-    # 6. Update manifest.json atomically
-    manifest = load_json(MANIFEST_PATH, None)
-    if manifest is None:
-        # Unreadable manifest: quarantine it to BAD/ so operators can restore from a backup
-        if os.path.exists(MANIFEST_PATH):
-            quarantine_path = os.path.join(BAD_DIR, f"manifest-corrupt-{int(time.time())}.json")
-            try:
-                os.replace(MANIFEST_PATH, quarantine_path)
-                print(f"[WARN] manifest.json was unreadable; quarantined -> {quarantine_path}")
-                log_job("WARN", "none", "Corrupt manifest.json quarantined; rebuilding", {"quarantine": quarantine_path})
-            except Exception as e:
-                print(f"[WARN] Could not quarantine corrupt manifest.json: {e}")
-        manifest = {"dispatches": []}
-    dispatches = manifest.get("dispatches", [])
-
-    # Prepend new dispatch
-    dispatches.insert(0, dispatch)
-    # Deduplicate by slug
-    seen_slugs = set()
-    clean_dispatches = []
-    for d in dispatches:
-        if d.get("slug") not in seen_slugs:
-            seen_slugs.add(d.get("slug"))
-            clean_dispatches.append(d)
-
-    # Retain active historical records
-    manifest["dispatches"] = clean_dispatches[:100]
-    manifest["generated_at"] = datetime.now(timezone.utc).isoformat()
-    manifest["stats"] = {
-        "total_dispatches": len(manifest["dispatches"]),
-        "verified_sources_count": sum(len(d.get("sources", [])) for d in manifest["dispatches"]),
-        "states_covered": list(set(d.get("state_code", "US") for d in manifest["dispatches"]))
-    }
-    save_json(MANIFEST_PATH, manifest)
-
-    # Keep sitemap.xml in sync with the live manifest for search engines
-    sitemap_count = build_sitemap()
-    print(f"[SEO] sitemap.xml regenerated with {sitemap_count} URLs.")
-
-    # Record search history & job log
-    record_topic_run(topic["id"], topic["primary_query"])
-    log_job("SUCCESS", topic["id"], f"Published dispatch: {dispatch['title']}", {"slug": dispatch["slug"], "model": dispatch["model_attribution"]})
-
-    print(f"[SUCCESS] Manifest updated. Total live dispatches: {len(manifest['dispatches'])}")
-    return True
+    # 4-6. Synthesize -> render -> publish (skips if headline already in manifest)
+    return publish_dispatch(topic, unique_sources, states_map)
 
 
 if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser(description="USAIPOLITICS.COM Autonomous Research & Publishing Engine")
     parser.add_argument("--run-once", action="store_true", help="Execute single hourly cycle immediately")
+    parser.add_argument("--states-sweep", action="store_true", help="Publish dispatches for the N least-covered states")
+    parser.add_argument("--max-states", type=int, default=8, help="Max states to attempt during --states-sweep (default 8)")
     parser.add_argument("--dry-run", action="store_true", help="Run search & verification without publishing")
     parser.add_argument("--force-topic", type=str, help="Specific topic family ID to execute")
     parser.add_argument("--status", action="store_true", help="Print recent job run history")
     parser.add_argument("--build-sitemap", action="store_true", help="Regenerate sitemap.xml from the current manifest and exit")
+    parser.add_argument("--build-feed", action="store_true", help="Regenerate feed.xml (RSS) from the current manifest and exit")
     args = parser.parse_args()
 
     if args.status:
@@ -1106,6 +1320,15 @@ if __name__ == "__main__":
         count = build_sitemap()
         print(f"[SEO] sitemap.xml written with {count} URLs -> {SITEMAP_PATH}")
         sys.exit(0)
+
+    if args.build_feed:
+        count = build_feed()
+        print(f"[SEO] feed.xml written with {count} items -> {FEED_PATH}")
+        sys.exit(0)
+
+    if args.states_sweep:
+        success = run_states_sweep(max_states=args.max_states, dry_run=args.dry_run)
+        sys.exit(0 if success else 1)
 
     success = run_cycle(force_topic_id=args.force_topic, dry_run=args.dry_run)
     sys.exit(0 if success else 1)

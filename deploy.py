@@ -37,6 +37,7 @@ UPLOAD_FILES = [
     "subscribe-simple.php",
     "robots.txt",
     "sitemap.xml",
+    "feed.xml",
     "site.webmanifest",
     "favicon.ico",
     "favicon.svg",
