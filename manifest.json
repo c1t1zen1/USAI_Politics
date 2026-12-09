@@ -4,7 +4,7 @@
   "tagline": "The Premiere Place to Follow AI Politics",
   "generated_at": "2026-12-09T01:20:37.912824+00:00",
   "stats": {
-    "total_dispatches": 107,
+    "total_dispatches": 104,
     "verified_sources_count": 398,
     "states_covered": [
       "AK",
@@ -39,38 +39,6 @@
     ]
   },
   "dispatches": [
-    {
-      "id": "disp-2026-12-79237",
-      "slug": "what-the-blue-wave-means-for-ai-policy-1796779237",
-      "title": "What the Blue Wave Means for AI Policy",
-      "summary": "What the Blue Wave Means for AI Policy Lawfare. Additional coverage confirmed by Brookings.",
-      "implications": "Directly impacts Iowa regulatory oversight and policy developments heading into the 2026 election cycle.",
-      "region_scope": "state",
-      "state_code": "IA",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "What the Blue Wave Means for AI Policy",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5",
-          "publisher": "Lawfare"
-        },
-        {
-          "title": "Answering the call for AI oversight",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRNjNnTG96WGZ6Sm0zOTl5YndKd29FX2hMRDdJTjJRRFU2cmU2cVk5TkprTUpTVEZmN3JXdDU1WmFUbWZHUzdlS29Qel84OXZqLUtONXpJejN5NXdxNGpPOEZZTU8tNXVESXd4ay0zMzZUNzlPM1UwaUxPbw?oc=5",
-          "publisher": "Brookings"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Iowa",
-        "State Capitol Watch:"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-09T01:20:37.912557+00:00"
-    },
     {
       "id": "disp-2026-12-79234",
       "slug": "errors-and-ai-in-hawaii-county-plan-fuel-conspiracy-theories-1796779234",
@@ -223,48 +191,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-09T01:20:22.393582+00:00"
-    },
-    {
-      "id": "disp-2026-12-74520",
-      "slug": "look-past-us-blue-wave-to-corporate-earnings-ai-demand-dbs-1796774520",
-      "title": "Look past US ‘blue wave’ to corporate earnings, AI demand: DBS",
-      "summary": "Look past US ‘blue wave’ to corporate earnings, AI demand: DBS The Business Times. Additional coverage confirmed by AFR.",
-      "implications": "Directly impacts Pennsylvania regulatory oversight and policy developments heading into the 2026 election cycle.",
-      "region_scope": "state",
-      "state_code": "PA",
-      "topic_family": "midterms_battleground_pa",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Look past US ‘blue wave’ to corporate earnings, AI demand: DBS",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT3lQbFF5Z3pYaEJTZjFERkdoNkh1OHdWaEluTDlZYUREYXZrTWNNRUo3NXZnZDhKeTduVjRHNlRUb2l3eWY2cGZqVzduNkxMTTFtYjdFcktwSEQyUkcxWTA3TE5wZzlUVWk2YjF5UktGLTFLN2dEVE4xMmFYRnZpMmc0VlJkN2JIUFN1cFJkTjFyMDVVNkt0cXR1UFFsa3BLc00zM2NNTW04dw?oc=5",
-          "publisher": "The Business Times"
-        },
-        {
-          "title": "‘Enormous peril’: Microsoft warns frontier AI too risky for public use",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUszVjA4RGxLZkZQeGdPZ2RDbUd2YnRRUGV6WmY1WGQ4a2x4dGc4b1ZSbnc1bFBpQkVyTkJFNUxsRlN3Y01PYkwxMDlXRWVqdi1XZ2lXbm51Y2lEMHZ0eEMwU0doSG1DT3pVOXktbkloOFZxalpPdVZXdnNkeEs0MUJjbXJhRFk3MTl2MGpfU19hZWVVd1R0alNQc250R3MzTVZ6cjBqenc0ay1FOExHSmtHYw?oc=5",
-          "publisher": "AFR"
-        },
-        {
-          "title": "Did fears over 2027 council elections inform SNP's new AI data centre guidance?",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEl2bkM2VWhrYnVpVlFjaGJ3Q0Qyc2RXQWR6UWhzZWZDVUpaalM1ZlJ5R09jaTAzNkxrU1BZWlgtRzEzSzVwYVJMT1dIVXJaSmJfemRzZXRCOUhjMHEtbkJJQ3VXV2ROV0Y2bGpsTUJ4bThsb2xBdko2UGlPT1NLZkxBQncyLW5BeThhZDJaNmFyT2pwZ1R3YUNWek5VZjUxZXk3TTlqRXU4MVk?oc=5",
-          "publisher": "The National Scot"
-        },
-        {
-          "title": "Neubauer announces new committee dedicated to AI, one on climate change",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMDRIM2l3TFYtZnp0R0EzSDFTQ0RuVmJzbUxaWW5iSVFtNExVMl9oNFNuZVEzRm9qWHg4SlVXUHFZQVFxQU1tWWVoRm5USEt2RlR2bmlja0gtTkd5dTJ2bzl3bFhTOXNGY0dmRUc5UDJsSUViUHBybldGX25KaTFpX3A4b3o5R3ZySVlST0tOakpvZkhUV1lqOWJRYk5QSHBaRXIzTkFPZw?oc=5",
-          "publisher": "WisPolitics"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Pennsylvania",
-        "Battleground Watch:"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-09T00:02:00.757196+00:00"
     },
     {
       "id": "disp-2026-12-34276",
@@ -1615,7 +1541,7 @@
       "implications": "Directly impacts North Carolina regulatory oversight and policy developments heading into the 2026 election cycle.",
       "region_scope": "state",
       "state_code": "NC",
-      "topic_family": "midterms_battleground_nc",
+      "topic_family": "state_policy_nc",
       "category": "states",
       "is_breaking": false,
       "confidence_score": 0.95,
@@ -1644,7 +1570,7 @@
       "tags": [
         "AI Politics",
         "North Carolina",
-        "Battleground Watch:"
+        "State Watch"
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-07T04:00:02.577061+00:00"
@@ -1657,7 +1583,7 @@
       "implications": "Directly impacts Nevada regulatory oversight and policy developments heading into the 2026 election cycle.",
       "region_scope": "state",
       "state_code": "NV",
-      "topic_family": "midterms_battleground_nv",
+      "topic_family": "state_policy_nv",
       "category": "states",
       "is_breaking": false,
       "confidence_score": 0.95,
@@ -1686,7 +1612,7 @@
       "tags": [
         "AI Politics",
         "Nevada",
-        "Battleground Watch:"
+        "State Watch"
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-07T03:00:03.541827+00:00"
@@ -1825,7 +1751,7 @@
       "implications": "Directly impacts Arizona regulatory oversight and policy developments heading into the 2026 election cycle.",
       "region_scope": "state",
       "state_code": "AZ",
-      "topic_family": "midterms_battleground_az",
+      "topic_family": "state_policy_az",
       "category": "states",
       "is_breaking": false,
       "confidence_score": 0.95,
@@ -1854,7 +1780,7 @@
       "tags": [
         "AI Politics",
         "Arizona",
-        "Battleground Watch:"
+        "State Watch"
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-06T23:00:11.044513+00:00"
@@ -1867,7 +1793,7 @@
       "implications": "Directly impacts Wisconsin regulatory oversight and policy developments heading into the 2026 election cycle.",
       "region_scope": "state",
       "state_code": "WI",
-      "topic_family": "midterms_battleground_wi",
+      "topic_family": "state_policy_wi",
       "category": "states",
       "is_breaking": false,
       "confidence_score": 0.95,
@@ -1896,7 +1822,7 @@
       "tags": [
         "AI Politics",
         "Wisconsin",
-        "Battleground Watch:"
+        "State Watch"
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-06T22:00:04.455887+00:00"
@@ -1909,7 +1835,7 @@
       "implications": "Directly impacts Michigan regulatory oversight and policy developments heading into the 2026 election cycle.",
       "region_scope": "state",
       "state_code": "MI",
-      "topic_family": "midterms_battleground_mi",
+      "topic_family": "state_policy_mi",
       "category": "states",
       "is_breaking": false,
       "confidence_score": 0.95,
@@ -1938,7 +1864,7 @@
       "tags": [
         "AI Politics",
         "Michigan",
-        "Battleground Watch:"
+        "State Watch"
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-06T21:00:03.608517+00:00"
@@ -2151,7 +2077,7 @@
       "implications": "Directly impacts Georgia regulatory oversight and policy developments heading into the 2026 election cycle.",
       "region_scope": "state",
       "state_code": "GA",
-      "topic_family": "midterms_battleground_ga",
+      "topic_family": "state_policy_ga",
       "category": "states",
       "is_breaking": false,
       "confidence_score": 0.95,
@@ -2180,7 +2106,7 @@
       "tags": [
         "AI Politics",
         "Georgia",
-        "Battleground Watch:"
+        "State Watch"
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-06T15:00:02.939548+00:00"
@@ -2193,7 +2119,7 @@
       "implications": "Directly impacts Pennsylvania regulatory oversight and policy developments heading into the 2026 election cycle.",
       "region_scope": "state",
       "state_code": "PA",
-      "topic_family": "midterms_battleground_pa",
+      "topic_family": "state_policy_pa",
       "category": "states",
       "is_breaking": false,
       "confidence_score": 0.95,
@@ -2212,7 +2138,7 @@
       "tags": [
         "AI Politics",
         "Pennsylvania",
-        "Battleground Watch:"
+        "State Watch"
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-06T14:00:03.107450+00:00"
@@ -2794,48 +2720,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-06T00:00:04.146731+00:00"
-    },
-    {
-      "id": "disp-2026-12-11603",
-      "slug": "the-dilemma-of-ai-investment-under-the-blue-wave-analysis-1796511603",
-      "title": "The Dilemma Of AI Investment Under The ‘Blue Wave’ – Analysis",
-      "summary": "The Dilemma Of AI Investment Under The ‘Blue Wave’ – Analysis Eurasia Review. Additional coverage confirmed by explainx.ai.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2026 election cycle.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "ai_antitrust_market_power",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "The Dilemma Of AI Investment Under The ‘Blue Wave’ – Analysis",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRGxqT0pvQnE0NUZVQmIwS1pCdmFESHNlWnowYklRS1lMNWdxdDB0VlVpbXQ5YUQ2X005VnBJS0VxdjVkN0VJLVRzSG5qSDNIZk03NXVkWmo3OXNDeldLSFRoeFNzMlFtbjA1Q3lQenhqREZTNmppUWJGTzNUdHdTSGtyZkFVRmdTX1BVcy10QWpLQUdUeU9xUGotTEwtQQ?oc=5",
-          "publisher": "Eurasia Review"
-        },
-        {
-          "title": "Warren Nvidia Breakup Call: Antitrust vs Senate Hearing",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemJRWVZjRWpMa0RWaGlrVU5RRENMMUhhMWRuR1BrNWlRZjNIaHJLN2NhZDI4aUE5ekZRd0dTMXByX2FNbVUwS2Q5VmVSU1RGR1dQckQtQUNTaGJHbXBPNXFCNjk2b1pOLXJIQjlJZHpzMS01VWp4M080M21ka0IwRXc1U1NvcXk5cjZ3Zi1n?oc=5",
-          "publisher": "explainx.ai"
-        },
-        {
-          "title": "Trump, Jensen Huang Reportedly to Share Phoenix Stage Friday as TSMC US Plant Groundbreaking Turns Into AI Political Spectacle",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HSGI1QXliY0FYZllzT2pWS3RFOHdZWG14UGRVbk0xU0pjeUJETDVrUHFHVi04LTZfQkxsd3hoNnk3SG9FSVZjSkUwZ3F0cnVaM1ZoVnh3Nk95dnhzMWt2bl9KdklQb0VuZEV4Z2JHcENrdGEzSkE?oc=5",
-          "publisher": "BigGo Finance"
-        },
-        {
-          "title": "Regulating AI Well Requires Paying Down Our Regulatory Debt",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPckdFYlJfZktVVC1NSTk1QzFhWHhmU0xrMF9FRTZjZjlnel9SRDNpbjVNTE5oT2lLRWIzQ0FYLUk4bnFhWnBYV1ZSV3BHT2E5dUJNa0NQck80WUVwVDc3QVJ2bFlHYVhnTl9yOWdWT0ZiSDRQVTlST2NPU0NyeERJSXhfaExyamR3amtFdw?oc=5",
-          "publisher": "Tech Policy Press"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "AI Antitrust & Marke"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-05T23:00:03.525209+00:00"
     },
     {
       "id": "disp-2026-12-08003",
@@ -3524,7 +3408,7 @@
       "implications": "Directly impacts North Carolina regulatory oversight and policy developments heading into the 2026 election cycle.",
       "region_scope": "state",
       "state_code": "NC",
-      "topic_family": "midterms_battleground_nc",
+      "topic_family": "state_policy_nc",
       "category": "states",
       "is_breaking": false,
       "confidence_score": 0.95,
@@ -3553,7 +3437,7 @@
       "tags": [
         "AI Politics",
         "North Carolina",
-        "Battleground Watch:"
+        "State Watch"
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-05T05:00:06.452659+00:00"
@@ -3566,7 +3450,7 @@
       "implications": "Directly impacts Nevada regulatory oversight and policy developments heading into the 2026 election cycle.",
       "region_scope": "state",
       "state_code": "NV",
-      "topic_family": "midterms_battleground_nv",
+      "topic_family": "state_policy_nv",
       "category": "states",
       "is_breaking": false,
       "confidence_score": 0.95,
@@ -3595,7 +3479,7 @@
       "tags": [
         "AI Politics",
         "Nevada",
-        "Battleground Watch:"
+        "State Watch"
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-05T04:00:03.784380+00:00"
@@ -3734,7 +3618,7 @@
       "implications": "Directly impacts Arizona regulatory oversight and policy developments heading into the 2026 election cycle.",
       "region_scope": "state",
       "state_code": "AZ",
-      "topic_family": "midterms_battleground_az",
+      "topic_family": "state_policy_az",
       "category": "states",
       "is_breaking": false,
       "confidence_score": 0.95,
@@ -3763,7 +3647,7 @@
       "tags": [
         "AI Politics",
         "Arizona",
-        "Battleground Watch:"
+        "State Watch"
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-05T00:00:07.428331+00:00"
@@ -3776,7 +3660,7 @@
       "implications": "Directly impacts Wisconsin regulatory oversight and policy developments heading into the 2026 election cycle.",
       "region_scope": "state",
       "state_code": "WI",
-      "topic_family": "midterms_battleground_wi",
+      "topic_family": "state_policy_wi",
       "category": "states",
       "is_breaking": false,
       "confidence_score": 0.95,
@@ -3805,7 +3689,7 @@
       "tags": [
         "AI Politics",
         "Wisconsin",
-        "Battleground Watch:"
+        "State Watch"
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-04T23:00:04.649885+00:00"
@@ -3818,7 +3702,7 @@
       "implications": "Directly impacts Michigan regulatory oversight and policy developments heading into the 2026 election cycle.",
       "region_scope": "state",
       "state_code": "MI",
-      "topic_family": "midterms_battleground_mi",
+      "topic_family": "state_policy_mi",
       "category": "states",
       "is_breaking": false,
       "confidence_score": 0.95,
@@ -3847,7 +3731,7 @@
       "tags": [
         "AI Politics",
         "Michigan",
-        "Battleground Watch:"
+        "State Watch"
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-04T22:00:03.773443+00:00"
@@ -4060,7 +3944,7 @@
       "implications": "Directly impacts Georgia regulatory oversight and policy developments heading into the 2026 election cycle.",
       "region_scope": "state",
       "state_code": "GA",
-      "topic_family": "midterms_battleground_ga",
+      "topic_family": "state_policy_ga",
       "category": "states",
       "is_breaking": false,
       "confidence_score": 0.95,
@@ -4089,7 +3973,7 @@
       "tags": [
         "AI Politics",
         "Georgia",
-        "Battleground Watch:"
+        "State Watch"
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-04T16:00:04.849235+00:00"
@@ -4102,7 +3986,7 @@
       "implications": "Directly impacts Pennsylvania regulatory oversight and policy developments heading into the 2026 election cycle.",
       "region_scope": "state",
       "state_code": "PA",
-      "topic_family": "midterms_battleground_pa",
+      "topic_family": "state_policy_pa",
       "category": "states",
       "is_breaking": false,
       "confidence_score": 0.95,
@@ -4131,7 +4015,7 @@
       "tags": [
         "AI Politics",
         "Pennsylvania",
-        "Battleground Watch:"
+        "State Watch"
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-04T15:00:03.256963+00:00"

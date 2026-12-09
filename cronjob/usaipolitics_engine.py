@@ -225,6 +225,19 @@ def is_topical(sources):
     return any(topical_score(s) > 0 for s in sources[:6])
 
 
+# The 2026 midterm cycle is over. Sources whose headline is about the midterm
+# results / horse race are dropped so the engine stops publishing them.
+RETIRED_COVERAGE = re.compile(
+    r"\bmidterms?\b|\b(blue|red) wave\b|election (night|results)|"
+    r"\b(senate|house|governor'?s?) race\b|battleground state",
+    re.IGNORECASE,
+)
+
+
+def is_retired_coverage(source):
+    return bool(RETIRED_COVERAGE.search(source.get("title") or ""))
+
+
 def enforce_recency(source_list):
     """Hard recency gate (defence in depth beyond the when:7d query operator):
     - unwrap Bing redirect URLs
@@ -239,6 +252,9 @@ def enforce_recency(source_list):
     fresh, undated = [], []
     for s in source_list:
         s = unwrap_bing_redirect(s)
+        if is_retired_coverage(s):
+            print(f"[RETIRED] Dropped midterm-cycle source: {(s.get('title') or '')[:70]}")
+            continue
         dt = parse_source_date(s.get("published_at"))
         if dt is None or dt > horizon:
             undated.append(s)
@@ -505,7 +521,7 @@ def synthesize_dispatch(topic, sources, states_map):
         '  "implications": "1-2 sentence analysis of legislative, electoral, regulatory, or policy impact",\n'
         '  "state_code": "US if federal/national, GLOBAL if international/multinational, or 2-letter state code (e.g. PA, CA, TX, GA, etc.)",\n'
         '  "category": "federal | campaigns | states | global",\n'
-        '  "tags": ["3 to 5 relevant tags like White House, 2026 Midterms, Deepfakes, FCC, etc."]\n'
+        '  "tags": ["3 to 5 relevant tags like White House, State Legislatures, Deepfakes, FCC, etc."]\n'
         "}\n"
         "2. Do not invent facts or cite URLs not present in the snippets.\n"
         "3. Maintain strict non-partisan objectivity (Two-Lens rule: balance risks and technological utility)."
@@ -557,7 +573,7 @@ def synthesize_dispatch(topic, sources, states_map):
             "implications": implications,
             "state_code": target_state,
             "category": topic.get("category", "federal"),
-            "tags": ["AI Politics", state_name, topic["name"][:20]]
+            "tags": ["AI Politics", state_name, topic.get("short_tag") or topic["name"].split(":")[0][:24]]
         }
         model_attr = "Deterministic Multi-Source Engine"
 
@@ -876,7 +892,7 @@ def render_article_html(dispatch, states_map):
         <div class="sponsor-box">
             <div>
                 <div style="font-size: 0.75rem; text-transform: uppercase; color: var(--accent-gold); font-weight: 700;">Featured Sponsor</div>
-                <div style="font-weight: 600; color: #fff; margin-top: 0.2rem;">Policy Intelligence for the 2026 Midterm Cycle</div>
+                <div style="font-weight: 600; color: #fff; margin-top: 0.2rem;">Policy Intelligence on AI &amp; American Politics</div>
                 <div style="font-size: 0.85rem; color: #9ca3af;">Reserve your high-impact political policy sponsorship slot before general election filing.</div>
             </div>
             <a href="../#sponsor" style="background: var(--accent-blue); color: #fff; text-decoration: none; padding: 0.6rem 1.2rem; border-radius: 4px; font-size: 0.85rem; font-weight: 600;">Sponsor Brief</a>

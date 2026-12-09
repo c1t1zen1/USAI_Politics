@@ -1,6 +1,6 @@
 # USAIPOLITICS.COM
 
-**The Premiere Place to Follow AI Politics** — a non‑partisan, autonomous intelligence desk tracking how artificial intelligence is transforming American campaigns, federal regulation, state legislation, and the 2026 midterms.
+**The Premiere Place to Follow AI Politics** — a non‑partisan, autonomous intelligence desk tracking how artificial intelligence is transforming American campaigns, federal regulation, state legislation, and the 2027 legislative sessions.
 
 <a href="https://img.shields.io/badge/license-MIT-blue.svg?style=for-the-badge">
   <img src="https://img.shields.io/badge/license-MIT-blue.svg?style=for-the-badge" alt="License: MIT">
@@ -87,7 +87,7 @@ USAIPOLITICS/
 | 1 | **Autonomous AI News Engine** | Python crawler pulls from NewsAPI, Bing News RSS, Congress.gov, OpenStates, Federal‑Register; every dispatch requires >=2 unique sources. |
 | 2 | **Strict 2‑Source Verification Gate** | Rejects reports with fewer than two distinct domains; failures logged in `BAD/` for audit. |
 | 3 | **IP Geolocation Hero** | Zero‑permission client‑side GeoJS call maps visitor IP to a US state; state‑specific hero card highlights local AI legislation. |
-| 4 | **Drudge‑Style 3‑Column Layout** | Left: Federal & Capitol Hill; Center: Campaigns & Midterms 2026; Right: 50‑State Watch with interactive badges. |
+| 4 | **Drudge‑Style 3‑Column Layout** | Left: Federal & Capitol Hill; Center: US National & Campaigns; Right: 50‑State Watch with interactive badges. |
 | 5 | **Responsive & Accessible Design** | CSS variables, dark/night reading mode, keyboard navigation, ARIA‑ready source & verification badges. |
 | 6 | **Open Graph & Schema.org Microdata** | Every generated article includes `og:*` tags and `Article` schema for rich social previews. |
 | 7 | **RSS & Atom Feeds** | `feed.xml` / `feed.rss2` generated from the manifest for syndication. |

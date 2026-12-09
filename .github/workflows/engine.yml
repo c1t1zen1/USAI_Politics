@@ -39,34 +39,41 @@ jobs:
           python-version: "3.13"
 
       - name: Run topic cycle (hourly schedule)
+        id: cycle
+        continue-on-error: true
         if: github.event_name == 'schedule' && github.event.schedule == '7 * * * *'
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           NEWSAPI_KEY: ${{ secrets.NEWSAPI_KEY }}
         run: |
-          python cronjob/usaipolitics_engine.py --run-once || echo "[WARN] cycle exited non-zero"
+          python cronjob/usaipolitics_engine.py --run-once
 
       - name: Run least-covered state sweep (3-hourly schedule)
+        id: sweep
+        continue-on-error: true
         if: github.event_name == 'schedule' && github.event.schedule == '23 */3 * * *'
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           NEWSAPI_KEY: ${{ secrets.NEWSAPI_KEY }}
         run: |
-          python cronjob/usaipolitics_engine.py --states-sweep --max-states 8 || echo "[WARN] sweep exited non-zero"
+          python cronjob/usaipolitics_engine.py --states-sweep --max-states 8
 
       - name: Run manual dispatch
+        id: manual
+        continue-on-error: true
         if: github.event_name == 'workflow_dispatch'
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           NEWSAPI_KEY: ${{ secrets.NEWSAPI_KEY }}
         run: |
           if [ "${{ inputs.mode }}" = "states-sweep" ]; then
-            python cronjob/usaipolitics_engine.py --states-sweep --max-states "${{ inputs.max_states }}" || echo "[WARN] sweep exited non-zero"
+            python cronjob/usaipolitics_engine.py --states-sweep --max-states "${{ inputs.max_states }}"
           else
-            python cronjob/usaipolitics_engine.py --run-once || echo "[WARN] cycle exited non-zero"
+            python cronjob/usaipolitics_engine.py --run-once
           fi
 
       - name: Commit published output
+        if: always()
         run: |
           git config user.name "usaipolitics-engine[bot]"
           git config user.email "usaipolitics-engine[bot]@users.noreply.github.com"
@@ -77,3 +84,9 @@ jobs:
             git commit -m "chore(engine): autonomous dispatches"
             git push
           fi
+
+      - name: Fail run if the engine errored
+        if: steps.cycle.outcome == 'failure' || steps.sweep.outcome == 'failure' || steps.manual.outcome == 'failure'
+        run: |
+          echo "::error::Engine exited non-zero; partial output (if any) was committed above."
+          exit 1
