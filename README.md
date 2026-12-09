@@ -5,16 +5,16 @@
 <a href="https://img.shields.io/badge/license-MIT-blue.svg?style=for-the-badge">
   <img src="https://img.shields.io/badge/license-MIT-blue.svg?style=for-the-badge" alt="License: MIT">
 </a>
-<a href="https://img.shields.io/github/stars/USAI-Politics/USAIPOLITICS?style=for-the-badge">
-  <img src="https://img.shields.io/github/stars/USAI-Politics/USAIPOLITICS?style=for-the-badge" alt="Star">
+<a href="https://img.shields.io/github/stars/c1t1zen1/USAI_Politics?style=for-the-badge">
+  <img src="https://img.shields.io/github/stars/c1t1zen1/USAI_Politics?style=for-the-badge" alt="Star">
 </a>
-<a href="https://img.shields.io/github/forks/USAI-Politics/USAIPOLITICS?style=for-the-badge">
-  <img src="https://img.shields.io/github/forks/USAI-Politics/USAIPOLITICS?style=for-the-badge" alt="Fork">
+<a href="https://img.shields.io/github/forks/c1t1zen1/USAI_Politics?style=for-the-badge">
+  <img src="https://img.shields.io/github/forks/c1t1zen1/USAI_Politics?style=for-the-badge" alt="Fork">
 </a>
 <a href="https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge">
   <img src="https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge" alt="CI">
 </a>
-<a href="https://USAI-Politics.github.io/USAIPOLITICS/">
+<a href="https://c1t1zen1.github.io/USAI_Politics/">
   <img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2c3a5e?style=for-the-badge&labelColor=1a233a" alt="Live Demo">
 </a>
 
@@ -104,7 +104,7 @@ USAIPOLITICS/
 1. **Clone the repo**
 
    ```bash
-   git clone https://github.com/USAI-Politics/USAIPOLITICS.git
+   git clone https://github.com/c1t1zen1/USAI_Politics.git
    cd USAIPOLITICS
    ```
 
@@ -219,7 +219,7 @@ Because the site is **pure static HTML / CSS / JSON**, it can be hosted for free
              publish_dir: ./   # because we generate files in the repo root
    ```
 
-After the first successful run, your site will be live at `https://USAI-Politics.github.io/USAIPOLITICS/`.
+After the first successful run, your site will be live at `https://c1t1zen1.github.io/USAI_Politics/`.
 
 ---
 
@@ -269,7 +269,7 @@ This project is licensed under the **MIT License** – see the [`LICENSE`](LICEN
 - **Twitter/X:** `@USAIPolitics`
 - **Discord / Community:** (invite link pending)
 
-Issues and feature requests are welcome on the [GitHub Issues](https://github.com/USAI-Politics/USAIPOLITICS/issues) page.
+Issues and feature requests are welcome on the [GitHub Issues](https://github.com/c1t1zen1/USAI_Politics/issues) page.
 
 ---
 
