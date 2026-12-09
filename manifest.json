@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-09T11:09:05.596628+00:00",
+  "generated_at": "2026-12-09T16:54:54.422582+00:00",
   "stats": {
-    "total_dispatches": 113,
-    "verified_sources_count": 422,
+    "total_dispatches": 119,
+    "verified_sources_count": 444,
     "states_covered": [
       "AK",
       "AR",
@@ -14,12 +14,18 @@
       "CO",
       "CT",
       "DC",
+      "DE",
       "FL",
       "GA",
       "GLOBAL",
       "HI",
       "IA",
       "IL",
+      "IN",
+      "KS",
+      "KY",
+      "LA",
+      "MA",
       "MD",
       "MI",
       "NC",
@@ -39,6 +45,248 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-35294",
+      "slug": "massachusetts-teachers-union-calls-for-temporary-ai-ban-1796835294",
+      "title": "Massachusetts Teachers Union Calls for Temporary AI Ban",
+      "summary": "Massachusetts Teachers Union Calls for Temporary AI Ban GovTech. Additional coverage confirmed by Wisevoter.",
+      "implications": "Directly impacts Massachusetts regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Massachusetts Teachers Union Calls for Temporary AI Ban",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSDhyckpRYS1MeWZ2SklZSG93cFl2WFVKWXR0bXRGcEJNNmpfdjAzQmdzNmdQck1yNml2bVpSSzVLY2NWbkVXM21XakdrNmpQTTRjbmYzcUloTm80bmRjcHVEU2RCZWxWajZBM3VRSjRJRHNmUFQ0N2tPM1pIb25EYlNtT3pkbnpJZUpoWEJsS3JYbHpPMWZOd2NR?oc=5",
+          "publisher": "GovTech"
+        },
+        {
+          "title": "Healey Calls for Pause in Artificial Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yZUNqZll1QV8yM2lZRDhwcXpTRTdyN1ZSdXJVQ2JhU2YxVGd6bXo1c2pxSzlmOGN1NDduRnlRb3BwOGFxVmJGVmtjaDcxckVqbDZYNE1HMHljaVBXS2pwYmhjZ2loeFN2SFlCOXFXX3lUNl9QdTBtblpR?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "MTA poll: 69% support one-year AI moratorium in Massachusetts schools",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnU4aG5lSVpfMnZQVkJyZVh1YXNqZ3FiZVFLMTVkNklnek5fWU1rN2xnblRYRmtVMXVoU0xLY2d0Mkk4b2xKVGtWalkzRDU5eXJXU3ZuRUZOV2VSYTJRX2kxYlRvX29DdDUzMU4tdmV3cUQ3NFNoWU1ESUNhakRaR3JCdjlYYkpGZXlDWnV6WEE0bDl0UEtOMmNucFdJbXUwd1pBUjh5SlRlQjhR?oc=5",
+          "publisher": "Boston Herald"
+        },
+        {
+          "title": "What the Blue Wave Means for AI Policy",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5",
+          "publisher": "Lawfare"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Massachusetts",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T16:54:54.422329+00:00"
+    },
+    {
+      "id": "disp-2026-12-35292",
+      "slug": "slotkin-forces-democratic-caucus-vote-on-joint-ai-safety-com-1796835292",
+      "title": "Slotkin Forces Democratic Caucus Vote on Joint AI Safety Committee Proposal",
+      "summary": "Slotkin Forces Democratic Caucus Vote on Joint AI Safety Committee Proposal Wisevoter. Additional coverage confirmed by wafb.com.",
+      "implications": "Directly impacts Louisiana regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "LA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Slotkin Forces Democratic Caucus Vote on Joint AI Safety Committee Proposal",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMF9lODJHLVNEOXk5cVhEeUI4bTlTY2xLaUxMZ3VOOFBZMVpmTW1hUDlrU2JTaWhKNUhIS3FMTktpaHVsdTJfalhiS2Z1Yk1QTllvRW5JU2c0ejNFanI4eVBmVnJUdUttdnE0V1FrZXctX1hjRWR2SXIzUEdyX3pXQndBUnlWcUJq?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "State rebrands data centers to ‘digital factories’, along with approval framework",
+          "url": "https://www.wafb.com/2026/12/09/state-rebrands-data-centers-digital-factories-along-with-approval-framework/",
+          "publisher": "wafb.com"
+        },
+        {
+          "title": "California unveils AI bills as states tighten rules",
+          "url": "https://www.msn.com/en-us/news/other/california-unveils-ai-bills-as-states-tighten-rules/ar-AA2j8gmY",
+          "publisher": "msn.com"
+        },
+        {
+          "title": "'Judge Anthropic on its actions': Researcher challenges Amodei's AI safety pledge, CEO calls it a misreading",
+          "url": "https://www.businesstoday.in/technology/news/story/judge-anthropic-on-its-actions-researcher-challenges-amodeis-ai-safety-pledge-ceo-calls-it-a-misreading-571587-2026-12-07",
+          "publisher": "businesstoday.in"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Louisiana",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T16:54:52.685745+00:00"
+    },
+    {
+      "id": "disp-2026-12-35290",
+      "slug": "poll-shows-undecided-voters-hold-key-in-ky-democratic-govern-1796835290",
+      "title": "Poll shows undecided voters hold key in KY Democratic governor primary",
+      "summary": "Poll shows undecided voters hold key in KY Democratic governor primary The Courier-Journal. Additional coverage confirmed by Delawareonline.com.",
+      "implications": "Directly impacts Kentucky regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "KY",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Poll shows undecided voters hold key in KY Democratic governor primary",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa2MxNjdsdWVKbC0xMUpGR3ExSnNCT3dCbzlYYTljaGRPZ2xtYnp5NWZvNU0tUWp6Y2d0OVVtcjF6Z2l3Q1MyeWZ1ZWNEckYwZWdSS05UX0hhUWF2Z01SUzYxU0ttcFpCVFNwN3hoQ215VTZhTUE2REJpbDlxOTFCRlJrZDgya3MyUlBxbnhsdzVBU0RnSHJzVlNlTTUtWHVBTEplZzIxOXEwTWw1TEhtbkxPczVWZXdhN0FLR2xsVzBYaHBINjEwcVk0N1p0Mjg?oc=5",
+          "publisher": "The Courier-Journal"
+        },
+        {
+          "title": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY3FTUmtsR2NuTElkSEtULVZ6MW1xTzVUNV8zQ3B2Zy1KOHNMZjl2WjNFeU5va1ItV19Hcm5rd0NDaDU0cEhtR3BYSFl0Y0VKTGxHWkZMcXl1ZTRvdmFqRnVXTDBiYndzMjBGR1ZoMWE0NEpKV1I5YWdfSGU1M1hnd1A3S2pUaGFDWHBHQWpPSkJBd2pDWXJPN29QSGhqNzFsbXV6UGlPMXNMUnBieXZyQzdZSFA1TnBORlJzaWZVS2czaDV2SjVzbHNFcjdrTUVrOVM5cTMyMk5zWXVhMExiaVFMWEkwMnN6Y0dF?oc=5",
+          "publisher": "Delawareonline.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Kentucky",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T16:54:50.857408+00:00"
+    },
+    {
+      "id": "disp-2026-12-35289",
+      "slug": "oura-receives-2-million-from-arpa-h-to-build-ai-tool-that-de-1796835289",
+      "title": "Oura Receives $2 Million From ARPA-H to Build AI Tool That Detects Worsening Heart Failure",
+      "summary": "Oura Receives $2 Million From ARPA-H to Build AI Tool That Detects Worsening Heart Failure Wisevoter. Additional coverage confirmed by Institute for Family Studies.",
+      "implications": "Directly impacts Kansas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "KS",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Oura Receives $2 Million From ARPA-H to Build AI Tool That Detects Worsening Heart Failure",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeDJsbU5QdVhrRWMtZXBvczg3Z0FHTTIwZmQ1c1JsdzFsQWZjYzRsTXNreGUwY2x3bHB4TjBRdkdrS2stbVVzZk55ZHotdEZPajF3ZU5BTUQ1eUhqOFRCeEdRbjVJVWZuMFRPWk5QUldGM2d4X0l2VzkwODQ1SzZnNE14YmM2SjA?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "Accelerated Defeat: How AI Politics Contributed to the Midterm Results",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOS02Q19mVERtZEwwa3liOHNkX0RtVktqU0tVby1wd0VZcFZJbGVzLWQ1UnJtQk9KMTcwZHpDVXVNQXNTVmNueXpxZnB2MW5xQjVwSVFEWUhVTFl4NEY2TDBkUm1NaWpyckNwUlQ2U1I2bjhZc0s2aHdoN2tDeUZMS3NQSG5aZm9lVE9YQTN0cmc2UnVrT1h6UmQ5WU5MeXRvSjFONEdHcw?oc=5",
+          "publisher": "Institute for Family Studies"
+        },
+        {
+          "title": "A Kansas town sued two women who collected signatures to ban large data centers amid plans for an $860 mi",
+          "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNa2VKM01sVTFWdV9VbXlVckdMUFhsQkMyYUZhR0xEaW9ZdVh2VVpycERXZlZJaGk2dTgtdnZSRElDR3hsQXZoMUhZbnctUjRuVVpDUG0zZzN3dkhaS1B2dngtNGFERy0ya1NoVi1MNmo0V05VMDNCbE9FSGtROERiRHp1U183eGxmUXZIaFhMOHhjdDNIM2N5VUhrS21LcFZLYUtyNG9JQ214bFN0UF9pY0QyaEVSZW1qcjJYZ2dCS3ZwcDUxVG5LOHlhTWJxVUg4ZGFuRUxjbGxNWTVWaGVDQXl2a1Z6TGhIR0FfSjNrTVplNHFkbVJjR1JmTm95ZkRUVFBmZGFsSEU4Q3NFdm93R1M1dGM0d3R3T2FPUm03ODUyandTZk9yUHhpaXZyUGRlWmNjOFgzNDNLQjRiZVpoaTAweXM5eXZOcW9WZWh3VnVNam5ublFKLU96dG9XR1BpbDNsajhabW13UkFxd3pvNkJHWjdWYXY5MkNxSXh0OV9iQ0tVWnfSAYsDQVVfeXFMUHJmZ3AwbE9hdkNhbjdSUVBlS25iZ2Fma3duZktteENaYzVGVnRRQl9BOWU5anRzV1RlNXkxU0YyQWxuUS1kOUxFdUtodWZLOUFKRmJxN2VWZzZIbE51dFhHbmMyOUt5bnlwcFEyRUJFUlVPNnFZUmZDQmlZajhDaEpONS1HTTU3amxSZHJ0RmF5S0RWbGRfZEZvdkMtYkh0aVJycEZZaTlBX3ZKQmd0LXB4TExuY3FybWtLclQzOWFVYWVKTkl5Nk50YTBsbEg5S05Rcms3X2lZNHozdXdvWGxrTENoQk5KVnp4M0poQ2M5ZlVlRTlGNE9rRWpqNWQ0WmhiVFI3aHBwTVd4MVNJMTBhd2tncjdoTGJNSkZUUkUwY2pfV2d5WWYtZDdsVEQzR21xUEYtRU1XOHFrVzl5cUczSEFvOWV5cDdhQXJZRWJWa3pqME5waUktcktac2RGWDFON1Vvd0pMb0Q5XzVIMEFsVzMtOEYxSHJJUjV2ZHgyYzgwbUtSVUhFeXM?oc=5",
+          "publisher": "The Times of India"
+        },
+        {
+          "title": "What the Blue Wave Means for AI Policy",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5",
+          "publisher": "Lawfare"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Kansas",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T16:54:49.189002+00:00"
+    },
+    {
+      "id": "disp-2026-12-35287",
+      "slug": "california-lawmakers-propose-sweeping-new-safeguards-for-adv-1796835287",
+      "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
+      "summary": "California lawmakers propose sweeping new safeguards for advanced AI systems StateScoop. Additional coverage confirmed by newsweek.com.",
+      "implications": "Directly impacts Indiana regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "IN",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjQtUzNlbWh1ZkdFLURuSzYzMjFZbE5DSnVqODdBNmZGOGVPWmw1ZlFqRndqQTkwNE01TmpUdFhHSzVtYXBsVjA4czAyY2dGQi1KRExhMldzMnFZR3UtQXlDWkFoVHZpYS1HOTdlNjRKejZKMVJIY1pJUnVkVEVoVGpvTFBlSV9EcEJyTXNGM29KOTdvdENBUjNxanRwWnFNT0E?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "AI Regulations Take Center Stage in Congress With New Bipartisan Caucus",
+          "url": "https://www.newsweek.com/ai-regulations-take-center-stage-in-congress-with-new-bipartisan-caucus-12802091",
+          "publisher": "newsweek.com"
+        },
+        {
+          "title": "Indiana, Citizens Action Coalition release data center development reports",
+          "url": "https://www.chicagotribune.com/2026/12/05/indiana-citizens-action-coalition-release-data-center-development-reports/",
+          "publisher": "chicagotribune.com"
+        },
+        {
+          "title": "State study finds data center tax breaks top $825 million",
+          "url": "https://www.indystar.com/story/news/environment/2026/12/04/state-study-finds-data-center-tax-breaks-topple-825-million/93038023007/",
+          "publisher": "indystar.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Indiana",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T16:54:47.534616+00:00"
+    },
+    {
+      "id": "disp-2026-12-35284",
+      "slug": "ca-lawmakers-unveil-more-than-a-dozen-ai-bills-on-first-day--1796835284",
+      "title": "CA lawmakers unveil more than a dozen AI bills on first day of legislative session",
+      "summary": "CA lawmakers unveil more than a dozen AI bills on first day of legislative session Sacramento Bee. Additional coverage confirmed by Delawareonline.com.",
+      "implications": "Directly impacts Delaware regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "DE",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "CA lawmakers unveil more than a dozen AI bills on first day of legislative session",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85NDlYeVJGUFZMeFpSNnZBOS1BTFdhdC1PNnVaVzBPbkg4N1ZTTWlld2ZqMUZFQndkNXZwNXVGNFBkOUtuS3AydlRGYWtDOXRDNEE2aVlrcmhRRzdXelZMeE9XbnBqYjZsY051VTBPUldqYmtmeWV0Tw?oc=5",
+          "publisher": "Sacramento Bee"
+        },
+        {
+          "title": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY3FTUmtsR2NuTElkSEtULVZ6MW1xTzVUNV8zQ3B2Zy1KOHNMZjl2WjNFeU5va1ItV19Hcm5rd0NDaDU0cEhtR3BYSFl0Y0VKTGxHWkZMcXl1ZTRvdmFqRnVXTDBiYndzMjBGR1ZoMWE0NEpKV1I5YWdfSGU1M1hnd1A3S2pUaGFDWHBHQWpPSkJBd2pDWXJPN29QSGhqNzFsbXV6UGlPMXNMUnBieXZyQzdZSFA1TnBORlJzaWZVS2czaDV2SjVzbHNFcjdrTUVrOVM5cTMyMk5zWXVhMExiaVFMWEkwMnN6Y0dF?oc=5",
+          "publisher": "Delawareonline.com"
+        },
+        {
+          "title": "Texas Lawmakers File Bills to Regulate AI",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc2wtQldWT1JlZUtHWWY4QTNsZ0Q4UW0zOEtRckFvY3NJTFBDbEhfUXVGQ2xubE1TbGFCV2tsVFFCd3B5d25OV0trc0hqaXdYLWthY3lpX1E3TmM0RTUyQUFoTTNvd1ZKdUluZFUzZUZmSjc1X3ZMLWJNbHRhMGluR0pPWW1OZEVqeTlVSG1R?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "Helsing Doubles Lobbying Amid Debate Over Military AI Oversight",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jVFQtZDE4ZTZ5UFppWjBoRnBIanFNb2g4VERiTE9qelNFaW82ZWRobEFNcUhRZTRia1lDZTJ0YzdGRjM4MzdSSW9xaG5mMkxyMmNTN3dzZV94ZFVpTU5oVFFFVWFTaGh3V2NPRjhncktIWktheERJR1ExWQ?oc=5",
+          "publisher": "Legis1"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Delaware",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T16:54:44.057026+00:00"
+    },
     {
       "id": "disp-2026-12-14545",
       "slug": "the-ai-industry-is-using-aipacs-playbook-to-court-democrats-1796814545",
