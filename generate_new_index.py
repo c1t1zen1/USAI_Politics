@@ -56,7 +56,7 @@ html_template = '''<!DOCTYPE html>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;0,6..72,800;1,6..72,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700;8..60,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;0,6..72,800;1,6..72,400&display=swap" rel="stylesheet">
     
     <style>
         :root {
@@ -242,7 +242,7 @@ html_template = '''<!DOCTYPE html>
             z-index: 2;
             padding: 1.25rem 0 2rem 0;
             transform-origin: center top;
-            transition: filter 0.2s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: filter, opacity;
         }
 
         .masthead {
@@ -303,7 +303,7 @@ html_template = '''<!DOCTYPE html>
             top: 0;
             z-index: 10;
             padding: 1rem 0 2rem 0;
-            transition: filter 0.4s ease-out, opacity 0.4s ease-out, transform 0.4s ease-out;
+            will-change: filter, opacity;
         }
 
         .map-top-bar {
@@ -707,11 +707,21 @@ html_template = '''<!DOCTYPE html>
         }
 
         .news-card h4 {
-            font-family: 'Newsreader', Georgia, serif;
-            font-size: 1.08rem;
-            line-height: 1.32;
+            font-family: 'Source Serif 4', 'Newsreader', Georgia, serif;
+            font-size: 1.12rem;
+            line-height: 1.24;
             font-weight: 700;
+            letter-spacing: -0.01em;
+            text-wrap: balance;
             color: #ffffff;
+        }
+
+        /* Lead story in each column: broadsheet-style larger headline */
+        .cards-stream > .news-card:first-child h4 {
+            font-size: clamp(1.3rem, 1.6vw, 1.55rem);
+            font-weight: 800;
+            line-height: 1.12;
+            letter-spacing: -0.02em;
         }
 
         .news-card h4 a {
@@ -1935,18 +1945,20 @@ html_template = '''<!DOCTYPE html>
             function handleScroll() {
                 if (!heroSection || !newsLayer) return;
 
-                // How much of the sticky hero is covered by the floating news
-                // layer: 0 = no overlap, 1 = hero fully covered.
+                // How much of the hero the news layer actually covers:
+                // 0 = news below the hero, 1 = news top has reached the hero top.
                 const heroRect = heroSection.getBoundingClientRect();
                 const newsRect = newsLayer.getBoundingClientRect();
-                const heroHeight = Math.max(1, heroRect.height);
-                const overlap = Math.min(1, Math.max(0, (heroRect.bottom - newsRect.top) / heroHeight));
+                const heroTop = Math.max(0, heroRect.top);
+                const heroBottom = Math.min(window.innerHeight, heroRect.bottom);
+                const visible = Math.max(1, heroBottom - heroTop);
+                const covered = Math.min(1, Math.max(0, (heroBottom - newsRect.top) / visible));
 
-                // Dissolve begins only once the news layer covers 50% of the
-                // hero (75% on mobile where the hero is shorter) and reaches
-                // full dissolve at 100% coverage.
-                const dissolveStart = window.innerWidth <= 1024 ? 0.75 : 0.5;
-                const progress = Math.min(1, Math.max(0, (overlap - dissolveStart) / (1 - dissolveStart)));
+                // Stay sharp until the news covers most of the hero, then ease
+                // in so the blur only completes as the hero is fully covered.
+                const dissolveStart = 0.6;
+                const linear = Math.min(1, Math.max(0, (covered - dissolveStart) / (1 - dissolveStart)));
+                const progress = linear * linear;
 
                 if (progress <= 0) {
                     heroSection.style.filter = "none";
@@ -1954,17 +1966,16 @@ html_template = '''<!DOCTYPE html>
                     heroSection.style.transform = "none";
                     if (spaceBg) spaceBg.style.filter = "none";
                 } else {
-                    const blurAmount = 16 * progress;
-                    const brightness = Math.max(0.65, 1 - 0.35 * progress);
-                    const opacity = Math.max(0.22, 1 - 0.78 * progress);
-                    const scale = Math.max(0.96, 1 - 0.04 * progress);
+                    const blurAmount = 10 * progress;
+                    const brightness = 1 - 0.3 * progress;
+                    const opacity = 1 - 0.6 * progress;
 
                     heroSection.style.filter = `blur(${blurAmount.toFixed(1)}px) brightness(${brightness.toFixed(2)})`;
                     heroSection.style.opacity = opacity.toFixed(2);
-                    heroSection.style.transform = `scale(${scale.toFixed(3)})`;
+                    heroSection.style.transform = "none";
 
                     if (spaceBg) {
-                        spaceBg.style.filter = `blur(${(blurAmount * 0.5).toFixed(1)}px)`;
+                        spaceBg.style.filter = `blur(${(blurAmount * 0.4).toFixed(1)}px)`;
                     }
                 }
             }
@@ -2300,7 +2311,7 @@ html_template = '''<!DOCTYPE html>
                 const stateName = statesRegistry[item.state_code] ? statesRegistry[item.state_code].name : item.state_code;
                 pillHtml = `<span class="card-state-pill">${escapeHtml(stateName)} (${item.state_code})</span>`;
             } else if (colType === "national") {
-                pillHtml = `<span class="card-nat-pill">US National &bull; 2026</span>`;
+                pillHtml = `<span class="card-nat-pill">US National</span>`;
             } else {
                 pillHtml = `<span class="card-glob-pill">Global Geopolitics</span>`;
             }
