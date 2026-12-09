@@ -2,18 +2,23 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-09T00:02:00.757551+00:00",
+  "generated_at": "2026-12-09T01:20:37.912824+00:00",
   "stats": {
-    "total_dispatches": 102,
-    "verified_sources_count": 383,
+    "total_dispatches": 107,
+    "verified_sources_count": 398,
     "states_covered": [
       "AK",
+      "AR",
       "AZ",
       "CA",
       "CO",
+      "CT",
+      "DC",
       "FL",
       "GA",
       "GLOBAL",
+      "HI",
+      "IA",
       "IL",
       "MD",
       "MI",
@@ -34,6 +39,191 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-79237",
+      "slug": "what-the-blue-wave-means-for-ai-policy-1796779237",
+      "title": "What the Blue Wave Means for AI Policy",
+      "summary": "What the Blue Wave Means for AI Policy Lawfare. Additional coverage confirmed by Brookings.",
+      "implications": "Directly impacts Iowa regulatory oversight and policy developments heading into the 2026 election cycle.",
+      "region_scope": "state",
+      "state_code": "IA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "What the Blue Wave Means for AI Policy",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5",
+          "publisher": "Lawfare"
+        },
+        {
+          "title": "Answering the call for AI oversight",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRNjNnTG96WGZ6Sm0zOTl5YndKd29FX2hMRDdJTjJRRFU2cmU2cVk5TkprTUpTVEZmN3JXdDU1WmFUbWZHUzdlS29Qel84OXZqLUtONXpJejN5NXdxNGpPOEZZTU8tNXVESXd4ay0zMzZUNzlPM1UwaUxPbw?oc=5",
+          "publisher": "Brookings"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Iowa",
+        "State Capitol Watch:"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T01:20:37.912557+00:00"
+    },
+    {
+      "id": "disp-2026-12-79234",
+      "slug": "errors-and-ai-in-hawaii-county-plan-fuel-conspiracy-theories-1796779234",
+      "title": "Errors And AI In Hawaiʻi County Plan Fuel Conspiracy Theories",
+      "summary": "Errors And AI In Hawaiʻi County Plan Fuel Conspiracy Theories Honolulu Civil Beat. Additional coverage confirmed by Wisevoter.",
+      "implications": "Directly impacts Hawaii regulatory oversight and policy developments heading into the 2026 election cycle.",
+      "region_scope": "state",
+      "state_code": "HI",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Errors And AI In Hawaiʻi County Plan Fuel Conspiracy Theories",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWk4wM0dMUFRoZXdHcF9XQVltWXFBb1hzQmo5dmFaUjRDTlBickZCXzNSdnN2RVRDX205S0RwRDBma0dqX3ZEYXFoTk5rdjRWbTZweDRPWF9pVTJET3B4THdiaDkzRXRRV3duMDJpN3g0RmRIMTlBY3NPMXktanA2RjFSMEM3N0FyVXVkMnR3dUg3eDQzRHZtVXZwTQ?oc=5",
+          "publisher": "Honolulu Civil Beat"
+        },
+        {
+          "title": "LA County Legislators Leave Office Before New Session",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNTIxdVg0OUhsbkVVcHhlUnBnZE92Q1g1cFBCN1lvMGdfR0hQc0h1bU8tWTY1VTF2TmYyaUpnU0ZiUi1tX0k4Q2lHZTUzY0FZZ0t1LW9ONlh3US1HcU5faG1QNTFSOTRRa3EtdnNUVldRci1jSllfYnd0a0k0Vll2cEtjaTc5MG9ZcnF1VjR3UW9IVVpQWGxEWQ?oc=5",
+          "publisher": "Wisevoter"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Hawaii",
+        "State Capitol Watch:"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T01:20:34.388096+00:00"
+    },
+    {
+      "id": "disp-2026-12-79230",
+      "slug": "data-center-foes-renew-call-for-statewide-moratorium-at-wa-c-1796779230",
+      "title": "Data center foes renew call for statewide moratorium at WA Capitol",
+      "summary": "Data center foes renew call for statewide moratorium at WA Capitol KNKX. Additional coverage confirmed by Nonstop Local News.",
+      "implications": "Directly impacts District of Columbia regulatory oversight and policy developments heading into the 2026 election cycle.",
+      "region_scope": "state",
+      "state_code": "DC",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Data center foes renew call for statewide moratorium at WA Capitol",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR0NKdUdMRlJhTXYzVEZjRVR3WVdmQzFTR0lIekRmdndIQWJ5QnFYZWNrWUEwWDZzVjBnbGtUdkVadlg1b1lhd0JSbVFqUXdsUDkzcjNXNHBSRGw1NGxONkxFZTNrV1VRaVdpR2tKR1JwYjl0cHRqM2JIQk13a0RRbXl6dWd3Y3ZobGpyZHdjWUs0R294NTZWNzI0a0VPMExlNEdHUjZB?oc=5",
+          "publisher": "KNKX"
+        },
+        {
+          "title": "Microsoft calls on Congress to rein in AI",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOUNXcDd4eXh2UDY0WS00UF9YWDRTZFRhaHZqMy01bnlMcmZzSk9seTRyMzdNTzg5NDJ5QmxCNlJBZEVubVE4TENodkxRNUVXTmpOMFlaNUxWeFlTUmhFTWRGOUpfNjNtU212U1FVOGxjY0ZYLVVxR2hWby0wLTVsVmpmRWRmWndpMTZPbFNfWFVQYXNiYzRWQzlrcUU4WV9uZFpwMGJsaGxSSTk2UnhhWnV4ZTZkcW1PNVZnbFF4d184Mno3RlNwQVl5WWNBMDZI?oc=5",
+          "publisher": "Nonstop Local News"
+        },
+        {
+          "title": "'Society cannot keep up': Microsoft president warns AI is 'evading human control' and urges legal limits",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRHpPT3ByNGlZR2tBcXhDdnNNZFNDV2NWWlpnSGJ2NS1odjRlT200eUpoNm9XN1RPWURCaHhuNHNZeHIzaGJtQThERGlaZWZXaGY2M1hVRlY4NGE5aktHSzJtTVBrWE1aMnJ3eVd2dDgtVDdXUHJjYm44aXNQQWVwdThQeVU2dTVyTEI1X3ktSl80T3ZLT2pkNnBYQ1hvTUNyRzZyRkdSZWRiTXFfWjJVMWhFRFh1VTBpakR2S2tvS1Z3NkhZUjNaZHphWFQ?oc=5",
+          "publisher": "WUSA9"
+        },
+        {
+          "title": "Chip Export Controls: Vance Urges Congress to Act; Bill on Renting Nvidia Chips Abroad Not Cleared",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWXVEa2dpOFl2akI0VFR4YWI3dFA2TGNKQU5HdGZxd2FOS3c3XzhLekFKZTlVN1o1elFtSlN2ZXJtaVoteC1yYVRySXlOcFBLNVdJWXR5SkNqYlpORFh5SmdmWlY4VEdjVU1aM3ZXc2ZGb3VkVVAwZzVHcml4TV82aDhLZm9OcGFrTjF0TFBwNHpoWkFMbDhyeHBZWEtQeFVEZElIT0JVQTN2N3ZEWG96OUMxdlBVSGtPMzc1WFZrUXJmdFE0cTd1bXp4dlBiRTFTSWl3UWlMZXNPSnVoQXc?oc=5",
+          "publisher": "Tech Times"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "District of Columbia",
+        "State Capitol Watch:"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T01:20:30.702360+00:00"
+    },
+    {
+      "id": "disp-2026-12-79224",
+      "slug": "texas-lawmakers-file-bills-to-regulate-ai-1796779224",
+      "title": "Texas Lawmakers File Bills to Regulate AI",
+      "summary": "Texas Lawmakers File Bills to Regulate AI Wisevoter. Additional coverage confirmed by CT News Junkie.",
+      "implications": "Directly impacts Connecticut regulatory oversight and policy developments heading into the 2026 election cycle.",
+      "region_scope": "state",
+      "state_code": "CT",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Texas Lawmakers File Bills to Regulate AI",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc2wtQldWT1JlZUtHWWY4QTNsZ0Q4UW0zOEtRckFvY3NJTFBDbEhfUXVGQ2xubE1TbGFCV2tsVFFCd3B5d25OV0trc0hqaXdYLWthY3lpX1E3TmM0RTUyQUFoTTNvd1ZKdUluZFUzZUZmSjc1X3ZMLWJNbHRhMGluR0pPWW1OZEVqeTlVSG1R?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "SHU Poll Finds Broad Concern About AI-Generated Political Content",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnZpWGtmclFXN1c5aXpvcDhkUGRLV3pYdkVjWGppMzhMeHdwbXBROWtHbHhoLWE2R1Z6cUdWVXZ4NFZ1MHk2VDVTcWZ5dlZMdnpSSVhjM3pNUHdkQXpOR0dSd0Z3d29MZjVyNV90SndwUVp6bjJNRVQ2S09KVUgtUXRLWlR4SGFwMFYxOWRad0NuREhOUVV1a3VkdjdFQzJKd0FrRQ?oc=5",
+          "publisher": "CT News Junkie"
+        },
+        {
+          "title": "States could use AI to keep their own AI policies up to date, researchers say",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVVNzb1F2RlFiMlNWN2FfTy1OVnFJT1Z1ekpReTlFS09zNVRRVjllLWtDTXRIQW9ObmdxVW1VejloRVRBRDM5TXE2YmVPVjFjaXl6R1NWdlhJdE5MWGFNYmZMUlMybkhTS3lZb1hsRXZEYmU2ZnJRajAxaDh6aXY2V0YySEc3T2pUYTZkaG9uaFlSZWEyRGhSQXp1b2I4S0JodkE?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "Connecticut Sen. Chris Murphy's absence raises a question: What happens if a lawmaker can't serve?",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJLb1hvVldKaDY1NzR5cUJKQTRwWlVBd05ubjh2RDlETlgtU1pfVTFYbjJJWXc5NU05SmV6SHpTc0VWeE5XaGhSeENZdGhxa1I4ZHFqMmwzN1p2MkJxLTI5MTNQV09rTEJuc2xmQ1FpVDhlYk4wQm9yUHF4UTNpOFFNUHVHQ1R6Uk9tU2N5WVZFV1VNT0JWSUFJVzg?oc=5",
+          "publisher": "CTPost"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Connecticut",
+        "State Capitol Watch:"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T01:20:24.103097+00:00"
+    },
+    {
+      "id": "disp-2026-12-79222",
+      "slug": "helsing-doubles-lobbying-amid-debate-over-military-ai-oversi-1796779222",
+      "title": "Helsing Doubles Lobbying Amid Debate Over Military AI Oversight",
+      "summary": "Helsing Doubles Lobbying Amid Debate Over Military AI Oversight Legis1. Additional coverage confirmed by Wisevoter.",
+      "implications": "Directly impacts Arkansas regulatory oversight and policy developments heading into the 2026 election cycle.",
+      "region_scope": "state",
+      "state_code": "AR",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Helsing Doubles Lobbying Amid Debate Over Military AI Oversight",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jVFQtZDE4ZTZ5UFppWjBoRnBIanFNb2g4VERiTE9qelNFaW82ZWRobEFNcUhRZTRia1lDZTJ0YzdGRjM4MzdSSW9xaG5mMkxyMmNTN3dzZV94ZFVpTU5oVFFFVWFTaGh3V2NPRjhncktIWktheERJR1ExWQ?oc=5",
+          "publisher": "Legis1"
+        },
+        {
+          "title": "Madison Leaders Discuss Affordability and AI With Students",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObDE2N1RhNU9uckR6eEd0bkxGRkw4ajRfVXlpbE9zdE9TcnNuZ3pjN3ZsVV9FVGVLR0Y2eDk4VzVET002TEF3STFkWlROa1cwMk5CTzUxa3VRVEg3MHFjSlo2Unptb1FyekoxcEZteUNpSndGTWI1Z1pmRHB2TWhsbFZ4UFRSMVllLXpEY3dfVFVjWUg0eTFod2NzNHByZw?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "Voters approve financing for $6.6B data center project in Arkansas town",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVJCeUVsTWVjdmU2MkU2b0U3UzNxSTBXVGl3OHg3dENtSkVBWS13MlFia2t1SnZTcmNTeklUelhfbmdrRXpLWlJNQW1nUllHMWdfQWZNZUdabHM1eUZfcFhHa3dQRWY1ZWs0bThHY3N4djBlcURCbDdDcHpZc3hyMmdQWk5ZNnJMVFJTdUdjeDNGanRhOW9aWXV6ZnRiUWs2Z1o0R0FpWVNZelRkSE9mYQ?oc=5",
+          "publisher": "Arkansas Advocate"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Arkansas",
+        "State Capitol Watch:"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T01:20:22.393582+00:00"
+    },
     {
       "id": "disp-2026-12-74520",
       "slug": "look-past-us-blue-wave-to-corporate-earnings-ai-demand-dbs-1796774520",

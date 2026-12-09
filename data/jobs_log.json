@@ -2,6 +2,83 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-09T01:20:39.591637+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: ID sources not AI-politics related",
+      "details": {
+        "state": "ID"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T01:20:37.917945+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: What the Blue Wave Means for AI Policy",
+      "details": {
+        "slug": "what-the-blue-wave-means-for-ai-policy-1796779237",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T01:20:34.393469+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Errors And AI In Hawaiʻi County Plan Fuel Conspiracy Theories",
+      "details": {
+        "slug": "errors-and-ai-in-hawaii-county-plan-fuel-conspiracy-theories-1796779234",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T01:20:32.674632+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Lead story already in manifest",
+      "details": {
+        "state": "DE"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T01:20:30.707751+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Data center foes renew call for statewide moratorium at WA Capitol",
+      "details": {
+        "slug": "data-center-foes-renew-call-for-statewide-moratorium-at-wa-c-1796779230",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T01:20:24.108405+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Texas Lawmakers File Bills to Regulate AI",
+      "details": {
+        "slug": "texas-lawmakers-file-bills-to-regulate-ai-1796779224",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T01:20:22.398679+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Helsing Doubles Lobbying Amid Debate Over Military AI Oversight",
+      "details": {
+        "slug": "helsing-doubles-lobbying-amid-debate-over-military-ai-oversi-1796779222",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T01:20:20.720125+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: AL sources not AI-politics related",
+      "details": {
+        "state": "AL"
+      }
+    },
+    {
       "timestamp": "2026-12-09T00:02:00.766924+00:00",
       "status": "SUCCESS",
       "topic_id": "midterms_battleground_pa",
