@@ -30,6 +30,11 @@
       "id": "state_capitol_watch",
       "last_run": 1796734276,
       "last_query": "Alaska legislature artificial intelligence bill OR Alaska AI election policy"
+    },
+    {
+      "id": "midterms_battleground_pa",
+      "last_run": 1796774520,
+      "last_query": "Pennsylvania election AI political ads deepfakes OR PA state legislature AI bill"
     }
   ]
 }

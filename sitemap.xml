@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://usaipolitics.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -10,6 +10,12 @@
     <loc>https://usaipolitics.com/sponsor.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/look-past-us-blue-wave-to-corporate-earnings-ai-demand-dbs-1796774520.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://usaipolitics.com/html/letter-international-agreements-are-needed-for-ai-1796734276.html</loc>

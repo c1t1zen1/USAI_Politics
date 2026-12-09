@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-08T12:51:16.168175+00:00",
+  "generated_at": "2026-12-09T00:02:00.757551+00:00",
   "stats": {
-    "total_dispatches": 101,
-    "verified_sources_count": 379,
+    "total_dispatches": 102,
+    "verified_sources_count": 383,
     "states_covered": [
       "AK",
       "AZ",
@@ -34,6 +34,48 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-74520",
+      "slug": "look-past-us-blue-wave-to-corporate-earnings-ai-demand-dbs-1796774520",
+      "title": "Look past US ‘blue wave’ to corporate earnings, AI demand: DBS",
+      "summary": "Look past US ‘blue wave’ to corporate earnings, AI demand: DBS The Business Times. Additional coverage confirmed by AFR.",
+      "implications": "Directly impacts Pennsylvania regulatory oversight and policy developments heading into the 2026 election cycle.",
+      "region_scope": "state",
+      "state_code": "PA",
+      "topic_family": "midterms_battleground_pa",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Look past US ‘blue wave’ to corporate earnings, AI demand: DBS",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT3lQbFF5Z3pYaEJTZjFERkdoNkh1OHdWaEluTDlZYUREYXZrTWNNRUo3NXZnZDhKeTduVjRHNlRUb2l3eWY2cGZqVzduNkxMTTFtYjdFcktwSEQyUkcxWTA3TE5wZzlUVWk2YjF5UktGLTFLN2dEVE4xMmFYRnZpMmc0VlJkN2JIUFN1cFJkTjFyMDVVNkt0cXR1UFFsa3BLc00zM2NNTW04dw?oc=5",
+          "publisher": "The Business Times"
+        },
+        {
+          "title": "‘Enormous peril’: Microsoft warns frontier AI too risky for public use",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUszVjA4RGxLZkZQeGdPZ2RDbUd2YnRRUGV6WmY1WGQ4a2x4dGc4b1ZSbnc1bFBpQkVyTkJFNUxsRlN3Y01PYkwxMDlXRWVqdi1XZ2lXbm51Y2lEMHZ0eEMwU0doSG1DT3pVOXktbkloOFZxalpPdVZXdnNkeEs0MUJjbXJhRFk3MTl2MGpfU19hZWVVd1R0alNQc250R3MzTVZ6cjBqenc0ay1FOExHSmtHYw?oc=5",
+          "publisher": "AFR"
+        },
+        {
+          "title": "Did fears over 2027 council elections inform SNP's new AI data centre guidance?",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEl2bkM2VWhrYnVpVlFjaGJ3Q0Qyc2RXQWR6UWhzZWZDVUpaalM1ZlJ5R09jaTAzNkxrU1BZWlgtRzEzSzVwYVJMT1dIVXJaSmJfemRzZXRCOUhjMHEtbkJJQ3VXV2ROV0Y2bGpsTUJ4bThsb2xBdko2UGlPT1NLZkxBQncyLW5BeThhZDJaNmFyT2pwZ1R3YUNWek5VZjUxZXk3TTlqRXU4MVk?oc=5",
+          "publisher": "The National Scot"
+        },
+        {
+          "title": "Neubauer announces new committee dedicated to AI, one on climate change",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMDRIM2l3TFYtZnp0R0EzSDFTQ0RuVmJzbUxaWW5iSVFtNExVMl9oNFNuZVEzRm9qWHg4SlVXUHFZQVFxQU1tWWVoRm5USEt2RlR2bmlja0gtTkd5dTJ2bzl3bFhTOXNGY0dmRUc5UDJsSUViUHBybldGX25KaTFpX3A4b3o5R3ZySVlST0tOakpvZkhUV1lqOWJRYk5QSHBaRXIzTkFPZw?oc=5",
+          "publisher": "WisPolitics"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Pennsylvania",
+        "Battleground Watch:"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T00:02:00.757196+00:00"
+    },
     {
       "id": "disp-2026-12-34276",
       "slug": "letter-international-agreements-are-needed-for-ai-1796734276",

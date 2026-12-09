@@ -2,6 +2,16 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-09T00:02:00.766924+00:00",
+      "status": "SUCCESS",
+      "topic_id": "midterms_battleground_pa",
+      "message": "Published dispatch: Look past US ‘blue wave’ to corporate earnings, AI demand: DBS",
+      "details": {
+        "slug": "look-past-us-blue-wave-to-corporate-earnings-ai-demand-dbs-1796774520",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-08T12:57:35.445702+00:00",
       "status": "ABORTED_OFF_TOPIC",
       "topic_id": "midterms_battleground_pa",
