@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-09T11:09:05.602165+00:00",
+      "status": "SUCCESS",
+      "topic_id": "super_pacs_tech_lobbying",
+      "message": "Published dispatch: The AI Industry Is Using AIPAC’s Playbook To Court Democrats",
+      "details": {
+        "slug": "the-ai-industry-is-using-aipacs-playbook-to-court-democrats-1796814545",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T11:09:05.126729+00:00",
+      "status": "SUCCESS",
+      "topic_id": "fec_political_ads",
+      "message": "Published dispatch: Prohens wants to extend artificial intelligence to all of the Govern’s conselleries",
+      "details": {
+        "slug": "prohens-wants-to-extend-artificial-intelligence-to-all-of-th-1796814545",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T11:09:03.878918+00:00",
+      "status": "SUCCESS",
+      "topic_id": "texas_ai_politics",
+      "message": "Published dispatch: Exclusive | Elizabeth Warren’s Next Target: AI Companies",
+      "details": {
+        "slug": "exclusive-elizabeth-warrens-next-target-ai-companies-1796814543",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-09T11:01:14.194771+00:00",
       "status": "SUCCESS",
       "topic_id": "california_state_ai_acts",

@@ -619,6 +619,26 @@ html_template = '''<!DOCTYPE html>
             position: relative;
         }
 
+        .load-more-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            width: 100%;
+            min-height: 44px;
+            margin-top: 0.25rem;
+            background: transparent;
+            border: 1px dashed var(--border-subtle);
+            border-radius: 6px;
+            color: var(--text-muted);
+            font: 600 0.78rem 'Inter', sans-serif;
+            cursor: pointer;
+        }
+        .load-more-btn svg { width: 18px; height: 18px; transition: transform 0.2s; }
+        .load-more-btn:hover { color: #fff; border-color: #60a5fa; }
+        .load-more-btn:hover svg { transform: translateY(2px); }
+        .load-more-btn:focus-visible { outline: 2px solid #60a5fa; outline-offset: 2px; }
+
         .stream-divider {
             text-align: center;
             font-family: 'Chivo Mono', monospace;
@@ -1697,6 +1717,63 @@ html_template = '''<!DOCTYPE html>
         // Global deduplication set
         const usedDispatchIds = new Set();
 
+        // Column paging: 12 cards per page, "load 12 earlier" arrow at the end,
+        // and only the last 7 days of dispatches are shown anywhere on the page.
+        const COLUMN_PAGE_SIZE = 12;
+        const MAX_STORY_AGE_DAYS = 7;
+        const columnPager = {};   // streamId -> { items, colType, shown, dividerAt }
+
+        function withinStoryWindow(list) {
+            const cutoff = Date.now() - MAX_STORY_AGE_DAYS * 86400000;
+            return list.filter(d => {
+                const ts = new Date(d.published_at || 0).getTime();
+                return !isNaN(ts) && ts >= cutoff;
+            });
+        }
+
+        function renderPagedColumn(container, items, colType, dividerAt = -1, dividerHtml = "") {
+            columnPager[container.id] = { items, colType, shown: 0, dividerAt, dividerHtml };
+            container.innerHTML = "";
+            showMoreInColumn(container);
+        }
+
+        function showMoreInColumn(container) {
+            const pager = columnPager[container.id];
+            if (!pager) return;
+            const oldBtn = container.querySelector(":scope > .load-more-btn");
+            if (oldBtn) oldBtn.remove();
+            const next = pager.items.slice(pager.shown, pager.shown + COLUMN_PAGE_SIZE);
+            next.forEach((item, i) => {
+                if (pager.shown + i === pager.dividerAt && pager.dividerAt > 0) {
+                    const divider = document.createElement("div");
+                    divider.className = "stream-divider";
+                    divider.innerHTML = pager.dividerHtml;
+                    container.appendChild(divider);
+                }
+                usedDispatchIds.add(item.id);
+                appendCardToColumn(container, item, pager.colType, false, false);
+            });
+            pager.shown += next.length;
+            const remaining = pager.items.length - pager.shown;
+            if (remaining > 0) {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "load-more-btn";
+                btn.setAttribute("aria-label", `Load ${Math.min(COLUMN_PAGE_SIZE, remaining)} earlier stories`);
+                btn.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><span>${Math.min(COLUMN_PAGE_SIZE, remaining)} earlier</span>`;
+                btn.addEventListener("click", () => showMoreInColumn(container));
+                container.appendChild(btn);
+            }
+        }
+
+        // Keep a column at its current page length after a card slides in on top.
+        function trimPagedColumn(container) {
+            const pager = columnPager[container.id];
+            if (!pager) return;
+            const cards = container.querySelectorAll(":scope > .news-card");
+            for (let i = cards.length - 1; i >= pager.shown; i--) cards[i].remove();
+        }
+
         // -------------------------------------------------------------
         // 1. SPACE STATION LEO CELESTIAL & WEATHER RECON SYSTEM
         // Based on markgitup-research-desk celestial & weather engine
@@ -2105,7 +2182,7 @@ html_template = '''<!DOCTYPE html>
 
                 if (manifestRes.ok) {
                     const manifest = await manifestRes.json();
-                    allDispatches = manifest.dispatches || [];
+                    allDispatches = withinStoryWindow(manifest.dispatches || []);
                     allDispatches.sort((a, b) => new Date(b.published_at || 0) - new Date(a.published_at || 0));
                     renderAllNewsLayout();
                 }
@@ -2184,10 +2261,7 @@ html_template = '''<!DOCTYPE html>
             if (!nationalItems.length) {
                 nationalItems = allDispatches.filter(d => d.category === "national" || d.category === "campaigns");
             }
-            nationalItems.forEach(item => {
-                usedDispatchIds.add(item.id);
-                appendCardToColumn(streamNational, item, "national", false, false);
-            });
+            renderPagedColumn(streamNational, nationalItems, "national");
             document.getElementById("count-national-col").textContent = `${nationalItems.length} Cards`;
 
             // 3. Column 3: General Global News — every global dispatch.
@@ -2195,10 +2269,7 @@ html_template = '''<!DOCTYPE html>
             if (!globalItems.length) {
                 globalItems = allDispatches.filter(d => d.category === "global" || d.region_scope === "global");
             }
-            globalItems.forEach(item => {
-                usedDispatchIds.add(item.id);
-                appendCardToColumn(streamGlobal, item, "global", false, false);
-            });
+            renderPagedColumn(streamGlobal, globalItems, "global");
             document.getElementById("count-global-col").textContent = `${globalItems.length} Cards`;
         }
 
@@ -2211,21 +2282,9 @@ html_template = '''<!DOCTYPE html>
             const ownItems = stateItems.filter(d => d.state_code === selectedStateCode);
             const archiveItems = stateItems.filter(d => d.state_code !== selectedStateCode);
 
-            ownItems.forEach(item => {
-                usedDispatchIds.add(item.id);
-                appendCardToColumn(streamLocal, item, "local", isPushDown, false);
-            });
-
-            if (archiveItems.length) {
-                const divider = document.createElement("div");
-                divider.className = "stream-divider";
-                divider.innerHTML = "<span>Earlier Coverage &mdash; All State Wires</span>";
-                streamLocal.appendChild(divider);
-                archiveItems.forEach(item => {
-                    usedDispatchIds.add(item.id);
-                    appendCardToColumn(streamLocal, item, "local", false, false);
-                });
-            }
+            renderPagedColumn(streamLocal, ownItems.concat(archiveItems), "local",
+                archiveItems.length ? ownItems.length : -1,
+                "<span>Earlier Coverage &mdash; All State Wires</span>");
 
             const total = ownItems.length + archiveItems.length;
             document.getElementById("count-local-col").textContent = `${total} Cards`;
@@ -2406,6 +2465,7 @@ html_template = '''<!DOCTYPE html>
                     const firstChild = targetContainer.firstElementChild;
                     if (firstChild && firstChild.dataset.id === nextItem.id) return;
                     appendCardToColumn(targetContainer, nextItem, colType, true, true);
+                    trimPagedColumn(targetContainer);
                 }
             }, 7000);
         }
@@ -2419,7 +2479,7 @@ html_template = '''<!DOCTYPE html>
                 const res = await fetch("manifest.json?t=" + Date.now());
                 if (!res.ok) return;
                 const manifest = await res.json();
-                const fresh = manifest.dispatches || [];
+                const fresh = withinStoryWindow(manifest.dispatches || []);
                 const known = new Set(allDispatches.map(d => d.id));
                 const newItems = fresh.filter(d => !known.has(d.id));
                 if (!newItems.length) return;
@@ -2437,6 +2497,8 @@ html_template = '''<!DOCTYPE html>
                         if (container) {
                             appendCardToColumn(container, item, isGlobal ? "global" : "national", true, true);
                             usedDispatchIds.add(item.id);
+                            const pager = columnPager[container.id];
+                            if (pager) { pager.items.unshift(item); pager.shown++; trimPagedColumn(container); }
                         }
                     }
                 });

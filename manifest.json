@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-09T11:01:14.187509+00:00",
+  "generated_at": "2026-12-09T11:09:05.596628+00:00",
   "stats": {
-    "total_dispatches": 110,
-    "verified_sources_count": 410,
+    "total_dispatches": 113,
+    "verified_sources_count": 422,
     "states_covered": [
       "AK",
       "AR",
@@ -39,6 +39,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-14545",
+      "slug": "the-ai-industry-is-using-aipacs-playbook-to-court-democrats-1796814545",
+      "title": "The AI Industry Is Using AIPAC’s Playbook To Court Democrats",
+      "summary": "The AI Industry Is Using AIPAC’s Playbook To Court Democrats The Lever. Additional coverage confirmed by Breitbart News.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "super_pacs_tech_lobbying",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "The AI Industry Is Using AIPAC’s Playbook To Court Democrats",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HR2xPY21RYW5lbU9aOGEyX2xhWU5Ta01wY2RNVkk1NXlNd1hpOTZHWURQY1ZlcG1WY1NGWWY4dE5nQWhXUmcwUGZHUGJrNndqUWh5QUJHSWt5ckN0OWJlRGQ4d0FnSG9qS2VDeFhDU1k?oc=5",
+          "publisher": "The Lever"
+        },
+        {
+          "title": "19 of 23 Senators Who Questioned Huang Have Received Money from Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUhiczNSS0h3ZGYwa0tpSzdfX1A4UFNuc0JBc1JLMS01NTVYMGh3bnQ1UXdPOGpva1NncTh1T0VIbzlVc1FlNm83WkxQZGpUN01XVU1KREp5dnpQLWlrLVVreGp0Vnc1QVd0LWIxaE9WZ1F0TmcwM3Z1RVdPVlRMYjlyUmxrSGJMb3VRYVBDZ0hKUlBFVHRzeUdpeWxfRjRsenoxVnpjcWUtRFVIS0NzSmVSZi1xeUNOdVBtbQ?oc=5",
+          "publisher": "Breitbart News"
+        },
+        {
+          "title": "AI defense startups, chasing Pentagon deals, surge lobbying 60%",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejZfYVF5TzlmcFFxekZaalVwcHJ0aFpkbG5kc0hIbk52QXM3SG1PLXcxakd6dVF6UmhMcS1jUUczcHl4SV9NTFowRzdkTXY3OHpTYXZ6STRtYjBhMmRWMVJ0czlvb01FVVIwbmd2S285Zm1rWkhLNlIzV3hGUkFncnFrc3BXSl8wQkVYdXQwQXBwc0NrdENlYklRZ21jZ2RRVXJMajA2T0lZVDRJYWNXSnFOS24?oc=5",
+          "publisher": "OpenSecrets"
+        },
+        {
+          "title": "Lobbying coalition behind permitting bill stretches far beyond the energy sector",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWjhaSjZmdV90SzAwblN4OTdKaFhFVWxTaVNqamR2MXRUQ0VTaVVkZXB3S2tYSTlMVTY1M3RjTkd4ZThCV0FJZU50UFlrNWRRamY4QUlVbklsWG9FMEdxY0JOVzM4R0s2NHQ4WG5jMUlGWV8zeUVPZmdHZ1BqenJfQTBzVlFqSVVkZjNPWVVOSWd0akxQVnI0bFp3LW5wTFNPbWJPSlVPY1FjSllscEd5RDZnVG9vLTkzcEJzNHZ3?oc=5",
+          "publisher": "Arkansas Advocate"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Tech Super PACs & AI Lob"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T11:09:05.596366+00:00"
+    },
+    {
+      "id": "disp-2026-12-14545",
+      "slug": "prohens-wants-to-extend-artificial-intelligence-to-all-of-th-1796814545",
+      "title": "Prohens wants to extend artificial intelligence to all of the Govern’s conselleries",
+      "summary": "Prohens wants to extend artificial intelligence to all of the Govern’s conselleries Demócrata. Additional coverage confirmed by WSJ.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "fec_political_ads",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Prohens wants to extend artificial intelligence to all of the Govern’s conselleries",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS1NGTkFxT1AyUlNqY2VpdkpSLUxuM0Q3Um5Ua1FSNlJacVlrOTN5VkZSLTNtdjZGNzJYa3U3Tk1vZFVsczVYVmM1ejNLLUlFZU5KUGZTREgteWZ4dTktMFQ2OC1jdUM1Y3czZlhNclJhZURzTUpkeDNjeF9WbUlMVE5CbFRUZVZ6NTUwVW9Sa1RDbUZxdUVfcUk3QWFLN2lwY20zbGNWc19lSkg4Q3VUd0Q2OFVrM3B3Mkc4MllwYmdESEpB0gHKAUFVX3lxTE1vWWZnb3lxcW0wdjVJY3Z0N0ZhOU5MU1hYamRYSmlqLVVaNWZVRVFyMV9NTlNWQy1nSThseHp4ZEZYTzFyOVowbzhJV0p6azVxN3gydEpDbnFmbTltUVZ3cFk2ZFBLZ3lTOWhxRWlfYmdzSWZqUzBrbFZsUk5HQ2drWXlyc0lCX1lOTGkwMzY4R3g3bEhpRTIyMTFrLW01bTd5aUhDb1d4SmJYMzJSUWdXVnRmMGowVmVtSHFJeHBVQjhUb3dnWUEzanc?oc=5",
+          "publisher": "Demócrata"
+        },
+        {
+          "title": "Exclusive | Elizabeth Warren’s Next Target: AI Companies",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORXBSTEFrbHFLai1fSlNmTGt5aU9IcWc5T01rSGZDNnNyVmtWZVU2MG5JTExObWxFS2dlUGdWUUp0ajJ6QloxYnQ5azJyelBFT2dXYnJKN0g1X191c19JSGYxTzJncmtjOV80eGc3VHRTWjliYWtkb25wMDRvZ1J3b1k0TjB0TW1XaUhCN0pXaHE?oc=5",
+          "publisher": "WSJ"
+        },
+        {
+          "title": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY3FTUmtsR2NuTElkSEtULVZ6MW1xTzVUNV8zQ3B2Zy1KOHNMZjl2WjNFeU5va1ItV19Hcm5rd0NDaDU0cEhtR3BYSFl0Y0VKTGxHWkZMcXl1ZTRvdmFqRnVXTDBiYndzMjBGR1ZoMWE0NEpKV1I5YWdfSGU1M1hnd1A3S2pUaGFDWHBHQWpPSkJBd2pDWXJPN29QSGhqNzFsbXV6UGlPMXNMUnBieXZyQzdZSFA1TnBORlJzaWZVS2czaDV2SjVzbHNFcjdrTUVrOVM5cTMyMk5zWXVhMExiaVFMWEkwMnN6Y0dF?oc=5",
+          "publisher": "Delawareonline.com"
+        },
+        {
+          "title": "Hundreds of parliamentary speeches likely written with AI, analysis finds",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSXI4cDdkcTFRQkVhc3RKTjd4VmVuZlBXODF4UUVkTlFRY3l2MGRHMmJhVEVsakVCTzl0NVhPR2JySlg1UlJlUnp2cDMzMU9SajFPelh2ZEd6d1cycU0tNF9oRlN6NHVZZU1nMENFWjIwalc2VWNpLTJoajhMbTA1dm04Skh6Q1dvbFhjaENhUHdmcEk?oc=5",
+          "publisher": "CBC"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "FEC & Campaign Finance A"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T11:09:05.121033+00:00"
+    },
+    {
+      "id": "disp-2026-12-14543",
+      "slug": "exclusive-elizabeth-warrens-next-target-ai-companies-1796814543",
+      "title": "Exclusive | Elizabeth Warren’s Next Target: AI Companies",
+      "summary": "Exclusive | Elizabeth Warren’s Next Target: AI Companies WSJ. Additional coverage confirmed by Delawareonline.com.",
+      "implications": "Directly impacts Texas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "TX",
+      "topic_family": "texas_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Exclusive | Elizabeth Warren’s Next Target: AI Companies",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORXBSTEFrbHFLai1fSlNmTGt5aU9IcWc5T01rSGZDNnNyVmtWZVU2MG5JTExObWxFS2dlUGdWUUp0ajJ6QloxYnQ5azJyelBFT2dXYnJKN0g1X191c19JSGYxTzJncmtjOV80eGc3VHRTWjliYWtkb25wMDRvZ1J3b1k0TjB0TW1XaUhCN0pXaHE?oc=5",
+          "publisher": "WSJ"
+        },
+        {
+          "title": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY3FTUmtsR2NuTElkSEtULVZ6MW1xTzVUNV8zQ3B2Zy1KOHNMZjl2WjNFeU5va1ItV19Hcm5rd0NDaDU0cEhtR3BYSFl0Y0VKTGxHWkZMcXl1ZTRvdmFqRnVXTDBiYndzMjBGR1ZoMWE0NEpKV1I5YWdfSGU1M1hnd1A3S2pUaGFDWHBHQWpPSkJBd2pDWXJPN29QSGhqNzFsbXV6UGlPMXNMUnBieXZyQzdZSFA1TnBORlJzaWZVS2czaDV2SjVzbHNFcjdrTUVrOVM5cTMyMk5zWXVhMExiaVFMWEkwMnN6Y0dF?oc=5",
+          "publisher": "Delawareonline.com"
+        },
+        {
+          "title": "Prohens wants to extend artificial intelligence to all of the Govern’s conselleries",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS1NGTkFxT1AyUlNqY2VpdkpSLUxuM0Q3Um5Ua1FSNlJacVlrOTN5VkZSLTNtdjZGNzJYa3U3Tk1vZFVsczVYVmM1ejNLLUlFZU5KUGZTREgteWZ4dTktMFQ2OC1jdUM1Y3czZlhNclJhZURzTUpkeDNjeF9WbUlMVE5CbFRUZVZ6NTUwVW9Sa1RDbUZxdUVfcUk3QWFLN2lwY20zbGNWc19lSkg4Q3VUd0Q2OFVrM3B3Mkc4MllwYmdESEpB0gHKAUFVX3lxTE1vWWZnb3lxcW0wdjVJY3Z0N0ZhOU5MU1hYamRYSmlqLVVaNWZVRVFyMV9NTlNWQy1nSThseHp4ZEZYTzFyOVowbzhJV0p6azVxN3gydEpDbnFmbTltUVZ3cFk2ZFBLZ3lTOWhxRWlfYmdzSWZqUzBrbFZsUk5HQ2drWXlyc0lCX1lOTGkwMzY4R3g3bEhpRTIyMTFrLW01bTd5aUhDb1d4SmJYMzJSUWdXVnRmMGowVmVtSHFJeHBVQjhUb3dnWUEzanc?oc=5",
+          "publisher": "Demócrata"
+        },
+        {
+          "title": "Hundreds of parliamentary speeches likely written with AI, analysis finds",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSXI4cDdkcTFRQkVhc3RKTjd4VmVuZlBXODF4UUVkTlFRY3l2MGRHMmJhVEVsakVCTzl0NVhPR2JySlg1UlJlUnp2cDMzMU9SajFPelh2ZEd6d1cycU0tNF9oRlN6NHVZZU1nMENFWjIwalc2VWNpLTJoajhMbTA1dm04Skh6Q1dvbFhjaENhUHdmcEk?oc=5",
+          "publisher": "CBC"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Texas",
+        "Texas AI Legislation & E"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T11:09:03.870358+00:00"
+    },
     {
       "id": "disp-2026-12-14074",
       "slug": "fintech-wrapped-a-month-of-cyber-scares-nvidia-turmoil-and-a-1796814074",

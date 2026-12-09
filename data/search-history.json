@@ -50,6 +50,21 @@
       "id": "california_state_ai_acts",
       "last_run": 1796814074,
       "last_query": "California AI bill safety regulation Sacramento legislature OR Governor Newsom AI policy"
+    },
+    {
+      "id": "texas_ai_politics",
+      "last_run": 1796814543,
+      "last_query": "Texas legislature artificial intelligence deepfakes election law OR Texas AG AI investigation"
+    },
+    {
+      "id": "fec_political_ads",
+      "last_run": 1796814545,
+      "last_query": "Federal Election Commission AI campaign ads rule petition deepfakes disclosure"
+    },
+    {
+      "id": "super_pacs_tech_lobbying",
+      "last_run": 1796814545,
+      "last_query": "artificial intelligence super PAC donations tech lobby campaign spending"
     }
   ]
 }
