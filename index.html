@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
     <title>USAIPOLITICS.COM | The Premiere Place to Follow AI Politics</title>
-    <meta name="description" content="USAIPOLITICS.COM is the definitive non-partisan intelligence desk tracking how artificial intelligence is transforming American campaigns, federal regulation, state legislation, and the 2026 midterms.">
+    <meta name="description" content="USAIPOLITICS.COM is the definitive non-partisan intelligence desk tracking how artificial intelligence is transforming American campaigns, federal regulation, state legislation, and the 2027 legislative sessions.">
     <meta property="og:title" content="USAIPOLITICS.COM — The Premiere Place to Follow AI Politics">
     <meta property="og:description" content="Real-time multi-source intelligence on AI policy, campaign deepfakes, federal directives, and state legislative action.">
     <meta property="og:type" content="website">
@@ -20,7 +20,7 @@
     <meta name="twitter:image" content="https://usaipolitics.com/og-image.png">
     <link rel="canonical" href="https://usaipolitics.com/">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-    <meta name="keywords" content="AI politics, artificial intelligence legislation, AI regulation news, election deepfakes, AI policy 2026, state AI bills, campaign AI, AI lobbying, data center politics, US AI news">
+    <meta name="keywords" content="AI politics, artificial intelligence legislation, AI regulation news, election deepfakes, AI policy 2027, state AI bills, campaign AI, AI lobbying, data center politics, US AI news">
     <meta name="theme-color" content="#050811">
     <link rel="icon" href="favicon.ico" sizes="32x32">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -54,7 +54,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;0,6..72,800;1,6..72,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700;8..60,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;0,6..72,800;1,6..72,400&display=swap" rel="stylesheet">
     
     <style>
         :root {
@@ -240,7 +240,7 @@
             z-index: 2;
             padding: 1.25rem 0 2rem 0;
             transform-origin: center top;
-            transition: filter 0.2s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: filter, opacity;
         }
 
         .masthead {
@@ -301,7 +301,7 @@
             top: 0;
             z-index: 10;
             padding: 1rem 0 2rem 0;
-            transition: filter 0.4s ease-out, opacity 0.4s ease-out, transform 0.4s ease-out;
+            will-change: filter, opacity;
         }
 
         .map-top-bar {
@@ -705,11 +705,21 @@
         }
 
         .news-card h4 {
-            font-family: 'Newsreader', Georgia, serif;
-            font-size: 1.08rem;
-            line-height: 1.32;
+            font-family: 'Source Serif 4', 'Newsreader', Georgia, serif;
+            font-size: 1.12rem;
+            line-height: 1.24;
             font-weight: 700;
+            letter-spacing: -0.01em;
+            text-wrap: balance;
             color: #ffffff;
+        }
+
+        /* Lead story in each column: broadsheet-style larger headline */
+        .cards-stream > .news-card:first-child h4 {
+            font-size: clamp(1.3rem, 1.6vw, 1.55rem);
+            font-weight: 800;
+            line-height: 1.12;
+            letter-spacing: -0.02em;
         }
 
         .news-card h4 a {
@@ -1115,7 +1125,7 @@
     <div class="orbital-hud-bar">
         <div class="hud-status-group">
             <span class="hud-badge-recon"><span class="pulse-dot pulse-cyan"></span> LEO RECON-1 // ORBIT 51.6°</span>
-            <span class="hud-live-tag"><span class="pulse-dot"></span> Midterm Desk Live</span>
+            <span class="hud-live-tag"><span class="pulse-dot"></span> Policy Desk Live</span>
             <span id="ticker-active-indicator" style="display: none; align-items: center; gap: 0.35rem; color: var(--neon-green); font-weight: 700;">
                 <span class="pulse-dot pulse-green"></span> Ticker Active &bull; Streaming
             </span>
@@ -1132,7 +1142,7 @@
         <div class="masthead-sponsor-container">
             <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
                 <span class="sponsor-badge">Leaderboard Partner</span>
-                <span style="color: #fff; font-size: 0.85rem; font-weight: 600;">2026 AI Policy &amp; Campaign Compliance Forum</span>
+                <span style="color: #fff; font-size: 0.85rem; font-weight: 600;">2027 AI Policy &amp; Compliance Forum</span>
                 <span style="font-size: 0.8rem; color: var(--text-muted);">&bull; Real-time legal intelligence for campaigns, PACs, and tech leaders.</span>
             </div>
             <a href="sponsor.html" class="sponsor-cta">Reserve Sponsor Slot</a>
@@ -1218,8 +1228,8 @@
     </g>
 
     <!-- Arizona (AZ) -->
-    <g class="state-group battleground" data-code="AZ" data-name="Arizona">
-        <path class="state-tile battleground" d="m 372.18593,309.90486 -32.71027,-4.07665 -17.56843,-2.52365 -25.04228,-3.97958 -2.52364,-0.38826 0,0.19413 -4.27078,18.83025 -2.23245,-0.0971 -3.39721,-3.00895 -4.27078,3.59133 -0.0971,15.43304 -1.55301,3.30014 0,0.29119 0,0.0971 -0.19413,2.42657 3.39721,9.12394 3.00896,4.07665 -5.43554,3.20308 -2.13539,3.97959 -3.49427,8.54155 -1.74713,0.38826 -0.0971,7.0856 3.00896,2.23246 -1.55301,4.27077 -3.49427,0.19413 0,0 -2.03833,3.78546 6.98855,4.36784 13.20058,7.3768 40.76651,21.64507 34.55447,4.27078 0.38825,0 2.71777,-28.63362 0.67944,-7.08561 7.27974,-75.12685 0.38825,-3.49427 -2.52364,-0.29119 z" />
+    <g class="state-group" data-code="AZ" data-name="Arizona">
+        <path class="state-tile" d="m 372.18593,309.90486 -32.71027,-4.07665 -17.56843,-2.52365 -25.04228,-3.97958 -2.52364,-0.38826 0,0.19413 -4.27078,18.83025 -2.23245,-0.0971 -3.39721,-3.00895 -4.27078,3.59133 -0.0971,15.43304 -1.55301,3.30014 0,0.29119 0,0.0971 -0.19413,2.42657 3.39721,9.12394 3.00896,4.07665 -5.43554,3.20308 -2.13539,3.97959 -3.49427,8.54155 -1.74713,0.38826 -0.0971,7.0856 3.00896,2.23246 -1.55301,4.27077 -3.49427,0.19413 0,0 -2.03833,3.78546 6.98855,4.36784 13.20058,7.3768 40.76651,21.64507 34.55447,4.27078 0.38825,0 2.71777,-28.63362 0.67944,-7.08561 7.27974,-75.12685 0.38825,-3.49427 -2.52364,-0.29119 z" />
         <text class="state-label-text" x="321" y="362">AZ</text>
     </g>
 
@@ -1236,8 +1246,8 @@
     </g>
 
     <!-- Nevada (NV) -->
-    <g class="state-group battleground" data-code="NV" data-name="Nevada">
-        <path class="state-tile battleground" d="m 294.82662,295.8307 10.09457,-62.79983 5.14434,-31.44846 0.58238,-3.10601 -2.81483,-0.48532 -10.96813,-2.03833 -27.46887,-5.43553 -2.71776,-0.58238 -2.71777,-0.58238 -13.6859,-3.00895 -24.55697,-5.82379 -2.71777,-0.67944 -0.87357,3.68839 -13.20058,56.00542 11.45345,16.50074 11.8417,16.40366 20.96563,30.08957 15.04479,21.15976 7.76505,10.38575 2.52364,3.39721 0,-0.29119 1.55301,-3.30014 0.0971,-15.43304 4.27078,-3.59133 3.39721,3.00895 2.23245,0.0971 4.27078,-18.83025 0,-0.19413 0.48531,-3.10602 z" />
+    <g class="state-group" data-code="NV" data-name="Nevada">
+        <path class="state-tile" d="m 294.82662,295.8307 10.09457,-62.79983 5.14434,-31.44846 0.58238,-3.10601 -2.81483,-0.48532 -10.96813,-2.03833 -27.46887,-5.43553 -2.71776,-0.58238 -2.71777,-0.58238 -13.6859,-3.00895 -24.55697,-5.82379 -2.71777,-0.67944 -0.87357,3.68839 -13.20058,56.00542 11.45345,16.50074 11.8417,16.40366 20.96563,30.08957 15.04479,21.15976 7.76505,10.38575 2.52364,3.39721 0,-0.29119 1.55301,-3.30014 0.0971,-15.43304 4.27078,-3.59133 3.39721,3.00895 2.23245,0.0971 4.27078,-18.83025 0,-0.19413 0.48531,-3.10602 z" />
         <text class="state-label-text" x="260" y="258">NV</text>
     </g>
 
@@ -1332,8 +1342,8 @@
     </g>
 
     <!-- Georgia (GA) -->
-    <g class="state-group battleground" data-code="GA" data-name="Georgia">
-        <path class="state-tile battleground" d="m 845.85395,396.09691 -0.0971,-2.9119 -0.67944,2.52364 0.7765,0.38826 z m 1.0677,-4.46491 -0.38825,-2.23245 -0.29119,1.35889 0.67944,0.87356 z m -45.42554,-61.14976 -1.26182,0.29119 -3.6884,0.7765 -13.58884,2.81483 -1.26182,0.29119 -1.35888,0.19413 -7.57093,1.45595 -2.03832,0.38825 -8.25037,1.55301 -1.74713,0.19412 0.0971,0.19413 13.00646,39.60175 7.18267,12.81234 -1.74714,1.94126 -1.06769,7.57092 2.13539,3.88253 0.19412,7.0856 2.62071,4.95022 0,0.0971 -0.0971,0.0971 3.30014,5.14434 45.81379,-5.72672 1.35889,3.49427 1.45594,-7.47386 2.62071,-2.03832 6.69735,0.38825 0,0 -0.58237,-10.48282 1.26182,-2.23245 -0.67945,-4.17371 1.35889,-3.97959 2.03832,-2.23245 -1.45594,-1.35889 3.39721,-4.17371 -0.0971,0 -5.82378,-5.43554 -7.95918,-11.35638 -4.36784,-2.03833 -18.73318,-15.72422 -4.56197,-5.82379 -8.83274,-3.6884 -0.48532,-1.94126 2.71777,-5.33847 0,0 z" />
+    <g class="state-group" data-code="GA" data-name="Georgia">
+        <path class="state-tile" d="m 845.85395,396.09691 -0.0971,-2.9119 -0.67944,2.52364 0.7765,0.38826 z m 1.0677,-4.46491 -0.38825,-2.23245 -0.29119,1.35889 0.67944,0.87356 z m -45.42554,-61.14976 -1.26182,0.29119 -3.6884,0.7765 -13.58884,2.81483 -1.26182,0.29119 -1.35888,0.19413 -7.57093,1.45595 -2.03832,0.38825 -8.25037,1.55301 -1.74713,0.19412 0.0971,0.19413 13.00646,39.60175 7.18267,12.81234 -1.74714,1.94126 -1.06769,7.57092 2.13539,3.88253 0.19412,7.0856 2.62071,4.95022 0,0.0971 -0.0971,0.0971 3.30014,5.14434 45.81379,-5.72672 1.35889,3.49427 1.45594,-7.47386 2.62071,-2.03832 6.69735,0.38825 0,0 -0.58237,-10.48282 1.26182,-2.23245 -0.67945,-4.17371 1.35889,-3.97959 2.03832,-2.23245 -1.45594,-1.35889 3.39721,-4.17371 -0.0971,0 -5.82378,-5.43554 -7.95918,-11.35638 -4.36784,-2.03833 -18.73318,-15.72422 -4.56197,-5.82379 -8.83274,-3.6884 -0.48532,-1.94126 2.71777,-5.33847 0,0 z" />
         <text class="state-label-text" x="805" y="376">GA</text>
     </g>
 
@@ -1368,8 +1378,8 @@
     </g>
 
     <!-- North Carolina (NC) -->
-    <g class="state-group battleground" data-code="NC" data-name="North Carolina">
-        <path class="state-tile battleground" d="m 890.2118,332.22937 -1.06769,1.0677 0.19412,0.19413 0.87357,-1.26183 z m 0.7765,-5.62966 -0.48531,0.77651 0.19413,0.7765 0.29118,-1.55301 z m 5.82379,-9.02687 -1.45594,0.97063 -0.77651,1.16476 2.23245,-2.13539 z m 12.52114,-6.11497 -0.58237,-0.38826 -1.26182,-0.0971 1.84419,0.48532 z m -2.6207,-0.58238 -0.87357,0 -1.45594,0.7765 2.32951,-0.7765 z m 3.00896,1.06769 2.81483,-6.98854 -1.94126,2.91189 -0.87357,4.07665 z m 4.17371,-9.22099 1.26182,-1.8442 -0.67944,0 -0.58238,1.8442 z m 8.1533,-7.57093 -2.13539,-10.774 1.8442,5.62966 0.29119,5.14434 z m -11.8417,-24.55697 -0.19412,0.0971 -0.29119,0.0971 0,0 0.0971,0 5.33847,9.02687 4.17372,4.17371 -9.12394,-13.39471 0,0 z m -1.74713,0.58238 -0.77651,0.19413 0,0 0.19413,0.0971 1.65007,0 -0.19413,-0.58238 0,0 -0.29118,0.0971 -0.29119,0 0,0 0,0.19412 -0.19413,0.0971 -0.0971,-0.0971 0,0 z m -89.78339,22.13039 -0.48532,1.45595 0.0971,4.17371 -1.0677,-0.0971 -2.52364,5.14435 -2.81483,0.29119 -5.24141,5.14434 -2.32951,-0.87357 -3.00896,4.46491 -7.95917,7.18267 -3.88253,0.97063 -4.07665,3.78546 -0.19413,2.52364 -3.59133,1.94126 0.0971,4.27078 0,0.97063 1.26182,-0.29119 13.58884,-2.81483 3.6884,-0.7765 1.26182,-0.29119 0.29119,0 32.22495,-10.19163 5.43554,2.81483 10.96813,0.38825 8.05624,-1.55301 21.64508,13.6859 0.38825,-0.29119 9.9975,-4.07665 0.0971,-5.33847 3.59134,-6.50323 3.88252,-3.6884 8.05624,-5.33847 1.0677,-1.94126 2.13538,0.97063 0.97064,-6.40616 -1.16476,2.23245 -4.07665,1.35888 -3.88253,0.0971 4.7561,-3.49427 -1.45595,-1.55301 1.65007,-3.49427 -9.12393,-1.45595 -0.38825,-0.48531 7.76505,-1.45595 2.52364,1.26182 3.20308,-0.29119 2.6207,-1.94126 1.94127,-3.78546 1.74713,-0.48532 -0.29119,-5.33847 -2.23245,-2.13539 -2.23245,2.03833 0.48531,5.14434 -1.65007,-6.3091 -1.26182,-0.29119 -9.60925,3.97959 4.27078,-4.17372 0.19413,-1.65007 4.4649,-1.06769 1.26182,-3.30015 3.00896,1.74714 -3.20309,-4.7561 -2.23245,-1.94126 0,0 -38.82525,11.0652 -24.75109,6.3091 -25.04229,4.65903 -0.0971,-0.19413 z" />
+    <g class="state-group" data-code="NC" data-name="North Carolina">
+        <path class="state-tile" d="m 890.2118,332.22937 -1.06769,1.0677 0.19412,0.19413 0.87357,-1.26183 z m 0.7765,-5.62966 -0.48531,0.77651 0.19413,0.7765 0.29118,-1.55301 z m 5.82379,-9.02687 -1.45594,0.97063 -0.77651,1.16476 2.23245,-2.13539 z m 12.52114,-6.11497 -0.58237,-0.38826 -1.26182,-0.0971 1.84419,0.48532 z m -2.6207,-0.58238 -0.87357,0 -1.45594,0.7765 2.32951,-0.7765 z m 3.00896,1.06769 2.81483,-6.98854 -1.94126,2.91189 -0.87357,4.07665 z m 4.17371,-9.22099 1.26182,-1.8442 -0.67944,0 -0.58238,1.8442 z m 8.1533,-7.57093 -2.13539,-10.774 1.8442,5.62966 0.29119,5.14434 z m -11.8417,-24.55697 -0.19412,0.0971 -0.29119,0.0971 0,0 0.0971,0 5.33847,9.02687 4.17372,4.17371 -9.12394,-13.39471 0,0 z m -1.74713,0.58238 -0.77651,0.19413 0,0 0.19413,0.0971 1.65007,0 -0.19413,-0.58238 0,0 -0.29118,0.0971 -0.29119,0 0,0 0,0.19412 -0.19413,0.0971 -0.0971,-0.0971 0,0 z m -89.78339,22.13039 -0.48532,1.45595 0.0971,4.17371 -1.0677,-0.0971 -2.52364,5.14435 -2.81483,0.29119 -5.24141,5.14434 -2.32951,-0.87357 -3.00896,4.46491 -7.95917,7.18267 -3.88253,0.97063 -4.07665,3.78546 -0.19413,2.52364 -3.59133,1.94126 0.0971,4.27078 0,0.97063 1.26182,-0.29119 13.58884,-2.81483 3.6884,-0.7765 1.26182,-0.29119 0.29119,0 32.22495,-10.19163 5.43554,2.81483 10.96813,0.38825 8.05624,-1.55301 21.64508,13.6859 0.38825,-0.29119 9.9975,-4.07665 0.0971,-5.33847 3.59134,-6.50323 3.88252,-3.6884 8.05624,-5.33847 1.0677,-1.94126 2.13538,0.97063 0.97064,-6.40616 -1.16476,2.23245 -4.07665,1.35888 -3.88253,0.0971 4.7561,-3.49427 -1.45595,-1.55301 1.65007,-3.49427 -9.12393,-1.45595 -0.38825,-0.48531 7.76505,-1.45595 2.52364,1.26182 3.20308,-0.29119 2.6207,-1.94126 1.94127,-3.78546 1.74713,-0.48532 -0.29119,-5.33847 -2.23245,-2.13539 -2.23245,2.03833 0.48531,5.14434 -1.65007,-6.3091 -1.26182,-0.29119 -9.60925,3.97959 4.27078,-4.17372 0.19413,-1.65007 4.4649,-1.06769 1.26182,-3.30015 3.00896,1.74714 -3.20309,-4.7561 -2.23245,-1.94126 0,0 -38.82525,11.0652 -24.75109,6.3091 -25.04229,4.65903 -0.0971,-0.19413 z" />
         <text class="state-label-text" x="852" y="303">NC</text>
     </g>
 
@@ -1392,8 +1402,8 @@
     </g>
 
     <!-- Wisconsin (WI) -->
-    <g class="state-group battleground" data-code="WI" data-name="Wisconsin">
-        <path class="state-tile battleground" d="m 705.79187,134.80299 -2.42658,3.00896 -1.45594,4.36784 0.67944,2.42657 3.20308,-9.80337 z m -55.71423,-22.80983 1.45595,-2.03833 -1.0677,0.97063 -0.38825,1.0677 z m 2.23245,-3.20309 -0.48531,-0.58238 -1.0677,0.67945 1.55301,-0.0971 z m -21.15976,5.43554 -2.23245,2.52364 1.0677,11.64757 -6.21204,5.62966 -1.16476,5.43554 3.39721,3.10602 -0.97063,13.39471 3.59133,2.71777 2.32952,0.19412 7.37679,4.46491 4.65903,4.85315 5.92085,3.00896 1.35889,7.47386 0,0.48531 0,0 2.81483,3.39721 -0.77651,2.62071 0.97063,5.72672 2.9119,3.97959 5.33847,2.81483 -0.0971,0.48532 0,0 21.15976,-2.42658 7.86211,-0.97063 13.10352,-1.8442 -0.38825,-1.45595 0,-4.56197 -2.62071,-4.85315 -0.67944,-6.11498 1.26182,-6.79442 -0.67944,-5.24141 2.32952,-6.50322 -0.87357,-1.0677 0.19412,-6.01791 1.26182,-4.56197 -1.45594,-1.55301 -2.81483,0.97063 -1.55301,4.07665 -3.6884,2.13539 1.16476,-5.14434 3.30014,-4.36784 0.19413,-1.94127 0.0971,-0.0971 -4.65903,-4.65903 0,-6.60029 -5.24141,-4.27078 -7.18267,-0.48531 -7.3768,-1.94127 -15.91835,-4.85315 -3.10602,-1.74714 -0.29119,0.29119 -4.95022,-0.67944 -1.65007,0.97063 0.67944,-7.08561 -7.95917,4.07665 -9.70631,1.55301 -0.0971,-0.19412 z m 19.02437,-5.14435 -0.19412,-0.67944 -0.67944,0.29119 0.87356,0.38825 z m -3.49427,-0.67944 0.29119,-0.58238 -0.19413,-0.19413 -0.0971,0.77651 z m 7.08561,-1.65007 -0.29119,-1.35889 -0.29119,1.65008 0.58238,-0.29119 z" />
+    <g class="state-group" data-code="WI" data-name="Wisconsin">
+        <path class="state-tile" d="m 705.79187,134.80299 -2.42658,3.00896 -1.45594,4.36784 0.67944,2.42657 3.20308,-9.80337 z m -55.71423,-22.80983 1.45595,-2.03833 -1.0677,0.97063 -0.38825,1.0677 z m 2.23245,-3.20309 -0.48531,-0.58238 -1.0677,0.67945 1.55301,-0.0971 z m -21.15976,5.43554 -2.23245,2.52364 1.0677,11.64757 -6.21204,5.62966 -1.16476,5.43554 3.39721,3.10602 -0.97063,13.39471 3.59133,2.71777 2.32952,0.19412 7.37679,4.46491 4.65903,4.85315 5.92085,3.00896 1.35889,7.47386 0,0.48531 0,0 2.81483,3.39721 -0.77651,2.62071 0.97063,5.72672 2.9119,3.97959 5.33847,2.81483 -0.0971,0.48532 0,0 21.15976,-2.42658 7.86211,-0.97063 13.10352,-1.8442 -0.38825,-1.45595 0,-4.56197 -2.62071,-4.85315 -0.67944,-6.11498 1.26182,-6.79442 -0.67944,-5.24141 2.32952,-6.50322 -0.87357,-1.0677 0.19412,-6.01791 1.26182,-4.56197 -1.45594,-1.55301 -2.81483,0.97063 -1.55301,4.07665 -3.6884,2.13539 1.16476,-5.14434 3.30014,-4.36784 0.19413,-1.94127 0.0971,-0.0971 -4.65903,-4.65903 0,-6.60029 -5.24141,-4.27078 -7.18267,-0.48531 -7.3768,-1.94127 -15.91835,-4.85315 -3.10602,-1.74714 -0.29119,0.29119 -4.95022,-0.67944 -1.65007,0.97063 0.67944,-7.08561 -7.95917,4.07665 -9.70631,1.55301 -0.0971,-0.19412 z m 19.02437,-5.14435 -0.19412,-0.67944 -0.67944,0.29119 0.87356,0.38825 z m -3.49427,-0.67944 0.29119,-0.58238 -0.19413,-0.19413 -0.0971,0.77651 z m 7.08561,-1.65007 -0.29119,-1.35889 -0.29119,1.65008 0.58238,-0.29119 z" />
         <text class="state-label-text" x="664" y="152">WI</text>
     </g>
 
@@ -1410,8 +1420,8 @@
     </g>
 
     <!-- Pennsylvania (PA) -->
-    <g class="state-group battleground" data-code="PA" data-name="Pennsylvania">
-        <path class="state-tile battleground" d="m 900.01517,170.13396 -6.3091,-2.71776 -1.06769,-2.42658 -5.43554,-4.17372 -29.70131,8.92981 -29.50719,8.05624 -5.14435,-1.26182 -0.67944,-2.91189 -1.65007,1.26182 -2.6207,1.8442 -4.7561,4.85315 -0.58238,0.48532 2.71777,11.93876 0.48532,2.13539 2.42657,10.48282 0.48532,2.03832 0,0 4.27078,18.442 13.78296,-3.39721 1.94126,-0.48532 1.74714,-0.48531 6.89148,-1.8442 37.95168,-10.57988 6.89148,-2.13539 1.65008,-0.48532 0,0 0.7765,-1.94126 1.74714,-1.35888 2.32951,0 0.29119,-0.87357 3.78546,-4.27078 0.38825,-0.67944 0.29119,-0.19413 -3.78546,-9.90044 -1.8442,-0.29119 0.0971,-6.50322 -1.74714,-2.13539 4.07665,-9.02687 0,0 -0.19413,-0.38826 z" />
+    <g class="state-group" data-code="PA" data-name="Pennsylvania">
+        <path class="state-tile" d="m 900.01517,170.13396 -6.3091,-2.71776 -1.06769,-2.42658 -5.43554,-4.17372 -29.70131,8.92981 -29.50719,8.05624 -5.14435,-1.26182 -0.67944,-2.91189 -1.65007,1.26182 -2.6207,1.8442 -4.7561,4.85315 -0.58238,0.48532 2.71777,11.93876 0.48532,2.13539 2.42657,10.48282 0.48532,2.03832 0,0 4.27078,18.442 13.78296,-3.39721 1.94126,-0.48532 1.74714,-0.48531 6.89148,-1.8442 37.95168,-10.57988 6.89148,-2.13539 1.65008,-0.48532 0,0 0.7765,-1.94126 1.74714,-1.35888 2.32951,0 0.29119,-0.87357 3.78546,-4.27078 0.38825,-0.67944 0.29119,-0.19413 -3.78546,-9.90044 -1.8442,-0.29119 0.0971,-6.50322 -1.74714,-2.13539 4.07665,-9.02687 0,0 -0.19413,-0.38826 z" />
         <text class="state-label-text" x="858" y="194">PA</text>
     </g>
 
@@ -1422,8 +1432,8 @@
     </g>
 
     <!-- Michigan (MI) -->
-    <g class="state-group battleground" data-code="MI" data-name="Michigan">
-        <path class="state-tile battleground" d="m 719.96309,138.2002 -0.48532,-0.77651 -0.0971,0.97063 0.58238,-0.19412 z m 1.55301,-1.74714 -1.16476,-1.55301 -0.19413,0.67944 1.35889,0.87357 z m 0.97063,-6.98854 -0.97063,-0.87357 0,0.19412 0.97063,0.67945 z m -2.42658,76.00042 12.03583,-1.94126 3.39721,-0.67944 14.85065,-2.62071 0.29119,1.26182 0.97063,-0.29119 6.40617,-1.35888 6.11498,-1.45595 6.21204,-1.55301 -0.0971,-0.29119 3.20309,-6.3091 -0.29119,-5.24141 3.59133,-9.02687 2.81483,1.65007 1.0677,-2.03832 -0.29119,-7.76505 -2.62071,-4.85316 -3.88252,-10.28869 -3.39721,-3.78546 -1.74714,-0.48531 -6.3091,4.36784 0.67944,0.87356 -3.30014,6.21204 -3.20309,-0.58238 -0.97063,-6.50322 1.35889,-0.48532 2.81483,-6.50323 0.29119,-11.45345 -4.36784,-9.70631 -9.70632,-1.65007 -0.97063,-1.45595 -9.02687,-2.6207 -4.07665,5.04728 0.38825,4.36784 -3.10602,3.88252 0.67945,6.01792 -3.00896,2.13539 0,-7.57093 -2.71777,5.72673 -3.20308,5.04728 -2.13539,1.65007 1.06769,5.33847 -1.35888,5.5326 0.77651,6.89148 -0.97064,3.39721 6.98855,13.39471 0.87357,5.14435 -0.87357,9.51218 -4.65903,10.67695 -0.58238,0.38825 z m 20.77151,-87.45387 -2.52364,0.19412 1.55301,1.16476 0.97063,-1.35888 z m -14.7536,2.52364 -0.7765,0 0.87357,0.38825 -0.0971,-0.38825 z m 16.98605,-12.32702 -0.97063,-1.55301 -0.38825,0.0971 1.35888,1.45594 z m -87.93919,7.08561 3.10602,1.74714 15.91835,4.85315 7.3768,1.94127 7.18267,0.48531 5.24141,4.27078 0,6.60029 4.65903,4.65903 0,-0.0971 3.78546,-10.96814 4.56197,-3.20308 3.49427,-3.88252 0.58238,3.49427 3.59134,-5.5326 8.63861,-3.30014 0.67945,-1.35889 8.73568,1.0677 3.39721,1.74713 1.65007,-4.27077 1.55301,0.97063 6.79442,-1.0677 -1.65008,-2.71777 -3.00895,-1.74713 0.58238,-6.3091 -5.92085,3.30014 -5.43554,-0.67944 -1.74714,-4.17371 0.58238,-1.358888 -7.37679,3.494268 -4.7561,0.29119 -8.54155,5.24141 -0.97063,1.94126 -5.24141,-1.26182 -3.30015,1.45595 -6.60029,-5.72672 -14.65653,-4.46491 -0.29119,-1.747133 -9.41512,9.026873 -5.33847,1.35888 -7.57093,5.72673 -0.29119,0.19412 z m 34.36035,-22.033327 -11.35639,5.629661 3.78546,3.688396 1.45595,-3.688396 3.88253,-4.756093 2.23245,-0.873568 z M 676.77,79.962326 l -7.76505,5.338471 -0.38825,2.620704 6.11497,-4.464903 2.03833,-3.494272 z" />
+    <g class="state-group" data-code="MI" data-name="Michigan">
+        <path class="state-tile" d="m 719.96309,138.2002 -0.48532,-0.77651 -0.0971,0.97063 0.58238,-0.19412 z m 1.55301,-1.74714 -1.16476,-1.55301 -0.19413,0.67944 1.35889,0.87357 z m 0.97063,-6.98854 -0.97063,-0.87357 0,0.19412 0.97063,0.67945 z m -2.42658,76.00042 12.03583,-1.94126 3.39721,-0.67944 14.85065,-2.62071 0.29119,1.26182 0.97063,-0.29119 6.40617,-1.35888 6.11498,-1.45595 6.21204,-1.55301 -0.0971,-0.29119 3.20309,-6.3091 -0.29119,-5.24141 3.59133,-9.02687 2.81483,1.65007 1.0677,-2.03832 -0.29119,-7.76505 -2.62071,-4.85316 -3.88252,-10.28869 -3.39721,-3.78546 -1.74714,-0.48531 -6.3091,4.36784 0.67944,0.87356 -3.30014,6.21204 -3.20309,-0.58238 -0.97063,-6.50322 1.35889,-0.48532 2.81483,-6.50323 0.29119,-11.45345 -4.36784,-9.70631 -9.70632,-1.65007 -0.97063,-1.45595 -9.02687,-2.6207 -4.07665,5.04728 0.38825,4.36784 -3.10602,3.88252 0.67945,6.01792 -3.00896,2.13539 0,-7.57093 -2.71777,5.72673 -3.20308,5.04728 -2.13539,1.65007 1.06769,5.33847 -1.35888,5.5326 0.77651,6.89148 -0.97064,3.39721 6.98855,13.39471 0.87357,5.14435 -0.87357,9.51218 -4.65903,10.67695 -0.58238,0.38825 z m 20.77151,-87.45387 -2.52364,0.19412 1.55301,1.16476 0.97063,-1.35888 z m -14.7536,2.52364 -0.7765,0 0.87357,0.38825 -0.0971,-0.38825 z m 16.98605,-12.32702 -0.97063,-1.55301 -0.38825,0.0971 1.35888,1.45594 z m -87.93919,7.08561 3.10602,1.74714 15.91835,4.85315 7.3768,1.94127 7.18267,0.48531 5.24141,4.27078 0,6.60029 4.65903,4.65903 0,-0.0971 3.78546,-10.96814 4.56197,-3.20308 3.49427,-3.88252 0.58238,3.49427 3.59134,-5.5326 8.63861,-3.30014 0.67945,-1.35889 8.73568,1.0677 3.39721,1.74713 1.65007,-4.27077 1.55301,0.97063 6.79442,-1.0677 -1.65008,-2.71777 -3.00895,-1.74713 0.58238,-6.3091 -5.92085,3.30014 -5.43554,-0.67944 -1.74714,-4.17371 0.58238,-1.358888 -7.37679,3.494268 -4.7561,0.29119 -8.54155,5.24141 -0.97063,1.94126 -5.24141,-1.26182 -3.30015,1.45595 -6.60029,-5.72672 -14.65653,-4.46491 -0.29119,-1.747133 -9.41512,9.026873 -5.33847,1.35888 -7.57093,5.72673 -0.29119,0.19412 z m 34.36035,-22.033327 -11.35639,5.629661 3.78546,3.688396 1.45595,-3.688396 3.88253,-4.756093 2.23245,-0.873568 z M 676.77,79.962326 l -7.76505,5.338471 -0.38825,2.620704 6.11497,-4.464903 2.03833,-3.494272 z" />
         <text class="state-label-text" x="732" y="152">MI</text>
     </g>
 
@@ -1560,13 +1570,13 @@
                         <span class="drudge-col-title title-national">US National Hottest</span>
                         <span class="drudge-col-count" id="count-national-col">-- Cards</span>
                     </div>
-                    <!-- Native Sponsored Midterm Dossier Card -->
+                    <!-- Native Sponsored Policy Dossier Card -->
                     <div class="sponsored-grid-card">
                         <div style="font-size: 0.65rem; text-transform: uppercase; font-weight: 800; color: var(--patriot-gold); letter-spacing: 0.08em; margin-bottom: 0.25rem;">
-                            Sponsored Midterm Intelligence
+                            Sponsored Policy Intelligence
                         </div>
                         <h5 style="font-size: 0.95rem; font-weight: 700; color: #fff; margin-bottom: 0.3rem;">
-                            <a href="sponsor.html" style="color: #fff; text-decoration: none;">Download the 2026 Federal AI Campaign Compliance Dossier</a>
+                            <a href="sponsor.html" style="color: #fff; text-decoration: none;">Download the 2027 State &amp; Federal AI Compliance Dossier</a>
                         </h5>
                         <p style="font-size: 0.8rem; color: var(--text-muted); line-height: 1.4; margin-bottom: 0.4rem;">
                             A practical playbook for general counsels, campaign managers, and tech consultants navigating FEC, FCC, and 50-state synthetic audio statutes.
@@ -1650,7 +1660,7 @@
                         Reach congressional staff, state election directors, campaign consultants, and regulatory attorneys. Leaderboard placements, native sponsored intelligence, and dedicated weekly briefings available.
                     </p>
                     <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
-                        <a href="sponsor.html" class="sponsor-cta" style="padding: 0.75rem 1.75rem; font-size: 0.9rem;">View 2026 Midterm Rate Card</a>
+                        <a href="sponsor.html" class="sponsor-cta" style="padding: 0.75rem 1.75rem; font-size: 0.9rem;">View 2027 Rate Card</a>
                         <a href="mailto:sponsor@usaipolitics.com?subject=USAIPOLITICS.COM%20Sponsorship" style="color: var(--text-muted); text-decoration: underline; font-size: 0.85rem; display: flex; align-items: center;">sponsor@usaipolitics.com &rarr;</a>
                     </div>
                 </div>
@@ -1933,18 +1943,20 @@
             function handleScroll() {
                 if (!heroSection || !newsLayer) return;
 
-                // How much of the sticky hero is covered by the floating news
-                // layer: 0 = no overlap, 1 = hero fully covered.
+                // How much of the hero the news layer actually covers:
+                // 0 = news below the hero, 1 = news top has reached the hero top.
                 const heroRect = heroSection.getBoundingClientRect();
                 const newsRect = newsLayer.getBoundingClientRect();
-                const heroHeight = Math.max(1, heroRect.height);
-                const overlap = Math.min(1, Math.max(0, (heroRect.bottom - newsRect.top) / heroHeight));
+                const heroTop = Math.max(0, heroRect.top);
+                const heroBottom = Math.min(window.innerHeight, heroRect.bottom);
+                const visible = Math.max(1, heroBottom - heroTop);
+                const covered = Math.min(1, Math.max(0, (heroBottom - newsRect.top) / visible));
 
-                // Dissolve begins only once the news layer covers 50% of the
-                // hero (75% on mobile where the hero is shorter) and reaches
-                // full dissolve at 100% coverage.
-                const dissolveStart = window.innerWidth <= 1024 ? 0.75 : 0.5;
-                const progress = Math.min(1, Math.max(0, (overlap - dissolveStart) / (1 - dissolveStart)));
+                // Stay sharp until the news covers about half of the hero, then ease
+                // in so the blur only completes as the hero is fully covered.
+                const dissolveStart = 0.45;
+                const linear = Math.min(1, Math.max(0, (covered - dissolveStart) / (1 - dissolveStart)));
+                const progress = Math.pow(linear, 1.5);
 
                 if (progress <= 0) {
                     heroSection.style.filter = "none";
@@ -1952,17 +1964,16 @@
                     heroSection.style.transform = "none";
                     if (spaceBg) spaceBg.style.filter = "none";
                 } else {
-                    const blurAmount = 16 * progress;
-                    const brightness = Math.max(0.65, 1 - 0.35 * progress);
-                    const opacity = Math.max(0.22, 1 - 0.78 * progress);
-                    const scale = Math.max(0.96, 1 - 0.04 * progress);
+                    const blurAmount = 10 * progress;
+                    const brightness = 1 - 0.3 * progress;
+                    const opacity = 1 - 0.6 * progress;
 
                     heroSection.style.filter = `blur(${blurAmount.toFixed(1)}px) brightness(${brightness.toFixed(2)})`;
                     heroSection.style.opacity = opacity.toFixed(2);
-                    heroSection.style.transform = `scale(${scale.toFixed(3)})`;
+                    heroSection.style.transform = "none";
 
                     if (spaceBg) {
-                        spaceBg.style.filter = `blur(${(blurAmount * 0.5).toFixed(1)}px)`;
+                        spaceBg.style.filter = `blur(${(blurAmount * 0.4).toFixed(1)}px)`;
                     }
                 }
             }
@@ -2298,7 +2309,7 @@
                 const stateName = statesRegistry[item.state_code] ? statesRegistry[item.state_code].name : item.state_code;
                 pillHtml = `<span class="card-state-pill">${escapeHtml(stateName)} (${item.state_code})</span>`;
             } else if (colType === "national") {
-                pillHtml = `<span class="card-nat-pill">US National &bull; 2026</span>`;
+                pillHtml = `<span class="card-nat-pill">US National</span>`;
             } else {
                 pillHtml = `<span class="card-glob-pill">Global Geopolitics</span>`;
             }

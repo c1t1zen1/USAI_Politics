@@ -3,6 +3,16 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [ main ]
+  # Engine commits are pushed with GITHUB_TOKEN, which never triggers `push`
+  # workflows. Redeploy whenever an engine cycle finishes so new dispatches go live.
+  workflow_run:
+    workflows: ["Autonomous Engine Cycles"]
+    types: [completed]
+  workflow_dispatch:
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -11,10 +21,12 @@ jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        with:
+          ref: main
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.13"
 
@@ -32,7 +44,7 @@ jobs:
           # demo dispatches. manifest.json is owned by cronjob/usaipolitics_engine.py.
 
       - name: Deploy
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./   # because we generate files in the repo root

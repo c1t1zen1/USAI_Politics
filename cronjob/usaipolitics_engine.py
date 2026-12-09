@@ -505,7 +505,7 @@ def synthesize_dispatch(topic, sources, states_map):
         '  "implications": "1-2 sentence analysis of legislative, electoral, regulatory, or policy impact",\n'
         '  "state_code": "US if federal/national, GLOBAL if international/multinational, or 2-letter state code (e.g. PA, CA, TX, GA, etc.)",\n'
         '  "category": "federal | campaigns | states | global",\n'
-        '  "tags": ["3 to 5 relevant tags like White House, 2026 Midterms, Deepfakes, FCC, etc."]\n'
+        '  "tags": ["3 to 5 relevant tags like White House, State Legislatures, Deepfakes, FCC, etc."]\n'
         "}\n"
         "2. Do not invent facts or cite URLs not present in the snippets.\n"
         "3. Maintain strict non-partisan objectivity (Two-Lens rule: balance risks and technological utility)."
@@ -549,7 +549,7 @@ def synthesize_dispatch(topic, sources, states_map):
             title = title[:97] + "..."
 
         summary = f"{top_source.get('snippet') or top_source['title']}. Additional coverage confirmed by {second_source['publisher']}."
-        implications = f"Directly impacts {state_name} regulatory oversight and policy developments heading into the 2026 election cycle."
+        implications = f"Directly impacts {state_name} regulatory oversight and policy developments heading into the 2027 legislative sessions."
 
         dispatch_data = {
             "title": title,
@@ -557,7 +557,7 @@ def synthesize_dispatch(topic, sources, states_map):
             "implications": implications,
             "state_code": target_state,
             "category": topic.get("category", "federal"),
-            "tags": ["AI Politics", state_name, topic["name"][:20]]
+            "tags": ["AI Politics", state_name, topic.get("short_tag") or topic["name"].split(":")[0][:24]]
         }
         model_attr = "Deterministic Multi-Source Engine"
 
@@ -876,7 +876,7 @@ def render_article_html(dispatch, states_map):
         <div class="sponsor-box">
             <div>
                 <div style="font-size: 0.75rem; text-transform: uppercase; color: var(--accent-gold); font-weight: 700;">Featured Sponsor</div>
-                <div style="font-weight: 600; color: #fff; margin-top: 0.2rem;">Policy Intelligence for the 2026 Midterm Cycle</div>
+                <div style="font-weight: 600; color: #fff; margin-top: 0.2rem;">Policy Intelligence on AI &amp; American Politics</div>
                 <div style="font-size: 0.85rem; color: #9ca3af;">Reserve your high-impact political policy sponsorship slot before general election filing.</div>
             </div>
             <a href="../#sponsor" style="background: var(--accent-blue); color: #fff; text-decoration: none; padding: 0.6rem 1.2rem; border-radius: 4px; font-size: 0.85rem; font-weight: 600;">Sponsor Brief</a>
@@ -1032,6 +1032,12 @@ def publish_dispatch(topic, unique_sources, states_map, defer_rebuild=False):
         manifest = {"dispatches": []}
 
     known_titles = manifest_title_keys(manifest)
+    # Lead with the freshest source we have NOT already published, instead of
+    # giving up on the whole topic because its top story ran earlier.
+    unpublished = [s for s in unique_sources if norm_title(s.get("title")) not in known_titles]
+    if unpublished and len(unique_sources) >= MIN_SOURCES:
+        lead = unpublished[0]
+        unique_sources = [lead] + [s for s in unique_sources if s is not lead]
     if norm_title(unique_sources[0].get("title")) in known_titles:
         print(f"[DEDUP] Lead story already published; skipping topic {topic['id']} "
               f"({topic.get('state_code', 'US')})")
@@ -1261,6 +1267,10 @@ def run_cycle(force_topic_id=None, dry_run=False):
                 break
     if not topic:
         topic = pick_next_topic()
+    if topic:
+        # Rotate on every attempt, not just successes, so one under-sourced or
+        # duplicate-only topic can't stay "least recently used" and block the queue.
+        record_topic_run(topic["id"], topic.get("primary_query", ""))
 
     if not topic:
         print("[ERROR] No topic families configured in data/topic-cycle.json")
@@ -1304,6 +1314,7 @@ if __name__ == "__main__":
     parser.add_argument("--run-once", action="store_true", help="Execute single hourly cycle immediately")
     parser.add_argument("--states-sweep", action="store_true", help="Publish dispatches for the N least-covered states")
     parser.add_argument("--max-states", type=int, default=8, help="Max states to attempt during --states-sweep (default 8)")
+    parser.add_argument("--max-topics", type=int, default=1, help="With --run-once: try up to N topic families this run (default 1)")
     parser.add_argument("--dry-run", action="store_true", help="Run search & verification without publishing")
     parser.add_argument("--force-topic", type=str, help="Specific topic family ID to execute")
     parser.add_argument("--status", action="store_true", help="Print recent job run history")
@@ -1326,9 +1337,19 @@ if __name__ == "__main__":
         print(f"[SEO] feed.xml written with {count} items -> {FEED_PATH}")
         sys.exit(0)
 
+    # "Nothing new to publish" is a normal outcome, not a failure: exit 0.
+    # Crashes still exit non-zero via the uncaught exception.
     if args.states_sweep:
-        success = run_states_sweep(max_states=args.max_states, dry_run=args.dry_run)
-        sys.exit(0 if success else 1)
+        run_states_sweep(max_states=args.max_states, dry_run=args.dry_run)
+        sys.exit(0)
 
-    success = run_cycle(force_topic_id=args.force_topic, dry_run=args.dry_run)
-    sys.exit(0 if success else 1)
+    if args.force_topic:
+        run_cycle(force_topic_id=args.force_topic, dry_run=args.dry_run)
+        sys.exit(0)
+
+    published = 0
+    for attempt in range(max(1, args.max_topics)):
+        if run_cycle(dry_run=args.dry_run):
+            published += 1
+    print(f"[CYCLE] Done: {published} dispatch(es) published across {max(1, args.max_topics)} topic attempt(s).")
+    sys.exit(0)
