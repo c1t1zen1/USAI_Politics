@@ -34,24 +34,26 @@
       "description": "Cloned candidate voices, deceptive political robocalls, synthetic media disclosures, and FCC enforcement."
     },
     {
-      "id": "midterms_battleground_pa",
-      "name": "Battleground Watch: Pennsylvania AI In Politics",
+      "id": "state_policy_pa",
+      "name": "State Watch: Pennsylvania AI Policy",
       "category": "states",
       "region_scope": "state",
       "state_code": "PA",
-      "primary_query": "Pennsylvania election AI political ads deepfakes OR PA state legislature AI bill",
-      "adjacent_query": "Pennsylvania Senate race synthetic media voter microtargeting",
-      "description": "Pennsylvania campaign technology, state legislative action, and voter influence campaigns."
+      "primary_query": "Pennsylvania legislature artificial intelligence bill OR Pennsylvania governor AI policy",
+      "adjacent_query": "Pennsylvania attorney general AI OR Pennsylvania data center deepfake law 2027 session",
+      "description": "Pennsylvania state AI legislation, regulation, enforcement and agency adoption heading into the 2027 sessions.",
+      "short_tag": "State Watch"
     },
     {
-      "id": "midterms_battleground_ga",
-      "name": "Battleground Watch: Georgia AI In Politics",
+      "id": "state_policy_ga",
+      "name": "State Watch: Georgia AI Policy",
       "category": "states",
       "region_scope": "state",
       "state_code": "GA",
-      "primary_query": "Georgia election artificial intelligence campaign ad bill OR GA Secretary of State AI voting",
-      "adjacent_query": "Georgia General Assembly deepfake legislation political campaign fine",
-      "description": "Georgia election integrity, state legislation on synthetic campaign ads, and county election office tech."
+      "primary_query": "Georgia legislature artificial intelligence bill OR Georgia governor AI policy",
+      "adjacent_query": "Georgia attorney general AI OR Georgia data center deepfake law 2027 session",
+      "description": "Georgia state AI legislation, regulation, enforcement and agency adoption heading into the 2027 sessions.",
+      "short_tag": "State Watch"
     },
     {
       "id": "california_state_ai_acts",
@@ -104,34 +106,37 @@
       "description": "Local zoning battles, environmental opposition, and state public utility commission fights over AI energy."
     },
     {
-      "id": "midterms_battleground_mi",
-      "name": "Battleground Watch: Michigan AI In Politics",
+      "id": "state_policy_mi",
+      "name": "State Watch: Michigan AI Policy",
       "category": "states",
       "region_scope": "state",
       "state_code": "MI",
-      "primary_query": "Michigan election AI deepfakes legislation OR Michigan Secretary of State Benson artificial intelligence",
-      "adjacent_query": "Michigan political campaign AI audio video disclosure law",
-      "description": "Michigan state statutes criminalizing deceptive political media, ballot issue ads, and campaign enforcement."
+      "primary_query": "Michigan legislature artificial intelligence bill OR Michigan governor AI policy",
+      "adjacent_query": "Michigan attorney general AI OR Michigan data center deepfake law 2027 session",
+      "description": "Michigan state AI legislation, regulation, enforcement and agency adoption heading into the 2027 sessions.",
+      "short_tag": "State Watch"
     },
     {
-      "id": "midterms_battleground_wi",
-      "name": "Battleground Watch: Wisconsin AI In Politics",
+      "id": "state_policy_wi",
+      "name": "State Watch: Wisconsin AI Policy",
       "category": "states",
       "region_scope": "state",
       "state_code": "WI",
-      "primary_query": "Wisconsin election artificial intelligence campaign disclaimer law OR WI legislature AI ads",
-      "adjacent_query": "Wisconsin Elections Commission deepfake political advertising guidance",
-      "description": "Wisconsin statutory disclaimers on AI-generated campaign communication and state supreme court matters."
+      "primary_query": "Wisconsin legislature artificial intelligence bill OR Wisconsin governor AI policy",
+      "adjacent_query": "Wisconsin attorney general AI OR Wisconsin data center deepfake law 2027 session",
+      "description": "Wisconsin state AI legislation, regulation, enforcement and agency adoption heading into the 2027 sessions.",
+      "short_tag": "State Watch"
     },
     {
-      "id": "midterms_battleground_az",
-      "name": "Battleground Watch: Arizona AI In Politics",
+      "id": "state_policy_az",
+      "name": "State Watch: Arizona AI Policy",
       "category": "states",
       "region_scope": "state",
       "state_code": "AZ",
-      "primary_query": "Arizona election AI deepfakes bill Maricopa County voting tech",
-      "adjacent_query": "Arizona Secretary of State artificial intelligence election threat tabletop",
-      "description": "Arizona election simulation exercises, Maricopa County safeguards, and state anti-deceptive media laws."
+      "primary_query": "Arizona legislature artificial intelligence bill OR Arizona governor AI policy",
+      "adjacent_query": "Arizona attorney general AI OR Arizona data center deepfake law 2027 session",
+      "description": "Arizona state AI legislation, regulation, enforcement and agency adoption heading into the 2027 sessions.",
+      "short_tag": "State Watch"
     },
     {
       "id": "defense_pentagon_ai",
@@ -164,24 +169,26 @@
       "description": "Campaign use of generative models for personalized voter mobilization, predictive donor models, and bots."
     },
     {
-      "id": "midterms_battleground_nv",
-      "name": "Battleground Watch: Nevada AI In Politics",
+      "id": "state_policy_nv",
+      "name": "State Watch: Nevada AI Policy",
       "category": "states",
       "region_scope": "state",
       "state_code": "NV",
-      "primary_query": "Nevada legislature artificial intelligence campaign laws OR NV election AI deepfakes",
-      "adjacent_query": "Nevada Secretary of State AI election threats voting tech",
-      "description": "Nevada campaign regulation, state agency procurement policies, and Clark County election security."
+      "primary_query": "Nevada legislature artificial intelligence bill OR Nevada governor AI policy",
+      "adjacent_query": "Nevada attorney general AI OR Nevada data center deepfake law 2027 session",
+      "description": "Nevada state AI legislation, regulation, enforcement and agency adoption heading into the 2027 sessions.",
+      "short_tag": "State Watch"
     },
     {
-      "id": "midterms_battleground_nc",
-      "name": "Battleground Watch: North Carolina AI In Politics",
+      "id": "state_policy_nc",
+      "name": "State Watch: North Carolina AI Policy",
       "category": "states",
       "region_scope": "state",
       "state_code": "NC",
-      "primary_query": "North Carolina General Assembly AI legislation OR NC election deepfakes campaign",
-      "adjacent_query": "North Carolina State Board of Elections AI cybersecurity guidance",
-      "description": "North Carolina election technology directives, state legislative task forces, and campaign disclaimers."
+      "primary_query": "North Carolina legislature artificial intelligence bill OR North Carolina governor AI policy",
+      "adjacent_query": "North Carolina attorney general AI OR North Carolina data center deepfake law 2027 session",
+      "description": "North Carolina state AI legislation, regulation, enforcement and agency adoption heading into the 2027 sessions.",
+      "short_tag": "State Watch"
     },
     {
       "id": "new_york_state_ai",
@@ -230,7 +237,7 @@
       "region_scope": "usa",
       "state_code": "US",
       "primary_query": "foreign election interference artificial intelligence covert influence campaign CISA ODNI",
-      "adjacent_query": "Russia China Iran AI generated political propaganda midterms",
+      "adjacent_query": "Russia China Iran AI generated political propaganda",
       "description": "ODNI, FBI, and CISA warnings on adversary deployment of synthetic media to disrupt US elections."
     },
     {
