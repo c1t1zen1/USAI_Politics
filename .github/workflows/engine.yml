@@ -31,10 +31,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.13"
 
@@ -46,7 +46,7 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           NEWSAPI_KEY: ${{ secrets.NEWSAPI_KEY }}
         run: |
-          python cronjob/usaipolitics_engine.py --run-once
+          python cronjob/usaipolitics_engine.py --run-once --max-topics 3
 
       - name: Run least-covered state sweep (3-hourly schedule)
         id: sweep
@@ -69,7 +69,7 @@ jobs:
           if [ "${{ inputs.mode }}" = "states-sweep" ]; then
             python cronjob/usaipolitics_engine.py --states-sweep --max-states "${{ inputs.max_states }}"
           else
-            python cronjob/usaipolitics_engine.py --run-once
+            python cronjob/usaipolitics_engine.py --run-once --max-topics 3
           fi
 
       - name: Commit published output
@@ -82,6 +82,7 @@ jobs:
             echo "No changes to publish."
           else
             git commit -m "chore(engine): autonomous dispatches"
+            git pull --rebase origin main
             git push
           fi
 
