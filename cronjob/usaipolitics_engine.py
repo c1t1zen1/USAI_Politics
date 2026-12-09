@@ -225,19 +225,6 @@ def is_topical(sources):
     return any(topical_score(s) > 0 for s in sources[:6])
 
 
-# The 2026 midterm cycle is over. Sources whose headline is about the midterm
-# results / horse race are dropped so the engine stops publishing them.
-RETIRED_COVERAGE = re.compile(
-    r"\bmidterms?\b|\b(blue|red) wave\b|election (night|results)|"
-    r"\b(senate|house|governor'?s?) race\b|battleground state",
-    re.IGNORECASE,
-)
-
-
-def is_retired_coverage(source):
-    return bool(RETIRED_COVERAGE.search(source.get("title") or ""))
-
-
 def enforce_recency(source_list):
     """Hard recency gate (defence in depth beyond the when:7d query operator):
     - unwrap Bing redirect URLs
@@ -252,9 +239,6 @@ def enforce_recency(source_list):
     fresh, undated = [], []
     for s in source_list:
         s = unwrap_bing_redirect(s)
-        if is_retired_coverage(s):
-            print(f"[RETIRED] Dropped midterm-cycle source: {(s.get('title') or '')[:70]}")
-            continue
         dt = parse_source_date(s.get("published_at"))
         if dt is None or dt > horizon:
             undated.append(s)

@@ -43,14 +43,4 @@ out = e.enforce_recency([stale, fresh6d, fresh2, undated, future])
 titles = [s["title"] for s in out]
 assert titles == ["fresh 2h", "fresh 6d", "undated", "future"], titles
 
-# --- retired midterm-cycle coverage is dropped regardless of freshness ---
-retired = [
-    {"title": "What the Blue Wave Means for AI Policy", "url": "https://r.example/1", "publisher": "R", "snippet": "", "published_at": now.isoformat()},
-    {"title": "Final 2026 midterm election results", "url": "https://r.example/2", "publisher": "R", "snippet": "", "published_at": now.isoformat()},
-    {"title": "AI ads flooded the Pennsylvania Senate race", "url": "https://r.example/3", "publisher": "R", "snippet": "", "published_at": now.isoformat()},
-]
-keep = {"title": "Texas lawmakers file election deepfake bill", "url": "https://k.example/1", "publisher": "K", "snippet": "", "published_at": now.isoformat()}
-out = e.enforce_recency(retired + [keep])
-assert [s["title"] for s in out] == [keep["title"]], out
-
 print("ALL RECENCY GATE TESTS PASSED")
