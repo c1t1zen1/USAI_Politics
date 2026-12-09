@@ -565,7 +565,7 @@ def synthesize_dispatch(topic, sources, states_map):
             title = title[:97] + "..."
 
         summary = f"{top_source.get('snippet') or top_source['title']}. Additional coverage confirmed by {second_source['publisher']}."
-        implications = f"Directly impacts {state_name} regulatory oversight and policy developments heading into the 2026 election cycle."
+        implications = f"Directly impacts {state_name} regulatory oversight and policy developments heading into the 2027 legislative sessions."
 
         dispatch_data = {
             "title": title,
