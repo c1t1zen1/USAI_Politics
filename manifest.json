@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-09T01:20:37.912824+00:00",
+  "generated_at": "2026-12-09T11:01:14.187509+00:00",
   "stats": {
-    "total_dispatches": 107,
-    "verified_sources_count": 398,
+    "total_dispatches": 110,
+    "verified_sources_count": 410,
     "states_covered": [
       "AK",
       "AR",
@@ -39,6 +39,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-14074",
+      "slug": "fintech-wrapped-a-month-of-cyber-scares-nvidia-turmoil-and-a-1796814074",
+      "title": "Fintech wrapped: A month of cyber-scares, Nvidia turmoil and AI regulation",
+      "summary": "Fintech wrapped: A month of cyber-scares, Nvidia turmoil and AI regulation Finextra Research. Additional coverage confirmed by Delawareonline.com.",
+      "implications": "Directly impacts California regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "CA",
+      "topic_family": "california_state_ai_acts",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Fintech wrapped: A month of cyber-scares, Nvidia turmoil and AI regulation",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS3Bubk5TVDVnLW1relZMc0g0aThIYTZFcHk1cGlTbVpPeWFlbFgzVGpOdmNKY1lHN1NTYV9BUk1HeGNmOU1CRFBRT2h6bzBpMTRzZjBkSkV2MlBrdXA1UkNVQ0N3cHh2aUlOMUxVeUY5aU1rZV94MUdObzBUN1pxbzRXdGxvUHhjcmhNS2RCU3NWTndXVFNvWTVEQXowS3I1bWZRX2Z3ME5VUS1KTVFJTFdkWjZQT1E?oc=5",
+          "publisher": "Finextra Research"
+        },
+        {
+          "title": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY3FTUmtsR2NuTElkSEtULVZ6MW1xTzVUNV8zQ3B2Zy1KOHNMZjl2WjNFeU5va1ItV19Hcm5rd0NDaDU0cEhtR3BYSFl0Y0VKTGxHWkZMcXl1ZTRvdmFqRnVXTDBiYndzMjBGR1ZoMWE0NEpKV1I5YWdfSGU1M1hnd1A3S2pUaGFDWHBHQWpPSkJBd2pDWXJPN29QSGhqNzFsbXV6UGlPMXNMUnBieXZyQzdZSFA1TnBORlJzaWZVS2czaDV2SjVzbHNFcjdrTUVrOVM5cTMyMk5zWXVhMExiaVFMWEkwMnN6Y0dF?oc=5",
+          "publisher": "Delawareonline.com"
+        },
+        {
+          "title": "UN human rights chief urges AI regulation amid growing risk concerns",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMWIxbzlmeDlkbDNOWm5sQm5PV3RfQkdlZVFJME5qSFM4RG1wOTNTcFpDTFJUSG81eVd1TjlMZ3ptckNCVVNBNjBnOHk5SU1MdFFEYnZtMmYya25mZHpNYjA3MWo4a3ZKNUY3ZUdINGVaRVVuWE9WSndSM1hzaUVqTHRZcWhUT25DTnJ2d1ZwSXpHZHMxUG5MRmpoYWxJWENRYlhIMVNpWG9JUHdyZUlpUVk0a3ZTNW5nWUx5dXRB?oc=5",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "Tech bros need to see the sense in AI regulation or risk losing it all",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR21zdTFpbEVZVC1EQXFoZ3BUUU5KM3ZBZ2czZHdSX3dfV3RxbU14eEVSR1ZlRHZnc204a3VPR1d2NUtyVXBkMFhjeWszRFV4aFYtSEdvRkJKNEhEdWstVjBVU09XR0xpZGplbjJFRUhUUk9aSktpeXFjeEpsZXZnU3Mzem5HbDVnckptWklTa3pSRkduZ1NpYjFyakxEV2lGY0E1QTVHSUhvSWd2R2E5b3VwSkZUVFhyLTFNMGViMVctMU9uSFhXc3Nn?oc=5",
+          "publisher": "The National"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "California",
+        "California AI Regulation"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T11:01:14.187222+00:00"
+    },
+    {
+      "id": "disp-2026-12-14071",
+      "slug": "legislator-advocates-promote-bill-to-add-guardrails-on-ai-1796814071",
+      "title": "Legislator, advocates promote bill to add guardrails on AI",
+      "summary": "Legislator, advocates promote bill to add guardrails on AI The San Joaquin Valley Sun. Additional coverage confirmed by FOX40.",
+      "implications": "Directly impacts Georgia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "GA",
+      "topic_family": "state_policy_ga",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Legislator, advocates promote bill to add guardrails on AI",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ0M2M0pySGNjYnJ0ZkhaUUxSWEFOblRKOG5KV2N6WV9BQmllbVl2VjR0U0ZXOGJ0Q0pkN1RQWHA1WF9RR0RnRXpXdU5PRFd3aDhVUHlwU0diNTFkdDZLV3I2cFgwTF80SmxVQ3V2N2ltQ1ZOblFqTHF5bDFyMENrYndzcHRabjNtbEF5cm9YdXhkQQ?oc=5",
+          "publisher": "The San Joaquin Valley Sun"
+        },
+        {
+          "title": "‘Gold standard’: California lawmakers push to regulate AI",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PQ3RsRTIzTTNtWFRmRUdhUmRFZjMzYzAyUkdFbWU3czctRmZzR2ZpWkh3WHMySFo3cm80NS1hcDlmdVEzY0FQNXpMOUt1T0RUbkhZWnFhdjVFUEttdkp3Ui1DcUVQMlBfRFJCTmMtbnlRNkVuWG9kVmlCZnHSAYIBQVVfeXFMTWVMMTNaemVzYmt6YmNCVFd4OFZvMGxxWm5heFgxTXVyZ1ZoSkVxekZqVVJnZVpQNGQ3UzljY1JxQmhZQW5kSmJ0ZEg1bkdxQkd2a1Q4N0NpcUQ3M25KTUtnWVoydHJKb2FDeFNDVVBNTk8wcldQSFpEU3ZibkZISGV2QQ?oc=5",
+          "publisher": "FOX40"
+        },
+        {
+          "title": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOE5fYUdiQjhqU0Z5OGw3eHNmRnhaTGtOc2FyV2thY1pvZXE1VWNlTTgzbmY1T3ZTQ3ZfeUNTcmFEamVXSWx1anBrMFRxdjhlSmpFVUxfZkFYYjJTd0FFSzl1QTZwTDRMSG4tRVZGNks3cm1BMk5na3hNZWc2dTl6LU5KX2xuRHYwQzZEZTlEMHhJeVJCUVdfUFNDeFd3QQ?oc=5",
+          "publisher": "Georgia Public Broadcasting"
+        },
+        {
+          "title": "California Sets Sights High on New AI Safety, Liability Rules",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRlpYanlXR2RHeWY4QWRLUTFGcGJkalJ5VnZfbktvY1VBZmV2elFIX2RVTjR3eUxQTWFXdEY4RjhMOUgzaGRWdjdsX0tBSnVqUm1wTFRDSjlmUjlNamxBUGstbHBmNG1PQkhUb1ZqQlNVU1MxUEdlaGxBQmNUX3JaQWNPbXVyQy1PMkNjdm5VR1NtZEJ0V2RLb2gtVEo3ZXFWZTI2Ng?oc=5",
+          "publisher": "Bloomberg Law News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Georgia",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T11:01:11.716262+00:00"
+    },
+    {
+      "id": "disp-2026-12-14071",
+      "slug": "delaware-lawmakers-talk-ai-from-sandboxes-to-deepfakes-exclu-1796814071",
+      "title": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive",
+      "summary": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive Delawareonline.com. Additional coverage confirmed by Demócrata.",
+      "implications": "Directly impacts Pennsylvania regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "PA",
+      "topic_family": "state_policy_pa",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY3FTUmtsR2NuTElkSEtULVZ6MW1xTzVUNV8zQ3B2Zy1KOHNMZjl2WjNFeU5va1ItV19Hcm5rd0NDaDU0cEhtR3BYSFl0Y0VKTGxHWkZMcXl1ZTRvdmFqRnVXTDBiYndzMjBGR1ZoMWE0NEpKV1I5YWdfSGU1M1hnd1A3S2pUaGFDWHBHQWpPSkJBd2pDWXJPN29QSGhqNzFsbXV6UGlPMXNMUnBieXZyQzdZSFA1TnBORlJzaWZVS2czaDV2SjVzbHNFcjdrTUVrOVM5cTMyMk5zWXVhMExiaVFMWEkwMnN6Y0dF?oc=5",
+          "publisher": "Delawareonline.com"
+        },
+        {
+          "title": "Prohens wants to extend artificial intelligence to all of the Govern’s conselleries",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS1NGTkFxT1AyUlNqY2VpdkpSLUxuM0Q3Um5Ua1FSNlJacVlrOTN5VkZSLTNtdjZGNzJYa3U3Tk1vZFVsczVYVmM1ejNLLUlFZU5KUGZTREgteWZ4dTktMFQ2OC1jdUM1Y3czZlhNclJhZURzTUpkeDNjeF9WbUlMVE5CbFRUZVZ6NTUwVW9Sa1RDbUZxdUVfcUk3QWFLN2lwY20zbGNWc19lSkg4Q3VUd0Q2OFVrM3B3Mkc4MllwYmdESEpB0gHKAUFVX3lxTE1vWWZnb3lxcW0wdjVJY3Z0N0ZhOU5MU1hYamRYSmlqLVVaNWZVRVFyMV9NTlNWQy1nSThseHp4ZEZYTzFyOVowbzhJV0p6azVxN3gydEpDbnFmbTltUVZ3cFk2ZFBLZ3lTOWhxRWlfYmdzSWZqUzBrbFZsUk5HQ2drWXlyc0lCX1lOTGkwMzY4R3g3bEhpRTIyMTFrLW01bTd5aUhDb1d4SmJYMzJSUWdXVnRmMGowVmVtSHFJeHBVQjhUb3dnWUEzanc?oc=5",
+          "publisher": "Demócrata"
+        },
+        {
+          "title": "Hundreds of parliamentary speeches likely written with AI, analysis finds",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSXI4cDdkcTFRQkVhc3RKTjd4VmVuZlBXODF4UUVkTlFRY3l2MGRHMmJhVEVsakVCTzl0NVhPR2JySlg1UlJlUnp2cDMzMU9SajFPelh2ZEd6d1cycU0tNF9oRlN6NHVZZU1nMENFWjIwalc2VWNpLTJoajhMbTA1dm04Skh6Q1dvbFhjaENhUHdmcEk?oc=5",
+          "publisher": "CBC"
+        },
+        {
+          "title": "Mayors Across England Receive Nine Million Pounds to Test Artificial Intelligence in Public Services",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVVJlbXoyU1g3TEt0aDlmZ3kzQ2tyOW9QeWN2ZXpXVFgyNC1WV1VoazVacEVEeXE0QmNiNl9iZFZDYzllVmM1ZnAtZ25YdFBCNFBHcUpyRElCZnBqZE8zSEM2TUM3clkwYkJnUmRZdldEcDZSM3pLdWdZblJSZ0kwbWhsY0RfMTVTV2lzS1g2UTJIVkpHdkN0VUNZbXZXcVJXUUkydDB6NEw2T25WVUExOVRicEVfazE5OWZBS1BodFZ4RDQzSzVoZW5jQ0ZFTjJD?oc=5",
+          "publisher": "The Daily Scrum News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Pennsylvania",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-09T11:01:11.185868+00:00"
+    },
     {
       "id": "disp-2026-12-79237",
       "slug": "what-the-blue-wave-means-for-ai-policy-1796779237",

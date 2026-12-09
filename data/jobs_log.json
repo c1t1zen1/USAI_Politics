@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-09T11:01:14.194771+00:00",
+      "status": "SUCCESS",
+      "topic_id": "california_state_ai_acts",
+      "message": "Published dispatch: Fintech wrapped: A month of cyber-scares, Nvidia turmoil and AI regulation",
+      "details": {
+        "slug": "fintech-wrapped-a-month-of-cyber-scares-nvidia-turmoil-and-a-1796814074",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T11:01:11.724019+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_ga",
+      "message": "Published dispatch: Legislator, advocates promote bill to add guardrails on AI",
+      "details": {
+        "slug": "legislator-advocates-promote-bill-to-add-guardrails-on-ai-1796814071",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T11:01:11.196113+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_pa",
+      "message": "Published dispatch: Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive",
+      "details": {
+        "slug": "delaware-lawmakers-talk-ai-from-sandboxes-to-deepfakes-exclu-1796814071",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-09T01:20:39.591637+00:00",
       "status": "ABORTED_OFF_TOPIC",
       "topic_id": "state_capitol_watch",
