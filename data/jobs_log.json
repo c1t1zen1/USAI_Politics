@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-10T17:59:24.579759+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_ags_antitrust_ai",
+      "message": "Published dispatch: Implications of Multistate Opposition to Character.AI’s Sale of User Chat Data in Bankruptcy",
+      "details": {
+        "slug": "implications-of-multistate-opposition-to-characterais-sale-o-1796925564",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T17:59:24.033911+00:00",
+      "status": "SUCCESS",
+      "topic_id": "defense_pentagon_ai",
+      "message": "Published dispatch: Hegseth Says Pentagon Is Applying Lessons From Ukraine’s Battlefield Experience to Accelerate Aut...",
+      "details": {
+        "slug": "hegseth-says-pentagon-is-applying-lessons-from-ukraines-batt-1796925564",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T17:59:23.395152+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_az",
+      "message": "Published dispatch: NGA urges governors to plan now for AI job disruption",
+      "details": {
+        "slug": "nga-urges-governors-to-plan-now-for-ai-job-disruption-1796925563",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-10T07:41:39.073977+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
