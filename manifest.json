@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-09T16:54:54.422582+00:00",
+  "generated_at": "2026-12-10T02:55:46.534172+00:00",
   "stats": {
-    "total_dispatches": 119,
-    "verified_sources_count": 444,
+    "total_dispatches": 122,
+    "verified_sources_count": 454,
     "states_covered": [
       "AK",
       "AR",
@@ -45,6 +45,122 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-71346",
+      "slug": "assembly-democrats-kill-goat-committee-add-climate-and-ai-co-1796871346",
+      "title": "Assembly Democrats Kill GOAT Committee, Add Climate and AI Committees",
+      "summary": "Assembly Democrats Kill GOAT Committee, Add Climate and AI Committees Wisconsin Right Now. Additional coverage confirmed by Urban Milwaukee.",
+      "implications": "Directly impacts Wisconsin regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WI",
+      "topic_family": "state_policy_wi",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Assembly Democrats Kill GOAT Committee, Add Climate and AI Committees",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hNHJwbmVMeFRuYVI2ZVI0V3JMOE5fT0tXaUxzWFpLNjJjWERsV2pjMm9pSjhndWVNZVJhQnc5RjltZmJrSlNRd0FzOVNDWXpWWm1KQmdQZWd5WjQ2dXpiOW9hX09jZTdsUklZajZ6VXVCRjIwVDA1bWo2Ukk1Zw?oc=5",
+          "publisher": "Wisconsin Right Now"
+        },
+        {
+          "title": "New Democratic Leadership Eyes Wisconsin Data Center Regulations",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGxad3c0RVJZTEc4aWx1cjlQYVFSZDFaNE5yODJWeXpQSVYwMEZkYi14aVozZTIwS3JYNlMxVGFfb0o4RTNyT3ZWY19sZG42SF9jbXp1Rkw1YmdZYTFod3RpZFY0YlZqc3BKRXhBOVlwc2EwSmFyaWFscFFqRTZ2OTBMVVlMUXpsRnk2bFZqbTh5SlYzMGZEVmd1cHlidEZNcGhGUEVn?oc=5",
+          "publisher": "Urban Milwaukee"
+        },
+        {
+          "title": "Democrats Win Wisconsin Trifecta as Data Center Secrecy Draws Scrutiny",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTzZ0Y2I2RDBPVG4yNjFMVWxIYUk3WC1oT1J4aTdtcXhqaFpVbHM0T05hLUdmME0yem85c0RINFdkLW00d3hkazlXOVVHY1dNd0tJQmR2R21UUkZHcDFDaXNmSnFqYnNWZ3hucnlkWHhqa1N2Q2lwUWNXTDI3S1owRFVTdnZNNjlienRYbFBhOXNVa2ExU2c?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "NAACP Wisconsin chapters call for data center regulations",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSzlidW53bmE2bkNnMzJDZTI5aG5vOXJBREZjTXM2TlNRakFQNlBaU3I0RW1MWU1Rb0xQQlVqbDFNaDRPQ2VsZlZCZzluMTNTNmJnN3ZZM2FLZDRpeF9rUWxOb2Y2am52RnhyT1VmZlBSNzhDQlJrRnNLeHpXMVZTODFwUi1kSGE4eDFUWElLaVpQNWF3TklrekhkQktmQ1Rlbzd3?oc=5",
+          "publisher": "Spectrum News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Wisconsin",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-10T02:55:46.533872+00:00"
+    },
+    {
+      "id": "disp-2026-12-71345",
+      "slug": "slotkin-calls-for-nationwide-pause-on-data-centers-and-advan-1796871345",
+      "title": "Slotkin calls for nationwide pause on data centers and advanced AI development",
+      "summary": "Slotkin calls for nationwide pause on data centers and advanced AI development Crain's Detroit Business. Additional coverage confirmed by Center for American Progress.",
+      "implications": "Directly impacts Michigan regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MI",
+      "topic_family": "state_policy_mi",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Slotkin calls for nationwide pause on data centers and advanced AI development",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWEF4OV9EVjh3Q1NtbjRvamptbjBLaFgwZldPV3dibmIzX3MxQjYwamV1MS1yVnY2QnQ0QnRjUTJ0a3pLYThoc3pPQ3pQeUt3N3RsM2ZnNk91dDJ0eF9kREk3VU5IMUZ6QzhDY01wTmZtS2EydjZBcHVWZkJWNjc3bzVhOUt5MWN3RGhuYUFzWUdNTHJVU0pTWlI0NG0?oc=5",
+          "publisher": "Crain's Detroit Business"
+        },
+        {
+          "title": "State and Local Policymakers Should Raise Standards and Build Power for Workers",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcEozLTR3Rlh2ZFRzSmJFcVRJUmJjOEJ6cWlsNkxmQnJGVTFZQ2EyUUtneGNOUHlEQUxVMXhsMno4a0tvSGpfNGNSVFlwdV8zVDQ4SDdZS2NNbl9qeFR2VnNfOTJFems5dVpMMEozcHJIWVo5dVhkem53MUxHUjhUaFVMZVhMM2xUMHpZY2JXT2EwWThwZ3M2M0tLTWZkUjlFRWg0RGJvNGViT19PZ25NeTFOSjNNVV9LRXFuQWdB?oc=5",
+          "publisher": "Center for American Progress"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Michigan",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-10T02:55:45.917546+00:00"
+    },
+    {
+      "id": "disp-2026-12-71345",
+      "slug": "ai-cant-wait-for-the-grid-so-data-centers-are-building-their-1796871345",
+      "title": "AI can't wait for the grid. So data centers are building their own power plants",
+      "summary": "Satellite images show gas turbines and engines rising beside US data centers. The planned plants could produce more than 11 times New York City's peak electricity demand.. Additional coverage confirmed by USA Today.",
+      "implications": "Directly impacts Virginia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "VA",
+      "topic_family": "data_center_energy_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI can't wait for the grid. So data centers are building their own power plants",
+          "url": "https://www.cnn.com/interactive/2026/12/business/data-center-power-plants-ai-vis/",
+          "publisher": "cnn.com"
+        },
+        {
+          "title": "Another data center is coming to Georgia. How many are in the state?",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQWVQMTk4bzRkT2F1STdlWGp2RGhlbnBwVFZ4V0g0UUlOejh3dGxBdWMwTUZEejRFbFVUOWxLd1RaZnJYZTBDdXRoQi1TeWNRaDNRQV9fbXVBMmxWbkFfa0NVSTk5ZnZ3cXdEdEFMMmtJX0JGQXZLQy1fM1V0SDgyTk1IUUJQcTctWlM3WEN2V0Z4UUVDb184S0EyTEhfV0E1OHlRMWwxWW9oa0VYMTBWQ011V01ia3lmVWo0d1FRVVJIVmpLUFZqcWdPTWtKV0wz?oc=5",
+          "publisher": "USA Today"
+        },
+        {
+          "title": "Hitting the Grid Wall: Why Electricity Is Holding Back America’s Data Center Boom",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNczk0eUhoWkRyTlNvU29taEhTbFBmazNPa2JXYlNaRDFlVVdpSmh3MHBWcmh3NUFGckJhTFV2R3FWUVdIS3lIZkpwdmVGY01FY29PQ2ZzX3EzUmVneGlIWVBMaGxKb3gzbUswVDJJemdDczZTenNEZlkzYlRSclgtZEs3SDRrbkdsVmpLdlo4c1U4Zmd5TkNrQ1MwbVc0ZDlwX3o5bDNXMnVYNHYzaFBKWVU2S0swWFZ2?oc=5",
+          "publisher": "Construction Review"
+        },
+        {
+          "title": "Voters Approve Limits on Local Data Centers",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFZ2ZXp6b3lWQ3E5ZmJUZ1JKc3lfZnZ1S0J5YjV4eXgzV1hqY08yYVM2WHlsMTdZRE5rLWEwXzREc3RJVXd0azBEZ09TYm1ZdFo4ZW8tSS10amhtNmF5OWNuRVN5MkdDRXAyWjI5Y1ZMSEgycGJhSGFQRFFEbjBZMy1RTHZyYjk2?oc=5",
+          "publisher": "Wisevoter"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Virginia",
+        "Data Center Politics & G"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-10T02:55:45.284871+00:00"
+    },
     {
       "id": "disp-2026-12-35294",
       "slug": "massachusetts-teachers-union-calls-for-temporary-ai-ban-1796835294",

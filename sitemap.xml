@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://usaipolitics.com/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -10,6 +10,24 @@
     <loc>https://usaipolitics.com/sponsor.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/assembly-democrats-kill-goat-committee-add-climate-and-ai-co-1796871346.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/slotkin-calls-for-nationwide-pause-on-data-centers-and-advan-1796871345.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/ai-cant-wait-for-the-grid-so-data-centers-are-building-their-1796871345.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://usaipolitics.com/html/massachusetts-teachers-union-calls-for-temporary-ai-ban-1796835294.html</loc>

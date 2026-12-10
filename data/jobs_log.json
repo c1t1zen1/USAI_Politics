@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-10T02:55:46.543683+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_wi",
+      "message": "Published dispatch: Assembly Democrats Kill GOAT Committee, Add Climate and AI Committees",
+      "details": {
+        "slug": "assembly-democrats-kill-goat-committee-add-climate-and-ai-co-1796871346",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T02:55:45.928975+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_mi",
+      "message": "Published dispatch: Slotkin calls for nationwide pause on data centers and advanced AI development",
+      "details": {
+        "slug": "slotkin-calls-for-nationwide-pause-on-data-centers-and-advan-1796871345",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T02:55:45.298315+00:00",
+      "status": "SUCCESS",
+      "topic_id": "data_center_energy_politics",
+      "message": "Published dispatch: AI can't wait for the grid. So data centers are building their own power plants",
+      "details": {
+        "slug": "ai-cant-wait-for-the-grid-so-data-centers-are-building-their-1796871345",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-09T16:54:54.427371+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
