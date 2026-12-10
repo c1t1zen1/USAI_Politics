@@ -65,6 +65,21 @@
       "id": "super_pacs_tech_lobbying",
       "last_run": 1796814545,
       "last_query": "artificial intelligence super PAC donations tech lobby campaign spending"
+    },
+    {
+      "id": "data_center_energy_politics",
+      "last_run": 1796871345,
+      "last_query": "AI data centers electricity grid politics Virginia Georgia local zoning"
+    },
+    {
+      "id": "state_policy_mi",
+      "last_run": 1796871345,
+      "last_query": "Michigan legislature artificial intelligence bill OR Michigan governor AI policy"
+    },
+    {
+      "id": "state_policy_wi",
+      "last_run": 1796871346,
+      "last_query": "Wisconsin legislature artificial intelligence bill OR Wisconsin governor AI policy"
     }
   ]
 }
