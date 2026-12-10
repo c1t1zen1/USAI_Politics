@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-10T07:41:39.069867+00:00",
+  "generated_at": "2026-12-10T17:59:24.573537+00:00",
   "stats": {
-    "total_dispatches": 129,
-    "verified_sources_count": 475,
+    "total_dispatches": 132,
+    "verified_sources_count": 487,
     "states_covered": [
       "AK",
       "AL",
@@ -52,6 +52,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-25564",
+      "slug": "implications-of-multistate-opposition-to-characterais-sale-o-1796925564",
+      "title": "Implications of Multistate Opposition to Character.AI’s Sale of User Chat Data in Bankruptcy",
+      "summary": "Implications of Multistate Opposition to Character.AI’s Sale of User Chat Data in Bankruptcy Regulatory Oversight. Additional coverage confirmed by Route Fifty.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "state_ags_antitrust_ai",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Implications of Multistate Opposition to Character.AI’s Sale of User Chat Data in Bankruptcy",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSmVheTNqZlEyMVYwcFZ6eTlNQnlnNDdDNmZkdWJKZWcxM3dWRk9GT3VBLWlGZng1dGNWcTVobm1NRG94M3FrdmR4Ukk4MkxjR0VTejZ5UkdSdFY1OWZTM1gxTzdJdmN6NEdYaDJFclV0YWRJNXFZMlFSa2VuY1VmVFlnejgzMlFkX1AtSUhXODlMWXp3eVptenBYRmdLVDhVb3E2NDR1R2x2aXdWWTAxUEZacjc2NnUwNVJ1Unp6RHBKOC1SNVRFWVZ5SnpxZ2d1ZkE?oc=5",
+          "publisher": "Regulatory Oversight"
+        },
+        {
+          "title": "Meta settlement a ‘good model’ for AI approach, says state AG",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSEtCREdTZzhkVHFpQ29DeG81Q2RDSXR1V043UzFYeVo4dmVvQzhjdWJ0V3VRN0pzQnhlcFpyQzJSZzVRUllYYmRNSzlWSXIyUXVEal9Mb1dBa2R6cG1iUndoTm1pRTFCWDMyVWhlUnJGYVpTM0JIM0RQX3pSMEZXM3hCQ2FxNW92b2pfY2ZyN2RJX3puQW9JNjU2UzlCWktHNkZ2eU5hVzlGRnJxdXBoZ19fMzZheExWcHA2MV9jbUlVakt5dDllRHRqQ1NXRUl3NzN5dzFZMjM?oc=5",
+          "publisher": "Route Fifty"
+        },
+        {
+          "title": "New York Attorney General Creates Dedicated AI Enforcement Unit",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaHJqRFliTS1HQlNsUlFjN0h2SzdvWFAta1VxRlVNOWc5WXdtOWF3MnA0QXBLckgxbnpGX1Zpdlp0cnBxM291MmtSZUtuTjhZM2hNbHEycGY1eDEyQ0FXZTNoUDB0aVl4a0NOOFI3bjVsVmVHNWZCaHpYbTRtbnJac3JR?oc=5",
+          "publisher": "JD Supra"
+        },
+        {
+          "title": "Resale Industry Confronts Coordinated Statehouse Campaign to Restrict Ticket Competition",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM3BNR2Z4T3V3Qkg4eURsVTVoSXZEVWVJS0IyekkzTXNJcnlUdklmR3JsQmlxZFcyRTkxdEIzeTRYZjNNRmtyTEU1RElnWkg2U1VQN3B2d0dVZmFQVFNMdHF2REVVWHlzYU5sV0x4WE1IX1RSYXcyYkkzc2RTVEM0ODdvbGVGNjJNTXpaU1RVejdGelROdHAyRFdpeXNyNmNpUi15VzZUbGNmclJtOWUyYmVCZHg4OEh1RDB6QTg1WnJYUQ?oc=5",
+          "publisher": "TicketNews"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "State AGs & Tech Antitru"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-10T17:59:24.573280+00:00"
+    },
+    {
+      "id": "disp-2026-12-25564",
+      "slug": "hegseth-says-pentagon-is-applying-lessons-from-ukraines-batt-1796925564",
+      "title": "Hegseth Says Pentagon Is Applying Lessons From Ukraine’s Battlefield Experience to Accelerate Aut...",
+      "summary": "Hegseth Says Pentagon Is Applying Lessons From Ukraine’s Battlefield Experience to Accelerate Autonomous Military Systems as He Calls for Investment in American Artificial Intelligence Capabilities — “Dramatically Changing the Way We Will Fight — and NewsBreak: Local News & Alerts. Additional coverage confirmed by Envanter Medya.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "defense_pentagon_ai",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Hegseth Says Pentagon Is Applying Lessons From Ukraine’s Battlefield Experience to Accelerate Autonomous Military Systems as He Calls for Investment in American Artificial Intelligence Capabilities — “Dramatically Changing the Way We Will Fight — and",
+          "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxNZ2lxTVZxY3FDYUtLQ3Z3WVJuZ2x5UThJRm15WWctV2RULU1GUW42dDF1NzVoTldidWRvNVEyTk9PWWNkQlNRN2dhVHlNaU5mcVhZajM2cFBseVVldzVlVDZWSEI1d0h5WWs4blhvTU5xQ3RlOFBrV1N6YXhBTHNkSlZaaG85X25xSlZNaGpsWGhrUTBoNTJVRDZBX1d0SzhDLXJuWjhrZ0R3WDd6VjlvbUEzWkNUX19CT3lYbUtBdUtGZXBYTXpqdG9Lb1hDMEpvSTFrb1NaN0pfejZTU0g5NGpOZk9qUXhBLXpPamRMd3Z5S0JhdTdWclZZaC04c1BGRmp5eTJncVFKajg1Z3JFeFdqT3JLSnc2YTBjVHJqY0VaYkF2RWNZVUlXV2trRl80bThnS0FYU3EydzdtelZTR2NwTTBsQnRsRWJ1WmI1TVpuV0JsTlk3N3VVM3FqbVc0Z0NZR0JFd01PM1F1UHlSdHVQODA3QUZTSDRvczk2M3lLb3Q4ZmJYVGpxVmk4aHdXNUlZNVE3a3NjSzhrT1JkZi1NeldtaFhaV0FSVWZicTdBMmJhZVNNQ1p2MVk?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "AI Defense Stocks: Palantir, Anduril and AeroVironment Explained",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbURSTXJnVUFtaVF2TDRBOXVIN3N1aERJcDFsZXR0X2E5UVFKbndIQno1LXN6ZHVZamdWQWRHUlN2RVJlR2FPakE3WjV0STloQ2Naek5HZVJNbHVvZ09SVFlYWEZmY1pMVkV4aFhWOExPaEV4dnpQMmZHNE1OUk1iaEZuTkI?oc=5",
+          "publisher": "Envanter Medya"
+        },
+        {
+          "title": "What to know about the 2027 defense bill and its impact on the US military",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYVhkQmFXTUZ0NmtuSXJjUlRSV185el9JMDBrcENyQUoxVzFKdlV3bTV0SHdub1AtN0o1WnRoRmNwcnJYbUJNOG5wMk1hWFF1U0treU5Ia2VwRXVHc19aYlltN05DT2RRQTIwb3FqOHhGMDUyRUNfbkFNcC1lc0ZEY1l2RHJLOGp4b2F4akpRem9sSTF4TVE?oc=5",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "¥10.8 trillion flows into U.S. defense tech; M&A and shakeout seen accelerating over next two years, but emerging players hold just 2.4% of Pentagon share",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1feDVsRkFsNGNOcFdkQlNxZmFoY21Vci1pU3dnNGFwNGFNS25WVnI0akdTb3BpSmZINUNfQjV3Sjk0YnVnQ2l3ZE4xeW9ZckZsd0xFeXNoMjJOTU5Zb3VSa3hIVmxxVlRnalM4U0JXNU9JRXliUmc?oc=5",
+          "publisher": "BigGo Finance"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Pentagon & National Secu"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-10T17:59:24.027406+00:00"
+    },
+    {
+      "id": "disp-2026-12-25563",
+      "slug": "nga-urges-governors-to-plan-now-for-ai-job-disruption-1796925563",
+      "title": "NGA urges governors to plan now for AI job disruption",
+      "summary": "NGA urges governors to plan now for AI job disruption Arizona Capitol Times. Additional coverage confirmed by TechCrunch.",
+      "implications": "Directly impacts Arizona regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "AZ",
+      "topic_family": "state_policy_az",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "NGA urges governors to plan now for AI job disruption",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkE0WkF5VFNQMmgtdnYzZTk3ZXRIcERrZ1pWUDZ6R3FQenNlWnFnZUhkeS1TVUN4emxncVBkdEN1QmxlS3pieEFaLVR6LS1jR3lSOXpuQ3N6UjVaWVdRNFQxc094ZXZpNUY4TEVYc0R2OE1rQ1NGMU5kcDE5NEpWM0xDNWYxZzgyZUdtRjhuRmlla1BGS01kekJzbmZQdw?oc=5",
+          "publisher": "Arizona Capitol Times"
+        },
+        {
+          "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObXhuZkZhSE1IMVExejRKandmLVE4Rl9WMFU3UHFzM1J4dWY3akktMXY1X1VtR3prdXluclB1cTNWdDd3M2ZqbUVKLWwySzJvYS1tc1dRZjNpay04eVlpSDV5aUh2M3U1V3FWUDJuY19RbmNSUHZHNGdqdDZUZEY0b0duRXNZQjFZQ3pUODJBY2lURnN5X2NqbVktajRpb3l2amE3azJCd0N5Z1dEUkM3bXNrNFBCRU9TMS1PWmFDZmt0MWdac0xNTTNXQ295eGNE?oc=5",
+          "publisher": "TechCrunch"
+        },
+        {
+          "title": "More US lawmakers seek new AI rules after Anthropic researchers warn of human extinction",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdVY5clpiUGlkUERiMzlqd2N6YXB0cXo5bV9EcnhpQV80LTVNcFNXUTdmVkdxVGs1UW5GbmRhY0FXZkxOUG5sVVFzU0VUVmt0eTF2UnRKMmppMm5CS1lUVzVQRXhQYW1Pa2ljQWVPZVcySWFEbGJYR2h1ZmxZOGd4VGZVODJMdmE5WVRWa1U5Y1RucUVoTE5ZME1KSW5oT1Z5SzhHZVM4dk1lMUo3SnZiQXNPbmQ?oc=5",
+          "publisher": "DD News"
+        },
+        {
+          "title": "CA lawmakers unveil more than a dozen AI bills on first day of legislative session",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85NDlYeVJGUFZMeFpSNnZBOS1BTFdhdC1PNnVaVzBPbkg4N1ZTTWlld2ZqMUZFQndkNXZwNXVGNFBkOUtuS3AydlRGYWtDOXRDNEE2aVlrcmhRRzdXelZMeE9XbnBqYjZsY051VTBPUldqYmtmeWV0Tw?oc=5",
+          "publisher": "Sacramento Bee"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Arizona",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-10T17:59:23.385849+00:00"
+    },
     {
       "id": "disp-2026-12-88499",
       "slug": "commentary-the-new-sd-legislature-may-feel-more-kindly-towar-1796888499",
