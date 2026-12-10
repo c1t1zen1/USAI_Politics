@@ -2,6 +2,85 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-10T07:41:39.073977+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Commentary: The new SD Legislature may feel more kindly toward large data centers. That should co...",
+      "details": {
+        "slug": "commentary-the-new-sd-legislature-may-feel-more-kindly-towar-1796888499",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T07:41:36.061371+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Italy urges firms to map encryption systems as AI, quantum threats grow",
+      "details": {
+        "slug": "italy-urges-firms-to-map-encryption-systems-as-ai-quantum-th-1796888496",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T07:41:31.486419+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: GOP’s pro-AI stance may have cost it up to 12 House seats: Report",
+      "details": {
+        "slug": "gops-pro-ai-stance-may-have-cost-it-up-to-12-house-seats-rep-1796888491",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T07:41:29.793267+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Hawley Data Center Moratorium Bill: 5 Conditions",
+      "details": {
+        "slug": "hawley-data-center-moratorium-bill-5-conditions-1796888489",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T07:41:28.158973+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Charlie James Discusses White House Fencing, Minnesota Funeral and AI Warnings on Radio",
+      "details": {
+        "slug": "charlie-james-discusses-white-house-fencing-minnesota-funera-1796888488",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T07:41:26.559732+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Winthrop council updates town’s AI use policy",
+      "details": {
+        "slug": "winthrop-council-updates-towns-ai-use-policy-1796888486",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T07:41:24.933582+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: ID sources not AI-politics related",
+      "details": {
+        "state": "ID"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T07:41:23.365378+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Hawley bill would pause new AI data centers for one year pending guardrails",
+      "details": {
+        "slug": "hawley-bill-would-pause-new-ai-data-centers-for-one-year-pen-1796888483",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-10T02:55:46.543683+00:00",
       "status": "SUCCESS",
       "topic_id": "state_policy_wi",

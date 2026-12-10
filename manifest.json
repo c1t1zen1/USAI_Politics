@@ -2,12 +2,13 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-10T02:55:46.534172+00:00",
+  "generated_at": "2026-12-10T07:41:39.069867+00:00",
   "stats": {
-    "total_dispatches": 122,
-    "verified_sources_count": 454,
+    "total_dispatches": 129,
+    "verified_sources_count": 475,
     "states_covered": [
       "AK",
+      "AL",
       "AR",
       "AZ",
       "CA",
@@ -27,8 +28,14 @@
       "LA",
       "MA",
       "MD",
+      "ME",
       "MI",
+      "MN",
+      "MO",
+      "MS",
+      "MT",
       "NC",
+      "ND",
       "NV",
       "NY",
       "OH",
@@ -45,6 +52,265 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-88499",
+      "slug": "commentary-the-new-sd-legislature-may-feel-more-kindly-towar-1796888499",
+      "title": "Commentary: The new SD Legislature may feel more kindly toward large data centers. That should co...",
+      "summary": "Commentary: The new SD Legislature may feel more kindly toward large data centers. That should concern us. Yahoo. Additional coverage confirmed by Prairie Public News.",
+      "implications": "Directly impacts North Dakota regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "ND",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Commentary: The new SD Legislature may feel more kindly toward large data centers. That should concern us.",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUEcwLWJoSGtKRnJUZXFoMnp4ejFNOFdlMFJKSms2UC14WDVKNWJWQk1QMTBiMjNGaXZBOGNFd2xMMlk1aW5RX2JjdWNQUy1EOWFaWTE1UDlHT21jb0xFcm03SkU0WFZDTHhsY0M1UDVhc3NrX3FoUFk3eTZtZC1XMzExVFpLWm9iNVR4UmZ4azd4TkZaMFNoLXF3?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdVdxR0pTaVhHNVl1Q1V2WElSaUxIZDAtQW9WU1VLc2JTWUlPU2NydWZFUVFiR1pad3QxR2VGVk1uRkw1ay1UU2dQOU1fMjFmOXo3UXV1cWZ0UHprT2FGWDMwdGN0aDJUbmlSOXhVRnRCdGw1VGM4RHRmaXFtS3QtMzNHc0QxWXZBcm5MSUM4b2JDMGdCYVdVQTRkblFlanZMMVBWWUg0Y3pmb1B3Tkx5UkN6dk96bW5memFwOGdQbWlOR3NORHpUSkR3dkY0bEE3?oc=5",
+          "publisher": "Prairie Public News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "North Dakota",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-10T07:41:39.069596+00:00"
+    },
+    {
+      "id": "disp-2026-12-88496",
+      "slug": "italy-urges-firms-to-map-encryption-systems-as-ai-quantum-th-1796888496",
+      "title": "Italy urges firms to map encryption systems as AI, quantum threats grow",
+      "summary": "Italy urges firms to map encryption systems as AI, quantum threats grow The Jerusalem Post. Additional coverage confirmed by Big News Network.com.",
+      "implications": "Directly impacts Montana regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MT",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Italy urges firms to map encryption systems as AI, quantum threats grow",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kVDVXemFyekx0NU43X3ZvR1N5cE5TRzU2WjZKWl83S2N1NnlWY3JnbXk5VGFZQ3dvZFBFSEFYRFJnaE9taTByY0EyNGZaMXdIWmFjMmJ2V2lzaGhUM3BsM0ZaTTNqUlBnbFpfeg?oc=5",
+          "publisher": "The Jerusalem Post"
+        },
+        {
+          "title": "Over 15% of UAE critical infrastructure entities begin transition to post-quantum cryptography: Cyber Security Chief",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSDFhWjhCZTJLd3hxdFl6akNJNTNiVHNwNmVScVRJeWFjZVdGZ20zTVBGS18xdUU3QW1iaDFnQklyZTBBTXY2UWRvTXdISGhSZFY0S1hsRGFkVGRfN1AwTm4ydlVYNGtKRUpybDV4bDNPMjlCMFZyeU5SZzlXOU5lY0UteE96OFJrV1l2R1FSVXlOMmVHNnFrQ2Z5bEVJVEMyMmE3Q1BmSlotNHBucFhXNTVzUUJUNXE5S3E1ZTVOSGtqUlY1TW81aWN3SnRPMUk3ZU5Od01oTVlKSVkyVEk2VDlmV09PQUQ2ejZsemhwdmJ0QQ?oc=5",
+          "publisher": "Big News Network.com"
+        },
+        {
+          "title": "Why the digital locks protecting modern life may not hold forever",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMlBaLWc4bWM1cGkxOUxGUzgxVnZ1bTB3bk5IdzdTTnpINFZKR3B4T21ZRUtGdWtEZ0FudXJiQlp5YklyRFAwZEZidjNOMnFPdl93blU2bi1CMkxzeTE2MG9mWTRxTGJieXpLbHBGMzF0YWRVYWZZcG50dm5ZWWNUMFdyOWZPdFlTVHNNOGNHUlJkdjBpQTJ2ZTJlRXhMLVFveDFVVERmc0FHS3d3QkxFYnJHQUV6U2l0bTdVdzQxSW5KdWNSSWJNNllSVVlZRmhteEowMDI4RUVGZFNLVzRvWHZ0UDF4cVZSa19ZYTBGc253Mm9lNGZsVEx6SQ?oc=5",
+          "publisher": "Bozeman Daily Chronicle"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Montana",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-10T07:41:36.056992+00:00"
+    },
+    {
+      "id": "disp-2026-12-88491",
+      "slug": "gops-pro-ai-stance-may-have-cost-it-up-to-12-house-seats-rep-1796888491",
+      "title": "GOP’s pro-AI stance may have cost it up to 12 House seats: Report",
+      "summary": "GOP’s pro-AI stance may have cost it up to 12 House seats: Report Washington Examiner. Additional coverage confirmed by Institute for Family Studies.",
+      "implications": "Directly impacts Mississippi regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MS",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "GOP’s pro-AI stance may have cost it up to 12 House seats: Report",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ2hEdVJoSHdNN19WZkZCYmt1RTkwV2k2dFN0blRSNlZEamRLR3VabklNNzZTWEZRRTRxV3E1X1U2Tlg0STcwN2RoanhJU2Ezc0lmMXFpMndZaWtrbFRLYVNlazM1TWtCMDJUYzJOUWV0OXFXNUJpVDY0WDUySnNNYllaNWtUMFpxa21rUWszVHd5X1AyLWI4VE9MTXR0bU1EdFA1cmpGSTNYSFdJYTc1WkZIcw?oc=5",
+          "publisher": "Washington Examiner"
+        },
+        {
+          "title": "Accelerated Defeat: How AI Politics Contributed to the Midterm Results",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOS02Q19mVERtZEwwa3liOHNkX0RtVktqU0tVby1wd0VZcFZJbGVzLWQ1UnJtQk9KMTcwZHpDVXVNQXNTVmNueXpxZnB2MW5xQjVwSVFEWUhVTFl4NEY2TDBkUm1NaWpyckNwUlQ2U1I2bjhZc0s2aHdoN2tDeUZMS3NQSG5aZm9lVE9YQTN0cmc2UnVrT1h6UmQ5WU5MeXRvSjFONEdHcw?oc=5",
+          "publisher": "Institute for Family Studies"
+        },
+        {
+          "title": "Mississippi governor asks lawmakers to draw new state legislative maps ahead of 2027 elections",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNd1N5VDR1b0lUQWVRZThXQzRCOGIyWlFHWjdXTVlUdnVWdmIwVzk0NVIya3FuZHk2X01tdnEwSC1VZ1NGeDVxdUVOS2NtYnhkbnhxZEZJS0Vpa21JWVU5b1R4Ym5UXzNTbHVxaWtGX2pZcmp0aVJaNmNFZFFJXzZMYlhsVFVha3J2ajVyeWcydzcyMzRRbW13dlpuS1FUMXU5OHN5elZUeXp1am5SOHBrZWM2SFZjdFB0aHNDSEdIemliSnhTMFE3MzRHQndleGZjYW83dmtpZE9qN28zd09VcUVGMFA?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Mississippi",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-10T07:41:31.482073+00:00"
+    },
+    {
+      "id": "disp-2026-12-88489",
+      "slug": "hawley-data-center-moratorium-bill-5-conditions-1796888489",
+      "title": "Hawley Data Center Moratorium Bill: 5 Conditions",
+      "summary": "Hawley Data Center Moratorium Bill: 5 Conditions explainx.ai. Additional coverage confirmed by Washington Examiner.",
+      "implications": "Directly impacts Missouri regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MO",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Hawley Data Center Moratorium Bill: 5 Conditions",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFhkM0FpSnZQQWNybHR4TGIwM2taYnFJejNuMjBUMkRvVWxrVEctM3I1RWVSSWpoTmpRQWM5a2haTWtfVW1lblA2SWVtTUplLTlVTkJENXF2aTI5M3kycThOSkwyNWRkaTBGTkZlbGdZRE1vdWJTV0RwVUM3U3poZ283TnVoTFFZNnhNUUJsUVpudU9vZ1llVXh0Y3A5bTRhSXI0WWNKQQ?oc=5",
+          "publisher": "explainx.ai"
+        },
+        {
+          "title": "Hawley bill would pause new AI data centers for one year pending guardrails",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR0ZNMExHRE9NcHhkaUxhZUtBcVRwMzJvaDUzS1d0Zy1jeFJJVjhNbHZqcmhtVF85RU1qX0JHU0t2ejZRTVVEdkE5VFZSQ3dieGsxNzVfTUh6aE05cmVtT0NpbVlVTWljU1Y3U2JldlRkcm9ySWtPVGRNNVdmTXhEU1RjRE9nQUNiNVdyZkl3U0hCTjJHZkwyYlNZSUpXcWpVb3ZDSk1vM193c0U?oc=5",
+          "publisher": "Washington Examiner"
+        },
+        {
+          "title": "What the Blue Wave Means for AI Policy",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5",
+          "publisher": "Lawfare"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Missouri",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-10T07:41:29.788944+00:00"
+    },
+    {
+      "id": "disp-2026-12-88488",
+      "slug": "charlie-james-discusses-white-house-fencing-minnesota-funera-1796888488",
+      "title": "Charlie James Discusses White House Fencing, Minnesota Funeral and AI Warnings on Radio",
+      "summary": "Charlie James Discusses White House Fencing, Minnesota Funeral and AI Warnings on Radio Wisevoter. Additional coverage confirmed by StateScoop.",
+      "implications": "Directly impacts Minnesota regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MN",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Charlie James Discusses White House Fencing, Minnesota Funeral and AI Warnings on Radio",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTDJSMGZsXzA2UjJNRG1TQTVOTThyUTRZdGloRW1WamtXUlNvV2F5enlYYlhDOXpGbjRGVmQzM1RRalMxNE9lazlhbmZWblRfNXVhTFBZc1VOV2U1QUNLVkRVa01BenFncW1IWjdyX0JUUmxhUXdhenVoLXI2VkQtSFU3T1h5MVBaTGZXQg?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjQtUzNlbWh1ZkdFLURuSzYzMjFZbE5DSnVqODdBNmZGOGVPWmw1ZlFqRndqQTkwNE01TmpUdFhHSzVtYXBsVjA4czAyY2dGQi1KRExhMldzMnFZR3UtQXlDWkFoVHZpYS1HOTdlNjRKejZKMVJIY1pJUnVkVEVoVGpvTFBlSV9EcEJyTXNGM29KOTdvdENBUjNxanRwWnFNT0E?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "District 49 House and Senate winners outline goals for upcoming legislative session",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPdll5M2lCVEs3cjluV0lObHMyWHpqUHBubWhhMjhvQVVaRWNER0dZWjY0c0NWYUtIckNjRUFPWmh0bVY5QjZBdURXVzZNZXg4d1RJNThqLTNHQUZLVzM5aXp5U2ZMWEtoMkdwVlBpQnRCcUM5WGRwZ1ZaWUpZdXN5Z1VFMkJhZDFJclNHa0YyUmRnMVhiWFczeWh3U0F4YmtPclE5YnkxaGF2alQyTHdtVXdtcmk2N1YzM1dod1pVN2FsMUZCYllIRUdkbHB5am9FOFdjTnZJZVFJa3kwREx0V1NOQ3FGQ29qWjRXdl9LNkRUcjFEY0g0VkxyTDI4STgyaEtGLXBXUDAwMEhZUjM1STFDSVk0c1h0TTBaMlQxT3pxc0k?oc=5",
+          "publisher": "hometownsource.com"
+        },
+        {
+          "title": "Klobuchar says goodbye to the U.S. Senate as she prepares for governor’s office",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX2hSbjhhVTFuMEhrZFhYMGtSclZNS2tqbUhndmI4ZEF2NWNGQzdoV2RFY194bDBnZXZ0VXZoRW0taG5ROWphWEkzeWNkY3pHalpmMFZicWQ5MXNiS2FTNEIzSlJBQTF2QWZmY2tLQU94VURndl9VcElOQjdUVnBFVERPYzZiUXh4NVNDR0NvTXRWWUVUUEVYOXVFWFpQVHBnSHg2Z3hOck9uN3d1ZmVfWnJkOTlkamxxdmlB?oc=5",
+          "publisher": "Minnesota Reformer"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Minnesota",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-10T07:41:28.154723+00:00"
+    },
+    {
+      "id": "disp-2026-12-88486",
+      "slug": "winthrop-council-updates-towns-ai-use-policy-1796888486",
+      "title": "Winthrop council updates town’s AI use policy",
+      "summary": "Winthrop council updates town’s AI use policy Yahoo. Additional coverage confirmed by The Maine Campus.",
+      "implications": "Directly impacts Maine regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "ME",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Winthrop council updates town’s AI use policy",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY2JDRVk2VFdLUExPM012cm9oaEZ3TXQ3WEpPZTU0aWFxdVZvRlhwemRpX1Y4QTUwcFB4UlB0NnZpQkdoVUVYbmhWRjZzYmNkWEFXS1JlNjV4aVRmTVRkcDRlZExwZjlYZ3lKUk9QQ0JaSmRYRzhiRm9ZSWtybjBTSFdYbDdyZU44M0xuUzEyNmtfQTNIWU84?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Brewer delays data center proposal following community backlash",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSkNvMXhQVUxKUlZPblRLc1Q3UGNNSWQxYk9xMUllbmVPblNUN3Z3c21pRFZLd1FadkwyYnYxa2R2N2lZX1NvMEM4bjBrWWlfVmtxVFlWTl9pTUhsWXZpZTQ1c3hPblhDWWVxRkwwbVZndjlhbG9XX0JxUkcxdXh4VVRHcDlYV2dYUHVfOVNtczhYenNIdkhGUWtqSlhveG1mRVBBWEEteWlnN2h4bjFz?oc=5",
+          "publisher": "The Maine Campus"
+        },
+        {
+          "title": "Ocasio-Cortez's Senate bid opens a fight for progressive voters in 2028",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjNPalVZZ0pHZFZ1b2xCRzFDeEp2b2dHYjYzNXlHaUR2VU1yM2VvSDJwa0ZLWmh1OWxJV1k2akxZdUFpcmJSUlUxbXhNWlVKbktEWS1kTzBfUmlteDYzdkU3TFh1d21vbWlyejJROGdtTTEtSmVjNnRHeGJ5clhRTEY4VlVmSjEtSXQ2MUJDM1BjNGlWOUZVa2FNODZzekZueXFYQlNfd1BYRmRJSkxnM0tLRzZWSDg?oc=5",
+          "publisher": "fox23maine.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Maine",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-10T07:41:26.555506+00:00"
+    },
+    {
+      "id": "disp-2026-12-88483",
+      "slug": "hawley-bill-would-pause-new-ai-data-centers-for-one-year-pen-1796888483",
+      "title": "Hawley bill would pause new AI data centers for one year pending guardrails",
+      "summary": "Hawley bill would pause new AI data centers for one year pending guardrails Washington Examiner. Additional coverage confirmed by Wisevoter.",
+      "implications": "Directly impacts Alabama regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "AL",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Hawley bill would pause new AI data centers for one year pending guardrails",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR0ZNMExHRE9NcHhkaUxhZUtBcVRwMzJvaDUzS1d0Zy1jeFJJVjhNbHZqcmhtVF85RU1qX0JHU0t2ejZRTVVEdkE5VFZSQ3dieGsxNzVfTUh6aE05cmVtT0NpbVlVTWljU1Y3U2JldlRkcm9ySWtPVGRNNVdmTXhEU1RjRE9nQUNiNVdyZkl3U0hCTjJHZkwyYlNZSUpXcWpVb3ZDSk1vM193c0U?oc=5",
+          "publisher": "Washington Examiner"
+        },
+        {
+          "title": "Figures to Speak at Hearing on Tuskegee Airmen Memorial",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc1ZTTGhwQUkwYk1WSmJGTy0yNXdxUml5OUVmMHBTVkJRTl9lclpvbnVFXzhJRXN2Z1NkV1ZXcXQycVlGVTI4Z2ZqcmdsX1MybGlDb2tpWEp3NENCMnRDX2dIcE0wNFE3MVFoX0VfZEJEb1JkYzVGM3llSXp0S0lyZmZrTC1KOUVTLXc?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "Ledbetter names Mike Shaw chair of new House tech committee",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNWRIeF9RUVRoOVBMbGhtT3FacVFYc2wxZ19uODB1MkNaZm45RjJ0MVMxdUdzbXVXcjg3STFFcGJnMnhwM1N1eERMSUdFb0JveEJKb3dnQUxvN0M4cnBLLXJndkc0QVI0aENsM1laQm9HekpwOC1DTUZ0YzBSMENEag?oc=5",
+          "publisher": "Alabama Political Reporter"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Alabama",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-10T07:41:23.361034+00:00"
+    },
     {
       "id": "disp-2026-12-71346",
       "slug": "assembly-democrats-kill-goat-committee-add-climate-and-ai-co-1796871346",
