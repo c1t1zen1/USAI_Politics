@@ -95,6 +95,21 @@
       "id": "state_ags_antitrust_ai",
       "last_run": 1796925564,
       "last_query": "State Attorneys General bipartisan coalition AI consumer protection investigation"
+    },
+    {
+      "id": "voter_targeting_llms",
+      "last_run": 1796980188,
+      "last_query": "political campaigns generative AI voter outreach microtargeting chatbot"
+    },
+    {
+      "id": "state_policy_nv",
+      "last_run": 1796980188,
+      "last_query": "Nevada legislature artificial intelligence bill OR Nevada governor AI policy"
+    },
+    {
+      "id": "state_policy_nc",
+      "last_run": 1796980189,
+      "last_query": "North Carolina legislature artificial intelligence bill OR North Carolina governor AI policy"
     }
   ]
 }
