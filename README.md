@@ -1,5 +1,9 @@
 # USAIPOLITICS.COM
 
+**[Visit the live site: USAIPolitics.com](https://usaipolitics.com/)**
+
+[GitHub Pages staging and testing](https://c1t1zen1.github.io/USAI_Politics/) is a separate static preview, not the live site.
+
 **The Premiere Place to Follow AI Politics** — a non‑partisan, autonomous intelligence desk tracking how artificial intelligence is transforming American campaigns, federal regulation, state legislation, and the 2027 legislative sessions.
 
 <a href="https://img.shields.io/badge/license-MIT-blue.svg?style=for-the-badge">
@@ -14,8 +18,8 @@
 <a href="https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge">
   <img src="https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge" alt="CI">
 </a>
-<a href="https://c1t1zen1.github.io/USAI_Politics/">
-  <img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2c3a5e?style=for-the-badge&labelColor=1a233a" alt="Live Demo">
+<a href="https://usaipolitics.com/">
+  <img src="https://img.shields.io/badge/Live%20site-USAIPolitics.com-2c3a5e?style=for-the-badge&labelColor=1a233a" alt="Visit the live USAIPolitics site">
 </a>
 
 ---
@@ -47,7 +51,7 @@ The architecture mirrors the proven unattended architectural pattern from `markg
 | Model chain | Local LLM (Ollama/vLLM) → fallback to Claude / OpenAI API |
 | Page generation | `generate_new_index.py`, `build_index.py`, `update_manifest.py` |
 | Frontend | Vanilla HTML/CSS/JS, p5.js neural canvas, GeoJS geolocation |
-| Hosting | Apache/Nginx VPS **or** GitHub Pages (static) |
+| Hosting | [Live site on RackNerd](https://usaipolitics.com/); GitHub Pages for static staging/testing |
 | Database (future) | PostgreSQL |
 | Newsletter / Monetisation | Custom HTML emails, Stripe/Ghost/LemonSqueezy |
 
@@ -169,7 +173,7 @@ The generated `index.html` includes:
 ---
 ## Deploying to GitHub Pages
 
-Because the site is **pure static HTML / CSS / JSON**, it can be hosted for free on GitHub Pages.
+GitHub Pages hosts a static staging preview. Production and its PHP newsletter endpoint live on [USAIPolitics.com](https://usaipolitics.com/).
 
 1. **Push the repo to GitHub** (or create a new repo and push the files).
 
@@ -219,7 +223,7 @@ Because the site is **pure static HTML / CSS / JSON**, it can be hosted for free
              publish_dir: ./   # because we generate files in the repo root
    ```
 
-After the first successful run, your site will be live at `https://c1t1zen1.github.io/USAI_Politics/`.
+After the first successful run, the staging preview is available at `https://c1t1zen1.github.io/USAI_Politics/`.
 
 ---
 
