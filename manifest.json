@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-11T09:09:49.312623+00:00",
+  "generated_at": "2026-12-11T19:44:17.598320+00:00",
   "stats": {
-    "total_dispatches": 142,
-    "verified_sources_count": 527,
+    "total_dispatches": 150,
+    "verified_sources_count": 559,
     "states_covered": [
       "AK",
       "AL",
@@ -37,6 +37,7 @@
       "MT",
       "NC",
       "ND",
+      "NE",
       "NH",
       "NJ",
       "NM",
@@ -47,6 +48,7 @@
       "OR",
       "PA",
       "RI",
+      "SC",
       "SD",
       "TN",
       "TX",
@@ -55,10 +57,348 @@
       "VA",
       "VT",
       "WA",
-      "WI"
+      "WI",
+      "WV",
+      "WY"
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-18257",
+      "slug": "senate-democrats-vote-to-create-a-joint-select-committee-on--1797018257",
+      "title": "Senate Democrats vote to create a Joint Select Committee on AI",
+      "summary": "Senate Democrats vote to create a Joint Select Committee on AI Gray TV. Additional coverage confirmed by StateScoop.",
+      "implications": "Directly impacts Colorado regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "CO",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1ZVNWRtNDc0NEhCem5jLWJVWUtrdHhfdEZUSnhkemhmT1FrRDN2S3J4eHJEMFQ1Sm0wTVZnSlV4d05DdUlmUkpDVlJIM3hxd3duTW1IeE90WDZQVU1PU3JyTGhIbGQtZzBsNGJzalB4ZmtqME55aGhoVTkxRFhvSS1URkFhRnhJWF80SjdEdkRlb0MxbjhPZ0hnNWhJQU5YMHRGcw?oc=5",
+          "publisher": "Gray TV"
+        },
+        {
+          "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjQtUzNlbWh1ZkdFLURuSzYzMjFZbE5DSnVqODdBNmZGOGVPWmw1ZlFqRndqQTkwNE01TmpUdFhHSzVtYXBsVjA4czAyY2dGQi1KRExhMldzMnFZR3UtQXlDWkFoVHZpYS1HOTdlNjRKejZKMVJIY1pJUnVkVEVoVGpvTFBlSV9EcEJyTXNGM29KOTdvdENBUjNxanRwWnFNT0E?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "Exa CEO Says Exa-Powered Devices Could Evaluate Politicians' Statements in Real Time in 2028",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRE5KNWY3ckgwOFlaUlViYkNGaGp2T3VBMElfTFlJRjRubGhfM2F4dDJFR0NheHJad2dqQ0taUk9HUml6RGR5X0pOelAxbUthX3VyU0pQRm41UjZpc3RXRUpKMjhSNDhBVjgyZXlQRThMT1BYQXZXSGowc2hLTUZ0MFpCVGN4UWwzYVptTUpieGh4dDEy?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "How Outcomes of 2026 State Ballot Initiatives Are Shaping K-12 Education",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY2VXVnh2M0ZMTEM3R0dHWVhYWTBMV0dWakY0MnNKYlFxRUhOSzE5ckFRMk5sNXIyWnZGRmwybG45eVBEYXA5UlpTZE1jLTdFN2JuYWdPTXJ3a2xvNlFIZlhnRkVfRjFSU19YZXYwTERuQURDemx0cjE4M21uLUl0TC1IS0UwMm1SaDRwVXpJUnFEWUFlUmZIM09XdmJEaXdFZ1hmVWZGdzJBQmRyWDd2U3gySlE?oc=5",
+          "publisher": "Center for American Progress"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Colorado",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T19:44:17.598010+00:00"
+    },
+    {
+      "id": "disp-2026-12-18255",
+      "slug": "florida-supreme-court-requests-24-new-judges-over-ai-caseloa-1797018255",
+      "title": "Florida Supreme Court requests 24 new judges over AI caseload surge",
+      "summary": "Florida Supreme Court requests 24 new judges over AI caseload surge Yahoo. Additional coverage confirmed by Gray TV.",
+      "implications": "Directly impacts Florida regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "FL",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Florida Supreme Court requests 24 new judges over AI caseload surge",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYVBXV3dkc1ZFbll2dW4yTUNjdTh1NnVzX1R3bU5YajFRVFk3clhaZHZrUkxaVDB1LS1oc1JpaDRqZVFTRU5DU25qZ1lCM25uZ0FXc1FrZFMyOEQ4REE1amxMaWxLQmg1QVpnZzM4Y1k0TFVlMVZIMDg3Qk82NkotV211QU5mTVV6TE5iSHJPR3k?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1ZVNWRtNDc0NEhCem5jLWJVWUtrdHhfdEZUSnhkemhmT1FrRDN2S3J4eHJEMFQ1Sm0wTVZnSlV4d05DdUlmUkpDVlJIM3hxd3duTW1IeE90WDZQVU1PU3JyTGhIbGQtZzBsNGJzalB4ZmtqME55aGhoVTkxRFhvSS1URkFhRnhJWF80SjdEdkRlb0MxbjhPZ0hnNWhJQU5YMHRGcw?oc=5",
+          "publisher": "Gray TV"
+        },
+        {
+          "title": "DeSantis bucks Republicans on AI, carving out a potential 2028 advantage",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeFB6amRLN2RGWFVBTXY3X1F2N3V0R09SZ1FhU3gydVdyOHJoN3J6bXEyemRZSWpsLWxVNWpERW5oMjdxR0htUEtLdTV5QnpfeUwtWTJKMGRtYW9paFpIYVY2YWFGUVZKdUN4Wm9lNzhVMHFfc21KcXA1WDZTNXQ3V2JHWFpWeGlfVzJwR3BpSUZKaDZ3c1ZEVTBjdExpTE1uTHRvNEFfb2Fqb19qSGFMRjZ3Tjc1WDRpaTFz?oc=5",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ2l5ZENKV1RsZjhwMV80VFZUTUNhU0dnX2JUNC14Vm0wdEV1clNHOTVDNWNRSmlERkRMb1NDLWsydmVGYjM3VEdFdHcyVmNrZXBCMVRiV2JFS01HV3BDWVEtWjRLakUzM2tyc182bC1ibGdIVFNHaWx6MHNsZXh0OEpNcHdXNENmRF9EdWh6VnBsXzh0TENBNnVKQ1ozRE9QU2NDdEFuaW5kQUdacXNZX3NB?oc=5",
+          "publisher": "Floridian Press"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Florida",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T19:44:15.963346+00:00"
+    },
+    {
+      "id": "disp-2026-12-18254",
+      "slug": "ai-giant-anthropic-gives-600000-in-campaign-money-this-year--1797018254",
+      "title": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians",
+      "summary": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians Chicago Sun-Times. Additional coverage confirmed by Politico.",
+      "implications": "Directly impacts New York regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NY",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNHRPWS1ZTWdEbHdBX0xUcTZneHg4ckppYk11WmotRlNpdWRXY3hUVTJSbkpuSWJSZXV1amY3Q0tNYlJ5Tld5cURxSmI5Y2JxQ0pkY1dOQlR6aGFrYmtBeVhvbjVNOVVRN2FHWnVoTkE0aHc2UFYtZW40RGhjd1YwQjVmWm4xOFM2OUZ4OEZTa2Z3RjJXbFhaY3pDcUxvandxSVY2QlBpeUkwMmY2Rm9ZTGEyYTJjN0pPMW53M2F3VlJITVhocmFJTmJaTnFsbWxXY3pmTlNocmpfbjQtRVpPUFd5Ymg2VlNKVHZmYURyem4yMTIwSzVXN3R2UXo0UjJxYXRvSUJvOWV5X1FaUXZYeUpB?oc=5",
+          "publisher": "Chicago Sun-Times"
+        },
+        {
+          "title": "Scoop: Newsom’s new move; why big investors have no say in AI",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ3lQUmN1c2lLZGdXLTFWR2VxUzJpVFhZNlI2ZHhwNzBYQ0pXcFljLTBjeTAwd2poY1BnemtUYU80WkJDSF9mQ0lhYmpJT2tWY2syUVdQZXkwRUliM21KZEtmRHpNTnRTS1kxaGZodHRGcm9TY1pwLUNkTUlNdTlPRm50ZHhzNnlyYlBXYm9zRnNacmwtNVJNWWFwQjZxTnd3aXJOQ2lLR29fNUN3R05veUYzRXdUUGdJcmFTLWlUclczdDhsZ1RZcmZwQ3VPbnFE?oc=5",
+          "publisher": "Politico"
+        },
+        {
+          "title": "The AI Industry Adopted an AIPAC Strategy to Court Democrats in the Midterms",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQejlkZ3pDOUxOV1dvSy1SSDhha1FQVXo0MjBnaWVVRUREd0ppNEM4cW1VZ3FWY05EVFZnZkU4eGhtUWdPNGsycTBnTVo2YjgxSUVQTS0zcWYxUmkxbmplMFN5akh6cnBMTmxqTjRGQjVRSVBCb1VCTjJpaFp1SWpPQ1liTzJTM3JuQnYwa3FJeHJvWGktUGY4ZDJuV1huSVM3OEFzVXRlejl3QkE?oc=5",
+          "publisher": "Truthout"
+        },
+        {
+          "title": "Spanberger seeks power to restrict dangerous AI models in emergencies",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTEIwbG9SNTU3WFVLb3VxOWM3bHFGYVJIZjNyLWxoZGJXNTczNklrMGFIdnRMMWNrd3pscEVaVXY2VmxvN0p0Wk5MZ2kzLUI1ZUNPemNkQ1k0ZFBCdW5xT19nbTVqR3NRS1FBdHlqTE9zbjBTajRManpVRWZTelp4V2ZJM01fLWZLN09JWl9qb0x1R19KbE5xMkx3cVJzdm84TUZiTjBjZzVEQnkzZGc?oc=5",
+          "publisher": "Virginia Mercury"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New York",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T19:44:14.135915+00:00"
+    },
+    {
+      "id": "disp-2026-12-18252",
+      "slug": "former-google-engineer-jeff-klingner-resigns-after-14-years--1797018252",
+      "title": "Former Google Engineer Jeff Klingner Resigns After 14 Years Over Company's AI Weapons Work",
+      "summary": "Former Google Engineer Jeff Klingner Resigns After 14 Years Over Company's AI Weapons Work Wisevoter. Additional coverage confirmed by Stateline.",
+      "implications": "Directly impacts South Dakota regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "SD",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Former Google Engineer Jeff Klingner Resigns After 14 Years Over Company's AI Weapons Work",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVFlMX2F3MGRHaHBLMDlvYW52WlNxbng1MExqLU95aktzb09QMWNLbVdTMWVQbmlDUm1nUE8wb1g5UWpUUVdNNkNTNFR3anJpUG1wTWNBbVdoZ0RRd3dVXzRJOE5iUWRMNTNSeUxLai1HemdHYUJNMnRqOFRsdlRtRzkyRGxwWkxMc1hQS1NB?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "Data center tax breaks face repeal as lawmakers cite voter anger",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUVluSDl1ODZTdml3aGdZcS00WVc4OHZ5azA0YWw2cjRLNU81SGtKYURPYWJhdm1DY2U5TjAyckJianBUajJsZE1KR0kydFl6dUlrUDJsVVFUaDNzYlNqVnRkZzc1MW11N2xfWjdFN05BRFczaktVNnUyUktWSVI1bUZKTlMzM2ZCYlcyQnJsVFFTSHpxM3lpS0FhejhDOGs?oc=5",
+          "publisher": "Stateline"
+        },
+        {
+          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcFZwajc0TWtTbHJzY3ozbG9GSWFoSTBDUVJrWHd5M3lPcTBrcjNHR1FjN1JwbW9WOHBZd1habmx0bGdwUXhGNlJITWhsYjdiNFZYY0hEX05QUVFyWnZ4MmpMdnlqY202eHFWQll4R1IzblBsSURCU0RaanNBeWF2X1pPN1A5UUQzZVBtbk1nZ1NnNHFrRU1PWm1aamPSAbABQVVfeXFMUElqNERPWXdkTHVwR3d0N2U2T3BTNEk4VUd5dENwa3U4eDQtMGVveU1GYzNQa19mTmJGd0JnZkZXOGlfc19WZXhMTWhTbzZGQ2xyNi15dDNaZ2Y0TnpsS0Z1N0pQXzVMRGplQWtITU9RcHhmanV3UERiWFZWdFV4Tmk5UURKSTYxWkRIa1ZCeDUyS09zc1hxMEw1S2pNSkhwYVc0VDMta29rSDA2R0ZHc24?oc=5",
+          "publisher": "Dakota News Now"
+        },
+        {
+          "title": "Board advances policy requiring inclusion of AI in South Dakota university degree programs",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQTU50SUs4Xzh3bzBpSnBxUnc4MExrdlYwb0RyRWVIdGpZYU5qYXVDWGduYlJtNGdra3NfWkpLMFhORmRxVGZld3o2WFZnLWxDU0VsaWMyZ0RvTUUxVzRYdjJScU5TWk5XY0lvYXZOazVhbEc4dzdpZ2FackhJMElVWWY2TUdfTDZwY1loR0JCWWNWbnZfeHFTdHlqWEExVnRtWV85YVNWWXR4RUloRTdFdU1Gb1VaSmRRaW9IV1otZjB1cW5rYzdOU1Uzc3NJLWJwOTdpbnVXQ1BVOXV3VmlqU085S0k4bnBGSjBSa2R2RWF2Uno2MTgyMm1aTXM1MUFjRFNfX21MdkNrcEpMTG5NNUlB?oc=5",
+          "publisher": "kvrr.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "South Dakota",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T19:44:12.401838+00:00"
+    },
+    {
+      "id": "disp-2026-12-18250",
+      "slug": "a-66-billion-ai-data-center-is-planned-for-the-wyoming-deser-1797018250",
+      "title": "A $66 Billion AI Data Center Is Planned for the Wyoming Desert. Who’s Behind It?",
+      "summary": "A $66 Billion AI Data Center Is Planned for the Wyoming Desert. Who’s Behind It? Inc.com. Additional coverage confirmed by MEAWW News.",
+      "implications": "Directly impacts Wyoming regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WY",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "A $66 Billion AI Data Center Is Planned for the Wyoming Desert. Who’s Behind It?",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOHlwamdPSmtXY3I1Tm5PVXIxVkVVSzc1alJIN3VqY1dreXJQa0hIVU9UbHdkUTBQWm8xRFIwNFdCNzNfZVlIWWgwZGk1YU9kUEhOSG9Sc2N0MXRKT0ZneUJfRTlWRVNmY0ZTS0lLcHI5UHFvVnF0SG5zdGhIaWVyQW5zdkFRV1VHdWI0bU80dzEyQUlUSjk2MF9LcWUwTjVWQjhfRFp2bnZKWEdqSEQycENrN1V6MDA?oc=5",
+          "publisher": "Inc.com"
+        },
+        {
+          "title": "Texas delays 18 AI data center projects after Greg Abbott’s power grid audit: What we know",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUdlaVkyNDBfNlhlLXhBa1pDcmZVaWVoMzRfWmJxMVNRUWowSDhibFJFNjM1Z2dhUFlFSFNVVFNpMUluYjdVTGFTXy0wYk1xUkZMLWZ4cFFOckwybEtqMFVXZzRMUDFyMWh5N1lvRTFncWlrMDRtR0Y5bHozdUZOTGxSRFhXUzNJT3FUR1NjMzZJSUZrN3VZdDB2VmlRYWFkSEZndy1RVmhKb0YtdG00Nw?oc=5",
+          "publisher": "MEAWW News"
+        },
+        {
+          "title": "Wyoming Cowboys at Colorado State Rams AI Computer Pick & NCAA Basketball Prediction 12/11/26",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVjVSS1Y5T2xVWkE5YnBRVURxb3paT01IcHQ0X1BXcFZCaHpHVkdReTlyTTlSRkpjcmFBbjVlbnk1RTZXOWlwQ19LcXVJLWhSVjJ4VHE3ajV5Z2o3WjdPVDhXSzBiVXlSNlJoRWVFTjRrM0RVV2M5aTk2WnFqWWxVazlaeWdYd0pUakZzSk1XaXNUUXVWamdhMVlzRDQwZXc0aWJpTXo1SlJEUUFWa3BYM2Yzancza1BYWFJONkxXd243QlkyRTE0Skc1emVPdzIxTDdHSA?oc=5",
+          "publisher": "CappersPicks"
+        },
+        {
+          "title": "Online unemployment systems are offline in many states after reported AI attacks",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdF8xeUxmS3JhSmgtU21TbkxLRjdKUkJnejkyZFcxV0RSVXo4NnlnczF0dEVMcF9RQnBQdlU2V1dBTGxVVlh5cUdvazFIck1UeDdBWDFacm9RNG51d0QzY25VRzU2d1ZOQmJ3X000QWdSTXBlMFF4djFGZmY3WDdJNDVjX1pyY0xUbWE2dHItU3VNWEhPZExzWTFBV3pMaG44U3RMS0RGanVrMjI2VUhOUFJrcGIycHM0MURMOURXRnJFdw?oc=5",
+          "publisher": "Houston Style Magazine"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Wyoming",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T19:44:10.740363+00:00"
+    },
+    {
+      "id": "disp-2026-12-18244",
+      "slug": "spanberger-seeks-power-to-restrict-dangerous-ai-models-in-em-1797018244",
+      "title": "Spanberger seeks power to restrict dangerous AI models in emergencies",
+      "summary": "Spanberger seeks power to restrict dangerous AI models in emergencies News From The States. Additional coverage confirmed by wvtf.org.",
+      "implications": "Directly impacts West Virginia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WV",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Spanberger seeks power to restrict dangerous AI models in emergencies",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkJ4cFVLdXdJWTd5WWZ5Y1RtR2VCeDVKUElBUjczcmpONDB3SS11QVUtVHl0YV8tWW14V1ZiRFRsT2h3SGdJY3BPZkozUmVZMDBGVHIwN1ZmNktQUVdhWUMyUzZFZDdGclVyTk5HcEZ6VVZsWGxfUVpKUWZtSHB3aGpZQWJNbFU1X2tEYW1kcEVubEhOenVOUHZ1WlBMOVFBTUxPNUROZk4?oc=5",
+          "publisher": "News From The States"
+        },
+        {
+          "title": "Spanberger, state lawmakers roll out artificial intelligence agenda",
+          "url": "https://www.wvtf.org/news/2026-12-10/spanberger-state-lawmakers-roll-out-artificial-intelligence-agenda",
+          "publisher": "wvtf.org"
+        },
+        {
+          "title": "Spanberger proposes bills that would regulate AI in Virginia",
+          "url": "https://www.bizjournals.com/washington/news/2026/12/10/spanberger-ai-regulations-proposal-data-centers.html",
+          "publisher": "bizjournals.com"
+        },
+        {
+          "title": "Cotton to Introduce Bill Directing Lutnick to Bolster U.S. Open AI Models",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VT0dtSkxXem9WaFk5N3B3dXR2S29vTWllN0hOb3RGeHkzNXJNM3gtZHpEeXpsMk9JTTJvdzl2NGc2U0dKaDNCaWdQaVlSN1pQaDFFTWtNaG01MWZFdDRmaTg0MTUzdHZtZE5jVl9JR24wM1dnX1pHemhncw?oc=5",
+          "publisher": "Wisevoter"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "West Virginia",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T19:44:04.361384+00:00"
+    },
+    {
+      "id": "disp-2026-12-18242",
+      "slug": "attempts-at-state-data-center-rules-renewed-as-fights-ramp-u-1797018242",
+      "title": "Attempts at state data center rules renewed as fights ramp up across SC counties",
+      "summary": "Attempts at state data center rules renewed as fights ramp up across SC counties South Carolina Daily Gazette. Additional coverage confirmed by FOX Carolina News.",
+      "implications": "Directly impacts South Carolina regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "SC",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Attempts at state data center rules renewed as fights ramp up across SC counties",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODBidTdBTTh3WWM2dWQyQUlOcnJFTUl5QlJZOGR5eEEtdGIwWDRmMlZhVl9nQXE5aFQ0amVORWxwRW5xeHpQeFpHVV9FXzRXLWhmeUxkek43UHpEaGNFS0k2UU9KLWhnenhjc0VNbzhpODM5VGpNSVBjSUU0QXlobktlS1NRRzViTGFKU3I3X0UzanptOHpnaFRpSWJPRDgwV2U0NGo5cm9BZEo5amRtdC1lWWtXRHVlWG1j?oc=5",
+          "publisher": "South Carolina Daily Gazette"
+        },
+        {
+          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVXliN081Q1ZLTDBQY012UHJLbUdEc3Q0c1lpYTRQeEJlVFVfTjhfc1VVZnZKVUI1MzBnalY2Z3MxSTRpRV9sbElEV0RBT0tUZnZQRVQ1QzQySHZ1YzMyWk1PLXFmbjd4R2J0ekZycTdnQXNBbmVvSjFuVTkzVk5DMHVCVFRMal9nM1R0b2pJMVgzOW5tZVE2LWFn0gGuAUFVX3lxTFBZeFJTdjV3b0xtdFhMT2MxSzl6c3RPMEdtLXZDYXVPclBoTFl1TEpicHE2eTVoSkc1R1dFVEtJLXpwSGFWb29uSjdoWXY4cW9LSHM4QzZaSEg5VFNNY2JUMjVFUE1PVzhNVDVMUWNWNG5ZX2Q4Rmo3WmF1MlFLT3ZEdTVkQ2pqRDJJZlBKQ1B0Qjk0S1Z4VDJpS3ZUOEZIQlNmTFJiSURreWRZOEtydw?oc=5",
+          "publisher": "FOX Carolina News"
+        },
+        {
+          "title": "Democrats propose Bill putting Congress on record against an AI bailout",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR1ZIZUc5ZF94R21zNmF0R1BYT2VsRXlRWHZFT0J1aF9NMmlYT0FCREhNOE9Bc01Kd2o2WmpfQzc3SDVKS3FoajlXSjJLcFA0eFN3TDczLVdSVHlRZjVrb2NvcHd1YWZ0aERiMkI3VmJZSnplMTQzakktNVpnaXNHbzFzTXMtbm10TURzVlo2SVFITktNSEF2VGItMU9JTURRVmU3RWhFRUVOVTlrV0xDeTdn?oc=5",
+          "publisher": "The Business Times"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVG03Vm8xRzd6MUdtOXBiZVpKZ1h3WS1FWVZSUjJ6QXdfMWJxRjMzZFNaTlJTaU9HaVZFc09XRmtRUmVyUEVZeXhkckZzcTVtYXpiOWhpdGJDOEk2M09UbkNKdG1VemhSWDRYZTVWckJwWEVXcjZVMDVRUHJWcTZOMHd30gGHAUFVX3lxTE1QZzJzUjhRcTFKZUJsMG1WQzA3V3FRYTVQT3lzTGxzWUl5dlFFTXVrc1BOd2VMWGZsdVdQcWFHc1lyT2lWb2t3YU5OLWg3d1RYZ3IyMGlnbU1IXzFNTmt6SFRYbHE5MjkyaVEzQU5help6Z2pXaGktd0lEYUVNRGR1X2V0eHlvaw?oc=5",
+          "publisher": "The Hill"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "South Carolina",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T19:44:02.603647+00:00"
+    },
+    {
+      "id": "disp-2026-12-18240",
+      "slug": "banks-confront-growing-risks-as-ai-reshapes-cybersecurity-th-1797018240",
+      "title": "Banks confront growing risks as AI reshapes cybersecurity threats",
+      "summary": "Banks confront growing risks as AI reshapes cybersecurity threats KHGI. Additional coverage confirmed by JournalStar.com.",
+      "implications": "Directly impacts Nebraska regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NE",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Banks confront growing risks as AI reshapes cybersecurity threats",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPV1pGS3dqYV9OWWpnMS1rajVuTUVFc0Z6TG4yMDBjYk9iajF1TXROX3czWndwSnU2d05yT1dHOTZJcFQ5M3RrRnBpSjlFNXlUQVhUMU51VXlOalhtOEJFdGhIOUxWU2lrV2k5bE9DYVkzV2k1emNpN0ljbTlpRWdlSFVnWU4tR1hkNENhcjZkcVFwWFoxWlAyVDB3NG1zb0paSG8tSFlmNExGM2M1RFdISzFpMk9GOGJlTFlUcEhGS3VLMW84c09nWHQtbVN2dUZpd3FzVkViNjhZMGV2ajN3T21qT01vd3VHamNnTUhMUUdHZw?oc=5",
+          "publisher": "KHGI"
+        },
+        {
+          "title": "AI is changing the high school transfer game. The NSAA wants to get ahead of it",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVlZRXzhBLVM3TTNkN19SMnd2eU9MdUNDZmNSUzY0cDhQSFplS3gwUGpralY0TjJWclNhcjQyS240UTNOV1ktNjQyejJlM1JnQXMxMC16WTFkV0RLbm1rX3h1YjlGbWU2cmd2c0ZPNEhEZWlVQmxqeW9nZDZrVE9pYUJ3YmVsRXc5RmNBV0c4SDdzQ191c3JZ?oc=5",
+          "publisher": "JournalStar.com"
+        },
+        {
+          "title": "US Labor Department says it's investigating AI-assisted attacks that hit state unemployment systems",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQnNMMmdCU2dYR2V5aFk0Z21oXzNwcTJpaHVuZnVYMmc2VGxpajROeW1reVJpSUYzcDJ6RXEtN0FvSHR4OTEwSEhLclpGcTZMNllXUXFGc1RWeEttbmIzd0lJZWxfdG53UXFYYWJqVlV4S1FqYXRTZ3EyVmhtZmJ0X3MwSEVFUVVwOHMySVdKXzRUTmRnTnUxcnp6V2lsSEtJSzdvc1BSSU1sSE1XdV9DMm5heV9PMlZoeVRlaXRLeGU3UQ?oc=5",
+          "publisher": "KLKN-TV"
+        },
+        {
+          "title": "Nscale Pauses West Virginia AI Data Center Construction",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HYlZGNWxVd0V5a1R6T1llU1FsZmIwQmJxVS1rSnE3V0xmZ09XMlFmbElIZE1zT0VXMnRfOXZnRjN3dldUZjczVjRxU19wWGNhdXF6a3AwaGZVcHFjdF9qX2NPUGV2ZVZmXzVudA?oc=5",
+          "publisher": "bsinews.id"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Nebraska",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T19:44:00.904959+00:00"
+    },
     {
       "id": "disp-2026-12-80189",
       "slug": "healey-says-ai-development-has-gone-far-enough-1796980189",
