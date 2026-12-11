@@ -2,6 +2,86 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-11T19:44:17.604238+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Senate Democrats vote to create a Joint Select Committee on AI",
+      "details": {
+        "slug": "senate-democrats-vote-to-create-a-joint-select-committee-on--1797018257",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T19:44:15.969386+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Florida Supreme Court requests 24 new judges over AI caseload surge",
+      "details": {
+        "slug": "florida-supreme-court-requests-24-new-judges-over-ai-caseloa-1797018255",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T19:44:14.142015+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians",
+      "details": {
+        "slug": "ai-giant-anthropic-gives-600000-in-campaign-money-this-year--1797018254",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T19:44:12.407825+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Former Google Engineer Jeff Klingner Resigns After 14 Years Over Company's AI Weapons Work",
+      "details": {
+        "slug": "former-google-engineer-jeff-klingner-resigns-after-14-years--1797018252",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T19:44:10.746247+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: A $66 Billion AI Data Center Is Planned for the Wyoming Desert. Who’s Behind It?",
+      "details": {
+        "slug": "a-66-billion-ai-data-center-is-planned-for-the-wyoming-deser-1797018250",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T19:44:04.367277+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Spanberger seeks power to restrict dangerous AI models in emergencies",
+      "details": {
+        "slug": "spanberger-seeks-power-to-restrict-dangerous-ai-models-in-em-1797018244",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T19:44:02.609798+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Attempts at state data center rules renewed as fights ramp up across SC counties",
+      "details": {
+        "slug": "attempts-at-state-data-center-rules-renewed-as-fights-ramp-u-1797018242",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T19:44:00.917371+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Banks confront growing risks as AI reshapes cybersecurity threats",
+      "details": {
+        "slug": "banks-confront-growing-risks-as-ai-reshapes-cybersecurity-th-1797018240",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-11T09:09:49.320592+00:00",
       "status": "SUCCESS",
       "topic_id": "state_policy_nc",
