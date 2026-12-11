@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-11T09:09:49.320592+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_nc",
+      "message": "Published dispatch: Healey says AI development has gone far enough",
+      "details": {
+        "slug": "healey-says-ai-development-has-gone-far-enough-1796980189",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:09:48.702259+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_nv",
+      "message": "Published dispatch: California legislator looks to pause runaway AI development",
+      "details": {
+        "slug": "california-legislator-looks-to-pause-runaway-ai-development-1796980188",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:09:48.092741+00:00",
+      "status": "SUCCESS",
+      "topic_id": "voter_targeting_llms",
+      "message": "Published dispatch: ‘Dweebs’: Barnaby Joyce unloads on ‘asleep at the wheel’ Albanese government over AI threat",
+      "details": {
+        "slug": "dweebs-barnaby-joyce-unloads-on-asleep-at-the-wheel-albanese-1796980188",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-11T02:42:59.333999+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",

@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-11T02:42:59.327366+00:00",
+  "generated_at": "2026-12-11T09:09:49.312623+00:00",
   "stats": {
-    "total_dispatches": 139,
-    "verified_sources_count": 515,
+    "total_dispatches": 142,
+    "verified_sources_count": 527,
     "states_covered": [
       "AK",
       "AL",
@@ -59,6 +59,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-80189",
+      "slug": "healey-says-ai-development-has-gone-far-enough-1796980189",
+      "title": "Healey says AI development has gone far enough",
+      "summary": "Healey says AI development has gone far enough Greenfield Recorder. Additional coverage confirmed by AP News.",
+      "implications": "Directly impacts North Carolina regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NC",
+      "topic_family": "state_policy_nc",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Healey says AI development has gone far enough",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UNHFsdXhVZXVHbXFVOU5ZU1hSZHlxc1VaOEVZVC1JdmU2TTZFWXhobFlkZXYzeGZNZTJjS19xZmZjamF4V0M1QTF5U2JhY0RHc0d2bWVwTW9SUlpISFN1SWNQTVM?oc=5",
+          "publisher": "Greenfield Recorder"
+        },
+        {
+          "title": "2026 Governor Election Results",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZWHJqVGFrR1hzNVFwNjI1VVNqbzhXaWE4SVI5VEFYTDlSWllnY19Ha3E2WEFkMXRqaXludDhvUXVQaTR2NC1WeWFWNWpZQ3cwcWc0RXNTM3QtOFFKTGRLaTBENUNMXzlfd1RFUg?oc=5",
+          "publisher": "AP News"
+        },
+        {
+          "title": "Governor Spanberger proposes A.I. legislation to protect Virginians",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcE5pRWV5UmNrNUE5bzI0RGxXX19FZFNpWUFBLUVmaS1KN2RPaXA5amY0Z1dzUE5RclFhTXhCMGM3dDNheHc1cnpYcFdLZXMtZFNmYkwwR2FRd3JHUFd6SDRGTGx0ZDNIeHFxd0FVLThiUEtrUndPYmFZQmFPLVpYVXNUR1FNTEhrMG8wX0x3bkh2d2JnRUZmTTR4NNIBoAFBVV95cUxOT3I3WGEtMFNOa1lWUktQdFhOZkVCU01ndFZBYmlCZDlrSlJHcTBoZFEtcUdLVGpzaENSVDJHdHl2T2pOMWl4YU9sdVVNVHdiektsa19leFpIRWxfcG5FSERYNnlibFlEaUNNc0lKaU9nLU1pX0IxQThub3QteTM1QUNZX1RIZkJOSGpRcENnR1liM0szWjZpeDB4ZnFFMHNP?oc=5",
+          "publisher": "WFXRtv"
+        },
+        {
+          "title": "Emily Scott Robinson's \"Appalachia\" Ranks No. 16 on Rolling Stone's Year-End Country and Americana List",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU1BBY1VUUVJOQ19WSzFzcS1lWDE4aUJJVzFBUEhTWThLdmo4UV8xc3pqUGNfdW0yQzBNcmE3RjJGUEt4TTZoZUg0bnAydS1nWVhiQmNRZGRRYnBfMmR2b09obTNodXdGc3V3R1IyVjBFQTFpeFVYWGpNSkhuZGs1SE5NTnFQWGxaUkEtbWJkNjdmMTY1OW5tTHZFcw?oc=5",
+          "publisher": "Wisevoter"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "North Carolina",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T09:09:49.312350+00:00"
+    },
+    {
+      "id": "disp-2026-12-80188",
+      "slug": "california-legislator-looks-to-pause-runaway-ai-development-1796980188",
+      "title": "California legislator looks to pause runaway AI development",
+      "summary": "California legislator looks to pause runaway AI development Missoula Current. Additional coverage confirmed by Sacramento Bee.",
+      "implications": "Directly impacts Nevada regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NV",
+      "topic_family": "state_policy_nv",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "California legislator looks to pause runaway AI development",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPdFdEMFdGcTkzWXRFNWduWXFzRWQyRVFtZGMwc2wydVFvUEdFQWd5LVctMzJ1dzZJM0hXV0EtLTd2WlRDa05tTVpzcE9QdDdQSkI0YU5HX0I5UHJWWmFXZDZBN2k?oc=5",
+          "publisher": "Missoula Current"
+        },
+        {
+          "title": "CA lawmakers unveil more than a dozen AI bills on first day of legislative session",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85NDlYeVJGUFZMeFpSNnZBOS1BTFdhdC1PNnVaVzBPbkg4N1ZTTWlld2ZqMUZFQndkNXZwNXVGNFBkOUtuS3AydlRGYWtDOXRDNEE2aVlrcmhRRzdXelZMeE9XbnBqYjZsY051VTBPUldqYmtmeWV0Tw?oc=5",
+          "publisher": "Sacramento Bee"
+        },
+        {
+          "title": "State Board roundup, 8.12.26: AI standards approved for K-12 schools",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPekpuU2FGSTJneWhMa0xOcm9NVVJuUVRTaG42OExsUk1hMjE4bGI3c3ZlVGJaaGlNRUlKMVlLcmRCSTJfSTA5Yjd3eV9YNXJyN2d6NFdEZ1AtUm5vajdSYmUteHlJd1k5c215X1BSSk1hVmVBX3JOVjNXRlBFejk1QmdCVEpkd28yczNxeVpRWWM5NEdkeXFTQlc1M0x3V1B6elpxa0c5b0dRUQ?oc=5",
+          "publisher": "Idaho Education News"
+        },
+        {
+          "title": "Nevadans air data center, AI grievances during town hall hosted by teachers union",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSHVROXNuY2tEVmNoV1pMSnRJS2VCMFpSUEdHelN5XzZzcjBkdmJyZ1llTjF3QjNYckhpVnhOYVByV2dIMkZrSWRJR1J1cEhGNHhrMmJPX2k2VzBFMnQtZ2tPQ2ZmazNyWmY1S1prc1lTX0NWaWRvLXVpSWRMTFoxSUwxSWVRWFdDMGtUcHhiSElCU2NFYTNiXzRON1o1ZXdmUFY2N2hZWGhsRmh4Tm90LUZR?oc=5",
+          "publisher": "The Ely Times"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Nevada",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T09:09:48.693983+00:00"
+    },
+    {
+      "id": "disp-2026-12-80188",
+      "slug": "dweebs-barnaby-joyce-unloads-on-asleep-at-the-wheel-albanese-1796980188",
+      "title": "‘Dweebs’: Barnaby Joyce unloads on ‘asleep at the wheel’ Albanese government over AI threat",
+      "summary": "‘Dweebs’: Barnaby Joyce unloads on ‘asleep at the wheel’ Albanese government over AI threat News24. Additional coverage confirmed by DW.com.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "voter_targeting_llms",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "‘Dweebs’: Barnaby Joyce unloads on ‘asleep at the wheel’ Albanese government over AI threat",
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQQ18xLTlzTEJ4QTVWRFVudUM3TnB3VXQ2VkRlMEhvYkczcFdKUHFGWUpMT0ZaYjZZQ19pWW5rLXAwdTBFYmlTT0NtNEhEUnlqb3JZSGExT1FoX096ZmRRazNwMlQyV3lhQlA1VWliazJiYWdVY095VXl0a0xNUkpjcmwzYUVpOHJpZC1iN21oLWNXQjdxUDdwU2t1aE05WXc1LWp5N01paHY4dkZLRDdyYk82NVpoUmpYN29wMlR3RUlucnlQWUlZUjlMTVdEQkp3clZmeWJncFpINVdmSkpNVVhJSTJQbWV1LXU3NnRUVGRzS0tmcDQxQXZZaWEtVGxFc1dRa2k3WWplVC1LZGJ6RVl3Vy1DRDZCVVc5Y3hUVWdhdEppR0HSAasCQVVfeXFMUDN0aDNJaDRpeVc3a2dkbVJ5anVESkNJZVVPd3NyVmVfMEJOY0Vvb0dGbnlXLU04OEJSc3BMSmpEV1VjU29lOVo1WEFvSHZhTGFCUE9nSFl6ZUc3a01zTUdueUUtdF8zUDdHTVVTaE1FSjR4bENNcEZFM2QwcTRXWDE5ZnhrQWtVeGRHWjB4RDJhMHlsaUxLcW9QMU9vRXNwM0J1SzFXeWRSQlhOVnRHaEFUSXpScG9tQ3pwWlB0RmtGby1XcUNGamw5bzRMQVJCU1M5YTBaUGNzb1QxZm1MZmx1ejRZTzdPMllrUXhFQzZXMkwzZ1VJS1ZNOTU1bnRGVDBtYzV1Q0ZhRjVRbHZXbHlSZ1l3NU1jWlJwSWoxNmt0YjBxSmdPY21lMFE?oc=5",
+          "publisher": "News24"
+        },
+        {
+          "title": "Nvidia plans to keep ownership of some AI systems as US lawmakers press Huang on chip smuggling",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMVBZX2k5MkNScE9yb0NzbzlVTG1VV3RFbUhJUUdXQXpFZkxWeW9iLVJ5WWloQmR4eHFkZXZoV19rSlowcE45V2N2Mm03OXN5VE0xNVpIYUYwbmZ6dXVZbVp1SVk1ejQydkRIVmJtUWtrX1JKNlRMQUh5RFNvTHZRczNqZTRfY0tSekZMWnozVjFiNTJVdkHSAZYBQVVfeXFMUDFuWHNtSjJWZmZIcklNaDE5NFN6ZVZWOTVsR0NjSkJ2anEzc3dhSU1BWDdWOUtIV2MzY2haN084YkRBbkxhMi1MSmZIbklIenZDbDQxM21YcjRyRVA1SGt1QXlPZFBmZUc4d0g3Z3h0Q1lGS0lfN2VwMXFUYjBST1pPUVBqVDliUUFRQnB5X01XZk9NbFJ3?oc=5",
+          "publisher": "DW.com"
+        },
+        {
+          "title": "PM to take up cyber attack surge fight with AI bosses",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN0cxdVQ4WV82dV9GZDhqaGF4bUhRb1lTMldEaDEweFhkeWxHRGhyM3JVWXRaTER2U0gyUjlZT2RocmNodDdERkRtRXdIN21fLUFScjJSRk90YUZvZFFMVGdfcjAyNk1CNE41YTZxMnJiNU5Sd0ZGVURnUE92ZmdRMXpIcURuekNTTm9sUA?oc=5",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Virginia governor announces legislative proposals to safeguard against AI",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPczdQelZCb2MwNGplbVNpQjZEVXZmTXNHb20ydFVReVVNR0JGV243VnVXVnRoMHNyZGVYaS0zS01jbGo3QWNyMHdwdXdWXzctMWZudmJfMUFCVHpBR2lPZERpQTQxc1JuSXNDUG5qc0N4Y1o0blVFb2RGWlVNd3h0R0ZBbGRNYmhzRWdZMkpzRlFEakFkTjdkeW9qR0FEdEFENUthRmtGOXhCVU1UTkNlSGZuVDRUcGQ5eVFuS3RyWmFXdlE5OHJsT29kSDNtX2ZRRWxxaHRDdGp3MkZZYXZsQzJBWDczSXl6OFV1akNYdThpeFpyaWtrS1N1YWI?oc=5",
+          "publisher": "WUSA9"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "LLM Voter Microtargeting"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T09:09:48.084714+00:00"
+    },
     {
       "id": "disp-2026-12-56979",
       "slug": "chapman-university-economic-forecast-projects-stronger-us-gr-1796956979",
