@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-10T17:59:24.573537+00:00",
+  "generated_at": "2026-12-11T02:42:59.327366+00:00",
   "stats": {
-    "total_dispatches": 132,
-    "verified_sources_count": 487,
+    "total_dispatches": 139,
+    "verified_sources_count": 515,
     "states_covered": [
       "AK",
       "AL",
@@ -21,6 +21,7 @@
       "GLOBAL",
       "HI",
       "IA",
+      "ID",
       "IL",
       "IN",
       "KS",
@@ -36,10 +37,16 @@
       "MT",
       "NC",
       "ND",
+      "NH",
+      "NJ",
+      "NM",
       "NV",
       "NY",
       "OH",
+      "OK",
+      "OR",
       "PA",
+      "RI",
       "SD",
       "TN",
       "TX",
@@ -52,6 +59,300 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-56979",
+      "slug": "chapman-university-economic-forecast-projects-stronger-us-gr-1796956979",
+      "title": "Chapman University Economic Forecast Projects Stronger U.S. Growth in 2027, Fueled by AI Investme...",
+      "summary": "Chapman University Economic Forecast Projects Stronger U.S. Growth in 2027, Fueled by AI Investment and Federal Spending The Manila Times. Additional coverage confirmed by TheGrio.",
+      "implications": "Directly impacts Rhode Island regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "RI",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Chapman University Economic Forecast Projects Stronger U.S. Growth in 2027, Fueled by AI Investment and Federal Spending",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNSlozdEFHZGt0TXZ5b0JWU2Z2X0JmQkM3dEdLQUVVbnd2S3FGOGpMWlNUc0NMSEExN08tZVpadHhwekI5YTFzQWxObDZiVW5wTVNscnZKeEw3eDMwOUZSWk90UGZwZjJPZ2ZzNE1YR3l1NkRrR0hhbjlfUXFNRGNLVjNNclI2XzFXQmk0eVZJSFJwQ3ZxaDhSVFM0QU5sZVZhNnVUTkVkNWpiWktvSjlaazBHRVhWV2pkeVE0Rk1xc1ZPUS16T3NNbHBwaW1UQzM2cXBiM0FJdmcxQjF6X2ZYMXJiUWpDWWZOR004bkRGM2Nva0JFckdQU1NLOS1nZFJvVDh3NE55R3dBaUdxTVBpSVVMaWd1SFhqUmNV0gGgAkFVX3lxTE9vLXp4bTNHVDMxQVZjNFdocHlPYVVIQ1pwQXhkdVB5M0E0LXFkVkQ3Q0xaMGotamVMbFoxb2ZUNFdFT2RFWVlPWHF0OXRnY3RrRVI0dG93SERJRl92YWZsTFFjSTVUQlNrSjZGS2xmdl9ibEZQMHEwSkctZktLN2JyOUtqdnBzMnEzOEEtM2ZKSFVnelhLMW51alg4ZGVKVjd3eVhuMndfdEFEazNuZlJzcjd4Z1UxODEwdm5JdTlzVXpudE5KWkJ4TC03WWdzUlJxaEdIZjJCSF8zUnNuVEFZcVZ3UXFWM3pkUUlHV0N1T2o2bEpHOURiR1FJdmFKcWQ5ZUQ0UzRoREVwQXZKdVFrNlJBV2ZRZUwxUTFTa0duSA?oc=5",
+          "publisher": "The Manila Times"
+        },
+        {
+          "title": "Suspected AI-assisted cyberattack disrupts unemployment systems across at least 17 states",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQTZPTk0yODNxN1VLM1k1eHNMRWU2UlJXa1otN1RGcXBRVHppUTNkU0ZHeDVJbUJhT0pIOTRCX0cyc0d3aDhWQ0Q3U1lfdXphOENqUTBaY2l3QmFuY3p5bDJFNnc0dHpTNWRLOUNQdEZNV3lrTmwtTDRub2NoY1NVR1VEbDk?oc=5",
+          "publisher": "TheGrio"
+        },
+        {
+          "title": "Eric Wu Delves Into Artificial Intelligence Agents, Seek AI And Design",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS1dFQjlpdE9mdWdsTFBXcDB3VWctNkFUR0k1Z2FIMnNXaXE5YnFjeTZseXd4Umd4TFRyZmhpSlVoZnliS1E0T2paQTNnMDVHWVhONV9hMWtZMXoxVTExZDdFdWtNalBMWFh6elZydEx1MlJFZS1FcXI0N2tVWHpuT2RIemExS3JMQ3B3T25TbUlFdzZFX0xmdnhfQnM?oc=5",
+          "publisher": "TechBullion"
+        },
+        {
+          "title": "Lutnick Fires Back at Gina Raimondo Over China AI Chip Sales",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb3I2Y01DSmFEaFlabFVVTmFUOXliRjVTQ3pOZjloYnY3UEs4dzdUSzd1LTFJbHVGeHpyaENpbWlIOUU5ek4xaXNHWnhiV1YyMjRaYlgyVkNFNTdEVGF4czRPcVEtVk9EMjhtMWFBRWlieUhuSHdEaDJKS1VvV2d5WElnZi1FVHhh?oc=5",
+          "publisher": "Newport Buzz"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Rhode Island",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T02:42:59.326957+00:00"
+    },
+    {
+      "id": "disp-2026-12-56972",
+      "slug": "ai-campaign-ads-test-new-laws-in-washington-oregon-1796956972",
+      "title": "AI campaign ads test new laws in Washington, Oregon",
+      "summary": "AI campaign ads test new laws in Washington, Oregon KUOW. Additional coverage confirmed by Gray TV.",
+      "implications": "Directly impacts Oregon regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "OR",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI campaign ads test new laws in Washington, Oregon",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZE8xdXJwa0Foa01fTi04Vng4a19zRE9QLUx3WlFhTGlxNU5uV2lZTXcwTmtOOTRGN0UwMUNkOW5lT29wZDdMS3lFNy1wenZHV2FCZWZfSk85OXVvOF83MFA5bG1vOWlrWlQ0cndtS2JURlM5SUl5aEVlT1VLdmtiaWJITzJSY2g5azM3MzkzR0pQbTBxU3k4?oc=5",
+          "publisher": "KUOW"
+        },
+        {
+          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1ZVNWRtNDc0NEhCem5jLWJVWUtrdHhfdEZUSnhkemhmT1FrRDN2S3J4eHJEMFQ1Sm0wTVZnSlV4d05DdUlmUkpDVlJIM3hxd3duTW1IeE90WDZQVU1PU3JyTGhIbGQtZzBsNGJzalB4ZmtqME55aGhoVTkxRFhvSS1URkFhRnhJWF80SjdEdkRlb0MxbjhPZ0hnNWhJQU5YMHRGcw?oc=5",
+          "publisher": "Gray TV"
+        },
+        {
+          "title": "Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNDZUMlNuMnlmY3hkRjFfTnFsZVl0SkpGYmtCMFFIa1c0MV9nbHRUbzI4OXlqZXRmakRQbVluX3hMeGYzam00VnRINm81NDNRNWs1RjZyQU9qR3dscTNPVlExU3FCbk9hTzhJN2dlTkpkTEtVdGk3WVBSRTFaY2xDcGdjUDFZdVg2VlFv?oc=5",
+          "publisher": "CyberScoop"
+        },
+        {
+          "title": "Oregon Awards $10 Million to Nine Tribes for Housing",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRGJUNzhVeUMtdlNVVkhZWWVSeEd1SGtmd1ZJZVQyQlQ0UUdySWpWUFlIUEtlMk5hSDJKSTdHaG9wbHV6V2NVUmpCUmlMMUlqUUY1NDFUY0VfNjNWdVdCSFNHbGVvY0t4OVlRblVSNlBYdWxUUjBtZ0VZSUJfNHM0V2dUSUdZay1vRjR4U1Nn?oc=5",
+          "publisher": "Wisevoter"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Oregon",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T02:42:52.233398+00:00"
+    },
+    {
+      "id": "disp-2026-12-56970",
+      "slug": "jericho-energy-ventures-proposes-400-acre-ai-data-center-cam-1796956970",
+      "title": "Jericho Energy Ventures Proposes 400-Acre AI Data Center Campus in Pawnee, Oklahoma",
+      "summary": "Jericho Energy Ventures Proposes 400-Acre AI Data Center Campus in Pawnee, Oklahoma Wisevoter. Additional coverage confirmed by The Mighty 790 KFGO.",
+      "implications": "Directly impacts Oklahoma regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "OK",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Jericho Energy Ventures Proposes 400-Acre AI Data Center Campus in Pawnee, Oklahoma",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMkFpWF9pS01CUWtXanpNU1pEUGZzeW5jOVNuMVRjeWQ1QW1vRG55dDRxUFBVd0FpX29LeTBVLTVsZTRPMENEb21UMFMwQkdqV0pfSl9QdmgtWHFmbVo5U0kxNGxXbzdJa0Z6UnRpUG1pNmdIYk5XZGhLYnZaWWVNVlFfMXk2My1WWU1yanViLXMzLWRLOHpfdTVn?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "DeSantis bucks Republicans on AI, carving out a potential 2028 advantage",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0hseWFRYkVNMFV3b3VVNFlKa0U0WEY0cDBJek0xU0JTZVFVeklsbm9fcFVrNjR4NzNmMmlIMXp1MF9CeS1ZUUJoUjV2Rks2TmxrOGJRVmMtNHR2RGN3RFhTNGhXdVk1TVVBS1AwOHlNcWFhaXJELVlBUG5kQVBSN0M2enM1Tmt1M281c1pBVWZ1SW1QcjV6cG5FaHVpX0F6M3c?oc=5",
+          "publisher": "The Mighty 790 KFGO"
+        },
+        {
+          "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWnhSZ2g2UXhnM3VNd2tfZkF3azctbDVoeThaTzF1UmZpMm9pbzdteG5ZUEFobmdwTF93SFVFV2lMdTlod2dFVmNtM01mR1RkV2NiZWs1RGVSUURHbzFjOXlZUU5EVGZpcHVCMlR3MnVqamlnOFRUWkpURE42eEh3RHh4Tzg3Z9IBiwFBVV95cUxQVXZtZ2l3NGFDX3AxT1UxM21Zc3JMQW9ZZEFscllDdUhYQTZOaVBUYXlaRm5tU3RJLVhuQ3d1UWRfWmNGZEJqVlNyRkNNX0ltV2NJckpLSFd4YUM0d29PV3dHX2ZpU2dmTHRhdzkwSzZpR3VPTTZGRExOeWtlcWE5SHg3aTh5aVlVaEY0?oc=5",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "31 States Regulate Election AI, 19 Don’t: What’s Next",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmROdlhaYzBJa1kyQ3F5RlhQd1dWS2lsaVpIQkUyT2FUazlmbjNxOGJoM3c5anlrWndTSVBQcFZ2ekZaTkg2eEs5bHVlQ280NEUwNGFsX01rcWJnckNWMS1tbzZUN2hYaURIMUlSdUhnMGpYdEZwTlFUSHNkTXRQZXZ6ZFhFM0NOZmd4VEhB?oc=5",
+          "publisher": "shattered.io"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Oklahoma",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T02:42:50.310605+00:00"
+    },
+    {
+      "id": "disp-2026-12-56968",
+      "slug": "state-rep-linda-serrato-outlines-paid-family-leave-and-ai-le-1796956968",
+      "title": "State Rep. Linda Serrato Outlines Paid Family Leave and AI Legislation Priorities",
+      "summary": "State Rep. Linda Serrato Outlines Paid Family Leave and AI Legislation Priorities Wisevoter. Additional coverage confirmed by Santa Fe New Mexican.",
+      "implications": "Directly impacts New Mexico regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NM",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "State Rep. Linda Serrato Outlines Paid Family Leave and AI Legislation Priorities",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSTdtazZzeUdPZjNrMk05TkpzemNMUDNlTkljVlJtRlZiVjY0MGdXcUEtOEUwNG1CT3hGZTdTbll0ajVsU09WREUxMWVvT2pKQV9Na2tQWnBwb0s1WFljWDZYN21oa1JWNDk5Ny1FNGlBN3lMYTBNX1BuRld3QThFVWhzVDdfUHUzWmprb00wMkZ3MDQ?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "Paid family leave and AI legislation for New Mexico are top priorities for Rep. Linda Serrato",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQLXdhWkhHUkxfV2d6NElZZWFQRUR6cHpuWDEta2hMT25PNVNXeXE4Q3ZMeDd4Ung4bTU5NHhpSUNlX1Z3Z19JMnlWa2Z6M2tmd3hGNHhXbmh4a1A2UHJfQ2hYWjZaX2daU284OHpOQnRZcElNZlJIeHRuLXA4QXVEb1JEQ1Ffekdhb2x1RGd5NnZKM09panRUVjBZZWZfZFlnbUFZNXJHZUdfclp1QklOOFctTlB1NG9iaUlmSWlSOHViTWs1S25aTnZZOUliWGZnVGZTSjd4VUxlQ1hMeUtFYmNBb01BV0sxeHJiZFBuVmFUSGJhWW5qY20xb0IyTlRWWDhZUWxVQV9FWHRMSFhEbTdMaw?oc=5",
+          "publisher": "Santa Fe New Mexican"
+        },
+        {
+          "title": "UNM confronts new challenges in the age of AI",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0U2eFp1VW9wdjI1YzlYYW1UT091VUVQVkZYMGtQYW0wbENhSWsyYkFWUU5qcUlVX2J5M05ZMzYwMHFiSFlZQzRFWWhHVjM1b19aWWMzd0Q2N2tFbHVBenNYYWd5VjlCenBnT0g2RWVCMzMzY3lWLTBaRXRPMjRZU01QRzRMVnkyUmt0RV9IZzE?oc=5",
+          "publisher": "The Daily Lobo"
+        },
+        {
+          "title": "How Outcomes of 2026 State Ballot Initiatives Are Shaping K-12 Education",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY2VXVnh2M0ZMTEM3R0dHWVhYWTBMV0dWakY0MnNKYlFxRUhOSzE5ckFRMk5sNXIyWnZGRmwybG45eVBEYXA5UlpTZE1jLTdFN2JuYWdPTXJ3a2xvNlFIZlhnRkVfRjFSU19YZXYwTERuQURDemx0cjE4M21uLUl0TC1IS0UwMm1SaDRwVXpJUnFEWUFlUmZIM09XdmJEaXdFZ1hmVWZGdzJBQmRyWDd2U3gySlE?oc=5",
+          "publisher": "Center for American Progress"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New Mexico",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T02:42:48.188700+00:00"
+    },
+    {
+      "id": "disp-2026-12-56966",
+      "slug": "board-advances-policy-requiring-inclusion-of-ai-in-south-dak-1796956966",
+      "title": "Board advances policy requiring inclusion of AI in South Dakota university degree programs",
+      "summary": "Board advances policy requiring inclusion of AI in South Dakota university degree programs News From The States. Additional coverage confirmed by Prism Reports.",
+      "implications": "Directly impacts New Jersey regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NJ",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Board advances policy requiring inclusion of AI in South Dakota university degree programs",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc083NnVnWlFPNDhOTWlENGVtRUxPTXV5SWlIbVhYencyRW9hckhnQm5lUDFWV2FUQW5jemUxblRIejdLLWFLdS0tY3FscDF6Q1BRRTl5Z0xvbE9qZXVCeEQtRlJ3MnNKWHlQTlRVNWxoZWpxT3BaMW1vWElaX0dMWEx6b0thWFM3Wm5Wb01qS3Y2WHVVUlZoZVVHVXdfdGlpU2E4dWUzcFlyRUtlaXdqSGR1elZYdi1NUzdWTXRSVzNhczZt?oc=5",
+          "publisher": "News From The States"
+        },
+        {
+          "title": "New Jersey is a litmus test for the AI data center fight",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb0dwWE1xYWtnTG9nbHRUbmkxV1M3NDQxUkE4SGJ0Z1V3WkEtMUtyVjZEeUJwNE5FN3RteU9DeUU4S3B2VHhRLWFiZUlfaVYwVkR6S3FMRDV3YkdPUVRySERkLUNzOHpucDBpNWpoMnBBVFZuSmVOWi1JdVI4TEhCSVJaNFF2bWRyMGdTMDBIbw?oc=5",
+          "publisher": "Prism Reports"
+        },
+        {
+          "title": "Virginia Gov. Abigail Spanberger, Democrats unveil legislative agenda to regulate AI",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93TkFYT3dEM2pVRzFZTVBIc1J1eFJPMHlYYl9CSmVLeDZ6MFBHS0ZDakNYUmlfVnJCZkthUmtrTzZ2OXdWSmI4NGs5MndHTW45c3lNZjJVWmsxbmNNcDhhVjZmUdIBY0FVX3lxTE93TkFYT3dEM2pVRzFZTVBIc1J1eFJPMHlYYl9CSmVLeDZ6MFBHS0ZDakNYUmlfVnJCZkthUmtrTzZ2OXdWSmI4NGs5MndHTW45c3lNZjJVWmsxbmNNcDhhVjZmUQ?oc=5",
+          "publisher": "FOX 5 DC"
+        },
+        {
+          "title": "New Jersey Committee Advances Bill Barring AI-Acted-Independently Legal Defense",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYnUwZnFUbmN4T1Z6elJqWWpvRnJtYW94Tkg1d3haakZqRXZLMUJKclZxVHVwdkR2dVdLVXl5bERyZzBRdWxSZzFad2pEUXZmOFlEenpFTFcwZjBjTDB6Vm1XVDRUOFJjcFY5RDZUSUYyc2xKa2RuUG1iSUFaVFJMcDVyVkNlUTlTVGZhV0hpelRFSkpL?oc=5",
+          "publisher": "Wisevoter"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New Jersey",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T02:42:46.458632+00:00"
+    },
+    {
+      "id": "disp-2026-12-56964",
+      "slug": "after-first-true-ai-election-a-critical-2027-lies-ahead-for--1796956964",
+      "title": "After first ‘true AI election,’ a critical 2027 lies ahead for the tech",
+      "summary": "After first ‘true AI election,’ a critical 2027 lies ahead for the tech Route Fifty. Additional coverage confirmed by Howl.Link.",
+      "implications": "Directly impacts New Hampshire regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NH",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "After first ‘true AI election,’ a critical 2027 lies ahead for the tech",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc2J0ZjBLWTZyZ0NaZ3VVUDRLRlZZZGpIaTJXTTJGMHFLUU91bnd1RHItYnVEcElrQlV1NUVfUlRORTZXY1laSVE1MlI3TjBtaUc5bFNzcXp5OE9zT2kzYjFLVmJTajZ6aEU1Q01xdVdwSWxBZk1lTThnS2hiN016T29ZOU1QMkxrWG1hb3N3Y0YtNC1keHNCS1J6M2EyUEUwUl9qeTJ3eTlHWEJ4LXhyckVZMkRJY082aWtSeXVKQzhKTlZ6?oc=5",
+          "publisher": "Route Fifty"
+        },
+        {
+          "title": "Tillis Ends 12 Years in the Senate With a Farewell to the Wife Who Waited Through All of Them",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE84cl9ZY2NqSC01UXJTY0lYVGdXcWl0SnlPWUJ2U3JoYUNpSEhuRWNfOXc0Mm81NDQtTl8w?oc=5",
+          "publisher": "Howl.Link"
+        },
+        {
+          "title": "New Hampshire 1st Congressional District 2026: Latest Polls",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaXlxbVlpa2VuazZ3R2h0NkhVVzg1NlNyX3BYVnFDalBic3NFTGtFX3RKTkdEM2hsQ1hQU21aRmxRNHltc1BOdUh2aFlPMnd2NERxdmNzY0Y1WURjbkdPVHRHaDBLd0pSX015ODlQYmhLODNCNkttV3RTOGhYSFpQZXppQ0lYakw1SlE?oc=5",
+          "publisher": "The New York Times"
+        },
+        {
+          "title": "Nvidia’s Huang to confront more questions as crisis worsens",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcm1SMU1tT0o1MUZJajc0aE9STE8xOGV4WVZiOWpNbGxjU0JoTUZUZmlBT3VIeDRDaDhNZHJJNGxMa3QySWRncmZuUGdSNWdSc2hlcHZycjhNaFhFdktUR0ZJNFF0MHBkVFlBa1Y3SzJ6Y3doT0dfaVNIWjBRbGdrQkFNbU1VeEFyTy1WTHhNNlFjdDNOcjBTVkhwMUVJY19xRkF1bHExMjFsWVF2MXFnT19LZw?oc=5",
+          "publisher": "New Hampshire Union Leader"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New Hampshire",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T02:42:44.478566+00:00"
+    },
+    {
+      "id": "disp-2026-12-56961",
+      "slug": "at-least-17-state-unemployment-systems-hit-by-ai-cyberattack-1796956961",
+      "title": "At least 17 state unemployment systems hit by AI cyberattacks",
+      "summary": "At least 17 state unemployment systems hit by AI cyberattacks Big Country News |. Additional coverage confirmed by KNKX.",
+      "implications": "Directly impacts Idaho regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "ID",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "At least 17 state unemployment systems hit by AI cyberattacks",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU0FxLS1rOElkQng0M3dPR3hwSmtZVGtDMUdqNDEtUjVwWTUxUWNyaXM2V0VKYWpZZ3BxQVBGVzNMOFlRbk1CM1p5VG9qMGVOMjZNenZVUHZlZDd0QUs5WFZpeWtfZEFsR1FJQnhxZldnUGhORFBGY1hJMEZTdFBCcndROFNqb0l6Z3pJa2pWekI2THQ2bFJHX3pralpBc1E3ODdYVGZB?oc=5",
+          "publisher": "Big Country News |"
+        },
+        {
+          "title": "McClatchy demands WA newspaper reporters use AI",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWszTUJKblpldkl1OWdxNXM3eHRnOWRleS01Z3NaalIydjloSlhVcE1iUm92S2J2Y1pPVGxTeUN1TU5selVIWkVqZ0FVaUV2Y0VxUzkwRkZsMWt5d1VwOFlQem15TFdoVUc0T2ZRSmVtS1VBanVlY3RJVXFvenZzdGJMQXdsSy1xNzgwSllWZzNDUEFLNllLeTZ2N3B0RGtPYy1tNw?oc=5",
+          "publisher": "KNKX"
+        },
+        {
+          "title": "Anthropic's Dario Amodei named Time's Person of the Year for 2026 amid AI uncertainty",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQaDRqWFB1TUhkd1d1eHJqMkFjR1JXeFNXbnpYUjlXZkx0ZXp3RXZhSjI5bENIcXQzT3pLX2tOU0tpNGJacld3d0N0ejRNVnI2YXdtR0JQLVo5QTYzNDRVT2w5WkI4LTZiMzBJckw5LVpXY1EtTnVjRXp4U05EM3BrdXBmM2Z0REJwR3ptZmd1T0x2emprakdjbHJ3bGplaEprQmR0ZVFvbE9vVTNlemZoSVZhb0ZPUmUtTVRibEUwMHdJZ0RBelFiMm9xZ01mcV9OdTZNZGY2RmRTNy15eG4tVHdIYjczWTZYd29ILS1oc014d2J1OHN4M3ZvdHEtamEzY2NsU2xWaHowZU9ISVYxSHVuRnZNbWJrcktkbUhhaHZUWHoxWXZpOXdTdkdWS3NKWmZj?oc=5",
+          "publisher": "KBOI"
+        },
+        {
+          "title": "Cal State Fullerton Titans at Idaho State Bengals AI Computer Pick & NCAA Basketball Prediction 12/10/26",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeURrRGttWUItX2d1U1RQWkFrYklCOXJZRjdfZHhOcWc5aDk3SVpadHNZMWFXTGVzLU50VkYySHZoOTBSa0JDbFkxRlNfMmdqWWZQZXpzcGsxTXB6OFBBUm1wekNWRXJJNktTSmRQQndWTGhLOVF0VHphVVpfSWRnd1NFbmhtdmVMR0FLdDNIMGdkRkd0MWw4RktacXRHRFpUanpXdXVkRVpFdmE3bHpEbHJKanVoU2d0TDRMQkRuTDFjZEduUThLaWxDbjlmT0tOMklVa0xLVEdnWVdpWWo1RWtOQQ?oc=5",
+          "publisher": "CappersPicks"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Idaho",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-11T02:42:41.157617+00:00"
+    },
     {
       "id": "disp-2026-12-25564",
       "slug": "implications-of-multistate-opposition-to-characterais-sale-o-1796925564",

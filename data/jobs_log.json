@@ -2,6 +2,85 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-11T02:42:59.333999+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Chapman University Economic Forecast Projects Stronger U.S. Growth in 2027, Fueled by AI Investme...",
+      "details": {
+        "slug": "chapman-university-economic-forecast-projects-stronger-us-gr-1796956979",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T02:42:52.240868+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI campaign ads test new laws in Washington, Oregon",
+      "details": {
+        "slug": "ai-campaign-ads-test-new-laws-in-washington-oregon-1796956972",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T02:42:50.318237+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Jericho Energy Ventures Proposes 400-Acre AI Data Center Campus in Pawnee, Oklahoma",
+      "details": {
+        "slug": "jericho-energy-ventures-proposes-400-acre-ai-data-center-cam-1796956970",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T02:42:48.195919+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: State Rep. Linda Serrato Outlines Paid Family Leave and AI Legislation Priorities",
+      "details": {
+        "slug": "state-rep-linda-serrato-outlines-paid-family-leave-and-ai-le-1796956968",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T02:42:46.465770+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Board advances policy requiring inclusion of AI in South Dakota university degree programs",
+      "details": {
+        "slug": "board-advances-policy-requiring-inclusion-of-ai-in-south-dak-1796956966",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T02:42:44.485669+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: After first ‘true AI election,’ a critical 2027 lies ahead for the tech",
+      "details": {
+        "slug": "after-first-true-ai-election-a-critical-2027-lies-ahead-for--1796956964",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T02:42:42.806639+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: NE sources not AI-politics related",
+      "details": {
+        "state": "NE"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T02:42:41.163877+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: At least 17 state unemployment systems hit by AI cyberattacks",
+      "details": {
+        "slug": "at-least-17-state-unemployment-systems-hit-by-ai-cyberattack-1796956961",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-10T17:59:24.579759+00:00",
       "status": "SUCCESS",
       "topic_id": "state_ags_antitrust_ai",
