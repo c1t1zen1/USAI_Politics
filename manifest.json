@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-11T19:44:17.598320+00:00",
+  "generated_at": "2026-12-12T03:18:02.870860+00:00",
   "stats": {
-    "total_dispatches": 150,
-    "verified_sources_count": 559,
+    "total_dispatches": 153,
+    "verified_sources_count": 570,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,127 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-45482",
+      "slug": "ai-credit-decisions-in-2027-what-lenders-still-have-to-expla-1797045482",
+      "title": "AI Credit Decisions in 2027: What Lenders Still Have to Explain After the Reg B Rollback",
+      "summary": "AI Credit Decisions in 2027: What Lenders Still Have to Explain After the Reg B Rollback The National Law Review. Additional coverage confirmed by Mexico Business News.",
+      "implications": "Directly impacts Colorado regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "CO",
+      "topic_family": "colorado_ai_act",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI Credit Decisions in 2027: What Lenders Still Have to Explain After the Reg B Rollback",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSmNycEZHek9TRTA3bjUxcGJidFhaTWlGLXBlY2pEcWdsWTRnWE9MczQxSlg1QW85N2tOVUpya3hwYlJzU1NzTGktYlpIUXhtWlB2UUNPamEwZGFnQnhUS2RJaWxvZUNIV2hockNpb3g2eXIzRVJNaE1rVzBIUlllaWd4Yml0QzBDYjBuMk9XMWpDQU90SFI5REpyUnVRTG11cURsbUVFaFlZYnlzbndz0gG0AUFVX3lxTE5UdW5kWVlTSS1NTUVYdVNNLTF2WGFYbVZFcHA2aWxWaEtaYzRJaWVJcldqY1VnSHBUblZiblFyNzBHNEJOY0NiR29GN1k1VVNoY1d0UTN5a2k0R1pYZTNZY3Npc1RBR2NkYi10eUFiMHpNWWpfQjQyYV9HT3pmU0Q0Yy1pTmIzT210RlhmZ01wWGtGeFRRWUhIVmVlSlpRbTZaSkwzVDBtWk8zTTJ0aGZUTFdmSQ?oc=5",
+          "publisher": "The National Law Review"
+        },
+        {
+          "title": "Texas AI Regulation: A Green Light for Logistics",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLUZwX1FVN2ZwQlp2c2oxVmlWNnZRTTZtRHYwNUh3dVlFYThJWVR2NmFNME16alhmLUpLSFRNOW14U0VuSDdOSWQ5UXVGUHVBOERBQ1Y4WHJhc0FpX0JoZnU0QnlIMC1aTkpkWEtSY01PejYyNE14bUo2UkVIZHV4eFlRVUg2dw?oc=5",
+          "publisher": "Mexico Business News"
+        },
+        {
+          "title": "Colorado’s AI Rules Could Change The Job Rejection Email",
+          "url": "https://www.forbes.com/sites/alonzomartinez/2026/12/07/colorados-ai-rules-could-change-the-job-rejection-email/",
+          "publisher": "forbes.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Colorado",
+        "Colorado Landmark Consum"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-12T03:18:02.870600+00:00"
+    },
+    {
+      "id": "disp-2026-12-45481",
+      "slug": "ai-hackers-breach-80-us-government-websites-in-hours-1797045481",
+      "title": "AI Hackers Breach 80 US Government Websites in Hours",
+      "summary": "AI Hackers Breach 80 US Government Websites in Hours Demokratis.co.id. Additional coverage confirmed by BNN Bloomberg.",
+      "implications": "Directly impacts Florida regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "FL",
+      "topic_family": "florida_ai_legislation",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI Hackers Breach 80 US Government Websites in Hours",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HMkMwWWVvQktLbV9MRV95bzB2YWluc2h4a01kRklVM3ZyN3phdGozd2J6OU40bG1qamVHQnpmVVdmSHdPSFRJcTNja0pVSnBOSGl3VXJIdm9xdll4SzFXaGl1N3lVOXVGV244SndDZmdrb2M?oc=5",
+          "publisher": "Demokratis.co.id"
+        },
+        {
+          "title": "Sharan Kaur: We can’t lead the global AI race while banning the physical infrastructure that powers it",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdDlyYTFScDVJcVd2WTZmbmxGZmxGNlFLMUJKRWhRS1F6ZDZ1XzF2NEU2akxZTzk2RlpraDAzaW5VZHZuaG5jbFRwdnlzdGhSUDlWTm1VaWNtVU1RZ0dfYUUzVlRPRG5NSTlraUdwbF9rZENvTDVkUGxFWURQU0JyZVhFcE9Za2RwU2Z2eHQ1NkFYdU9XYmdzREtQdWdDdks3SnNmSlotM1Y5YTAtVDV3RGtMWlJQWHdCOUdmblRuVjV1ZDc4bUstUHFfSmpOcW0xcW90N3BEYU5TVlpnZU45ZU5URlZnZ3hEVDl0Si12OA?oc=5",
+          "publisher": "BNN Bloomberg"
+        },
+        {
+          "title": "Trump directs agencies to take fast action on cyber gaps in response to AI threats",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZUtvbHJKa0RSdEExclZxdVlPcWZUV2FlREhNZVNWbkQ5T1FicndyN081ZXdsOV84WUhEejNCOHVUdEZxQXBzdjdqcUxwaHo4el9sTzdvNmpRTHVRUHBqOXlOQmVPV3JkdTg3TEVWdldZSVl0WXpjRlRhVWZhUUVyOVpYdHFtLWR2eC1KcVY2MjMzNkoxWko2VHE4WUY2UFVUSjlTeFYwN0xmMExUd2FFODdncDJPekdIY2dlTGJlOFZYR095Uy16ZGR0YVB4MkxiZVE?oc=5",
+          "publisher": "Federal News Network"
+        },
+        {
+          "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSkhNWkJoOGkxbUtDMUJZT203UjJwanZxeGpnOTR4SHdSdVVYaVVMMmNKeTI5S3F5bERONEt2ZDRsYkx2cmJBV0RpSU5UNFB5N2xCdFBwYVhsQld1QUVVZXB6OGJqR1pLTW5XTmF4WmhiT0ZUcVV4SWIxY3VhUkxseHY4dFZ5ZlpWSEtvTkFZaDRZUUp0RzlkMU81bnlhX3ZYa0VyTXNTbXZKRGl0Z3VJM3pDMkVibWFXVWNZTU52UXI4OE02ZEZpMTZQRTFjM0pSWXptRU9zT1ZoNTFkbG92Q0x1Znc5RUotUXRQWnFNTkxGQktBSlZzVDBuUk5UMFk?oc=5",
+          "publisher": "Idaho State Journal"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Florida",
+        "Florida AI Laws & Campai"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-12T03:18:01.918649+00:00"
+    },
+    {
+      "id": "disp-2026-12-45480",
+      "slug": "residents-and-experts-tell-gov-hochul-new-yorkers-need-more--1797045480",
+      "title": "Residents and Experts Tell Gov. Hochul: New Yorkers Need More Protections Against AI Data Centers",
+      "summary": "Governor Hochul’s data center plan could still allow AI data centers to raise energy bills and negatively impact the climate and environment .... Additional coverage confirmed by unite.ai.",
+      "implications": "Directly impacts New York regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NY",
+      "topic_family": "new_york_state_ai",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Residents and Experts Tell Gov. Hochul: New Yorkers Need More Protections Against AI Data Centers",
+          "url": "https://earthjustice.org/press/2026/residents-experts-tell-gov-hochul-nyers-need-more-protections-against-ai-data-centers",
+          "publisher": "earthjustice.org"
+        },
+        {
+          "title": "Hochul Draft Proposes 516 New York Regulatory Changes After AI Review",
+          "url": "https://www.unite.ai/hochul-draft-proposes-516-new-york-regulatory-changes-after-ai-review/",
+          "publisher": "unite.ai"
+        },
+        {
+          "title": "New York Governor Kathy Hochul announces hundreds of AI-assisted regulatory reforms",
+          "url": "https://cryptobriefing.com/hochul-ai-regulatory-reforms-new-york/",
+          "publisher": "cryptobriefing.com"
+        },
+        {
+          "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+          "publisher": "theverge.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New York",
+        "New York State AI Policy"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-12T03:18:00.235649+00:00"
+    },
     {
       "id": "disp-2026-12-18257",
       "slug": "senate-democrats-vote-to-create-a-joint-select-committee-on--1797018257",
