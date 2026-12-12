@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-12T11:12:55.527734+00:00",
+  "generated_at": "2026-12-12T19:32:03.881286+00:00",
   "stats": {
-    "total_dispatches": 161,
-    "verified_sources_count": 599,
+    "total_dispatches": 162,
+    "verified_sources_count": 602,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,43 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-03923",
+      "slug": "how-the-peoples-republic-of-china-threatens-us-artificial-in-1797103923",
+      "title": "How the People’s Republic of China Threatens U.S. Artificial Intelligence Infrastructure Expansion",
+      "summary": "How the People’s Republic of China Threatens U.S. Artificial Intelligence Infrastructure Expansion Homeland Security Today. Additional coverage confirmed by The Daily Caller.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "foreign_influence_disinfo",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "How the People’s Republic of China Threatens U.S. Artificial Intelligence Infrastructure Expansion",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSi1pOFRBWjNJQzByQUEzS25GRVkzU2tEM0o3UDZYTDYxejdWb05JcTBZaExsOEtXbV9MS3pYM2pxUGJiclpNckw3NlNsemdVYzR4Wl9Pb3V1MHRJbm91VmFuY3lNRHVNU3Bfb3VnTmEtNklfMElxMlRRQkdkbllOdHg4UUwwNjFrUGdKakg1VU1NbWtLMnhYd0dtcWdGMnB3Y2hmbmpMOXFPX2hFLTZWNDM0TVpwMFBnVkRNQXRHRV9rd25ua2RKRkllU1JJS0RkRk1pUG96UV9RQzBUam5JQl9YZXBGaG9xSWNhcnhpeGp4VGst?oc=5",
+          "publisher": "Homeland Security Today"
+        },
+        {
+          "title": "Trump Vowed To Torch Biden’s Disinfo Machine. This Shadowy WH Office Appears To Be Quietly Reviving It",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOGJDUU5qZXpLU19oQzNnQUp4YTVZb3BhYTBoRWhDQk1vWTdtSDVnZ1ZKVmpLZjA2OW9udlhPNFdFNW1kX2M4cW1CTjJ6dkFKaGs1VC13bWk2MG5vb3ZwcXZVSXQxRnJkNGhORS1rRGJNb0dIelBYNXBnRk5fWUFXXzYwV2FTWnhiX2h0N3NEZWFrSnN3VE5XRjRtcUFTYk5yRXc1QVNKamhnR0dYeF96cTA1NmdXVGtzeWVWc1dOdmhSV3czc2tfajlCX1RBdl9fdXI0UWFFWQ?oc=5",
+          "publisher": "The Daily Caller"
+        },
+        {
+          "title": "How Tehran Turned America’s Political Culture into a Weapon",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOVA5ZnI2T2RzVUE1U2E1b08wRUpUM3RQYlhlQ0lMOFdzbVNYRXVhTkg5SjVTUjl2bnNiek1lNk5FMnI2c2psOGVxM21iNl9rcjQzUjRCbjN3cGhrc3hLdlRWX3BaZHVLWkNFNzhkRUdOWGQtU2xOM0RmWnVNcGNkcUtKNVE5VUJz?oc=5",
+          "publisher": "The Jerusalem Strategic Tribune"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Foreign AI Influence & E"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-12T19:32:03.880853+00:00"
+    },
     {
       "id": "disp-2026-12-73975",
       "slug": "mike-bailey-praises-will-ospreay-criticizes-mjf-1797073975",
