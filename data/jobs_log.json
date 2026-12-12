@@ -2,6 +2,30 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-12T19:32:04.544192+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "global_eu_ai_act_transatlantic",
+      "message": "Sources not AI-politics related",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-12T19:32:03.894763+00:00",
+      "status": "SUCCESS",
+      "topic_id": "foreign_influence_disinfo",
+      "message": "Published dispatch: How the People’s Republic of China Threatens U.S. Artificial Intelligence Infrastructure Expansion",
+      "details": {
+        "slug": "how-the-peoples-republic-of-china-threatens-us-artificial-in-1797103923",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T19:32:02.778425+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "court_challenges_precedents",
+      "message": "Sources not AI-politics related",
+      "details": {}
+    },
+    {
       "timestamp": "2026-12-12T11:12:55.533873+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
