@@ -110,6 +110,21 @@
       "id": "state_policy_nc",
       "last_run": 1796980189,
       "last_query": "North Carolina legislature artificial intelligence bill OR North Carolina governor AI policy"
+    },
+    {
+      "id": "new_york_state_ai",
+      "last_run": 1797045480,
+      "last_query": "New York State legislature AI bill Governor Hochul Empire AI OR NY deepfake law"
+    },
+    {
+      "id": "florida_ai_legislation",
+      "last_run": 1797045481,
+      "last_query": "Florida legislature AI political disclaimer bill OR Governor DeSantis artificial intelligence policy"
+    },
+    {
+      "id": "colorado_ai_act",
+      "last_run": 1797045482,
+      "last_query": "Colorado Artificial Intelligence Act SB 205 implementation rulemaking"
     }
   ]
 }
