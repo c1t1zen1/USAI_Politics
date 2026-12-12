@@ -2,6 +2,86 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-12T11:12:55.533873+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Mike Bailey Praises Will Ospreay, Criticizes MJF",
+      "details": {
+        "slug": "mike-bailey-praises-will-ospreay-criticizes-mjf-1797073975",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T11:12:53.826741+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Fried bologna sandwich named grand marshal of Tennessee town's holiday parade",
+      "details": {
+        "slug": "fried-bologna-sandwich-named-grand-marshal-of-tennessee-town-1797073973",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T11:12:52.171128+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Spanberger announces her AI legislative package in Alexandria",
+      "details": {
+        "slug": "spanberger-announces-her-ai-legislative-package-in-alexandri-1797073972",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T11:12:50.354674+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Virginia Gov. Abigail Spanberger, Democrats unveil legislative agenda to regulate AI",
+      "details": {
+        "slug": "virginia-gov-abigail-spanberger-democrats-unveil-legislative-1797073970",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T11:12:48.713816+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Newsom pushes tougher AI rules and cybersecurity protections before leaving office",
+      "details": {
+        "slug": "newsom-pushes-tougher-ai-rules-and-cybersecurity-protections-1797073968",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T11:12:47.003242+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Anthropic and employees gave over $600,000 to Illinois campaigns as state adopted AI rules",
+      "details": {
+        "slug": "anthropic-and-employees-gave-over-600000-to-illinois-campaig-1797073966",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T11:12:45.311894+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: A draft bill Ohio lawmakers are discussing would put rules on taxes paid by data centers",
+      "details": {
+        "slug": "a-draft-bill-ohio-lawmakers-are-discussing-would-put-rules-o-1797073965",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T11:12:43.673460+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Data center concerns prompt local petitions",
+      "details": {
+        "slug": "data-center-concerns-prompt-local-petitions-1797073963",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-12T03:18:02.881004+00:00",
       "status": "SUCCESS",
       "topic_id": "colorado_ai_act",
