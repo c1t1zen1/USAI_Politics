@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-12T03:18:02.870860+00:00",
+  "generated_at": "2026-12-12T11:12:55.527734+00:00",
   "stats": {
-    "total_dispatches": 153,
-    "verified_sources_count": 570,
+    "total_dispatches": 161,
+    "verified_sources_count": 599,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,327 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-73975",
+      "slug": "mike-bailey-praises-will-ospreay-criticizes-mjf-1797073975",
+      "title": "Mike Bailey Praises Will Ospreay, Criticizes MJF",
+      "summary": "Mike Bailey Praises Will Ospreay, Criticizes MJF Wisevoter. Additional coverage confirmed by Alaska's News Source.",
+      "implications": "Directly impacts Alaska regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "AK",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Mike Bailey Praises Will Ospreay, Criticizes MJF",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY21mVGU1NjVRdkxscnhqT0FINzgybHN2akstVXlTLWNSUWtUMjVCV3BtcTFaNlR4UGZ1LTlTMmpfSkg2RXppQnVadHktTV9JODZHWHRvOUUzZVRiZVpjcURIc0hGQjVsT2E2RnVaYnZlNnFUNmJkZTM1cDhxUFdNdFlXRGxhd0JBM2ZVdQ?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVEduOEwycUsxR3VVN0RaLU9BT2JfeC1tM2F5NmZTWnM2WXdHdFRGWno3b2hwYjFLdm4zd3NEcm0xMExOVXpEdTVMV2JOWERqUzBhUFR2NGxkcEoxT0NHUDFRbEloRGVXVXhNU2gtUmwwMXlJbTZiWXVaR0M0VlBvaVNQckpaNmhWcV9JaXlNSnlhMV9tdFFNQ3ZxaTgtNU40cFHSAbYBQVVfeXFMTTN6ZjFfaUNTTE5qQkJXeDVmcGlGYnZQV0Q0UEFBM3I0aklOblM2QTVTUi1KbFJaeE1NcU9ya1B4bXp3S2JTU0pqZlAxV2pMckVpY1kzREt5NGl0MERGWkJTYVNRT1lzWk1BRUhHVHN6eGJROGF6SGpIVkdRdnRGZV9peXNfUjZvaDRQOVIya2tIUkdwUFd1NnVMSmhzS2JvRTEtQVpHMnZSZE93MVNLUzZvYV9BX2c?oc=5",
+          "publisher": "Alaska's News Source"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Alaska",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-12T11:12:55.527494+00:00"
+    },
+    {
+      "id": "disp-2026-12-73973",
+      "slug": "fried-bologna-sandwich-named-grand-marshal-of-tennessee-town-1797073973",
+      "title": "Fried bologna sandwich named grand marshal of Tennessee town's holiday parade",
+      "summary": "Fried bologna sandwich named grand marshal of Tennessee town's holiday parade Action News 5. Additional coverage confirmed by StateScoop.",
+      "implications": "Directly impacts Tennessee regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "TN",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Fried bologna sandwich named grand marshal of Tennessee town's holiday parade",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ1VKNGtjeVRDeUFuNWUybC1keEwxSzgyVWN5d0pHRF9mVUZjZ21uOVVzT1N1WkxndHVNT21XVzFwZWdTc0pBcGlZdTZPUndzbEJieUUwZk50dXo2T1hqUmZYSU9uTjZwdV9EeW1ZT1F5YXQ5YWJOUE9FYWRJajQxYU8zQ19zeGREYWN3dlctZHFWWHRqME1QSzcxZUJVeU1IN0tzVWZFeHRDeWpoR0NEM3phMVFBZnpESmxr?oc=5",
+          "publisher": "Action News 5"
+        },
+        {
+          "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjQtUzNlbWh1ZkdFLURuSzYzMjFZbE5DSnVqODdBNmZGOGVPWmw1ZlFqRndqQTkwNE01TmpUdFhHSzVtYXBsVjA4czAyY2dGQi1KRExhMldzMnFZR3UtQXlDWkFoVHZpYS1HOTdlNjRKejZKMVJIY1pJUnVkVEVoVGpvTFBlSV9EcEJyTXNGM29KOTdvdENBUjNxanRwWnFNT0E?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "Latest on nurse's death at Tennessee prison",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdElpaTlWczd0LTAydDhsSnRkUk9RMkdWdFRoVktsQXhJZ2pPQXBrYnFrbjdqUVJ3QmdNRzR2dnVLMVloZ0xZNXZiU2NxTjlpYjU4N3Q0M3d1VVVwVGY0YmhSTVdQZDBibzNCdGNzVmpkaTlvb21TdVQtb20taVJKMA?oc=5",
+          "publisher": "WRDW"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Tennessee",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-12T11:12:53.820337+00:00"
+    },
+    {
+      "id": "disp-2026-12-73972",
+      "slug": "spanberger-announces-her-ai-legislative-package-in-alexandri-1797073972",
+      "title": "Spanberger announces her AI legislative package in Alexandria",
+      "summary": "Spanberger announces her AI legislative package in Alexandria The Alexandria Brief. Additional coverage confirmed by Wisevoter.",
+      "implications": "Directly impacts Utah regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "UT",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Spanberger announces her AI legislative package in Alexandria",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMkMzVFBRUU1vZ1NwUlpacWxnTUVFOGxfZjNtYllFd3pyblFBSUNZOF8wZ2ZYc1JJWWhoaHkwYW52Z3dya044RVFZRGtkdVNyQUZZUTUzUHlFOVF4WjhZNUJ5dWNqTnZSMUYxb0RGa0tUZzhoSmRYRjdKSHhLSnpBZFM1TU1IYnNnN2Q3bHBfOFQ1blhZNWFQbDln?oc=5",
+          "publisher": "The Alexandria Brief"
+        },
+        {
+          "title": "Utah Child Safety Campaign Shows AI Chatbot Advice Given to Children in New Ad",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkJrLWowYlFCdHgyNHdFbHVmc2g0TkxOS2pnbmM4N2JTOV9udEVXY1JiR2J4M1ZJenk3elptS21ZOFlGT29TU1gzcGFLQmpNZXhFM1pOU0lsMzBVX0thZ0ZZMjluN0FnaEZ0MHJYVHd3Qk1VSmROYnI0OEY3U3Nmdk5aZDA?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "Utah’s Clean Power Pushes Geothermal Fix for AI Data Centers",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc2Nudm93YVpFaks5UW9mZkprUkpITWZuU0NxUV9xMVpFSm1mNHNka2xBb3I5cWZuckVMZG1OZHkzLXFoQjF4TERIRGF6V0tNZXZHUWRyUHphS0dqUHNJUzVZM1gxeGZYYjNFVG1GaTRsZmxBSVNPS2VlZVJVVDNSV3BZenhITmtFY2c?oc=5",
+          "publisher": "JournalArta"
+        },
+        {
+          "title": "Utah County data center ordinance draws concerns over possible vote",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV1VfcThiQ0RFbElSUWhKY3lyOC1XcUoxU3p5dnRJbmp2Wm9NcktrVHRzazNjSkFLZ3MtSnFuOFYyZEFvT3NzRmlvaVdHZnBldjg0QmpiSTNGT3hiQ3FVRWlreVlKYlVYSU13V1ZjTnZhMFB4M1p2UGEwNWczU1FwUHN5NnU2VlhFSkwyUVhnUElxdnZPOEEtdG5CMU05VDE1TWVVMWk0RQ?oc=5",
+          "publisher": "KSL"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Utah",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-12T11:12:52.164776+00:00"
+    },
+    {
+      "id": "disp-2026-12-73970",
+      "slug": "virginia-gov-abigail-spanberger-democrats-unveil-legislative-1797073970",
+      "title": "Virginia Gov. Abigail Spanberger, Democrats unveil legislative agenda to regulate AI",
+      "summary": "Virginia Gov. Abigail Spanberger, Democrats unveil legislative agenda to regulate AI FOX 5 DC. Additional coverage confirmed by StateScoop.",
+      "implications": "Directly impacts Maryland regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MD",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Virginia Gov. Abigail Spanberger, Democrats unveil legislative agenda to regulate AI",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QcjJxdXZLYWdfa0Q2cVduLWlmZXVHeDBWOFhBOEd5UDhEYW1HZGFkQ21BMGRsTGluMnNtdnRFT3pacHRpMFhlUm4tN01WdXdrenhDZ3JIVkt2Unl1aXfSAWNBVV95cUxPd05BWE93RDNqVUcxWU1QSHNSdXhSTzB5WGJfQkplS3g2ejBQR0tGQ2pDWFJpX1ZyQmZLYVJra082djl3VkpiODRrOTJ3R01uOXN5TWYyVVprMW5jTXA4YVY2ZlE?oc=5",
+          "publisher": "FOX 5 DC"
+        },
+        {
+          "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjQtUzNlbWh1ZkdFLURuSzYzMjFZbE5DSnVqODdBNmZGOGVPWmw1ZlFqRndqQTkwNE01TmpUdFhHSzVtYXBsVjA4czAyY2dGQi1KRExhMldzMnFZR3UtQXlDWkFoVHZpYS1HOTdlNjRKejZKMVJIY1pJUnVkVEVoVGpvTFBlSV9EcEJyTXNGM29KOTdvdENBUjNxanRwWnFNT0E?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "The Latest: Senate passes bill to avert government shutdown, sending it to Trump’s desk",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQelR5dWJoNThiYWVaaHBnZk8wYk5jMTdKbU1nckdDcE5MQkpwVHFDTTZEWVBTUFJ6NWZuZC12MUNKajFaOVlOcVRndXE1c09vX0dfZk9xY2ljUGNsTG1wWE1teFRBaDlOTWZ4Y053aWhEQzhwLUo5OW1wOV91QmZBLV9mSmowaHVKU09kLWlBWHYxNWVGNHBMWFJIT0syNVVtMHZQN0lYQzA5NHkzcHBnbzBTeHhVY0ZEc2c?oc=5",
+          "publisher": "WHEC.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Maryland",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-12T11:12:50.348430+00:00"
+    },
+    {
+      "id": "disp-2026-12-73968",
+      "slug": "newsom-pushes-tougher-ai-rules-and-cybersecurity-protections-1797073968",
+      "title": "Newsom pushes tougher AI rules and cybersecurity protections before leaving office",
+      "summary": "Newsom pushes tougher AI rules and cybersecurity protections before leaving office Washington Examiner. Additional coverage confirmed by KNKX.",
+      "implications": "Directly impacts Washington regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Newsom pushes tougher AI rules and cybersecurity protections before leaving office",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTFR4SnRmS201dW5vSzJpUmViVkNDSXd2TGVjSlhZRk8ycmVvdVhnUzBOZ3hwbkpFZl81cEJMN2JPS2tBNnFzZWpOcExRX0dDZWlpUWpFMmxQbmZjcVhncUltN3FPWVFfZm5oeEFKTWNIYWNuaEdpay1pQW5yV3NlSVZYYlk5QUZ5VnVnU20xNElDa3NyZzdOZ0x3aUh6S3g3OFgzY2hfMVVrT3ZXdkk2cDJfdEd0TWJHNXo0NjlNUGR4eVE?oc=5",
+          "publisher": "Washington Examiner"
+        },
+        {
+          "title": "AI campaign ads test new laws in Washington, Oregon",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLUFLNzQtMlBDdDZvTW9OVElfbmZZVlJSVGFQT0lmazlZNXhVbHBpNDR5OHAtb1pESnNvX001TUV0U3hLM01WN1JaOF8tdVFKb1d5TTR5SmFVc1VFTVFSUjFxQWpQWERtQ1JuZEdmR2tuOVFWRVVJWUhJYjV5eE9UcnNISEUwMlBZeEZ4MDU1a1QwQQ?oc=5",
+          "publisher": "KNKX"
+        },
+        {
+          "title": "Senate Democrats propose creating a joint select committee on AI",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcVBySl9vcnZFd21vbmlTU1lHaW1YYUxnNnhZcDE0ZHdpa0trU0l4OXRSaGxvOVBIc2VlVWwyT19UbVliVDRicXFBYU9nd2htNEpLV3RzUzJsQi1QMG1Lc0J2T21KNUFreUlfVFN2U3FFQjg2ZnR1S0E4anhNb28yRllPcWE3REtRY2RTS3E3WnRfQTZQQ1BlcHdMa3ZOaTJuZUI1MUJiWQ?oc=5",
+          "publisher": "The Washington Post"
+        },
+        {
+          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaXp0bDVGR1l2TUFvX3RCMmtwck04dnlQamM5U0pfWGJUMVdka1BJcW42S0lZb2lTbkgtaHppYkw0eDVNM29UMVQ1eDhCVGVrbGFTaXRPQ0JaUjUxQ3hGMElxYVJ5M1hFUUFZQjVlQkZ2U2haSTlIQnpxN1A4d3hadkQ3UVBrWkhYLU51dGZsbULSAaQBQVVfeXFMT2FlYXJPcFZienVBT21XdVZ3QnBjenpSVkVNRDRQMzBzSUtuazFlZ0ZYT1ByWXFORDRiMWRIck52Sno0NjE3bGhrNHljcTZ1cFBrbGV1WFVZZGJJYnlUTmVOeDRfS0NJZTJqYnl6Ym0wXzdublVLcUxfVTRjdlNZUE4yM0xwdkFtd1BreHNQVml0MGpHVVdneUprLWhnUWozZG1sRm0?oc=5",
+          "publisher": "WDTV 5"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Washington",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-12T11:12:48.707627+00:00"
+    },
+    {
+      "id": "disp-2026-12-73966",
+      "slug": "anthropic-and-employees-gave-over-600000-to-illinois-campaig-1797073966",
+      "title": "Anthropic and employees gave over $600,000 to Illinois campaigns as state adopted AI rules",
+      "summary": "Anthropic and employees gave over $600,000 to Illinois campaigns as state adopted AI rules Superpower Daily. Additional coverage confirmed by Chicago Sun-Times.",
+      "implications": "Directly impacts Illinois regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "IL",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Anthropic and employees gave over $600,000 to Illinois campaigns as state adopted AI rules",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdElWYlplT2E2dUVnU1lUQ1RCeVdwODQ1Sk54NC1xdlh1VC1HYi1MQVViaXZISEdrWnVuc0UzeHc4OW1GRE5qUXIycDMwZ1JEMHJ5ZkJIdjN0VGN4aS16Q1Z3UUstYmxnbUswVng0NnEyaU9uM2NybjdBWlRPTDl1ZmtERW9KVVZIcWJnekVKbXR0NXVtcy1nU1VWQXhmNzFJdHZSSVlzdE1sUXJNWV9iNXpNaF9LeHc0Q19SZGY3ajc?oc=5",
+          "publisher": "Superpower Daily"
+        },
+        {
+          "title": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNHRPWS1ZTWdEbHdBX0xUcTZneHg4ckppYk11WmotRlNpdWRXY3hUVTJSbkpuSWJSZXV1amY3Q0tNYlJ5Tld5cURxSmI5Y2JxQ0pkY1dOQlR6aGFrYmtBeVhvbjVNOVVRN2FHWnVoTkE0aHc2UFYtZW40RGhjd1YwQjVmWm4xOFM2OUZ4OEZTa2Z3RjJXbFhaY3pDcUxvandxSVY2QlBpeUkwMmY2Rm9ZTGEyYTJjN0pPMW53M2F3VlJITVhocmFJTmJaTnFsbWxXY3pmTlNocmpfbjQtRVpPUFd5Ymg2VlNKVHZmYURyem4yMTIwSzVXN3R2UXo0UjJxYXRvSUJvOWV5X1FaUXZYeUpB?oc=5",
+          "publisher": "Chicago Sun-Times"
+        },
+        {
+          "title": "Illinois Laws Passed in 2026 Take Effect January 1, 2027, Covering AI Safety and E-Bikes",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVUxnRExWRzJ2T2xIY1ItSXJPZGJYc1dpeE1kOGxMaF9ZWFoxMm9wWEowSVNJMERIYS1fZ2h6OV83X3RXQTFXanhBNTN5WkVlSFk2dTljZEN2UnhaNENjcWVQRGRidVdwZTBtRFl4YzN1X2pHM21xNGdlSFpEbDExdktIYWhDTW93ckFJ?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWnhSZ2g2UXhnM3VNd2tfZkF3azctbDVoeThaTzF1UmZpMm9pbzdteG5ZUEFobmdwTF93SFVFV2lMdTlod2dFVmNtM01mR1RkV2NiZWs1RGVSUURHbzFjOXlZUU5EVGZpcHVCMlR3MnVqamlnOFRUWkpURE42eEh3RHh4Tzg3Z9IBiwFBVV95cUxQVXZtZ2l3NGFDX3AxT1UxM21Zc3JMQW9ZZEFscllDdUhYQTZOaVBUYXlaRm5tU3RJLVhuQ3d1UWRfWmNGZEJqVlNyRkNNX0ltV2NJckpLSFd4YUM0d29PV3dHX2ZpU2dmTHRhdzkwSzZpR3VPTTZGRExOeWtlcWE5SHg3aTh5aVlVaEY0?oc=5",
+          "publisher": "CNBC"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Illinois",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-12T11:12:46.973562+00:00"
+    },
+    {
+      "id": "disp-2026-12-73965",
+      "slug": "a-draft-bill-ohio-lawmakers-are-discussing-would-put-rules-o-1797073965",
+      "title": "A draft bill Ohio lawmakers are discussing would put rules on taxes paid by data centers",
+      "summary": "A draft bill Ohio lawmakers are discussing would put rules on taxes paid by data centers WOUB Public Media -. Additional coverage confirmed by WLIO.",
+      "implications": "Directly impacts Ohio regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "OH",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "A draft bill Ohio lawmakers are discussing would put rules on taxes paid by data centers",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdkNBTUFJTm83em9WTGlyVVhPdGpvNlNsc0hfd1drUkhFX09wSzlZaVhZYy1MMDljU2pTdlhpT1lBaEZRSnZSR09lOEJ6YjMtR1BSVnY1Z2hmaHFKZnI5dEJDSVhPUWZWM3NUTnBENmpPMzFlRW5WZ000bWlxME1KSnFnaktrUQ?oc=5",
+          "publisher": "WOUB Public Media -"
+        },
+        {
+          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0hPS3ZlallZbER0MHU0enNMSVFRTVk4NWp0WElvUlotVnNBdXlYSlk0cFl0ZUl4blJZQ3ZfU2w1NUdsUHhzUi1qSTgwRmlzcmdteThHdnpFYzBkMXBlMjhVelZDNGFhNFhJdmpqYkt6NmxLQkZRenkyVUE1N2t6WXg2SXNxb3E4SW9XRjg1N19hN2NkUTlTdEx3YlBPaGZX0gG0AUFVX3lxTE84T3BTVzRIQVdJSHVQT21STWUzZXVHUjY0TUhsdl83T1E0WWxTMU41SG82YTJwLUx3OFdqSzJ2R1B6OUl6WmFNVTM0eHZSTzJVdlRoWXA4X0VDQ2NjcDUwSDFENmFTWUlYQzNqbGVDeGhwVFFMSkllUU1KeXN5X0tIeTlOVFBDbW0tMFZvLWhHN1dWdEo4WHBScXNrbFdWN3p4MFM2blMzZXBPampEMTkxMU1LRQ?oc=5",
+          "publisher": "WLIO"
+        },
+        {
+          "title": "Hawley bill would pause new AI data centers for one year pending guardrails",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR0ZNMExHRE9NcHhkaUxhZUtBcVRwMzJvaDUzS1d0Zy1jeFJJVjhNbHZqcmhtVF85RU1qX0JHU0t2ejZRTVVEdkE5VFZSQ3dieGsxNzVfTUh6aE05cmVtT0NpbVlVTWljU1Y3U2JldlRkcm9ySWtPVGRNNVdmTXhEU1RjRE9nQUNiNVdyZkl3U0hCTjJHZkwyYlNZSUpXcWpVb3ZDSk1vM193c0U?oc=5",
+          "publisher": "Washington Examiner"
+        },
+        {
+          "title": "Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNDZUMlNuMnlmY3hkRjFfTnFsZVl0SkpGYmtCMFFIa1c0MV9nbHRUbzI4OXlqZXRmakRQbVluX3hMeGYzam00VnRINm81NDNRNWs1RjZyQU9qR3dscTNPVlExU3FCbk9hTzhJN2dlTkpkTEtVdGk3WVBSRTFaY2xDcGdjUDFZdVg2VlFv?oc=5",
+          "publisher": "CyberScoop"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Ohio",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-12T11:12:45.305829+00:00"
+    },
+    {
+      "id": "disp-2026-12-73963",
+      "slug": "data-center-concerns-prompt-local-petitions-1797073963",
+      "title": "Data center concerns prompt local petitions",
+      "summary": "Data center concerns prompt local petitions VTDigger. Additional coverage confirmed by The Hill.",
+      "implications": "Directly impacts Vermont regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "VT",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Data center concerns prompt local petitions",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORXZZcGstSXR2YkQ3SkdMWTVqUGhKZktxWUh1V1JrOTlZZHNueGpIUlN4bGlqWFYyUlEtZG1FdEkyLWdBOGZTU1ZzQUZsQldSOW1NellvdGowWVAyRjgwSm03OGZNSFpFXzM2Q1NkSTZaR2VvczRjT0RpNWpTcjdRT0lB?oc=5",
+          "publisher": "VTDigger"
+        },
+        {
+          "title": "GOP lawmakers signal opposition to Hawley’s data center moratorium bill",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mS0xBa25KMkhTUzcwWXppcEJUekZMLTF1YjJ5b1ltYXlwb2x6QTVva09XbzFSeDlaTDFXQkJXOEpNWmNHUElBak9mS1g0Wi0zRjlOZU9MaHhSNUNsVmFKU1p2bkhDc1E2QzFaeFU5MnowaDJaSzVTYVNLd3TSAYIBQVVfeXFMUDRLcUxFaWx2YmNmM2FXSHBvZFJYdE1NbHhSVVljWV9taUZjNEZQajlVbmEzWHBybkx2a0ViT2NZbEFkUkRBQkl5TmJKYUo5bkszejRhS0RqQ1htc3FhSW0yRkdkSmo2X2RmMlBQdUp0UURDNFBTQkRNQUNyVFhRY3Radw?oc=5",
+          "publisher": "The Hill"
+        },
+        {
+          "title": "Democrat Scott Peters Calls AI Data Center Moratoriums \"Lazy\" as Hawley Proposes One-Year Pause",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY0NHc2kzdmJTTzJ5RlRsWFhfZC03TnMxMFdpSWd6Y2VfNDVEN1Rtdm90d3BfaUVtVFhjNkxZS0lzR09OOXRaTEM1SVJZbVhHWnFLT2dFa0MxV1pXV202VUZGNmRiellCTTRtNXNUcGtkdXFWdUU0eTc5VHBiVUtCRi1sMmNCREJL?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "Hawley bill would pause new AI data centers for one year pending guardrails",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR0ZNMExHRE9NcHhkaUxhZUtBcVRwMzJvaDUzS1d0Zy1jeFJJVjhNbHZqcmhtVF85RU1qX0JHU0t2ejZRTVVEdkE5VFZSQ3dieGsxNzVfTUh6aE05cmVtT0NpbVlVTWljU1Y3U2JldlRkcm9ySWtPVGRNNVdmTXhEU1RjRE9nQUNiNVdyZkl3U0hCTjJHZkwyYlNZSUpXcWpVb3ZDSk1vM193c0U?oc=5",
+          "publisher": "Washington Examiner"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Vermont",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-12T11:12:43.667073+00:00"
+    },
     {
       "id": "disp-2026-12-45482",
       "slug": "ai-credit-decisions-in-2027-what-lenders-still-have-to-expla-1797045482",
