@@ -19,7 +19,7 @@
     <meta name="twitter:description" content="Real-time multi-source intelligence on AI policy, campaign deepfakes, federal directives, and state legislative action.">
     <meta name="twitter:image" content="https://usaipolitics.com/og-image.png">
     <link rel="canonical" href="https://usaipolitics.com/">
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="robots" content="noindex, follow">
     <meta name="keywords" content="AI politics, artificial intelligence legislation, AI regulation news, election deepfakes, AI policy 2027, state AI bills, campaign AI, AI lobbying, data center politics, US AI news">
     <meta name="theme-color" content="#050811">
     <link rel="icon" href="favicon.ico" sizes="32x32">
@@ -2518,7 +2518,7 @@
             const input = document.getElementById("fade-email-input");
             const status = document.getElementById("fade-sub-status");
             status.style.color = "var(--neon-green)";
-            status.textContent = "\u2713 Pro Access Authorized. Intelligence credentials dispatched to " + input.value;
+            status.textContent = "\u2713 Staging preview: no email was sent.";
             input.value = "";
         });
 
@@ -2527,7 +2527,7 @@
             const input = document.getElementById("subscriber-email");
             const status = document.getElementById("subscribe-status");
             status.style.color = "var(--neon-green)";
-            status.textContent = "\u2713 Enrolled in daily briefing.";
+            status.textContent = "\u2713 Staging preview: no signup was recorded.";
             input.value = "";
         });
 
