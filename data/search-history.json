@@ -140,6 +140,21 @@
       "id": "global_eu_ai_act_transatlantic",
       "last_run": 1797103923,
       "last_query": "EU AI Act Brussels transatlantic compliance US tech companies trade impact"
+    },
+    {
+      "id": "global_us_china_ai_competition",
+      "last_run": 1797150732,
+      "last_query": "US China AI competition export controls Commerce Department semiconductor sanctions"
+    },
+    {
+      "id": "global_nato_defense_ai_doctrine",
+      "last_run": 1797150734,
+      "last_query": "NATO autonomous weapons defense artificial intelligence treaty Geneva consensus"
+    },
+    {
+      "id": "federal_procurement_gov",
+      "last_run": 1797150734,
+      "last_query": "OMB memorandum federal agency AI procurement governance requirements"
     }
   ]
 }
