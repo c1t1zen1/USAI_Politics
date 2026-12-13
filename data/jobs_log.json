@@ -2,6 +2,84 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-13T21:49:09.235298+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Is AI hacking it? Cybersecurity vulnerabilities are multiplying",
+      "details": {
+        "slug": "is-ai-hacking-it-cybersecurity-vulnerabilities-are-multiplyi-1797198549",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T21:49:07.446663+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Kentucky U.S. Senate Election 2026: Latest Polls",
+      "details": {
+        "slug": "kentucky-us-senate-election-2026-latest-polls-1797198547",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T21:49:05.607781+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Who Pays for America’s AI Race?",
+      "details": {
+        "slug": "who-pays-for-americas-ai-race-1797198545",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T21:49:03.770249+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Indiana University Expands AI, Health and Defense Research Partnerships",
+      "details": {
+        "slug": "indiana-university-expands-ai-health-and-defense-research-pa-1797198543",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T21:49:02.036056+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack...",
+      "details": {
+        "slug": "ai-chip-export-controls-added-to-defense-bill-with-days-befo-1797198542",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T21:49:00.436011+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI power bomb hits Texas",
+      "details": {
+        "slug": "ai-power-bomb-hits-texas-1797198540",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T21:48:58.857510+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: DC sources not AI-politics related",
+      "details": {
+        "state": "DC"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T21:48:57.231425+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: AR sources not AI-politics related",
+      "details": {
+        "state": "AR"
+      }
+    },
+    {
       "timestamp": "2026-12-13T08:32:14.927734+00:00",
       "status": "SUCCESS",
       "topic_id": "federal_procurement_gov",
