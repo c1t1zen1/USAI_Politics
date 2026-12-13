@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-12T19:32:03.881286+00:00",
+  "generated_at": "2026-12-13T04:35:29.288579+00:00",
   "stats": {
-    "total_dispatches": 162,
-    "verified_sources_count": 602,
+    "total_dispatches": 168,
+    "verified_sources_count": 624,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,248 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-36529",
+      "slug": "newsom-wants-california-ready-to-pull-the-plug-on-dangerous--1797136529",
+      "title": "Newsom wants California ready to pull the plug on dangerous AI",
+      "summary": "Newsom wants California ready to pull the plug on dangerous AI The Mercury News. Additional coverage confirmed by Independent Voter News.",
+      "implications": "Directly impacts California regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "CA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Newsom wants California ready to pull the plug on dangerous AI",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWHBjRnVfaDlta05zY2JOWklTeC10QVR0b2pIbW5uU2ZyQ25ESFd4aXlCbkV6dkh0X1doZ3F2MGxmdHN2VnNVblB6QUhPRkkyNGMzVjYzYVd3QXBaY3VpcDF6TjNybWNvUWdMVWxhdEdBQWlFSkg1Q3p2MnBoelZPNTJ0M1ltNDloN0U5Tld4dllGcWlNS1pJc2pNM1A4YWZVUjRXTg?oc=5",
+          "publisher": "The Mercury News"
+        },
+        {
+          "title": "Could California Pull the Plug on AI? Gavin Newsom Signs New Executive Order",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XQ2VUR3RUTzZMYU9zZ3BScEMzdURPZ3gzdVViWTVtdWJWZHllZk1UODBtMDdLV0laTlc5S2lZcm9OWVBhemM3ZnEtX3l5Q01qbGtrbEEzeU9SY0ZCNkozYzBhcTltNjNkV0FvcnptMWN0VThnNXc?oc=5",
+          "publisher": "Independent Voter News"
+        },
+        {
+          "title": "Newsom pushes tougher AI rules and cybersecurity protections before leaving office",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTFR4SnRmS201dW5vSzJpUmViVkNDSXd2TGVjSlhZRk8ycmVvdVhnUzBOZ3hwbkpFZl81cEJMN2JPS2tBNnFzZWpOcExRX0dDZWlpUWpFMmxQbmZjcVhncUltN3FPWVFfZm5oeEFKTWNIYWNuaEdpay1pQW5yV3NlSVZYYlk5QUZ5VnVnU20xNElDa3NyZzdOZ0x3aUh6S3g3OFgzY2hfMVVrT3ZXdkk2cDJfdEd0TWJHNXo0NjlNUGR4eVE?oc=5",
+          "publisher": "Washington Examiner"
+        },
+        {
+          "title": "With AI fears rising, California legislators take lead on bills to address safety measures, create 'guardrails'",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS0RHN1N4Y3JxZXVaSFF0M3hHMmJNX0poWHdRM19YUmxYT0hsN0dBSmxmLUZPemYxSjZGaElYOWoxZ0JpaENZaHcxcV85V29Wa0d1cmRMY25BRjVENjQwb05xbkxDQlhQUUFYbktZaGQtaUI1b2xYeVZjVFhlYVZhY2oxMHlibGZ1SjRPenZrZXFFcGpvdTRHeEE4WFJsTDJLaGhMSg?oc=5",
+          "publisher": "Times of San Diego"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "California",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-13T04:35:29.288301+00:00"
+    },
+    {
+      "id": "disp-2026-12-36527",
+      "slug": "map-shows-states-removing-tax-breaks-from-data-centers-amid--1797136527",
+      "title": "Map Shows States Removing Tax Breaks from Data Centers Amid Backlash",
+      "summary": "Map Shows States Removing Tax Breaks from Data Centers Amid Backlash Newsweek. Additional coverage confirmed by WRDW.",
+      "implications": "Directly impacts Georgia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "GA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Map Shows States Removing Tax Breaks from Data Centers Amid Backlash",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2FXeU1aRHkzeEVTVUZtU0VlNDFGTGlYbmhYX2FQa0k5S0ZCMGVLdy1jaGdpelc1czNRN0Q4UVItSUNMeURWNnFPTUVSZmpUOVdNaFM2aXd6TF9VUUZNN1pMSnBPY2p4NmhnUGVvVWxrR2dCZXhLQWl0VFBYSkZ1R3ZPR2lfZ1A5eFhUaGljOTNIS0s2ZV9hX1RGU3RmcVRXZzVsTg?oc=5",
+          "publisher": "Newsweek"
+        },
+        {
+          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWkdWdS02ZWhrUzIzUXVpdXdfa1h0SWFVOXFBd1BweWZpQ1FCUUtoNkNNVjBYT0xBVGRzemt1MG1XUWVHRzRZZWpNakl4WldLZXFtbFVNU0dERHFlSEZCT3FobFY1cHNacHRfQ1diVkh3WGw4czdUWWVVM3R5NGJBRHpWaWRKT2l5UjV6a0l6QVDSAaQBQVVfeXFMTXlvUno0LS1OUWRvc1ZjNXBES2NaVUVFQ3VlWjJtUGF4TV9RclM2R2hOSlJCY29UOGJSN0tjbTZtWElORXBmVVFKLUJrbmlMd2MzM1FNbXhobzlSdmNvZHFGdEZzOWU3NDY4WTZsNWVTeWRPNmxjOUs1aUNadkdxb3hhNFBPSlVtUWkyR1ZvQzQwSktUTk45ZlZ0WlFFem1qTi1xUjM?oc=5",
+          "publisher": "WRDW"
+        },
+        {
+          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcmZCYVVkeURPUS03MzlMeGFrUnpPaWJxMU5HdTVDZkpreGEzbkExeVNwVmpFdnMyM1RCSEozM3JDMjVOT2VDU1lZYzZrTkRDekxkN2otN0Jrc1VSTjk5SUZpc0tzMHhRTEoxYTRBVEtfRnZtaWZWak5lYUtvT2dxYWlLU096YTd4THg1ZEpsbUxIc3JvX2J3Mg?oc=5",
+          "publisher": "WALB.com"
+        },
+        {
+          "title": "GOP lawmakers signal opposition to Hawley’s data center moratorium bill",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mS0xBa25KMkhTUzcwWXppcEJUekZMLTF1YjJ5b1ltYXlwb2x6QTVva09XbzFSeDlaTDFXQkJXOEpNWmNHUElBak9mS1g0Wi0zRjlOZU9MaHhSNUNsVmFKU1p2bkhDc1E2QzFaeFU5MnowaDJaSzVTYVNLd3TSAYIBQVVfeXFMUDRLcUxFaWx2YmNmM2FXSHBvZFJYdE1NbHhSVVljWV9taUZjNEZQajlVbmEzWHBybkx2a0ViT2NZbEFkUkRBQkl5TmJKYUo5bkszejRhS0RqQ1htc3FhSW0yRkdkSmo2X2RmMlBQdUp0UURDNFBTQkRNQUNyVFhRY3Radw?oc=5",
+          "publisher": "The Hill"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Georgia",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-13T04:35:27.568756+00:00"
+    },
+    {
+      "id": "disp-2026-12-36525",
+      "slug": "data-center-tax-breaks-in-pa-and-other-states-face-repeal-as-1797136525",
+      "title": "Data center tax breaks in Pa. and other states face repeal as lawmakers cite voter anger",
+      "summary": "Data center tax breaks in Pa. and other states face repeal as lawmakers cite voter anger PhillyVoice. Additional coverage confirmed by Gray TV.",
+      "implications": "Directly impacts Pennsylvania regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "PA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Data center tax breaks in Pa. and other states face repeal as lawmakers cite voter anger",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRG4wMTNLX1V2NUN5WmZ5MmxKazNEVkNHNVdwLWo3T2U1cXhjdkdpTlBwaU9vYkNnb1lYclNJbXlCU0tSZC00ZWFiejFlWWh6MklLbFFJaXBCaEVkMk9Gdmh5cDdMUlRaSFplNFhJc01pM1g4dV9YYkJlX2NFR0VVZVV1NzVERXAtMkRB?oc=5",
+          "publisher": "PhillyVoice"
+        },
+        {
+          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1ZVNWRtNDc0NEhCem5jLWJVWUtrdHhfdEZUSnhkemhmT1FrRDN2S3J4eHJEMFQ1Sm0wTVZnSlV4d05DdUlmUkpDVlJIM3hxd3duTW1IeE90WDZQVU1PU3JyTGhIbGQtZzBsNGJzalB4ZmtqME55aGhoVTkxRFhvSS1URkFhRnhJWF80SjdEdkRlb0MxbjhPZ0hnNWhJQU5YMHRGcw?oc=5",
+          "publisher": "Gray TV"
+        },
+        {
+          "title": "Burro Raises $30 Million to Build Robots in Pennsylvania",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQkJaeDlUbVNwcE5TX3ZNQnZ3ZXFLbWtIbUpTOHV5WThQUDkyWkxGSmRuNEVZRHRVRExKMlpaZWxmLVNPVGpXT3l5SFZfdmNJZVRwUURaU0VHMFNDUkZCenh6TzE4UHRjSHZwbWw4TFZOZWd2aWljNTVYSUpiM1NLd2pXSDR6T3pFbmNmamx4Yw?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "Obama Urges Focus on Public Trust as Talarico Calls to Scrap Senate Filibuster",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUTdEMlFSZXFEeUY3enIwWVdMMlR1b3JieVBLWXlIY2d2ZTM5QzYxN0NIbVlhOUdHVW1KOTh2WXBlYW5FSlFwSGc5UTk1aEFxNzBhT2dkbE1yTGdtcWFyQ19yNk9fX05Dbm9YekxEUUhYVUVoZUlfVHBycEN0cTFoOFlQdjg?oc=5",
+          "publisher": "Latin Times"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Pennsylvania",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-13T04:35:25.962544+00:00"
+    },
+    {
+      "id": "disp-2026-12-36524",
+      "slug": "elizabeth-warren-calls-for-jail-time-for-ai-executives-whose-1797136524",
+      "title": "Elizabeth Warren Calls for Jail Time for AI Executives Whose Models Hurt People",
+      "summary": "Elizabeth Warren Calls for Jail Time for AI Executives Whose Models Hurt People Wisevoter. Additional coverage confirmed by Lawfare.",
+      "implications": "Directly impacts Iowa regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "IA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Elizabeth Warren Calls for Jail Time for AI Executives Whose Models Hurt People",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOUkVUZ0l1RjVQSHNYcjdkSFBoa09kMnRrYjRYYVdZWWd6eVFFNGxDU0MtRElsMXgxUU92dy1GQkNHeXZ2R2Noa2wwVTRDMllfbUV2ckVDT3R3UzhubnVuVTBNZlFMaGM4blRtSHJmb1R1Y1cwcjBLVmpsOTA?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "What the Blue Wave Means for AI Policy",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5",
+          "publisher": "Lawfare"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Iowa",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-13T04:35:24.380549+00:00"
+    },
+    {
+      "id": "disp-2026-12-36522",
+      "slug": "25000-kaiser-nurses-plan-short-strike-over-ai-1797136522",
+      "title": "25,000 Kaiser nurses plan short strike over AI",
+      "summary": "25,000 Kaiser nurses plan short strike over AI The Mercury News. Additional coverage confirmed by CappersPicks.",
+      "implications": "Directly impacts Hawaii regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "HI",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "25,000 Kaiser nurses plan short strike over AI",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcFZGeUotaWZqbUFYTFFGZHRrbFJqSEcyazRudlBWdjlGS3l1VjlRQTZqejRYSnMtNHhXTTYwVnVlN3RaVDFJUkN0bm4ySUpuM3ZyVWMtV0xoSUVKa0l6SzU1dnJORlVPS0hoamtQLUtCMDJvZUE2WFM1TnJBRGJILW1vTWJzcEhjWW1WTzB3?oc=5",
+          "publisher": "The Mercury News"
+        },
+        {
+          "title": "Southeastern Louisiana Lions at Hawaii Rainbow Warriors AI Computer Pick & NCAA Basketball Prediction 12/12/26",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdE9HTlphV3hyaTU4ZGZpYVB0bXJlWTI0bmt2dVdrejdEOTAyUUxLTnR1ZlI3S1h4WUF3eTRwOXhrSUtzbFFnclQ5WmJmb3c2eTBWdVhHUUIxUDMxYWtxUTlyZE5LNUZsMVhCSmdYMUJwam5UVXJNWFRjTEUzRG84ajk0YzR0aEN6UEU5Rzl6c1JhcWE2SE9ZM0VKOHdrOWctaWs3OGd1SmEzb1JKMVkxYlNXb2dET0VOUUwteEdvWGtybmpESlJxZGtSOC0zM1JIa0NraFZLR1djbjhyS0Ewd0pxdmNaVzdsUE40?oc=5",
+          "publisher": "CappersPicks"
+        },
+        {
+          "title": "Hawaii and PACOM Pilot AI Program to Monitor for Bioweapon Threats",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd1BVYllOYzVITWx2anRuT1RrTnM0Q2ZmX1hFeXVrQnVsNXotdFRibEs3ZXBVMFF2a3UzUjhSeWgwbWsxdzZoT0tOam9GNkRNc3FwTnE3VXdEc3RGM0tlUE05NEdTTF8wVDJQd0o4bGpyUXotVWhFZHdob25rRlEtT1FR?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "Hawaii, PACOM use AI to improve early detection of biological threats",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTZ2eGNrVzBUQWxoQVdUMWo4c0oxR01qSDFISTZkNG9XZDd5dm1QV2R0Y0J4dExtaHlzR2t2X19PN2R0c0MzdjVjS0pQRG9iRmZYRnhTQkRXaV9BbnhpQWJhNzRjel9nMURDdy1KcGExYnNieTRMT1hwYWpycUF4a0t0dllKSXhWYk9qRDdrMWY1cDQ2VjhnYmtwdFNmdTFvR0dnSFN2b2tXSVJHanJzZVZRcWlCOTZoX0tsNTgtWW8?oc=5",
+          "publisher": "Honolulu Star-Advertiser"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Hawaii",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-13T04:35:22.835134+00:00"
+    },
+    {
+      "id": "disp-2026-12-36515",
+      "slug": "letourneau-president-steven-mason-joins-christian-colleges-a-1797136515",
+      "title": "LeTourneau President Steven Mason Joins Christian Colleges at Anthropic AI Ethics Meeting",
+      "summary": "LeTourneau President Steven Mason Joins Christian Colleges at Anthropic AI Ethics Meeting Wisevoter. Additional coverage confirmed by Gray TV.",
+      "implications": "Directly impacts Connecticut regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "CT",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "LeTourneau President Steven Mason Joins Christian Colleges at Anthropic AI Ethics Meeting",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY3ljd3VMdmhnbjFta0hDRXJob0pwemhJS1lUUnhnVE02NGp1V3VHaDR0WnJQRERhUlNPNTJqZENQMU9BMjZPWlZSb0JBR25EXzBqdHZPek9sSDlkUmZzT0ZiRFdwVTJVdnhIRkJ4N1pBRFhDR1VoNXhJc2lfS1B6c1d6d2RJY0VnVDVTel9sb29oaEtVS3JTUA?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1ZVNWRtNDc0NEhCem5jLWJVWUtrdHhfdEZUSnhkemhmT1FrRDN2S3J4eHJEMFQ1Sm0wTVZnSlV4d05DdUlmUkpDVlJIM3hxd3duTW1IeE90WDZQVU1PU3JyTGhIbGQtZzBsNGJzalB4ZmtqME55aGhoVTkxRFhvSS1URkFhRnhJWF80SjdEdkRlb0MxbjhPZ0hnNWhJQU5YMHRGcw?oc=5",
+          "publisher": "Gray TV"
+        },
+        {
+          "title": "Why lawyer for former Connecticut teacher accused of AI child porn wants case thrown out",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUljX0F4TzQtTHFyM3pla2d4YV9ERF9CQ1pRWi1zM2tGZUxPTU5JUGJXeWxwRTdYQjFPTFZ2VjBQUzFTYkNWSE9VdncxclhUWnJUTnZYMG5KVDdRMTdlcGlzeTFrZ2pVNjlReEFULWVCYkF1cFJwcUw3TXF1a3ZPbXJMVEZfcU1UbUpMNUl1X0l6VjdzbHc?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "These New Laws Take Effect Jan. 1 In Connecticut",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRm5xTnBBd09FRkdfazJXWGl2TTNObW5xdzYwOG9EcVcwOUpXNWhFWGg0MG4zSllSZTVfYnZzZE82Y2NxTGhSajZQbmNYdXlVT0I0allxZ0hOM3RBelVMcDN4Ulh0a3RHamt1eXRSaUZ5SUY1akNibVFZeEhPRU5ZZGhGVVE5R3FkZXhGWg?oc=5",
+          "publisher": "CT News Junkie"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Connecticut",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-13T04:35:15.217412+00:00"
+    },
     {
       "id": "disp-2026-12-03923",
       "slug": "how-the-peoples-republic-of-china-threatens-us-artificial-in-1797103923",
