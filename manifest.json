@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-13T08:32:14.914100+00:00",
+  "generated_at": "2026-12-13T21:49:09.230252+00:00",
   "stats": {
-    "total_dispatches": 171,
-    "verified_sources_count": 634,
+    "total_dispatches": 177,
+    "verified_sources_count": 658,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,258 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-98549",
+      "slug": "is-ai-hacking-it-cybersecurity-vulnerabilities-are-multiplyi-1797198549",
+      "title": "Is AI hacking it? Cybersecurity vulnerabilities are multiplying",
+      "summary": "Online hacking afflicting everything from refrigerators to banks, from civilian infrastructure to the military, and from credit card companies to the European Commission transformed November 2026 into .... Additional coverage confirmed by WBTV.",
+      "implications": "Directly impacts Louisiana regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "LA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Is AI hacking it? Cybersecurity vulnerabilities are multiplying",
+          "url": "https://www.washingtonexaminer.com/premium/4827590/is-ai-hacking-it/",
+          "publisher": "washingtonexaminer.com"
+        },
+        {
+          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYW9fLXcxZTFFTDVqRXdmWVVQcDBkbm42Q2hVbUgxeHVHWTBsN2l5NzU2eWRQNmFjUjg2LU13VGROdUlUZm54WFl3T3ZfbF8xbVRaZ1UxQThpSE5aYjB3TzhGdjhCU0MtRDVId1ItVEhOWXlza3NMT2QyZzhrdFAxaXdwNXRYaUxLemU3alpoWkJzeXlNRW9Jeg?oc=5",
+          "publisher": "WBTV"
+        },
+        {
+          "title": "GOP lawmakers signal opposition to Hawley’s data center moratorium bill",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mS0xBa25KMkhTUzcwWXppcEJUekZMLTF1YjJ5b1ltYXlwb2x6QTVva09XbzFSeDlaTDFXQkJXOEpNWmNHUElBak9mS1g0Wi0zRjlOZU9MaHhSNUNsVmFKU1p2bkhDc1E2QzFaeFU5MnowaDJaSzVTYVNLd3TSAYIBQVVfeXFMUDRLcUxFaWx2YmNmM2FXSHBvZFJYdE1NbHhSVVljWV9taUZjNEZQajlVbmEzWHBybkx2a0ViT2NZbEFkUkRBQkl5TmJKYUo5bkszejRhS0RqQ1htc3FhSW0yRkdkSmo2X2RmMlBQdUp0UURDNFBTQkRNQUNyVFhRY3Radw?oc=5",
+          "publisher": "The Hill"
+        },
+        {
+          "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnZpRk95X0NfakEzUGFxMHRveGVVSW92bkhuSTdGTkNLbTBDUEJUZGxvVDlHMGhIM284YUwyeGl3Uk15TmRhWWQ1dmRwbmJmeEU0aV9ISHlXTkZHR0dCOExPeVc0LW9yYURwdnVmbnlYbUs2d1lJREE1MlB4bE1wS1RpWExuZ0xhNzBMY1NOSmpuRUkydkRmU1NWWU1jamtJSjJZaGJvRFIwZU3SAbABQVVfeXFMUEtFMmRnTUdDV2E5eW5UVlIzRkZ0MlJqMGZBaEgwRG4zTE45WUVEbnl6SGVVeEt0NEV4TmRlM3I5YXBlV181cjRYMFo3bXNoZEN5TkliaW10LWtTSWc2WEhmeXBFbXVFc1RJM3FwcGpWMGVjVTJuYnZjNUFFYjgyOWpicDhIUFlfZ0JxaldacHZFUlFSTzlxOU0xZ3BqRW04WFBETUNTbkxMNGtrSzRfVmk?oc=5",
+          "publisher": "CNBC"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Louisiana",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-13T21:49:09.229978+00:00"
+    },
+    {
+      "id": "disp-2026-12-98547",
+      "slug": "kentucky-us-senate-election-2026-latest-polls-1797198547",
+      "title": "Kentucky U.S. Senate Election 2026: Latest Polls",
+      "summary": "Kentucky U.S. Senate Election 2026: Latest Polls The New York Times. Additional coverage confirmed by Delawareonline.com.",
+      "implications": "Directly impacts Kentucky regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "KY",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Kentucky U.S. Senate Election 2026: Latest Polls",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPckdfSE1VUG5vQjA1S0RkeExWUU5IU2xzMEsxcWNBNzRvYVdqMWlOODVvRno0Sk9pNW9tUHFFS3A4b0ZtSDZhaFhZbG9YQ0pEc2F2ZzFoZEo3VThlNW8zczM0QWFsaDlpSmRuU1lPRFM5YkF0RmlKLVJsVnZVTGcwY3Izc3J0UFFGQWk1a0JB?oc=5",
+          "publisher": "The New York Times"
+        },
+        {
+          "title": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY3FTUmtsR2NuTElkSEtULVZ6MW1xTzVUNV8zQ3B2Zy1KOHNMZjl2WjNFeU5va1ItV19Hcm5rd0NDaDU0cEhtR3BYSFl0Y0VKTGxHWkZMcXl1ZTRvdmFqRnVXTDBiYndzMjBGR1ZoMWE0NEpKV1I5YWdfSGU1M1hnd1A3S2pUaGFDWHBHQWpPSkJBd2pDWXJPN29QSGhqNzFsbXV6UGlPMXNMUnBieXZyQzdZSFA1TnBORlJzaWZVS2czaDV2SjVzbHNFcjdrTUVrOVM5cTMyMk5zWXVhMExiaVFMWEkwMnN6Y0dF?oc=5",
+          "publisher": "Delawareonline.com"
+        },
+        {
+          "title": "US House backs resolution to end Iran war, blocks $1.15 trillion defence bill from advancing",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUzVwdVBQWGVLUW53RWllRG1VVmJJXzBJY3lzTmtCR1ZkUk9zS1pvRXhXZGg5ZXBwQmd1VGJVTVlJaXNSVlV5Q3k4TUtkUDJVclE3a3lSQzV4emNTWUtrMHo5Znk0Sll3YlplY1ZnQXVkQ0tDYlRyZWp6dW5SS2ppX2laLV9ZN0NQTmlPRl9WZmExcFhpS09kSFkxZWJabDE2b0RPYWJSMFFNTkgwOTg2VnhjVW5wX0VMT3BUdGNPeG9hRVhnbFRHaw?oc=5",
+          "publisher": "HUM News English"
+        },
+        {
+          "title": "Poll shows undecided voters hold key in KY Democratic governor primary",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa2MxNjdsdWVKbC0xMUpGR3ExSnNCT3dCbzlYYTljaGRPZ2xtYnp5NWZvNU0tUWp6Y2d0OVVtcjF6Z2l3Q1MyeWZ1ZWNEckYwZWdSS05UX0hhUWF2Z01SUzYxU0ttcFpCVFNwN3hoQ215VTZhTUE2REJpbDlxOTFCRlJrZDgya3MyUlBxbnhsdzVBU0RnSHJzVlNlTTUtWHVBTEplZzIxOXEwTWw1TEhtbkxPczVWZXdhN0FLR2xsVzBYaHBINjEwcVk0N1p0Mjg?oc=5",
+          "publisher": "The Courier-Journal"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Kentucky",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-13T21:49:07.441427+00:00"
+    },
+    {
+      "id": "disp-2026-12-98545",
+      "slug": "who-pays-for-americas-ai-race-1797198545",
+      "title": "Who Pays for America’s AI Race?",
+      "summary": "Who Pays for America’s AI Race? The Washington Stand. Additional coverage confirmed by Wisevoter.",
+      "implications": "Directly impacts Kansas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "KS",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Who Pays for America’s AI Race?",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DeUZjOXU1UlhRRzdDbV9HVFlwNkZqR3BmMm83ZG1nMnRLRlJlaXoxbnNvUFZWX1VRVm5PUWNfcjBDMUhJYTJTdTg2cGh0S1lmV3otUlNSd0xlYTN4V1UwdnRVRmt2OS1wam41TVJDY0V3STA?oc=5",
+          "publisher": "The Washington Stand"
+        },
+        {
+          "title": "KanEquip Selects AI Platform Vi to Strengthen Aftermarket Performance Across 15 Kansas Dealerships",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQjVQRHNPUENPb0dBeEJpOFhDazRtZXBlVWg5UmtpRGVQaHEwcjJ3Rmg5QXpaTTNMZ2RBRUNiZ3hfR0wtZ09FTGpkcU10bmtpT3piUDE3cVJiNlR6QnR2c3FKQ0Nld2I2SEZYbmw0ZnY1RUJVNVVnUFFpYWVvSEFwc2gtT29heFZZNGszUU55VDhoQQ?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVWFRLXE0RjYtVVJGcUtQWGhKUTJLMGtrMWx2SHJJMTc4RHU2b05vWlBYWk9INUwtcWF5RldiZXVqQ3NyVDFOdTFDUGFxN09ERGFNZGp1UzNJdUNDSW9DR0ltQzlHSXBBMHpJcUFNcE5zNVoxOXpjdmRwNlBiQ0g0amVFTU04RERWVVhMLTNIY1LSAaQBQVVfeXFMTVNqb0VKTXlsTDJuaVF5ZjlCZzAtVTg2NHN0ZGlFcVQ3empzZlZCWkl3bFdVSzlNTGNDTW85TkNlTjdqeDRXT29TR1dyV1djR2IwRWJHYy1zbnBQME5EUU81dEcwVmsxZnJRdUNUaV9mZk9BRDdDMGtUNDlKdzNyOF9iRFB6SmpUWFFlN3dIaDl3OGVpZ3d6WlB1VWRZUXhaSlZsUko?oc=5",
+          "publisher": "KWCH"
+        },
+        {
+          "title": "DeSantis bucks Republicans on AI, carving out a potential 2028 advantage",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObDhTZHkzWFJMRlRGRV9UVUc5QWVmMmphVXNZSlVDZTcxbWZrQjJNUFZKV2V5NWg1ZWZqY3B0dnFEVkZzTVZjVEY4SlZpb3pYLVJwVVp3a180em9Qb3NrcU9wM0NxT1pvSnM0WjRRZjlzZGdrR3ZsTFNOUUpsQ1lPUjlNMkdadWdr?oc=5",
+          "publisher": "AOL.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Kansas",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-13T21:49:05.602555+00:00"
+    },
+    {
+      "id": "disp-2026-12-98543",
+      "slug": "indiana-university-expands-ai-health-and-defense-research-pa-1797198543",
+      "title": "Indiana University Expands AI, Health and Defense Research Partnerships",
+      "summary": "Indiana University Expands AI, Health and Defense Research Partnerships Wisevoter. Additional coverage confirmed by delawarepublic.org.",
+      "implications": "Directly impacts Indiana regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "IN",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Indiana University Expands AI, Health and Defense Research Partnerships",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0k3R0wwWlZmbk1aMGpiUzNaQnI1bFktOW95TDJYUnRUVUxlUHBjQ3Q4c1ZUR1BVVV9qNThsSUR3aGk2NXVYODZrR083WXhHSnhhemFQNzJHbmR1WlI3dFlzc0ItaWJJSXI4bHZtOFM4Z1IycElyMnZKcXRLd1BzakY2d0JnNjFCS08tcUY4Q25TZHhoNTdSR01jZHI?oc=5",
+          "publisher": "Wisevoter"
+        },
+        {
+          "title": "AI Commission legislative subcommitteee reviews draft bill to limit children's use of AI chat bots",
+          "url": "https://www.delawarepublic.org/politics-government/2026-12-10/during-inaugural-meeting-legislative-subcommittee-of-ai-commission-reviews-draft-bill-on-children-ai-chat-bots-use",
+          "publisher": "delawarepublic.org"
+        },
+        {
+          "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjQtUzNlbWh1ZkdFLURuSzYzMjFZbE5DSnVqODdBNmZGOGVPWmw1ZlFqRndqQTkwNE01TmpUdFhHSzVtYXBsVjA4czAyY2dGQi1KRExhMldzMnFZR3UtQXlDWkFoVHZpYS1HOTdlNjRKejZKMVJIY1pJUnVkVEVoVGpvTFBlSV9EcEJyTXNGM29KOTdvdENBUjNxanRwWnFNT0E?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "Niki Kelly: It’s that time of year — legislative asks incoming",
+          "url": "https://www.therepublic.com/2026/12/12/niki-kelly-its-that-time-of-year-legislative-asks-incoming/",
+          "publisher": "therepublic.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Indiana",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-13T21:49:03.717780+00:00"
+    },
+    {
+      "id": "disp-2026-12-98542",
+      "slug": "ai-chip-export-controls-added-to-defense-bill-with-days-befo-1797198542",
+      "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack...",
+      "summary": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals CNBC. Additional coverage confirmed by StateScoop.",
+      "implications": "Directly impacts Delaware regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "DE",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWnhSZ2g2UXhnM3VNd2tfZkF3azctbDVoeThaTzF1UmZpMm9pbzdteG5ZUEFobmdwTF93SFVFV2lMdTlod2dFVmNtM01mR1RkV2NiZWs1RGVSUURHbzFjOXlZUU5EVGZpcHVCMlR3MnVqamlnOFRUWkpURE42eEh3RHh4Tzg3Z9IBiwFBVV95cUxQVXZtZ2l3NGFDX3AxT1UxM21Zc3JMQW9ZZEFscllDdUhYQTZOaVBUYXlaRm5tU3RJLVhuQ3d1UWRfWmNGZEJqVlNyRkNNX0ltV2NJckpLSFd4YUM0d29PV3dHX2ZpU2dmTHRhdzkwSzZpR3VPTTZGRExOeWtlcWE5SHg3aTh5aVlVaEY0?oc=5",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjQtUzNlbWh1ZkdFLURuSzYzMjFZbE5DSnVqODdBNmZGOGVPWmw1ZlFqRndqQTkwNE01TmpUdFhHSzVtYXBsVjA4czAyY2dGQi1KRExhMldzMnFZR3UtQXlDWkFoVHZpYS1HOTdlNjRKejZKMVJIY1pJUnVkVEVoVGpvTFBlSV9EcEJyTXNGM29KOTdvdENBUjNxanRwWnFNT0E?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY3FTUmtsR2NuTElkSEtULVZ6MW1xTzVUNV8zQ3B2Zy1KOHNMZjl2WjNFeU5va1ItV19Hcm5rd0NDaDU0cEhtR3BYSFl0Y0VKTGxHWkZMcXl1ZTRvdmFqRnVXTDBiYndzMjBGR1ZoMWE0NEpKV1I5YWdfSGU1M1hnd1A3S2pUaGFDWHBHQWpPSkJBd2pDWXJPN29QSGhqNzFsbXV6UGlPMXNMUnBieXZyQzdZSFA1TnBORlJzaWZVS2czaDV2SjVzbHNFcjdrTUVrOVM5cTMyMk5zWXVhMExiaVFMWEkwMnN6Y0dF?oc=5",
+          "publisher": "Delawareonline.com"
+        },
+        {
+          "title": "Helsing Doubles Lobbying Amid Debate Over Military AI Oversight",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jVFQtZDE4ZTZ5UFppWjBoRnBIanFNb2g4VERiTE9qelNFaW82ZWRobEFNcUhRZTRia1lDZTJ0YzdGRjM4MzdSSW9xaG5mMkxyMmNTN3dzZV94ZFVpTU5oVFFFVWFTaGh3V2NPRjhncktIWktheERJR1ExWQ?oc=5",
+          "publisher": "Legis1"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Delaware",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-13T21:49:02.031067+00:00"
+    },
+    {
+      "id": "disp-2026-12-98540",
+      "slug": "ai-power-bomb-hits-texas-1797198540",
+      "title": "AI power bomb hits Texas",
+      "summary": "AI power bomb hits Texas Politico. Additional coverage confirmed by Factchequeado.",
+      "implications": "Directly impacts Texas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "TX",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI power bomb hits Texas",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSnFUY3hjWktULUc1S3hsQVJKdUoyN3YtUEhKQlVxd21WSmh3aG9qYjNHNXlzWlZXV0FuejRtZnpHVnVYVzFvTnEzRzZ4bU42WlZZdUVia25YamdTRXJWUFdPcVRiTmdieFB3N28tRHhQYkpMRm8wZWJOckNBWE02ZU5VLTFhdHlwRGxhM3dIckpNN3RDQ1RZTTZNdXc?oc=5",
+          "publisher": "Politico"
+        },
+        {
+          "title": "The Texas Tribune leads AI links on the Texas election, and an Argentine newspaper stands out in Spanish",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVpzTTlkSUtJMGNSVTVhZzNmUk5adDNiQTlEY1dmTlhlWm54X2RoelBkSXltYmM0ajBHWDdtTldLbkpyS0hCc3lPeVE4Ny1JeEVOQ2lXb0hPMDQxOW5xNVR0V0V1TzRXNEtET1g3bWl5TTJIUnZ6VHBjay1qQkNWT285d2d4eW5vTjZZLWkyblRZR2t3akNTLTZENGNGYkp4N09RWlZYQmFUS1g0NmpJR01VRVI?oc=5",
+          "publisher": "Factchequeado"
+        },
+        {
+          "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVG03Vm8xRzd6MUdtOXBiZVpKZ1h3WS1FWVZSUjJ6QXdfMWJxRjMzZFNaTlJTaU9HaVZFc09XRmtRUmVyUEVZeXhkckZzcTVtYXpiOWhpdGJDOEk2M09UbkNKdG1VemhSWDRYZTVWckJwWEVXcjZVMDVRUHJWcTZOMHd30gGHAUFVX3lxTE1QZzJzUjhRcTFKZUJsMG1WQzA3V3FRYTVQT3lzTGxzWUl5dlFFTXVrc1BOd2VMWGZsdVdQcWFHc1lyT2lWb2t3YU5OLWg3d1RYZ3IyMGlnbU1IXzFNTmt6SFRYbHE5MjkyaVEzQU5help6Z2pXaGktd0lEYUVNRGR1X2V0eHlvaw?oc=5",
+          "publisher": "The Hill"
+        },
+        {
+          "title": "Texas Lawmakers File Bills to Regulate AI",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc2wtQldWT1JlZUtHWWY4QTNsZ0Q4UW0zOEtRckFvY3NJTFBDbEhfUXVGQ2xubE1TbGFCV2tsVFFCd3B5d25OV0trc0hqaXdYLWthY3lpX1E3TmM0RTUyQUFoTTNvd1ZKdUluZFUzZUZmSjc1X3ZMLWJNbHRhMGluR0pPWW1OZEVqeTlVSG1R?oc=5",
+          "publisher": "Wisevoter"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Texas",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-13T21:49:00.431045+00:00"
+    },
     {
       "id": "disp-2026-12-50734",
       "slug": "from-ai-to-si-what-nists-draft-risk-management-framework-20--1797150734",
