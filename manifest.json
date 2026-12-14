@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-13T21:49:09.230252+00:00",
+  "generated_at": "2026-12-14T00:48:20.558483+00:00",
   "stats": {
-    "total_dispatches": 177,
-    "verified_sources_count": 658,
+    "total_dispatches": 180,
+    "verified_sources_count": 670,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-09300",
+      "slug": "maryland-declares-state-of-emergency-after-ai-driven-cyberat-1797209300",
+      "title": "Maryland declares state of emergency after AI-driven cyberattacks",
+      "summary": "Maryland declares state of emergency after AI-driven cyberattacks Beinsure. Additional coverage confirmed by Il Politico Web.",
+      "implications": "Directly impacts Maryland regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MD",
+      "topic_family": "maryland_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Maryland declares state of emergency after AI-driven cyberattacks",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYlRPZjE5aVpwQkNPdjhSM0Zxd0hLYVpZbzhDbF9WaFUwdjYyUnpHbVU2MU9fc3VhSlZRQ3VJM3c4MjFpNFNMR0hEOVE1SzBpcnBTb3FCVFFWbGhJNHBwejNxMmZ0WG9IM1BtcW8xV1RpWWFBMzFsRXpBOHQwdEFwUGFSaVpKc1VzUm5pYTk4R0FWelFfS3RZ?oc=5",
+          "publisher": "Beinsure"
+        },
+        {
+          "title": "AI smarter than humans by 2028? The Anthropic paper, and why Europe is still on the sidelines",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jVlE1bUpKamw4aURPZmVUV3Y3bmlpVlFsRXRKT3djWnRPY3BVd2FKVzV4dWtCV3ozRUc2aDhINEpFNzEwYkVLZVNGRndqSzd2XzhreVk3NU85NXo3WnBrNVM0UU8xemN3aDJhSHdVbDJneDJTTFdEUlZB?oc=5",
+          "publisher": "Il Politico Web"
+        },
+        {
+          "title": "Maryland declares a state of emergency after an AI-assisted attack on its unemployment system",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRTJpRWhpX1ZlMXdJdHRYbWNLZVN1RW1pLWRsRk9tSUx6WF9hcE10aTVsMnEzX0RZYW9Tc2lOaFVfejB2bkJ4T1Fud3NoV3lYanVoeGJtOHpYNUVVSU0xYUsxLVlvVVlfNEFUVWVpWVlTck1qZWVVaGt1WkJzSFZ5RUZUR0N0ZUNHbEFkM1ZTdjJIYU83Tk5fdjk2eGJUZ0tpMWRGTHJ4eEt5U3RhNDlEczVXUHJWQ0xPdlRzdWVR?oc=5",
+          "publisher": "Startup Fortune"
+        },
+        {
+          "title": "Maryland declares state of emergency over what it calls AI-powered cyberattacks",
+          "url": "https://cryptobriefing.com/maryland-state-of-emergency-ai-cyberattacks/",
+          "publisher": "cryptobriefing.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Maryland",
+        "Maryland AI Policy & Cyb"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-14T00:48:20.558166+00:00"
+    },
+    {
+      "id": "disp-2026-12-09299",
+      "slug": "the-coming-battle-over-taxing-a-potential-ai-bonanza-1797209299",
+      "title": "The Coming Battle Over Taxing a Potential AI Bonanza",
+      "summary": "The Coming Battle Over Taxing a Potential AI Bonanza Governing. Additional coverage confirmed by Washington Examiner.",
+      "implications": "Directly impacts Washington regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WA",
+      "topic_family": "washington_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "The Coming Battle Over Taxing a Potential AI Bonanza",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZHJ3YnZLQm54d0FCb041UEFvOTVwOGJNMzlEa3ZRcmoxc3UyMlVwYTE0WXFNajRRYWh4Uk1DOFlCTDQwYmUwN1M2LWY3eEc3MnVxdUU0ajJYV2pVUWFWMmNsRGk5SzVHMGtKQWVtZ1h1RDcxS2Z1THJLU3pGTVZEN2V5TkM5aTJQYmhMVVFYYw?oc=5",
+          "publisher": "Governing"
+        },
+        {
+          "title": "Newsom pushes tougher AI rules and cybersecurity protections before leaving office",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTFR4SnRmS201dW5vSzJpUmViVkNDSXd2TGVjSlhZRk8ycmVvdVhnUzBOZ3hwbkpFZl81cEJMN2JPS2tBNnFzZWpOcExRX0dDZWlpUWpFMmxQbmZjcVhncUltN3FPWVFfZm5oeEFKTWNIYWNuaEdpay1pQW5yV3NlSVZYYlk5QUZ5VnVnU20xNElDa3NyZzdOZ0x3aUh6S3g3OFgzY2hfMVVrT3ZXdkk2cDJfdEd0TWJHNXo0NjlNUGR4eVE?oc=5",
+          "publisher": "Washington Examiner"
+        },
+        {
+          "title": "Virginia governor announces legislative proposals to safeguard against AI",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPczdQelZCb2MwNGplbVNpQjZEVXZmTXNHb20ydFVReVVNR0JGV243VnVXVnRoMHNyZGVYaS0zS01jbGo3QWNyMHdwdXdWXzctMWZudmJfMUFCVHpBR2lPZERpQTQxc1JuSXNDUG5qc0N4Y1o0blVFb2RGWlVNd3h0R0ZBbGRNYmhzRWdZMkpzRlFEakFkTjdkeW9qR0FEdEFENUthRmtGOXhCVU1UTkNlSGZuVDRUcGQ5eVFuS3RyWmFXdlE5OHJsT29kSDNtX2ZRRWxxaHRDdGp3MkZZYXZsQzJBWDczSXl6OFV1akNYdThpeFpyaWtrS1N1YWI?oc=5",
+          "publisher": "WUSA9"
+        },
+        {
+          "title": "AI campaign ads test new laws in Washington, Oregon",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZE8xdXJwa0Foa01fTi04Vng4a19zRE9QLUx3WlFhTGlxNU5uV2lZTXcwTmtOOTRGN0UwMUNkOW5lT29wZDdMS3lFNy1wenZHV2FCZWZfSk85OXVvOF83MFA5bG1vOWlrWlQ0cndtS2JURlM5SUl5aEVlT1VLdmtiaWJITzJSY2g5azM3MzkzR0pQbTBxU3k4?oc=5",
+          "publisher": "KUOW"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Washington",
+        "Washington State AI Task"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-14T00:48:19.542591+00:00"
+    },
+    {
+      "id": "disp-2026-12-09298",
+      "slug": "what-counts-as-catastrophic-risk-california-revisits-its-nat-1797209298",
+      "title": "What counts as catastrophic risk? California revisits its ‘nation-leading’ AI law",
+      "summary": "What counts as catastrophic risk? California revisits its ‘nation-leading’ AI law Piedmont Exedra. Additional coverage confirmed by Chicago Sun-Times.",
+      "implications": "Directly impacts Illinois regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "IL",
+      "topic_family": "illinois_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "What counts as catastrophic risk? California revisits its ‘nation-leading’ AI law",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNME40N1E4bTdrQTJ1OHlmaF9Tb0RYUDFGaGtGMy16Rk5MLUJIMUk3Z1VkTGFPWUkzNXVXWkdFYkh6V21KcklUVEJjRkJTa0xGTFp4Q0NxVldnREExZEdvSGtiWmc1WGU5R0dlQVZfQ0xHSGhWRDI1M0VDV2VaaXpYNGJiUzM0MUNfRS1sZ1JIYjBvSnZkZUh0cHVfWEZSYnl4bm11UmhwbHhUZC1FRFZKcG56QQ?oc=5",
+          "publisher": "Piedmont Exedra"
+        },
+        {
+          "title": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNHRPWS1ZTWdEbHdBX0xUcTZneHg4ckppYk11WmotRlNpdWRXY3hUVTJSbkpuSWJSZXV1amY3Q0tNYlJ5Tld5cURxSmI5Y2JxQ0pkY1dOQlR6aGFrYmtBeVhvbjVNOVVRN2FHWnVoTkE0aHc2UFYtZW40RGhjd1YwQjVmWm4xOFM2OUZ4OEZTa2Z3RjJXbFhaY3pDcUxvandxSVY2QlBpeUkwMmY2Rm9ZTGEyYTJjN0pPMW53M2F3VlJITVhocmFJTmJaTnFsbWxXY3pmTlNocmpfbjQtRVpPUFd5Ymg2VlNKVHZmYURyem4yMTIwSzVXN3R2UXo0UjJxYXRvSUJvOWV5X1FaUXZYeUpB?oc=5",
+          "publisher": "Chicago Sun-Times"
+        },
+        {
+          "title": "Illinois laws taking effect in the New Year address AI, e-bike safety and more",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSGhiNmhPQXYtUXhBTWJQQmY0MmZJTGcwS3l5QllPM05HTlZKMGJCNHlUa09FZEdwNHhuR2thQVhRUTFQUEpsUTcwT0poQ29Qc0lQZHdfZUQ5bjFKNG10bG9yNUhseG81aTRvQ2tkYngyNFVON083eFY3eWdXdDJnRjRVTEdzMlJwRTVTLUJzNHJuVWdaZ1MyeWp6NWE2ZFdFYzRsZE13QzZ4dVRSRnBveE0wSkRMbVZ1cFhsR244UFl6RHPSAcMBQVVfeXFMUEhoYjZoT0F2LVF4QU1iUEJmNDJmSUxnMEt5eUJZTzNOR05WSjBiQjR5VGtPRWRHcDR4bkdrYUFYUVExUFBKbFE3ME9KaENvUHNJUGR3X2VEOW4xSjRtdGxvcjVIbHhvNWk0b0NrZGJ4MjRVTjdPN3hWN3lnV3QyZ0Y0VUxHczJScEU1Uy1CczRyblVnWmdTMnlqejVhNmRXRWM0bGRNd0M2eHVUUkZwb3hNMEpETG1WdXBYbEduOFBZekRz?oc=5",
+          "publisher": "WCIA.com"
+        },
+        {
+          "title": "What counts as catastrophic risk? California revisits its ‘nation-leading’ AI law",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU1NSNFo1dXNpREFMemwtenFlVkdCbzV1N1ViQ2Q0eUgtRnRwOFNKYWRySmZxSEVxRFYtOFo3ZU9TUDZsc09BWGY1R1E0SmNZQXM3MnZJbU9yaHh5eDFrdC1GejVQMkhkY3dBaWw4eUpMT3M0UW5ESmxhR3FLNzFWc0cycTVFV2trWE5FbjRONjJUYUVDWHMyc0Y1WlBGTUdCTThTQw?oc=5",
+          "publisher": "CalMatters"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Illinois",
+        "Illinois AI Law & Chicag"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-14T00:48:18.929435+00:00"
+    },
     {
       "id": "disp-2026-12-98549",
       "slug": "is-ai-hacking-it-cybersecurity-vulnerabilities-are-multiplyi-1797198549",
