@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-14T15:34:22.595313+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_healthcare_biopolitics",
+      "message": "Published dispatch: AI Mental Health Regulation: UK Launches Sandbox to Test Safety of AI Tools",
+      "details": {
+        "slug": "ai-mental-health-regulation-uk-launches-sandbox-to-test-safe-1797262462",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-14T15:34:21.981045+00:00",
+      "status": "SUCCESS",
+      "topic_id": "tennessee_ai_politics",
+      "message": "Published dispatch: AI Minister Evan Solomon Makes an Announcement in Toronto",
+      "details": {
+        "slug": "ai-minister-evan-solomon-makes-an-announcement-in-toronto-1797262461",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-14T15:34:20.275612+00:00",
+      "status": "SUCCESS",
+      "topic_id": "utah_ai_policy",
+      "message": "Published dispatch: The people who really write the rules on AI",
+      "details": {
+        "slug": "the-people-who-really-write-the-rules-on-ai-1797262460",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-14T14:20:54.970147+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",

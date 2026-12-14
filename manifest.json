@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-14T14:20:54.964539+00:00",
+  "generated_at": "2026-12-14T15:34:22.583163+00:00",
   "stats": {
-    "total_dispatches": 184,
-    "verified_sources_count": 684,
+    "total_dispatches": 187,
+    "verified_sources_count": 696,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-62462",
+      "slug": "ai-mental-health-regulation-uk-launches-sandbox-to-test-safe-1797262462",
+      "title": "AI Mental Health Regulation: UK Launches Sandbox to Test Safety of AI Tools",
+      "summary": "AI Mental Health Regulation: UK Launches Sandbox to Test Safety of AI Tools Telehealth.org. Additional coverage confirmed by Nextgov/FCW.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_healthcare_biopolitics",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI Mental Health Regulation: UK Launches Sandbox to Test Safety of AI Tools",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV09NWHJvNm9LZWFqUjJXZnZnd2V6ejNycjRVUTJKT3BxV3B4aWp6NHFNRjhYLXBjdk0wUzBWdUtMVWRMSV9YMmRNX3NJd1JJU0VGXzRPMEMtaFc3TS0zMUlORDRGS0ZESmpLb1pzNUlwUzQtSEpJQXJHb1FMZWpETjdRZ0puNDhfbXVuMG9ZaWFLV3llVV9rLWpzTU56cXZCTExzT1ZB?oc=5",
+          "publisher": "Telehealth.org"
+        },
+        {
+          "title": "FDA tech lead focuses on scalable internal solutions, AI post-market surveillance",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNUtEODE4TXdtYVVlOHVTSWNWOVNXcWhDTlJxWU5ibDd6SmhETkQwNHZ5OHp2VHRzbXJHSXlFX1lNay1kRFdIUlNobTVCYTZhcjljQW5LRXNRaDFDcHEtNzhjd2VDRTA3cHRObGZMUjRFWXpEa1ZVa3VaVF8tQUdINHFzSUVGT2ZOYTNlWDBKSzQ0T2o2UTFuVGtIamdVUmtaT0RVMHhORGJnVGxxSVJicHpvSGlVRHJ0dy1uYTNaVlJmZ1Y1N3NCYmEyU3hwUDFSWElIelBLRl8?oc=5",
+          "publisher": "Nextgov/FCW"
+        },
+        {
+          "title": "Zimmer Biomet Defines ‘Surgeon-Guided Autonomy’ As Monogram Robot Heads To FDA",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNLXNqLUdlZWVCSzFXNExiZGVJRkczejUtelB1dVppZlNkOEtuUVdNQ2dnODZZYThmM2RXQW9wYkZHSGQzcy1jWkx1YnlWY2FQVDFXTG9HMFNaTFlOSmllUWdadHdTa2xhX2U3UE5uT2xkeTVxNjZWNy1SakhrNE42STJicVVRQ283dGNYUzQxT0lmbjh3Q1k5Y1czRXU1TXU1SHpTaDE5X0RKZUttS2VwUnY3Q0RDcUQxaGJydXVLZGxsY0FrRTh1X2JjcnhpdHEwZ1JBTkRBcGZWRXBYNVFNNVUyZE9ZRVFSMmJ4c1VGZlpWM19aZnd0aU1oWmhTZGNRV1E?oc=5",
+          "publisher": "insights.citeline.com"
+        },
+        {
+          "title": "MHRA debuts draft guidance to streamline AI-enabled medical device regulation",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQl9OZjFhU1ZwMUl5YzVFc2ZlcENpLXdnS0lad2pfaHItV2ZxMWpoc2F5RE5zckN6VVRvMEFBWXdZZ215WXc1ZWR0WEw2QUlIckxKbF9VbGFPdFRfTFNCbUtGTmowQlRUM2xQcGFGbGxab0lfUUlZTHVRSlJuUHAyV2pSZkZfNzFQb0hpWnIzUE1COGJuNk1RczJYVnZrTGZWWFpUVGk5cjlGRzMxREhpVQ?oc=5",
+          "publisher": "Medical Device Network"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Healthcare Policy & B"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-14T15:34:22.582829+00:00"
+    },
+    {
+      "id": "disp-2026-12-62461",
+      "slug": "ai-minister-evan-solomon-makes-an-announcement-in-toronto-1797262461",
+      "title": "AI Minister Evan Solomon Makes an Announcement in Toronto",
+      "summary": "AI Minister Evan Solomon Makes an Announcement in Toronto CPAC. Additional coverage confirmed by KSNV.",
+      "implications": "Directly impacts Tennessee regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "TN",
+      "topic_family": "tennessee_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI Minister Evan Solomon Makes an Announcement in Toronto",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWWpxTVRhbTYtRGFTenBaV0J3azZQN1E4MEJxZktlS1Jqd21QQUdjUXRGMks3N0VkTzZ0S1MteExkVlNlRFY0OENhR2VWLVVsT25jTllzNngzWTJZYmIzVmh5X0NQRTU3WVFDNlZHOExlQURNVHJ1cGV0OVdvSGxaRUdpdktuQ2t6MG5wZVFKMl9FVDZnYmkwc3E1U0FlVzdCcG9zQ05LMWJmbDlBRVhQRE1GX21ucHZGMVBmSWVYdDQ4aGpHc0NURlZpRzBVc1BmWGdUWVQzOWhHUlE?oc=5",
+          "publisher": "CPAC"
+        },
+        {
+          "title": "VOTE: Do you think there needs to be more government regulation of AI?",
+          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQU1VjS1ZyUEg1d3VKbmVFQlhhSUZZd1VnM1VzOHVNWHZyRTlyWEswTC14Mi1tSDBMdW1PRkdDaVZ2WFV5TWhicnE3TldISHJpWExqMlhXVF9sRXpfa0o3RWJkYkY0TjhsZ2JvcEJSQ2UzNmFhNEVpRy01VTlTaU45VFo4VngwRS1zUmhJYUpkYUNscnVCZGdyaDgwS1RBMVRvbk9tdFpaa1pwZ0IwMkRDYmZET1RKRVV0X3lvX2JNeUwtN1pmV0pLR0N6REd2VFFRZ3pFT1pWSVZ4Ml9VZVppR3gtNkJOczVIb3RIZTJFanZtRVVnOF84MW5SbERLOWpsa3Vxc2JLUTBabWRoendRazZEa1JPeGN5N1R3dnJqTVdSbnQ3VmpjV25EaDZJUmVtUTdQSldEeGZmbmMwZU9SckVaRWFaallZNVNLejdsS29vSVVVTTg0Mw?oc=5",
+          "publisher": "KSNV"
+        },
+        {
+          "title": "Artificial Intelligence and the Fight for Democracy",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSE5CMm1jZUlkUjRqUXBOLW15Uzcxam9ObkFoR0JQSzBDbFY4TmJIeG8tMzV6UExXY2w5LW11T1hwSm5TNTJyaXRVTDVmR1dILU1pRklfR3htalgxc003NUozRTBvRURrVUpoUGZ1YmN4WUJ6SWJ2ajFxdFFEbFFjSUsyV0taazRQcWxrX3Z1SnlNb2tSLUZSSg?oc=5",
+          "publisher": "Bella Caledonia"
+        },
+        {
+          "title": "Federal departments expand AI use to find contraband, other areas",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1TVlrOXlUdlRZSWpKU2VvTG9BM1JlVEhGZzhfbEdmRHdMUkxIanZZWVRaV196MzRMajZ0czA5T25HOTh2YUpVR2M4dWJ2M3VQTjJNR1ZTb2c5clRMWE1yYjhmczVfMXR3TjZFOEVjZXI?oc=5",
+          "publisher": "Global News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Tennessee",
+        "Tennessee ELVIS Act & Me"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-14T15:34:21.968712+00:00"
+    },
+    {
+      "id": "disp-2026-12-62460",
+      "slug": "the-people-who-really-write-the-rules-on-ai-1797262460",
+      "title": "The people who really write the rules on AI",
+      "summary": "The people who really write the rules on AI tovima.com. Additional coverage confirmed by The Center Square.",
+      "implications": "Directly impacts Utah regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "UT",
+      "topic_family": "utah_ai_policy",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "The people who really write the rules on AI",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdEs2YldtN3pDMENPRGQtVWRjeHhPbVAxU0Nwa294MExSczB3QkdUNnFkR2JaczZ6T0oyMklaV3EwZ191UW12eE1ndkZPdXZ2U2ZQU09PXzB4VlNTVEdJMFFMNWVMcGVvQXNlY2ltWU92aGRNdTFUdC0xTjF6am9fbGlrWkY3Rm95eVIw?oc=5",
+          "publisher": "tovima.com"
+        },
+        {
+          "title": "What could federal AI regulation look like?",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcm5FanN2VndKem1ha2R1RmpCTHo5WHBZMm9KbTd6cl9hTlVTMERmV3htN19ab0UtRmg5Um9EWmkyeTFXWjhKcWg0Um5KSFdEWWZDQmJmcGhRRlRnX0YxS3VvUW9USVZ4VDM1clRvTXVMeHdsa2t4THhYOE81N3ZJb0tzZFI4ZlREU1VXZlBxTkRuUnh40gGaAUFVX3lxTE0yZXVOaEV6T1VsRU8za2RRVV9FRWVSOEZtcGh5RF9XU1hHeTY4RFRDLS02NkNoNElnaUZpVmdBRnBfSkwtUUJHYmZ6Mjg1M29hSFl1NmxtVExkY29OODdHaFRkSnd4aEVkOXFBdGo3dUx0bkRZd094amw0NEp1UWUtdk03aEVkU0xrZENWclBzWEtHZVFYVlgxX3c?oc=5",
+          "publisher": "The Center Square"
+        },
+        {
+          "title": "33 groups urge Congress to pass SAFE AI Act curbs on self-improving AI",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaVlXODFndXZldERKaEJKcmNFU2lvcUw0amZfbTlRSDE5NkRYNXdmemU3YkNlanJ0cExkTW1DclRRMGNoc0tsQmxVVWVRUV9zZ0xEU0xaVldkdTJRSzkydkIxZUEyVlhZWENWX2RRUWx2YUNYcmVFMFJEdE9QbTBJX0JNWDl1aHVtSlRBNDJBZHNkN1pVZXc?oc=5",
+          "publisher": "MLQ.ai"
+        },
+        {
+          "title": "Who’s Parenting Your Kids? Utah Campaign Puts AI Chatbot Safety Under the Microscope",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82dVg0NTJxQmp3TUwtTHg2TE81YkdLMFJXbkdnTzIxU1BwSkRNdjVYUkdJMUJSaml0SzdTMWNVb204NFlPZXdRSngtOGRLTk5xSkZuU3c0NHpjWWliQlRHQmgzaFE4TkFlRl9TTzRHazcwb19vS1E?oc=5",
+          "publisher": "TechBuzz News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Utah",
+        "Utah AI Policy Act & Gov"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-14T15:34:20.263054+00:00"
+    },
     {
       "id": "disp-2026-12-58054",
       "slug": "york-public-library-to-host-programs-on-ai-data-centers-in-m-1797258054",

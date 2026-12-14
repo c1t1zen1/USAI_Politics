@@ -170,6 +170,21 @@
       "id": "maryland_ai_politics",
       "last_run": 1797209300,
       "last_query": "Maryland General Assembly AI law OR Maryland election deepfakes legislation"
+    },
+    {
+      "id": "utah_ai_policy",
+      "last_run": 1797262460,
+      "last_query": "Utah legislature artificial intelligence law OR Utah AI policy act consumer protection"
+    },
+    {
+      "id": "tennessee_ai_politics",
+      "last_run": 1797262461,
+      "last_query": "Tennessee AI ELVIS Act enforcement OR Tennessee legislature artificial intelligence"
+    },
+    {
+      "id": "ai_healthcare_biopolitics",
+      "last_run": 1797262462,
+      "last_query": "FDA artificial intelligence medical device regulation OR HHS AI health policy"
     }
   ]
 }
