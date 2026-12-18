@@ -41,3 +41,57 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: "${{ runner.temp }}/usai-pages"
+
+  # Production: mirror the public site files to the cPanel web root
+  # (www.usaipolitics.com) over FTPS. Skips cleanly until the FTP_* secrets exist.
+  deploy-cpanel:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: cpanel-deploy
+      cancel-in-progress: false
+    env:
+      FTP_HOST: ${{ secrets.FTP_HOST }}
+    steps:
+      - name: Check that the FTP secrets are configured
+        id: gate
+        run: |
+          if [ -z "$FTP_HOST" ]; then
+            echo "FTP_HOST secret not set; skipping the cPanel deploy."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v7
+        if: steps.gate.outputs.ready == 'true'
+        with:
+          ref: main
+
+      - name: Stage only the public site files
+        if: steps.gate.outputs.ready == 'true'
+        run: |
+          out="${RUNNER_TEMP}/usai-prod"
+          mkdir -p "$out/data" "$out/html"
+          for f in index.html sponsor.html subscribe-simple.php manifest.json \
+                   feed.xml sitemap.xml site.webmanifest favicon.ico favicon.svg \
+                   apple-touch-icon.png icon-192.png icon-512.png og-image.png us.svg; do
+            [ -f "$f" ] && cp "$f" "$out/$f"
+          done
+          for f in data/states.json data/topic-cycle.json data/state-rotation.json; do
+            [ -f "$f" ] && cp "$f" "$out/$f"
+          done
+          cp html/*.html "$out/html/"
+          echo "Staged $(find "$out" -type f | wc -l) files."
+
+      - name: Upload to the cPanel web root (FTPS)
+        if: steps.gate.outputs.ready == 'true'
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_HOST }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          port: ${{ secrets.FTP_PORT || 21 }}
+          protocol: ftps
+          local-dir: ${{ runner.temp }}/usai-prod/
+          server-dir: ./
