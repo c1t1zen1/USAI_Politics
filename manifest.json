@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-19T17:13:02.949020+00:00",
+  "generated_at": "2026-12-19T20:10:39.730504+00:00",
   "stats": {
-    "total_dispatches": 212,
-    "verified_sources_count": 789,
+    "total_dispatches": 215,
+    "verified_sources_count": 799,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,122 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-11039",
+      "slug": "house-panel-examines-ai-threats-to-encryption-and-cybersecur-1797711039",
+      "title": "House Panel Examines AI Threats to Encryption and Cybersecurity",
+      "summary": "House Panel Examines AI Threats to Encryption and Cybersecurity Legis1. Additional coverage confirmed by Legal 500.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "white_house_exec_orders",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "House Panel Examines AI Threats to Encryption and Cybersecurity",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VVUxGVzRJUU5JX0M1RlZzdWs5aGE0d2FFOGZwV0p3UWhXczBsTWtLcTR6MVUwVGx2MjZzVmlMSlRVS19wVFpYNmtQOU9RN3NUUS1MOU5HZGprc2Mza3BuV29XLXFFWjhXY09sb1lRaVZmdDlE?oc=5",
+          "publisher": "Legis1"
+        },
+        {
+          "title": "White House Issues Executive Order Establishing A National Policy Framework For Artificial Intelligence And Signaling A Strategy To Preempt Conflicting State Laws",
+          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRGVtLTBISmVYeUdNTkdpZUE0NmZaRE8xWVpkUXdYc3Boc09wUDNqSE8xTmxpX1kzSnpQekZ5SDhxelVLeDQ4X3hVa3dRS3hxZjdseTBaNUduLWduaWJmY3FWMVppRWxWZi1TcTBaTmcydkZRT3l3WDFNcmR6dDZmeVV1ajdUdjB3QmI2a1dtM1J2ejVsNjNyZUs5M0VDVzRrYll2enFpaXlpaW9BSk1ObVFhSTc0TDByNVBfdjFVTjZ2LVZnSTRIdW16Z3hWWGlGRTZHYTJBYng1UUNtcWxqUVNvd0ZncGJjNllEMmxpbS13cFlGakNkUmJ2UHIwN0wyR3JkbUdFUjNHT0JmRVVxY184R3BoME5rVWRHT3d0QU5KdVZxWUJyWFh4cVBoRldwaXBmLTBwYzJjbUg3MEVPa2hBNV95dFBI?oc=5",
+          "publisher": "Legal 500"
+        },
+        {
+          "title": "Labor launches data-driven hub to show AI’s impact on the workforce",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaNzdWUDZYVW0yS1FSd2FORGZjNVgtRUMzNlFMeDVtVi1vWWpnWGJwTGppTmxIc1JRVHlfMk1IMmUyX1FmUl80RUVOMllCTFF5TlVXNE5wSElfMWtCN3RTZm1sVDhiWkk?oc=5",
+          "publisher": "FedScoop"
+        },
+        {
+          "title": "Why does Trump call AI ‘Super Intelligence’? A G20 footnote and a dinner with Xi offer clues",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVHhyaXdQTUE5YUJZYU82a0dRSFgybENhOVcxdWdFdTM0V016dlNCR0RSMDhCT0xRQXU3WmFxSjhfdE5DQWZjZW8xWjhHVEVEZ244aHVHclc3NVNta2pTRFNJbEJQd2tUZG1jRlY1WWcyWTBVeU54cFRWTmJZVENMNm5Cd19GRUtUTHVZbHFQdXFKekRtS0lCU3R2NW5KSjh1V0pEUjlNTEx0anhyY2o2a0dMZXZuWHlYUHp1LXFwbE4?oc=5",
+          "publisher": "Open Magazine"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "White House & Federal AI"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T20:10:39.730167+00:00"
+    },
+    {
+      "id": "disp-2026-12-11038",
+      "slug": "2026-ai-predictions-reviewed-ai-limits-new-models-roi-and-mi-1797711038",
+      "title": "2026 AI Predictions Reviewed — AI Limits, New Models, ROI and Midterms",
+      "summary": "2026 AI Predictions Reviewed — AI Limits, New Models, ROI and Midterms Forbes. Additional coverage confirmed by Bloomberg.com.",
+      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "topic_family": "global_authoritarian_ai_surveillance",
+      "category": "global",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "2026 AI Predictions Reviewed — AI Limits, New Models, ROI and Midterms",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTG5Zd3FIel9fbjVjS2J4U1ZxaEVpYUxJbGtLSFl5REJHWTJja0dsY2xpTVlXVFZvYXFJbk1zMzZZWkhicUF4bjhaRHJMTEVvbXhPTk9SRDdjT3gwN1pBaExKaWZoQkVicldqdlRCVDRobEUzcEhtaGtTNlRHN2dkS0Zva0YwSzVsVGpNSk53UVRfY0JobWVOX2RMRVFZMUs3cnliRHYxal8ySlNlYTVCb3FB?oc=5",
+          "publisher": "Forbes"
+        },
+        {
+          "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWtWWXlhRGNLNUkzWDREbnpoYWtnQVZBX3dod1BoZ01ZNExWbVk3RERRU01nMnUtMmNkV2M2NktTcFBKZWF1cFh4OHczZ3YwdkFyY1BrbnIxNmIzMEl5NWs2dkFwWVZkMkNYVTJPeHRBV0lwV0FCY013a2FxSVdSYS10TTg0SU1QWGRKN1pxeTM3dUJJa2wyUzJqbkpjUFZuZkNpVjJFVk12MVVoV3J3aA?oc=5",
+          "publisher": "Bloomberg.com"
+        },
+        {
+          "title": "Anthropic Bids to Buy Government",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93dGpYNFFWbEZrc3FwTzZwSmxPQm9OaG9qV2dMOFJ4TFNtcWFyZmVRM1dzdUk1SzhxVjBtbmpZT2E0TnB6ZWRQaUNHbW5yOFZldWY1SXVyNFlwbm9IZjVUWTJaeVBwVmZMVlJnMmQ3VE5sRElUTlFSY3NMeGw?oc=5",
+          "publisher": "The Daily Signal"
+        },
+        {
+          "title": "From AI to political upheaval, 2027 could be a year like no other",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUVhJa3FMR3M4ak94RVJTQ1o1akstNXhOYUdTVUROZVZXenFoZlZqM3NwX3FjcFFwYkI3aDN4dkZaeUVobngxMXJoOHd6ejRGY01VR2ZPQXRfLVlEZmxvYnJHM2RubWhfbC1xWkRrYXZwUGhDVi1FS3N6b3hWQkcxLTd1SFNWTTFERkhQdjdEWkY?oc=5",
+          "publisher": "The National Scot"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Global",
+        "Authoritarian AI & Surve"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T20:10:38.822208+00:00"
+    },
+    {
+      "id": "disp-2026-12-11036",
+      "slug": "global-post-election-report-1797711036",
+      "title": "Global post-election report",
+      "summary": "Global post-election report OpenAI. Additional coverage confirmed by Just Security.",
+      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "topic_family": "global_elections_ai_democracy",
+      "category": "global",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Global post-election report",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yTmxqa0xJNkZaTVNRRGRBTlZSMmV6N0VQbEs3VkZhTHI1WDNpSFpBbF8tTF82SHc0UTgydUNZaFNCakdWcmw5X1Q1Y05wTUlaVFhWMWFydTN1NHFIeWhRaERqZw?oc=5",
+          "publisher": "OpenAI"
+        },
+        {
+          "title": "Global Voters Are Not Abandoning Democracy: They Want It to Deliver.",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcDAtcWpzZHZxQjdJQ211c0QxRURTY18wanhnRGNrTEladU8yNlFPS1U2YklEdmk4YXZsM2pPSzhfaFphVm9BcEVGS1JOS2w0R0dvZUNKamQ0UjJGSUtxU2h3QklNa2o1OU1lTkp2eDF6T3pVM1JwX1c4bWN4RDFFMmFkWXl2bnN5?oc=5",
+          "publisher": "Just Security"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Global",
+        "Global Elections & AI De"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T20:10:36.924730+00:00"
+    },
     {
       "id": "disp-2026-12-00382",
       "slug": "western-lawmakers-to-advance-data-center-regs-1797700382",
