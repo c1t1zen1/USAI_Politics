@@ -2,6 +2,86 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-19T17:13:02.955512+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Western Lawmakers to Advance Data Center Regs",
+      "details": {
+        "slug": "western-lawmakers-to-advance-data-center-regs-1797700382",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T17:13:01.196871+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Press Release: Josh Brecheen Co-Chairs House Homeland Security Hearing on AI and Cybersecurity",
+      "details": {
+        "slug": "press-release-josh-brecheen-co-chairs-house-homeland-securit-1797700381",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T17:12:59.616130+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+      "details": {
+        "slug": "commerce-secretary-lutnick-shifts-blame-over-nvidia-ai-chip--1797700379",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T17:12:57.807231+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: House Democrats want AI agents to say up front whose side they're on",
+      "details": {
+        "slug": "house-democrats-want-ai-agents-to-say-up-front-whose-side-th-1797700377",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T17:12:56.000204+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Sherrill proposes AI safety regulations as other states move to rein in tech companies",
+      "details": {
+        "slug": "sherrill-proposes-ai-safety-regulations-as-other-states-move-1797700375",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T17:12:54.402362+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: The Latest: Trump administration begins tracking how AI is transforming the US economy",
+      "details": {
+        "slug": "the-latest-trump-administration-begins-tracking-how-ai-is-tr-1797700374",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T17:12:52.670227+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Data center tax breaks face repeal as lawmakers cite voter anger",
+      "details": {
+        "slug": "data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-a-1797700372",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T17:12:50.919644+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI, license-plate readers, open meetings among topics for state attorney general’s 2027 legislation",
+      "details": {
+        "slug": "ai-license-plate-readers-open-meetings-among-topics-for-stat-1797700370",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-19T16:52:06.044459+00:00",
       "status": "SUCCESS",
       "topic_id": "global_un_oecd_governance",
