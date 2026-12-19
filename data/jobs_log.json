@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-19T16:52:06.044459+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_un_oecd_governance",
+      "message": "Published dispatch: Jin Liqun Weighs Shanghai’s Next Opening in Finance and AI",
+      "details": {
+        "slug": "jin-liqun-weighs-shanghais-next-opening-in-finance-and-ai-1797699126",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T16:52:05.366838+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_education_curriculum_politics",
+      "message": "Published dispatch: Armenia Expands AI Education and University Research through New Investment Programs",
+      "details": {
+        "slug": "armenia-expands-ai-education-and-university-research-through-1797699125",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T16:52:04.815446+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_labor_automation_politics",
+      "message": "Published dispatch: Anthropic Bids to Buy Government",
+      "details": {
+        "slug": "anthropic-bids-to-buy-government-1797699124",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-19T11:47:24.959321+00:00",
       "status": "SUCCESS",
       "topic_id": "ai_journalism_media_trust",

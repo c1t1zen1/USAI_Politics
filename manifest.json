@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-19T11:47:24.946206+00:00",
+  "generated_at": "2026-12-19T16:52:06.032962+00:00",
   "stats": {
-    "total_dispatches": 201,
-    "verified_sources_count": 748,
+    "total_dispatches": 204,
+    "verified_sources_count": 759,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,127 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-99126",
+      "slug": "jin-liqun-weighs-shanghais-next-opening-in-finance-and-ai-1797699126",
+      "title": "Jin Liqun Weighs Shanghai’s Next Opening in Finance and AI",
+      "summary": "Jin Liqun Weighs Shanghai’s Next Opening in Finance and AI Pekingnology. Additional coverage confirmed by London Daily News.",
+      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "topic_family": "global_un_oecd_governance",
+      "category": "global",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Jin Liqun Weighs Shanghai’s Next Opening in Finance and AI",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aU2ZqU19hem04R0VWTTJtdGFtMVlkRXJMVFRFZy00UjBtd1R6SUp2M2RxcEh0WlBaY1VtRTd4VDVjOWRNa0FpX1RwZ0ZIclA0dXo3Tzd2UTRXSmd6enhBRjlkQ1QtakZoaU9JV1J0S3p6c1lZNzhPS2x3?oc=5",
+          "publisher": "Pekingnology"
+        },
+        {
+          "title": "Nairobi internet forum sets out policy messages on AI, rights and children’s safety",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLTQtZXJWTkVxN294Q2hOSENWX0pXZnNldUhGNm5vUXBoZWlHVXBVYzl2bW5pdXROc0lTN0Y1M2twWTdMSmFIVEJoSGkwdDJnTkhIZUUtVnRWWnNqMkIzOG0xYXB0b290eWhVSHJIdGNMYjViNnRnaUlFMldaME9wX3l3T29Mb0xzeG8ycHF4U282bE5pcVVCZUF4WGZNR3d4M3hEbTdRWm13OGtsUktGRA?oc=5",
+          "publisher": "London Daily News"
+        },
+        {
+          "title": "The Council of Europe calls for responsible governance of AI at UN Security Council",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRWxnY2FrMTlMUjRVdmx0TzRlbjhnRGRudnc4UTVfTWRzM0FIUy1XSFVBVTBwbTk5dkM4dGRENG9qdG45eFBXczQwdTBadkFWY2pIYVBEbHBBOEhDTUJ3a1lkbDhxWUg1bkxibnU1b25nMEZ0ckUweEx4VFFNTThqSE1xcVZrdW5SUmZUNWgxOE9yM0VTWjktUmFFb2ZKTHpKNGFLSFFzdkdnSFdldk80LVNZUmx0RTY5Qll5R3NZc2EtenhwaDdiSGozb2M5M19WRmc?oc=5",
+          "publisher": "www.coe.int"
+        },
+        {
+          "title": "Kingdom pushes UN for $3bil global AI fund",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWk9SLXRuV1oydEpoeHE3SmxQbm1FYmo3VmtnNGtmNG5ENzBWLU83c1FoZFFmTnp3RXdzRWhHV2ZNRDY5TWtPRlFOUTh6NGxZb3VrVkJBZEtRdzBnMzNtU1dUa0pxWVNFTWJWdExEWGdHOENaYkNzX1RxbHd4T0tIYTFfVFg5aThi?oc=5",
+          "publisher": "Khmer Times"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Global",
+        "UN & OECD Global AI Gove"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T16:52:06.032663+00:00"
+    },
+    {
+      "id": "disp-2026-12-99125",
+      "slug": "armenia-expands-ai-education-and-university-research-through-1797699125",
+      "title": "Armenia Expands AI Education and University Research through New Investment Programs",
+      "summary": "Armenia Expands AI Education and University Research through New Investment Programs Georgia Today. Additional coverage confirmed by Orlando Sentinel.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_education_curriculum_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Armenia Expands AI Education and University Research through New Investment Programs",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeDlSbmtaYmNzWWsyclZaa3BkUWc0NXdnbTVMM0VzTURpUjRDem43QUtSY3l1UXA1TEVCT21LaG1VTHVRNXIzZVBHeVhqbFAyTFJLeVhLMmlFRFJqdElGVnhIQUg5MElObkJKZ2ozOU04bTY5WUZkazNUVWdrdFYxWldjWUFBaVhVSkxtOGZGRVlONG9LeVhwX0duMlNoaEZaQzh1NG5IYnBOVGhaNWc?oc=5",
+          "publisher": "Georgia Today"
+        },
+        {
+          "title": "Florida DOGE dings universities, including UCF, for ‘low rigor,’ ‘high ideology’ majors",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaE9Gd3NlanV0Q0JxVm1OQzZad2ZBbHNqeS1ZT1RGYk85YkZuUFNjbDYtSmJHWnhpcmlOcmEwUlNYNmdDNmEzQmx1SDVTSklJcXRuYUJ2Nmh6NVBvN2VVYXJQekVzZGNEWnB0ZFQ2aUlZc1lTcWJySF9wRlVrYmxtbmUwSEhTeGJiaUNlSDVaaDlDb2p5N05fMGJxTGlqT1ItbmFJSlVUekhkdFB1a25WRzRDXzFTUFY3dl9rSDVWLUVNZw?oc=5",
+          "publisher": "Orlando Sentinel"
+        },
+        {
+          "title": "Under Project ASPIRE, Assam Govt School Students to Get NEET, JEE Coaching",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUll3bGo3ZXJfdnZ4Z3pZaXNrMFZfRWRRNHhPSE95MHBfRlgydFhrbTUxd3dBbUdROGRLbFZQQjl5akltalJoREhUTWxhYmNuWDV2cEJHUTdxX3dHdG5HaXhRN1IxMEdUNkVIT2pHT1FmUS05RV9VR28zN0pMRUFuNHI3VU0wN1k4Wm5XQ3R0ckE0UE1kODUybTdaVHBVVDlza2h1NE5LTmxwT2lLa1BGYtIBtwFBVV95cUxOUzJJWXJXUFFYZDZkNnpVYXQ4VUhDNmI0YUJsVVdxUTFoRF84a1E0QVJqVHdieTBTbHE4SEFtWDYtUmtMRTVVN1YxZDRoWDFQdVUwcFdJNVB6U1NOdlFnbjhpNmpRSmQxR042aExwWG5YeWtERGZ3bE9JNkxZUm8tcjFuSGFBU3JKZGxQb0xidWhoeDJpc3pqNEZpa0lIclBQZ2h2bnFoQ0hNSVhGekNDTkp4YjJxeG8?oc=5",
+          "publisher": "Jagran Josh"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI in Schools & Curricul"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T16:52:05.354960+00:00"
+    },
+    {
+      "id": "disp-2026-12-99124",
+      "slug": "anthropic-bids-to-buy-government-1797699124",
+      "title": "Anthropic Bids to Buy Government",
+      "summary": "Anthropic Bids to Buy Government The Daily Signal. Additional coverage confirmed by The National Scot.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_labor_automation_politics",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Anthropic Bids to Buy Government",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93dGpYNFFWbEZrc3FwTzZwSmxPQm9OaG9qV2dMOFJ4TFNtcWFyZmVRM1dzdUk1SzhxVjBtbmpZT2E0TnB6ZWRQaUNHbW5yOFZldWY1SXVyNFlwbm9IZjVUWTJaeVBwVmZMVlJnMmQ3VE5sRElUTlFSY3NMeGw?oc=5",
+          "publisher": "The Daily Signal"
+        },
+        {
+          "title": "From AI to political upheaval, 2027 could be a year like no other",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUVhJa3FMR3M4ak94RVJTQ1o1akstNXhOYUdTVUROZVZXenFoZlZqM3NwX3FjcFFwYkI3aDN4dkZaeUVobngxMXJoOHd6ejRGY01VR2ZPQXRfLVlEZmxvYnJHM2RubWhfbC1xWkRrYXZwUGhDVi1FS3N6b3hWQkcxLTd1SFNWTTFERkhQdjdEWkY?oc=5",
+          "publisher": "The National Scot"
+        },
+        {
+          "title": "DISTRICT-19 DEMOCRATS: AI can help, but it’s artificial, not super intelligence",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQS0NKRU9HaEpnbDBESVZuQy0zS21vaXFiS1ZCUUNXVGxOQmk1aXlaMlZQWFJzNmwyMHc1Q25ZNG5GazZ0YjVBaVRyMm84RS10dy14VEtIMF94SVVmaUFNR1M1WmFfZC1BcTdGWGNVSjY1clJnUVh5OVJqSkxUaS1yekItUUNEMWsyOUs1MVdzdVNtRGZvZWI3Y0FaMlBzXzRxVVlMbXV3TnRLX000dEpqQUxnaktJemttbUxZMkhmU0Ixb3lKTDVxajFTQmtvc05CbnUwd1JvekFUTXNvV09ScmQ4b1Q5d0dxTXhqaTEzNkZsZWJQZ2Q5Z3NkLUdEWTNHZDBsWk4tekRRSkRBOXQ3MEhDZkhZME0?oc=5",
+          "publisher": "Southernminn.com"
+        },
+        {
+          "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdnRLbW1PVjN5LWFfdFlER1lPRGxVWTVQLVM2U2g3ZjZPeWt0c0h3bDFKYjN1Y04zQUtHVXNjZHVKbzNQVGpYS1ZyOG0yb0lEcXZuX0hrb0tzcmJZRnR3Z0FSaUpfUHhTVkdvZW8zTFB4SWhqdVgxNWhVWUt0ZzY2TkxibkR5cWdxbDBwdm9KXzZHYmIwNnN0endlLU1NcFJlUXllZ2JJYm55bzdUeXhDU09KdUk4a0VkX19ONEE4QWZ0TG9XZnVXQlNWWUI?oc=5",
+          "publisher": "WSLS"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Labor & Automation Po"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T16:52:04.803830+00:00"
+    },
     {
       "id": "disp-2026-12-80844",
       "slug": "as-voters-turn-to-ai-chatbots-for-election-advice-can-they-t-1797680844",
