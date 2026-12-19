@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-14T15:34:22.583163+00:00",
+  "generated_at": "2026-12-19T06:02:14.927614+00:00",
   "stats": {
-    "total_dispatches": 187,
-    "verified_sources_count": 696,
+    "total_dispatches": 190,
+    "verified_sources_count": 708,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-60134",
+      "slug": "alberta-tightened-its-ai-data-centre-rules-your-power-bill-c-1797660134",
+      "title": "Alberta tightened its AI data centre rules. Your power bill could still take a hit",
+      "summary": "Alberta tightened its AI data centre rules. Your power bill could still take a hit CBC. Additional coverage confirmed by The Center Square.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_energy_grid_politics",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Alberta tightened its AI data centre rules. Your power bill could still take a hit",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1NJRjU0WlRRQnhLRHk3eEpqSFVodng2bURza1pSbjEwaUJTNnBBMUZPaEFmcXl6azNldFo1cVF0THZEVTIyUDBiN1ZpQzdtQnZQcHZhekl5OVRPTTNuXzlwakRmUmcydmxSQms1Zi1FdlNkdTJWVmt4c3NqVS1zUUhzUnNwenM0eFVoNDFXYlJ0b3RiU3lSWF80NnU2bnRYNEtB?oc=5",
+          "publisher": "CBC"
+        },
+        {
+          "title": "Texas approves data center grid cost rules in 5-0 vote",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFZDSlctNGxoaVI3ZGFMNExpNTlpSXNMSWpXZWxLdWVYYktKYlViZnFGYzMyaXVlMjlpbTRwN2kyVGJXa1BOZ0lKNkZSNGxLRHA4VEtRYTBRSEkyM1gxMFdhcmpVVXgzaVA0THA5LW1adnlYaG5OZ0hlTWFmVFJZTkwxSnBWX2pfbExZaHRLLUdnOW1f0gGaAUFVX3lxTE1XR0Z6OGM5UUlLSHdLTTNJQXpOcE8xNGZ4OF9CRWRaWWNEWWZuczBZWFlxdTVDNUdoMWFKSWdGTGo0TlBXbVhpZDkzeWtUeGZRU3RRNEZWeXgyYzNfdnNkUjJzWmo4aS1QMWJoNFNEYUo3WVc3MHp0T2FZdi1oRW5feXFnbGF3WFgtX3gzaTlhMzcyNllOVVdVb2c?oc=5",
+          "publisher": "The Center Square"
+        },
+        {
+          "title": "US Grid Operators Eye Cutting Power to Data Centers Amid Blackout Fears—Map",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeTdyMkJKb05LNGFvSE5CY28wXy1KSTAyUnlSa0xzOTdrR1c4UktXXy1BdlJJRjNkUmFpVTJ2bVM4NTY0NFBQa0M3TjRUS2gzQkxGWGRtbTIxcks1aEpCOXVHbzNSQ2ZySThGTjd0WmVkeS15cEhKSlV6eVYyMkRabnNvRzhFWEk?oc=5",
+          "publisher": "Newsweek"
+        },
+        {
+          "title": "Gas Plants Planned for US AI Data Centers Could Match Germany’s Annual Emissions",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yYTJvOHJvMUVaSE9LN3R3TTJmdXBsZE4wTFcyLTkzSThUR293M2JFcFBqV0NhWjNPa3hTOUJIb19yQi1hTE5nWl93WVA1ZnM0Q2VabVV0NFUzeEsyaWhCQXpEOTFqOWM?oc=5",
+          "publisher": "International Business Times"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Energy Demand & Natio"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T06:02:14.927332+00:00"
+    },
+    {
+      "id": "disp-2026-12-60134",
+      "slug": "trump-gets-power-to-pick-the-us-copyright-office-chief-what--1797660134",
+      "title": "Trump gets power to pick the US Copyright Office chief: what it means for AI",
+      "summary": "Trump gets power to pick the US Copyright Office chief: what it means for AI The Financial Express. Additional coverage confirmed by hoodline.com.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_copyright_culture",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Trump gets power to pick the US Copyright Office chief: what it means for AI",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTS10REdLTy1UU3RMMDByRkRTNGl3X2FEamhWcDNaRkJyRnRtckdCYTdzLS13MDd0MHEyeUw1eW10UWJGejJpYklRVFIxV01OUTRRQ2Qzd3hKTHpZTVVyTWNudWt5ZkFHa25mcUxaOHFsQXNsWUJxcG9ncWtLU1JOUVlkNlhQUTA4aHVFRDNlYjBMSFVxZ2ZqYXhvRW9yNVptRnZmRzBLS3dRS05MTzZKSE45TW9ZS1h0c3oxN2JTTTU4QWxINWltcjk4RVNsX3FFS2fSAdgBQVVfeXFMTjViVDFBZkFGZGszdVdlM1ZFZFdnTVNIWm11TkhXRzZObmV6QlR6aTFKTnRQazB4TmNXbEdodTM3ak1ieTMxZ1FObHJWU2ViVG4zMWpnU19tZm5WX2RVUHJxTC1FQWpleEZKSll4b2lqYnN1Q0FLWmRidGNFWU82U3lfLXBHZ0FvenZUc3Uzb1ZmandKOEs2RFJuWmtXcm5oc0pENHltRDk0SklPMjBPcnNvV283Q25iRVo1WnpGZzhFT2x1R0tFVU1uQ01PZnlCVVFnZGRBOFhK?oc=5",
+          "publisher": "The Financial Express"
+        },
+        {
+          "title": "Congress Hands Trump Power Over Copyright Office, Igniting AI Fight",
+          "url": "https://hoodline.com/2026/12/congress-hands-trump-power-over-copyright-office-igniting-ai-fight/",
+          "publisher": "hoodline.com"
+        },
+        {
+          "title": "What does Trump's new power over the Copyright Office mean for AI?",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3JqbVBCZWlxLUlVcm9iMjZqaV82dXZ3ZlRKRUVzZzdueHpnQnpTWldsanltWklKRGVLNktTQ1pkTVl0UHQzN3lLVGVSc214emc2UzhTNlR0Q1BlTGxKQUFhbjg1RjhyWVVJU3lkWGwzcXJxb2dtc212SmlUa0xTRlF2TFFUOGg1TW9TcUd3UHBWLTRGakt4bVByZFh0NFNrMVBFdnN5NW5jVUhQbWc?oc=5",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "Pentagon Asks Congress for $50 Billion to Power Military AI",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeWo0bnF4NFIyMG9LVFpCUzNTbXFUTTBiQ3M2dDdISGVOaU9vZ1BPYi1pXzRsRk8tZjZWclg1QV9TWFVrS1pYTEgtZHBtcTBlQkwwQXcxUGQzaFF3eThPSGFsM0U5QzZ3TDZOdTVFYWVpQ0lfREdHb0ZqbXFNWmJSNlhCOGI?oc=5",
+          "publisher": "Law Commentary"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Copyright, Music & Cu"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T06:02:14.272689+00:00"
+    },
+    {
+      "id": "disp-2026-12-60133",
+      "slug": "portland-city-council-passes-temporary-moratorium-on-new-ai--1797660133",
+      "title": "Portland City Council passes temporary moratorium on new AI tools within city government",
+      "summary": "Portland City Council passes temporary moratorium on new AI tools within city government KGW. Additional coverage confirmed by KLTV.com.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_antitrust_market_power",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Portland City Council passes temporary moratorium on new AI tools within city government",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNeDNsLWV6VzRiRElVLXpRaFZvcGRfWFpQaGZEQTl2b0lkeV9acTFxU3YtYmF5b29NTnRNZ1JIclB0QzdTQU1mMW5tNFJ2am1WR3JxR1ZRek16X09fdmlFdlZjdi10bkYxb2hCTzI2ZTRWWmtPa01NeG9RWkR3Z180ZGlYQW52ZVQ2NjF0UFUzRThkRW9mcmRwMkN5UFZQQ2RHVERuSGZNS1FpTUZUdnpHWWI3UTVIakZuLVR3NmxodTFnYTRSTmZndVFFZ1NNbXA2WEQ1c2N3VGxLV011QUUtbHJReEdrbkVZcEtUZ2JlN05ZUmRGNFZV?oc=5",
+          "publisher": "KGW"
+        },
+        {
+          "title": "EAST TEXAS POLITICS: Rep. Nathaniel Moran on AI: ‘We’ve got to start with human control’",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakVhWmlRcXdibjJ1eWozVGRIUzJ1Y0JKNDg4dHNpMExCXzNzU3dhVE5qa2lla05ZSmg4NWYwNFZrNFVScjBoSEh0a3h4alByNmlzNmYzVnhWbms2SHBaSWlYSDd1RTNHVDNyVDhHS2ptZmduQ2FsTzJxMERub1JTTzJ2NC1CQ1hjalBFMXdubVR5V29KVGI5QnhqSzlHWUx2VTJ0Y05GWkJpTEZkSXfSAcIBQVVfeXFMUDNtNGlhbUhya2JUSWhHMENEWGREODhCcXRGS1dWN2FaQmFPeEhGQ2R5SUV5VTBSNjdUWGpKcmw3UllIWkpiQmxsMFltWUYxRUQwT3ZDOTJaU3hLSWVZTTREeGlfdjF6VHBsWlRQOE5JTDhIR2hWcWxHVWVGVXBlSi16S2J6MG9GcjhxT292aUVyS09OVEExdldVMVVGRk1KY1k1UXE4T1Z1ZHJIblk0LVY1eWg0cEZmLVVkM1p0Nk82dUE?oc=5",
+          "publisher": "KLTV.com"
+        },
+        {
+          "title": "Quebec premier suspends artificial intelligence minister over allegations about CV",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPamJJaWlIR0kzSnhlTkZwU002N0xFQ0tianhzMEg0ZXFmWjVUVjZ6VlRDQWtmVENtQTFwclN2X3ZnSHBCSS1SeGRDUnBDQ0FCT1BMOUQtcjN6WmFVS1JJTDJ3aWpCcWdOVkI3YnJYN2hCN0JPNzVsMnZBQ2RHQVYtd0dYeHJFS1d0cVhBaHQtSkFldGRfM0EyZnc0X1lRLW1uQnpwZXIzRG93RkVjaWZaU3JySlhQdEZvUEJia2pFR04?oc=5",
+          "publisher": "National Newswatch"
+        },
+        {
+          "title": "King bill seeks to hold AI developers liable if models used in cyberattacks",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcjFZcjJoelozSjJjNnp4bE10QVZ5UVpmcE9mT0hKUXo5VXVHQjRjZ1JIeGo1Y25MZnVzU3M4TnFRM1NZR1RucFowcHRrR0dpSHBfQlJmRGRTZTE0QzNnaGpfMnZFTlpGcjc5M0dQWnZ0bmFUbmtjVm1WdERwQ0JBaHMtV2w3ZWdOcXoxOTFlc0M5UG9SUUs2UUdlMnFqRjRTcENJYWZ2Nk9PNDBVSVNPWUt5RldiMUVtZW5JS0hydE0?oc=5",
+          "publisher": "Maine Public"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Antitrust & Market Po"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T06:02:13.668506+00:00"
+    },
     {
       "id": "disp-2026-12-62462",
       "slug": "ai-mental-health-regulation-uk-launches-sandbox-to-test-safe-1797262462",

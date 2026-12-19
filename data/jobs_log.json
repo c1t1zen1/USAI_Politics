@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-19T06:02:14.938948+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_energy_grid_politics",
+      "message": "Published dispatch: Alberta tightened its AI data centre rules. Your power bill could still take a hit",
+      "details": {
+        "slug": "alberta-tightened-its-ai-data-centre-rules-your-power-bill-c-1797660134",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T06:02:14.283919+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_copyright_culture",
+      "message": "Published dispatch: Trump gets power to pick the US Copyright Office chief: what it means for AI",
+      "details": {
+        "slug": "trump-gets-power-to-pick-the-us-copyright-office-chief-what--1797660134",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T06:02:13.679834+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_antitrust_market_power",
+      "message": "Published dispatch: Portland City Council passes temporary moratorium on new AI tools within city government",
+      "details": {
+        "slug": "portland-city-council-passes-temporary-moratorium-on-new-ai--1797660133",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-14T15:34:22.595313+00:00",
       "status": "SUCCESS",
       "topic_id": "ai_healthcare_biopolitics",
