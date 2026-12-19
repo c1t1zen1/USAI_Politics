@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-19T23:48:14.448244+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ohio_ai_politics",
+      "message": "Published dispatch: Amazon plans nuclear-powered data centre campus to fuel AI needs",
+      "details": {
+        "slug": "amazon-plans-nuclear-powered-data-centre-campus-to-fuel-ai-n-1797724094",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T23:48:13.212227+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_uk_ai_policy",
+      "message": "Published dispatch: OpenAI, Anthropic to share AI models with US govt",
+      "details": {
+        "slug": "openai-anthropic-to-share-ai-models-with-us-govt-1797724093",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T23:48:12.338709+00:00",
+      "status": "SUCCESS",
+      "topic_id": "campaign_deepfakes_audio",
+      "message": "Published dispatch: 2027 Outlook: AI Surge and Post-Midterm Politics Projected to Define the Year Ahead",
+      "details": {
+        "slug": "2027-outlook-ai-surge-and-post-midterm-politics-projected-to-1797724092",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-19T21:31:56.255420+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",

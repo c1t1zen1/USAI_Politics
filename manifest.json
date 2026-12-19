@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-19T21:31:56.247448+00:00",
+  "generated_at": "2026-12-19T23:48:14.260477+00:00",
   "stats": {
-    "total_dispatches": 222,
-    "verified_sources_count": 825,
+    "total_dispatches": 225,
+    "verified_sources_count": 837,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-24094",
+      "slug": "amazon-plans-nuclear-powered-data-centre-campus-to-fuel-ai-n-1797724094",
+      "title": "Amazon plans nuclear-powered data centre campus to fuel AI needs",
+      "summary": "Amazon plans nuclear-powered data centre campus to fuel AI needs Luxembourg Times. Additional coverage confirmed by MLQ.ai.",
+      "implications": "Directly impacts Ohio regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "OH",
+      "topic_family": "ohio_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Amazon plans nuclear-powered data centre campus to fuel AI needs",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUnZQTmRKNWZ3SkdONm12NGZtTGd5b3h6YkRhOGJ5Rl93SmVBWmoxR2FiY3BFWkk4LXdBS3RjNU5NYlFCSHZubVNnNDZKbHd0blh6Uko5VjNuZWU4RlZITlhfV2FOX19ySVFUM0EwOHUtbnpBVkpQMml3QUtBSzIzanFObWx3elRYMHl0Z2RmMzlfTFBrWHNxNk40czIydVVOa0Q1YXRWNmRBcmh1Vmc?oc=5",
+          "publisher": "Luxembourg Times"
+        },
+        {
+          "title": "US nuclear operators plan 1,049 MW of reactor uprates by 2034",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRHJFVzM5RGwyTXp4Z3lvOEpJQmQ3ODNHS1BWMUdsRWhwRXdaYmV1d0xTYUVzNGo4Wm85WDhFQXBwSGNlSzE1ZTg2QnAtS0FOejBMVE5nTVdYc3ZEaDg3M3lkRDVNNlh5Z3pHNHQ0SEZ4aEZkd0UxSkdKU2ZEcmdyLXpQTFFsYWtIVkRXVHBhZWUzTXl3dXM5SWJsX0FSclFORnYwUGNPQUw0eWRMeHNKQ0ZEMnk?oc=5",
+          "publisher": "MLQ.ai"
+        },
+        {
+          "title": "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers?",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50QXY4N21nUVZ3TEZKY0tSNVhvOGpGNkpyelNfNnl1S0pFNEVkNTVxTlpJMzZNYUp6REwzalNmOFo1RzQ5THVVRVJ4dDBaSVU3Znd2ejhsd2lnOGQwVWF0UlVmaXExdw?oc=5",
+          "publisher": "Electric Choice"
+        },
+        {
+          "title": "AI is worse for the climate than previously known, studies find",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTFQ0ZDVjTEhlVUhzZ2paQzVPeW5YTWl5anJaNFZYTE5IRW40UDFIZzIyR05ITEZwY0VPRnB5cTNtM1J5STNsQ09lT2VmUjRVY0MwaW9XNTVtZzJBQnluRkhtZEVGS2YxSGZVYjM1NGVnbmxITjVTNDdYbDdUaXJRNHpfWU1oSDFVTktkMk44ZVNmLWhiUzZwVnIxeTNFNExMZ3lpbERhVVhWdw?oc=5",
+          "publisher": "Yale Climate Connections"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Ohio",
+        "Ohio AI Legislation & Gr"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T23:48:14.260158+00:00"
+    },
+    {
+      "id": "disp-2026-12-24093",
+      "slug": "openai-anthropic-to-share-ai-models-with-us-govt-1797724093",
+      "title": "OpenAI, Anthropic to share AI models with US govt",
+      "summary": "OpenAI, Anthropic to share AI models with US govt New Age BD. Additional coverage confirmed by BeInCrypto.",
+      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "topic_family": "global_uk_ai_policy",
+      "category": "global",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "OpenAI, Anthropic to share AI models with US govt",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqZkE0RkxsZ04wLXoxUV9IU0lWZFVIYlNMdFVVb1dQM0twUlpSWWozcEV3LTYzZm9UZjlYMGJSRVEycmJTdElXbVNnTEZtd21WU2Y4ZWdBLUtzaGhtdFZCUzh2NXlmMFVLakFvZ0FvOA?oc=5",
+          "publisher": "New Age BD"
+        },
+        {
+          "title": "US Cyber Assessment Finds Kimi K3 Trails Top American AI Models: Facts or Politics?",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43UG91MzVXN1dyUjJVMzU2OGloajJFdmVTaHR1UEVpVUtsdUt0RzR3a1BVOUVPMjYzeTFEVEFpUDlFcHEwWnc5aWc3eElOWGlPZ1UtdlBLQ3FJT1JqMENNNlNyOEdPeUNWSnc?oc=5",
+          "publisher": "BeInCrypto"
+        },
+        {
+          "title": "Will Andy Burnham make AI a staple of the UK economy?",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KWDZHNUVYcmRaV2hwYUFFWlNJdWV1cTFvSVM0eU5nZ1pnYWNUSDR5eEFPZ0kzSUlTN0xLMEN0VHMxOVliNXV1YU1Da0VVbm5rOVRMcWZ2bXp2eHdLMlNTMkdTbmdocF9neF91TkFVOGQ?oc=5",
+          "publisher": "https://politicsuk.com/"
+        },
+        {
+          "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3WE9WaFpRMjIxbjNseDlxNndTaDdZWVRnYVJCd0k1Rkg4M1Z3X3lXX2E1TFFNMktmTGcxNG9SRWRBLS0yVEJ2dWtQbUQtdnY0R0tFbF9sYmFISFU?oc=5",
+          "publisher": "BBC"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Global",
+        "UK AI Safety Policy & US"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T23:48:13.036075+00:00"
+    },
+    {
+      "id": "disp-2026-12-24092",
+      "slug": "2027-outlook-ai-surge-and-post-midterm-politics-projected-to-1797724092",
+      "title": "2027 Outlook: AI Surge and Post-Midterm Politics Projected to Define the Year Ahead",
+      "summary": "2027 Outlook: AI Surge and Post-Midterm Politics Projected to Define the Year Ahead kalkine.com. Additional coverage confirmed by Forbes.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "campaign_deepfakes_audio",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "2027 Outlook: AI Surge and Post-Midterm Politics Projected to Define the Year Ahead",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSmkyZ2xQNGdQUGRDU2JuLVFfVlpxN0puRzJtcEZQcDAtbHhZbE5CVDJWRDB5bnA1dHREYU9wYnNLLXRERERfbjR5UEdYUG5WSUhnWm1KcWE0elBwdVBiaG0wVDV2OUJEOW43b1Z6QjBDcThVZUFYaDY1RmxJSEd3VTR0STJnRWRieDY5N1lWLVFxVXZTODlnNGpDbzBIeDNIbDF4ZVJGTUs3TUFEZUdsV0RMQzFpQkx3eEo1eg?oc=5",
+          "publisher": "kalkine.com"
+        },
+        {
+          "title": "2026 AI Predictions Reviewed — AI Limits, New Models, ROI and Midterms",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTG5Zd3FIel9fbjVjS2J4U1ZxaEVpYUxJbGtLSFl5REJHWTJja0dsY2xpTVlXVFZvYXFJbk1zMzZZWkhicUF4bjhaRHJMTEVvbXhPTk9SRDdjT3gwN1pBaExKaWZoQkVicldqdlRCVDRobEUzcEhtaGtTNlRHN2dkS0Zva0YwSzVsVGpNSk53UVRfY0JobWVOX2RMRVFZMUs3cnliRHYxal8ySlNlYTVCb3FB?oc=5",
+          "publisher": "Forbes"
+        },
+        {
+          "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWtWWXlhRGNLNUkzWDREbnpoYWtnQVZBX3dod1BoZ01ZNExWbVk3RERRU01nMnUtMmNkV2M2NktTcFBKZWF1cFh4OHczZ3YwdkFyY1BrbnIxNmIzMEl5NWs2dkFwWVZkMkNYVTJPeHRBV0lwV0FCY013a2FxSVdSYS10TTg0SU1QWGRKN1pxeTM3dUJJa2wyUzJqbkpjUFZuZkNpVjJFVk12MVVoV3J3aA?oc=5",
+          "publisher": "Bloomberg.com"
+        },
+        {
+          "title": "Anthropic Bids to Buy Government",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93dGpYNFFWbEZrc3FwTzZwSmxPQm9OaG9qV2dMOFJ4TFNtcWFyZmVRM1dzdUk1SzhxVjBtbmpZT2E0TnB6ZWRQaUNHbW5yOFZldWY1SXVyNFlwbm9IZjVUWTJaeVBwVmZMVlJnMmQ3VE5sRElUTlFSY3NMeGw?oc=5",
+          "publisher": "The Daily Signal"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Campaign Deepfakes & Syn"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T23:48:12.323867+00:00"
+    },
     {
       "id": "disp-2026-12-15916",
       "slug": "ai-license-plate-readers-open-meetings-among-topics-for-sout-1797715916",
