@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-19T11:47:24.959321+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_journalism_media_trust",
+      "message": "Published dispatch: As voters turn to AI chatbots for election advice, can they trust the answers?",
+      "details": {
+        "slug": "as-voters-turn-to-ai-chatbots-for-election-advice-can-they-t-1797680844",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:47:23.811851+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_culture_entertainment",
+      "message": "Published dispatch: Rep. Kim Jae-won: \"Reviewing the grounds for restricting the distribution of AI-generated music o...",
+      "details": {
+        "slug": "rep-kim-jae-won-reviewing-the-grounds-for-restricting-the-di-1797680843",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:47:22.762824+00:00",
+      "status": "SUCCESS",
+      "topic_id": "social_media_algorithm_politics",
+      "message": "Published dispatch: DISTRICT-19 DEMOCRATS: AI can help, but it’s artificial, not super intelligence",
+      "details": {
+        "slug": "district-19-democrats-ai-can-help-but-its-artificial-not-sup-1797680842",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-19T09:28:16.262405+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",

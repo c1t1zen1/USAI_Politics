@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-19T09:28:16.257197+00:00",
+  "generated_at": "2026-12-19T11:47:24.946206+00:00",
   "stats": {
-    "total_dispatches": 198,
-    "verified_sources_count": 738,
+    "total_dispatches": 201,
+    "verified_sources_count": 748,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,122 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-80844",
+      "slug": "as-voters-turn-to-ai-chatbots-for-election-advice-can-they-t-1797680844",
+      "title": "As voters turn to AI chatbots for election advice, can they trust the answers?",
+      "summary": "As voters turn to AI chatbots for election advice, can they trust the answers? Digital Information World. Additional coverage confirmed by Augusta Free Press.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_journalism_media_trust",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "As voters turn to AI chatbots for election advice, can they trust the answers?",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWGRyM1VyNnF3YWpPZHFVd0dxMnAxTzRIbGpURURZZDBEbzhOaWlfNzllT01RZTNUMk1ZV0ZqSXpRZlNyOTNqNXdDS0JmSkZwQkR2Tnd5WW9QUGRlTElsM0RLVWhoRnJOeXRsSUhkRjBSeUQ0TzNUX2FHOUZVeklwRThsVThCVjgtMV8zUTJzZUN6MVRsc2VmMXl4MzNMdkdVenVrWEQ3bU5SUjFmNlNxOA?oc=5",
+          "publisher": "Digital Information World"
+        },
+        {
+          "title": "A billionaire wants to replace AFP, other local news outlets, with AI",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYnNabkMxY3E2TkdkWmQyWUZwNXJBYno2OU52Ty1BSGtqMlBLTXVneTIyQ0NZUUF4R2daWkl3Vy1qaXdjdFhQV1l1Q3YzNG5FaDJyR3l4UlpxRlRzUmhNaFlCXzYxWkZrTm9ERXdUVjNTb25HLUJXcjVPTVk2YmZodmQyeXVnUU8xMjBCOHNMOFFnS2EtU242RUVFQWNwVW1EV3ZzUw?oc=5",
+          "publisher": "Augusta Free Press"
+        },
+        {
+          "title": "Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWTE3cW9NcXFsa3k3YlVTcXpEaHJQYjAyQjZucy1TTEpxOFFKcXN0NEoxUEt2bHZxN3ZKNUNoenptSG5EOEV5VG5INzVfOUlWR2prdFFMTGc5YnJzVUxVMVRkVE5lcmdjVy1HS2FqY1NtM2pxODYyekZLR3k5czRXTjE0d3U2V2RIQ2NaY29sZG5kZ0FKOHV0QmdIeVNhaGxQYThDWDVBdThwYVhGZmNoR0dTZXVCMkNWNWhwb2NnMWtYZjBscnc?oc=5",
+          "publisher": "PBS"
+        },
+        {
+          "title": "Readers will reject AI-pilled news orgs",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyVXFYSEFSclZzY0NrNkdrSm5IS21UYWFERmtiWE9BLXoybVRCcnJxd0ZpMUh6T09CQWxtRUVpc0V0R0wxd1RsRkpZOTViQWpUeVdwb3dOTjJ5eHBMbG9EdmVoTGdKbU51ZG1xM1dPa1FUNGtxdGJTUndnNmtxbzQ?oc=5",
+          "publisher": "Nieman Journalism Lab"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI, Journalism & Media T"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T11:47:24.945935+00:00"
+    },
+    {
+      "id": "disp-2026-12-80843",
+      "slug": "rep-kim-jae-won-reviewing-the-grounds-for-restricting-the-di-1797680843",
+      "title": "Rep. Kim Jae-won: \"Reviewing the grounds for restricting the distribution of AI-generated music o...",
+      "summary": "Rep. Kim Jae-won: \"Reviewing the grounds for restricting the distribution of AI-generated music on domestic platforms without human contribution\" 뉴스웍스. Additional coverage confirmed by Home ❧ Current Affairs.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_culture_entertainment",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Rep. Kim Jae-won: \"Reviewing the grounds for restricting the distribution of AI-generated music on domestic platforms without human contribution\"",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13aTdmY1Y3NUJ3MHZQUVc5VlZHUnQxZkcyeDlSSlF3QVdvdlp1dUphZVd2bS0yR2IzR0xzZTV5MEtWMUJVMHd0azZFeERmTENCbjk4YTM4NWhRSDJyT190b1k0aHhjamhBdW5VWg?oc=5",
+          "publisher": "뉴스웍스"
+        },
+        {
+          "title": "There Needs to be a Strong Anti-War Candidate in 2028",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNmhQbmZTV012NjU3ZU5lWHJJMFRoZ0VDX0JlbTlkQXh4eFRjS0RmaGotS3ZuNUdzY29XZTlvdVhRUXplWWpzaEt1WHJLWkx2VUNlZzc4OS1KbHRMQlRFeHFBa0IzV0NNbjVtVjlGU1c0Y1NPNzh4OTVQVTZ6dC1Fd3cwYjRGUmtNSk9XYmtCTlZ3NEU?oc=5",
+          "publisher": "Home ❧ Current Affairs"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Culture"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T11:47:23.798622+00:00"
+    },
+    {
+      "id": "disp-2026-12-80842",
+      "slug": "district-19-democrats-ai-can-help-but-its-artificial-not-sup-1797680842",
+      "title": "DISTRICT-19 DEMOCRATS: AI can help, but it’s artificial, not super intelligence",
+      "summary": "DISTRICT-19 DEMOCRATS: AI can help, but it’s artificial, not super intelligence Southernminn.com. Additional coverage confirmed by WKMG.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "social_media_algorithm_politics",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "DISTRICT-19 DEMOCRATS: AI can help, but it’s artificial, not super intelligence",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQS0NKRU9HaEpnbDBESVZuQy0zS21vaXFiS1ZCUUNXVGxOQmk1aXlaMlZQWFJzNmwyMHc1Q25ZNG5GazZ0YjVBaVRyMm84RS10dy14VEtIMF94SVVmaUFNR1M1WmFfZC1BcTdGWGNVSjY1clJnUVh5OVJqSkxUaS1yekItUUNEMWsyOUs1MVdzdVNtRGZvZWI3Y0FaMlBzXzRxVVlMbXV3TnRLX000dEpqQUxnaktJemttbUxZMkhmU0Ixb3lKTDVxajFTQmtvc05CbnUwd1JvekFUTXNvV09ScmQ4b1Q5d0dxTXhqaTEzNkZsZWJQZ2Q5Z3NkLUdEWTNHZDBsWk4tekRRSkRBOXQ3MEhDZkhZME0?oc=5",
+          "publisher": "Southernminn.com"
+        },
+        {
+          "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVlU5YjNwdW9adTVJbk5XZ3hEbnc2X01BZTc0elEwVmdLWnFnNVhHWVJsX1FuQ3ExMElPUjlVS2ZLU29lRVZQU0Fra1FUTm9FaXNZNWtETi1tMmZudUY3YmlhYk1hNlhXVzlCZnlvUGNVd0FqT0ZmV202ZlZCa1JJb1lUS1ZVc3JUWDNncGxHZ1ZVUFhpZHVKczFhNTZ4OXZrMGlPd2FudG5qcEx1a3FEa3ZoUWxtaU9zWk9ST3d6VHhhdmQ5WURGa09BSWQtWHhQTC1ibmhEdw?oc=5",
+          "publisher": "WKMG"
+        },
+        {
+          "title": "FAA officials privately push for AI to take over some air traffic duties",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV0hacU5WLTQta19Jc1h0a2NIekxwS1Uxc1JwbllyZ1lOa05JRWtUYmZ4eG80SjhNUHVISnlnVjFybzJfb2lUdFhfQXpSRkdqbFFzNE1MOFpRbjRDNlV0T2xRbUNnM2pyQ1o5dFZHaVZFYzlTZ2szVE1rdTRYVU9kNktVcElDMHMzS3VTS0RsLTREUWZBUW1xX2ltOUZwcVd1MFRZYUNENm94OU5aS0xZc1RCZ2dpUzVVMzRBdUJYT1BrbndrZENHQk5nMA?oc=5",
+          "publisher": "The Seattle Times"
+        },
+        {
+          "title": "Portland City Council passes temporary moratorium on new AI tools within city government",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNeDNsLWV6VzRiRElVLXpRaFZvcGRfWFpQaGZEQTl2b0lkeV9acTFxU3YtYmF5b29NTnRNZ1JIclB0QzdTQU1mMW5tNFJ2am1WR3JxR1ZRek16X09fdmlFdlZjdi10bkYxb2hCTzI2ZTRWWmtPa01NeG9RWkR3Z180ZGlYQW52ZVQ2NjF0UFUzRThkRW9mcmRwMkN5UFZQQ2RHVERuSGZNS1FpTUZUdnpHWWI3UTVIakZuLVR3NmxodTFnYTRSTmZndVFFZ1NNbXA2WEQ1c2N3VGxLV011QUUtbHJReEdrbkVZcEtUZ2JlN05ZUmRGNFZV?oc=5",
+          "publisher": "KGW"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Algorithmic Feeds & Sect"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T11:47:22.749266+00:00"
+    },
     {
       "id": "disp-2026-12-72496",
       "slug": "whats-going-on-in-cyberspace-what-recent-technology-failures-1797672496",
