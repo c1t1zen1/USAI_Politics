@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-19T20:10:40.008828+00:00",
+      "status": "SUCCESS",
+      "topic_id": "white_house_exec_orders",
+      "message": "Published dispatch: House Panel Examines AI Threats to Encryption and Cybersecurity",
+      "details": {
+        "slug": "house-panel-examines-ai-threats-to-encryption-and-cybersecur-1797711039",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T20:10:39.096213+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_authoritarian_ai_surveillance",
+      "message": "Published dispatch: 2026 AI Predictions Reviewed — AI Limits, New Models, ROI and Midterms",
+      "details": {
+        "slug": "2026-ai-predictions-reviewed-ai-limits-new-models-roi-and-mi-1797711038",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T20:10:36.940961+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_elections_ai_democracy",
+      "message": "Published dispatch: Global post-election report",
+      "details": {
+        "slug": "global-post-election-report-1797711036",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-19T17:13:02.955512+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
