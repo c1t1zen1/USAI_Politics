@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-19T20:10:39.730504+00:00",
+  "generated_at": "2026-12-19T21:31:56.247448+00:00",
   "stats": {
-    "total_dispatches": 215,
-    "verified_sources_count": 799,
+    "total_dispatches": 222,
+    "verified_sources_count": 825,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,290 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-15916",
+      "slug": "ai-license-plate-readers-open-meetings-among-topics-for-sout-1797715916",
+      "title": "AI, License-Plate Readers, Open Meetings Among Topics For South Dakota AG’s 2027 Legislation",
+      "summary": "AI, License-Plate Readers, Open Meetings Among Topics For South Dakota AG’s 2027 Legislation yankton.net. Additional coverage confirmed by South Dakota Searchlight.",
+      "implications": "Directly impacts South Dakota regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "SD",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI, License-Plate Readers, Open Meetings Among Topics For South Dakota AG’s 2027 Legislation",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTGFoZUN2SFZlS3IwSGU2a0lpMkxKYm94ZHFmcnBZQlBjbWlQNThmaHJWRFdMYU5ZcFNuTElheVZmTEE1NkIwSFR6R2xHNXRHdjUwWHdyQVhqd0ZXemI3WXd1REptOXp6c2xuRmcweTI1VFA5OVFzSmZHcDZKQmtNaWxTMDVNVlAxSzRn?oc=5",
+          "publisher": "yankton.net"
+        },
+        {
+          "title": "AI, license-plate readers, open meetings among topics for state attorney general’s 2027 legislation",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRERfTnVzMWFzNVVmZHZPWEUyWE45bzl5RGpjdTl0b3VpdTZIaEU0Qm5tclFHR3RQZEc3SGNCZXJiZlpLOG5xMDI0ZThMd0RWVS1yWllUampxTjNXQkhJMDhZT2lrd3Eta3JHLXppTlNrN3BzaFlZanRhREN5ckRDTFo5WDRlYW5odmlHVmNrZjFRQXZkWG1YbjRRN3JuVFpILVVJcTgyQ1pSQWxFMkpaVEQ5czZsNk1GcnV0eGRRcW1KcU95Q1YyWnZlQ21aOG0xTnduX1RKQkJyMXc?oc=5",
+          "publisher": "South Dakota Searchlight"
+        },
+        {
+          "title": "Anthropic employees gave $1.2 million to 19 senators who questioned Nvidia CEO Jensen Huang | Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQanYyeVV0azA1Szh0QlJuaklvQ3ZCMG5YNldCY0tGc29jbUtKSlAxVTZzbjN5VDRzay0wR2VocVRZQmgweG80M1JfZERGVmxqZVVwdmhOWHdYNFNWV3ZmbG0xT0k5VC1YTmNtNFRUdGtCUGNTZkdmM0g4bzlqWTFFMDRuYnJJTURYM3hfSXJtLUFfak9FeDNPUEJWNlEwNC1wMkhTXzFzaExDdGt6ampoaG1mZm9ZOVgwaUtDbmlGYk5FQUJ5WS1jSlc3UHpMVThwaDNiTU1ralpqTUVNWWZhM2hCZ05IOWwxRW03SzJYOXpfV2vSAfgBQVVfeXFMT250QlZhOVFEUmZKOVYtNlFQNlA2R1pQeUlQOEs4bFZ4T0Nvbk1pMVktc3o5LXpiZ3JCN0FoT04zQzB5dzk0S1JTeTJkcHA0cmZBbEN3NmIzRDUwUklXd29hbVdDT3VjQjJpWjE4a2E5cHdwNzBENUhKaUVwc3FiMjd1NnFJaHdqWmY2NlJzVkQ3YWo0cFZBRUdPclpBZGZ0NGFWM1JwYkhCRWR2enpYeDNfRlItUl9RdDJiTndydGZod1FEOTRvY3ozWDVjOG1iRUt4ZjJSN0poR3pJdmZMc3hYNzl4NDA0QTJqMmVkazlYTGRnQmlWS2U?oc=5",
+          "publisher": "Hindustan Times"
+        },
+        {
+          "title": "Data center tax breaks face repeal as lawmakers cite voter anger",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOanJWaU5xeGwwcy10Ulh6T3k0U0l5WUVEc1NFYy16a21QVVlkS2hxNjlWYTdvbXE5Uk01N0RqN3V1c3RrQ2x0dXgwZm8yTE94Y1QyclRlRDJPLVZkQUZKYUNJS21YamNkRE04dDd0RTFtWXFQVUJZV05VNFdvQm9KWGFqc1FiempRa0t6UkNPVW5PM0l0QkxNSFVwcDRISGthcl9LT3dkLVBwS2kzSVE?oc=5",
+          "publisher": "Florida Politics"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "South Dakota",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T21:31:56.247152+00:00"
+    },
+    {
+      "id": "disp-2026-12-15914",
+      "slug": "4-states-sue-ai-companies-to-require-safety-measures-before--1797715914",
+      "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models",
+      "summary": "Four states have filed a lawsuit against AI companies, urging them to implement safety measures before developing “high-risk AI.” .... Additional coverage confirmed by npr.org.",
+      "implications": "Directly impacts Wyoming regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WY",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models",
+          "url": "https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252",
+          "publisher": "apnews.com"
+        },
+        {
+          "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+          "publisher": "npr.org"
+        },
+        {
+          "title": "What could federal AI regulation look like?",
+          "url": "https://www.wyomingnewsnow.tv/news/national/what-could-federal-ai-regulation-look-like/article_929f245c-4a79-5422-af79-20dd73de12fa.html",
+          "publisher": "wyomingnewsnow.tv"
+        },
+        {
+          "title": "Lummis uses farewell to lament Democrats’ ‘bitterness’ born of Jan. 6",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONlNCdEVqRFg4cFF3eTllekN4RVlmRlM0cTEybURqbmNfQlRJRV9tM3VSOGF6REZ6U1FxNjZQcUtqX0NydmdaSDZ6OFVEQXJuY0tyWjM5WUxXSVFveVlDUWNfV1ZFQjQ3Z3Q1eDZlNDROTS1UZjFycTJ2MWFJQ3F1T19rcm1QSzBqaklQZTNpaW1HRi0zMnFIM1V4a1dNZEhrSzN6TldHN0ZudF9sQS1YdlpaYVB5bm9VN3Bwa0JkTFFmRjRs?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Wyoming",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T21:31:54.685583+00:00"
+    },
+    {
+      "id": "disp-2026-12-15911",
+      "slug": "other-states-have-adopted-data-center-restrictions-what-coul-1797715911",
+      "title": "Other states have adopted data center restrictions. What could West Virginia do?",
+      "summary": "As West Virginia residents push for greater local oversight of data center development, communities across the country have begun adopting zoning ordinances and other regulations addressing .... Additional coverage confirmed by WV News.",
+      "implications": "Directly impacts West Virginia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WV",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Other states have adopted data center restrictions. What could West Virginia do?",
+          "url": "https://www.wvnews.com/news/wvnews/other-states-have-adopted-data-center-restrictions-what-could-west-virginia-do/article_c68b397b-4765-4f32-a923-30697b0583fb.html",
+          "publisher": "wvnews.com"
+        },
+        {
+          "title": "Warner identifies AI-generated political ads, election security and voter access among 2027 priorities",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOSDZtbzllby0zYXlmQzdjVVR1aE5VclhlMTZSbnRiVVdqQ2RzeDVJRk90LWlGazdqaFV0Q0hRbURRUzdSNmMwRjJOeHprYlJJR25aYkxLRGQtanJ4WkdLa1ItZVAtMWhvVmlCTG1TUm43NjlDZzNBMzZmNDM5UjQzZ3lmLWJSQkV0M0pyZUt3eDUzR2pLRFd5TW5TcGhFNkVEZURnQUhMU2hwYXZaWUJkUkFXaVZTX1VWLWxiZF9mU2RhLTY4eG92ZEdZU0tvQWRwTGoxdHRJa2VKTWE5d215ZFFWSUc0bWU4ZlZ2ODhYYzBlMEtzeEJibm9VcVNraGFvbW5mUnlhTGJZNnRNVk9qZkVsSWs?oc=5",
+          "publisher": "WV News"
+        },
+        {
+          "title": "House Democrats release AI Bill of Rights ahead of next Congress",
+          "url": "https://www.nextgov.com/artificial-intelligence/2026/12/house-democrats-release-ai-bill-rights-ahead-next-congress/417841/",
+          "publisher": "nextgov.com"
+        },
+        {
+          "title": "Sen. Josh Hawley moves to stop American AI tech from being exported, diverted to China",
+          "url": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/",
+          "publisher": "cbsnews.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "West Virginia",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T21:31:51.378040+00:00"
+    },
+    {
+      "id": "disp-2026-12-15909",
+      "slug": "ncs-valerie-foushee-helps-author-an-ai-bill-of-rights-a-demo-1797715909",
+      "title": "NC’s Valerie Foushee helps author an ‘AI Bill of Rights’ + A Democrat’s drum duet",
+      "summary": "NC’s Valerie Foushee helps author an ‘AI Bill of Rights’ + A Democrat’s drum duet Raleigh News & Observer. Additional coverage confirmed by Stateline.",
+      "implications": "Directly impacts South Carolina regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "SC",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "NC’s Valerie Foushee helps author an ‘AI Bill of Rights’ + A Democrat’s drum duet",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNDVuS2QweFhrcDZCdlBPZ2ZZdFU1VzgxVHRBc2ItOVVLaGhfMm5feUhYVnNPUktVM3hkRC03b2VoR0g2aXJKWF9mbm9US0VJeENMMXNzaHJtWkIxbTNIaklESl9tc1NoWDhCTklSMTJkZno1MnNOTkIxbDc4VHNPb2FIU2JzUjBjMTdsOEphSDVMbVZabDdwX3daWkZRTTRZQnNwVXlqU3M3QVRfR29BLU1aQdIBswFBVV95cUxOdWd3bGdBSHA1WjJKM0RIaGRvLWEtLUZBb2E2NDJ6RXc1V1BycExHTU5iazlreExlWUVNOVhaNkF0NHhMZzBIUjhUVE9wRklpN0N2dTdING1HSDRnb0tkRWFrbzlGX292RFNnODZWeFpEQjN3eW41YnROdlVrVHhrLVlvWUtFYTdablgzalRDeVdzU2plejllNVhoNGcyalhCLWx5R25JUXYxVG5hSE9Kd3lUVQ?oc=5",
+          "publisher": "Raleigh News & Observer"
+        },
+        {
+          "title": "From AI to affordability, state attorneys general set to tackle top voter concerns",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPODJZOWhLcDlmNzg0Tjh6UDFJVW9ISzRsa3dXbDJkbnVSTHBWQ2prSUhMSnFOblNGNmQ2VDNjQUhZRGFuMEpheDllLVVlQTBTekVBaUlYS1JldXdDVGhXRmZXdmp3TXVIVGxkVXJNc21oYlF4alRxMFdTcGV0cHN6ZXY1OE50VnFONnVyb2J2emdNMmtob2R2ekQwRXRCTTIxZUJnbUJ5X1lxRW5YMHI4YWVHWmpqdw?oc=5",
+          "publisher": "Stateline"
+        },
+        {
+          "title": "Tech giants ramp up lobbying in Raleigh as data center debate intensifies",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNlgwdjJudDR1OS1IY1dnZzdKX2ZMNTBWWWNIam1kb0xPMXRmSWlBcV9UVVhGakR5d0VqZTFEbUhReWlieDFSbWVYZWc0TjNfaHQyVUNNLW5WeGc0WjBNbXdEWHh6UzE1MzBUa0lmU0ItZC1faGZsakE0N3NKcHVMME1GZm5WX2lMMVAzRld3?oc=5",
+          "publisher": "WRAL"
+        },
+        {
+          "title": "Press Release: Hakeem Jeffries, House Democrats Release AI Bill of Rights",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR0o4dzRPeWVJR1JpSGNyNWFJX3lQcXB2X1lidmRQZ3BWT0E3eDRwa2NsTmw1SGxtcE9DRWVKYWZnSVdXVHJWTFN2QmhRY0taZy1xSWppUU9xMzdtTklqdEpQQUh2YnYwQ21hVU8xVVBkNUZyMklROXdjcXZOOUkyNjhoNnFuck1CbGgxUmp6bmtPTXExbGk1WE1pOUZjT0tfWFdhbm1nMzRVWlVPdHhJ?oc=5",
+          "publisher": "Quiver Quantitative"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "South Carolina",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T21:31:49.707828+00:00"
+    },
+    {
+      "id": "disp-2026-12-15908",
+      "slug": "public-sentiment-sours-on-ai-as-americans-weigh-its-promise--1797715908",
+      "title": "Public sentiment sours on AI as Americans weigh its promise and peril",
+      "summary": "Public sentiment sours on AI as Americans weigh its promise and peril KFXL. Additional coverage confirmed by KHGI.",
+      "implications": "Directly impacts Nebraska regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NE",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Public sentiment sours on AI as Americans weigh its promise and peril",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcC0yR082Q1kxN29jeWJXY09fOURjb0VPTWU1Nzhwdy1hcVFtM3N2NGNpZUZVVUdaandIYTdPaXlxTmUwd0xNc19HazV4WHZKcmdPOFdCeUV3aXVlY05TbjR3cjh1RmhMX1IxTUlyekpxUnRZUGlEX2IwSmRRTUJhRHNxck96ZUZ6R0tzMU91dTVyakJTSWEwd1pIV2xHNTY4bmMtMDlzSUZDQnUyLUJnSQ?oc=5",
+          "publisher": "KFXL"
+        },
+        {
+          "title": "Public sentiment sours on AI as Americans weigh its promise and peril",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUGFfR2dMUnZrZzVWSDVKdzB0SGhyVndOSXd2aHJSRkJOS3Q3REREZTNIaFd4WlNha2NtRl84cXYza2JWWXVhcV9NVGU4a3BwZmtVUllUMFU0Yk5xWVhFLUZNNEFZdDZjQ3R3YzdWdlF1MXpxY01GNThuRDgzbXZYVC0yb19HaUFQa2stWmlhVFd6enlpUGxmVmJmYnR0bHFiU0VSOEQwRU5Pb00?oc=5",
+          "publisher": "KHGI"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Nebraska",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T21:31:48.150472+00:00"
+    },
+    {
+      "id": "disp-2026-12-15905",
+      "slug": "new-bill-and-lawsuit-show-bipartisan-ai-clampdown-coming-in--1797715905",
+      "title": "New Bill and Lawsuit Show Bipartisan AI Clampdown Coming in 2027",
+      "summary": "A bill that would give lawmakers more control over sales of AI chips abroad could get a vote in the House of Representatives on Monday.. Additional coverage confirmed by Hoodline.",
+      "implications": "Directly impacts North Carolina regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NC",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "New Bill and Lawsuit Show Bipartisan AI Clampdown Coming in 2027",
+          "url": "https://www.barrons.com/articles/ai-regulation-legislation-in-2027-35076764",
+          "publisher": "barrons.com"
+        },
+        {
+          "title": "Tech Lobbying Surges in Raleigh Over NC Data Centers",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUXdncFRINEdpT09LYmotSk5Cak9yREIzbnVOQ3NsSVpLNjNUc1lFUXVoNjBiQ1FWWkpGbjBMaWxFdkowN281Sm4xdWFHcmlrcDhfNVFjTHJPVG9kZ01Gb2U1aUVwNDhSWEtJMUp0UUxmYmRLUlc4dUQ5TWxLbjZQZDIyQjAzanFkVC14ZUI2bUpidjlqRDFNaXgwNUR2dDlwNlhqWEg1dHhEX3hX?oc=5",
+          "publisher": "Hoodline"
+        },
+        {
+          "title": "NC’s Valerie Foushee helps author an ‘AI Bill of Rights’ + A Democrat’s drum duet",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNDVuS2QweFhrcDZCdlBPZ2ZZdFU1VzgxVHRBc2ItOVVLaGhfMm5feUhYVnNPUktVM3hkRC03b2VoR0g2aXJKWF9mbm9US0VJeENMMXNzaHJtWkIxbTNIaklESl9tc1NoWDhCTklSMTJkZno1MnNOTkIxbDc4VHNPb2FIU2JzUjBjMTdsOEphSDVMbVZabDdwX3daWkZRTTRZQnNwVXlqU3M3QVRfR29BLU1aQdIBswFBVV95cUxOdWd3bGdBSHA1WjJKM0RIaGRvLWEtLUZBb2E2NDJ6RXc1V1BycExHTU5iazlreExlWUVNOVhaNkF0NHhMZzBIUjhUVE9wRklpN0N2dTdING1HSDRnb0tkRWFrbzlGX292RFNnODZWeFpEQjN3eW41YnROdlVrVHhrLVlvWUtFYTdablgzalRDeVdzU2plejllNVhoNGcyalhCLWx5R25JUXYxVG5hSE9Kd3lUVQ?oc=5",
+          "publisher": "Raleigh News & Observer"
+        },
+        {
+          "title": "Amazon, NetApp and OpenAI Deepen Raleigh Lobbying as Data Center Fight Heats Up",
+          "url": "https://hoodline.com/2026/12/amazon-netapp-and-openai-deepen-raleigh-lobbying-as-data-center-fight-heats-up/",
+          "publisher": "hoodline.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "North Carolina",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T21:31:45.012181+00:00"
+    },
+    {
+      "id": "disp-2026-12-15901",
+      "slug": "4-state-attorneys-general-want-a-federal-judge-in-rhode-isla-1797715901",
+      "title": "4 State Attorneys General Want a Federal Judge In Rhode Island To Set America's AI Policy",
+      "summary": "A new multistate lawsuit against American and Chinese AI companies leans on child privacy law to demand a pause on frontier model development.. Additional coverage confirmed by The Jersey Vindicator.",
+      "implications": "Directly impacts Rhode Island regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "RI",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "4 State Attorneys General Want a Federal Judge In Rhode Island To Set America's AI Policy",
+          "url": "https://reason.com/2026/12/17/4-state-attorneys-general-want-a-federal-judge-in-rhode-island-to-set-americas-ai-policy/",
+          "publisher": "reason.com"
+        },
+        {
+          "title": "Sherrill proposes AI safety regulations as other states move to rein in tech companies",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV3I4aE5lNnBMbmtGT0J1ZlF5a1kwQmpndVl2MnZiWF8tRjMyaFdiRmoyVFU3MzRCZFhSMi0tek90MndsR1VjcXdGNVk2SVBCaTVSYnRrWXAzUFB2a3pNaVZmMzhKb0dEdkIxcUdKSzh0QlJpajZpVUtuNm9aWmhueUhtU3g5QlJwQXNtbDZlTWVHd2pVNEdGR1JfVWRQVWw3WjdhV2xndnFNUXRxcElkbUpGQlZvY29Na3NEUFIwWHJraE4wT2c?oc=5",
+          "publisher": "The Jersey Vindicator"
+        },
+        {
+          "title": "New Mexico leads lawsuit against major AI companies for developing ‘high-risk’ models",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1dpbG5PMGNJTVRvNWlxc2s0Rml2WG5PRWJTX3pRMHg0bFo5WDZ0eW9VaFl4U1RVYkdXVzhaMG0wc2Q0eFdkT0g1dWpTQjBwSm5RNzlEa241SGZkaWdXZUg5djZCU3VJUGU3el9FS2JTRUNFc3g5Y2EzOHF4REU0QkpVRTJXUkpZWDltTDFZMEk2cTVmb0RVYzJsT0VvYndhU1AxN2JNaW1FcW5tdzFUYzl6WXkzeDlBZ2hhVVh3?oc=5",
+          "publisher": "News From The States"
+        },
+        {
+          "title": "'Strict liability': The legal standard several states are using to try to rein in AI",
+          "url": "https://www.msn.com/en-us/news/other/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai/ar-AA2jJo4i",
+          "publisher": "msn.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Rhode Island",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T21:31:41.643151+00:00"
+    },
     {
       "id": "disp-2026-12-11039",
       "slug": "house-panel-examines-ai-threats-to-encryption-and-cybersecur-1797711039",

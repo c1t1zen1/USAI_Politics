@@ -2,6 +2,85 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-19T21:31:56.255420+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI, License-Plate Readers, Open Meetings Among Topics For South Dakota AG’s 2027 Legislation",
+      "details": {
+        "slug": "ai-license-plate-readers-open-meetings-among-topics-for-sout-1797715916",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T21:31:54.694016+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: 4 states sue AI companies to require safety measures before release of ‘high-risk’ models",
+      "details": {
+        "slug": "4-states-sue-ai-companies-to-require-safety-measures-before--1797715914",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T21:31:51.386280+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Other states have adopted data center restrictions. What could West Virginia do?",
+      "details": {
+        "slug": "other-states-have-adopted-data-center-restrictions-what-coul-1797715911",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T21:31:49.716070+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: NC’s Valerie Foushee helps author an ‘AI Bill of Rights’ + A Democrat’s drum duet",
+      "details": {
+        "slug": "ncs-valerie-foushee-helps-author-an-ai-bill-of-rights-a-demo-1797715909",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T21:31:48.158814+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Public sentiment sours on AI as Americans weigh its promise and peril",
+      "details": {
+        "slug": "public-sentiment-sours-on-ai-as-americans-weigh-its-promise--1797715908",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T21:31:45.020453+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: New Bill and Lawsuit Show Bipartisan AI Clampdown Coming in 2027",
+      "details": {
+        "slug": "new-bill-and-lawsuit-show-bipartisan-ai-clampdown-coming-in--1797715905",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T21:31:43.343030+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: NV sources not AI-politics related",
+      "details": {
+        "state": "NV"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T21:31:41.663118+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: 4 State Attorneys General Want a Federal Judge In Rhode Island To Set America's AI Policy",
+      "details": {
+        "slug": "4-state-attorneys-general-want-a-federal-judge-in-rhode-isla-1797715901",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-19T20:10:40.008828+00:00",
       "status": "SUCCESS",
       "topic_id": "white_house_exec_orders",
