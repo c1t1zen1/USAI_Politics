@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-19T16:52:06.032962+00:00",
+  "generated_at": "2026-12-19T17:13:02.949020+00:00",
   "stats": {
-    "total_dispatches": 204,
-    "verified_sources_count": 759,
+    "total_dispatches": 212,
+    "verified_sources_count": 789,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,332 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-00382",
+      "slug": "western-lawmakers-to-advance-data-center-regs-1797700382",
+      "title": "Western Lawmakers to Advance Data Center Regs",
+      "summary": "Western Lawmakers to Advance Data Center Regs RTO Insider. Additional coverage confirmed by Salish Current.",
+      "implications": "Directly impacts Oregon regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "OR",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Western Lawmakers to Advance Data Center Regs",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaThoVTlZMDFJdFZyMnVCUENoS0luSjNsVnh3Y20yb0NGSFNWMmhUS1JhWWxXbmRLakVMZ180TVFFZDcxTTlXNUhBQ0Ffa0pfUGppNkE1YnoyUGFXM2kxaFprcGhocGVFV0tlazVZMURGLWlHUmRmTF9vSFp5Q0NIUVdxeVpaTVE?oc=5",
+          "publisher": "RTO Insider"
+        },
+        {
+          "title": "AI campaign ads test new laws in Washington, Oregon",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb1NRZ0xoR0gwNmZIeFRodGRtT3BJNVNmWnZ4TFR4eUgwVEdoMWh1UnVhY0tEc2hkaE5YWmFtalB6NXZucXBfOGQzUENRNTJMTHVuSzRfZ25tenkwZGItdXBUdVF6b1pWTDNwcVFqa2lzZy1TWG40WU9KN1BOR0EwNVhNNlJHUkgxOVBPSzV3Yk5KWms?oc=5",
+          "publisher": "Salish Current"
+        },
+        {
+          "title": "The Great AI Divide",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWjVCMEZXdGw4d0RrR1VuRUo3S29URFFqTFpHRTM0OGo3NHFLUVl4dGJ4bS1KMkdMejJOWTNyS0hSaEpsOEE4ZURuWVEteTJIMDJzRDhiOUFPc0xxM3dfdXA4MHEyU3V2cnNNVG4tN1Rwd0NHbnVzNlRVc2dldFpqR3pvRzI4WUVLVnlYRUdjV21GMWJzSjctNTJ4QjRXZ0dyNFBTUjBSYXRzcnNlMUdfVkFqSW1KTXJibHoyekZpVlhWR2djYV94TWxEb285N1lPM2lJVzMwcmU?oc=5",
+          "publisher": "RealClearPolicy"
+        },
+        {
+          "title": "Data center tax breaks face repeal as lawmakers cite voter anger",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOanJWaU5xeGwwcy10Ulh6T3k0U0l5WUVEc1NFYy16a21QVVlkS2hxNjlWYTdvbXE5Uk01N0RqN3V1c3RrQ2x0dXgwZm8yTE94Y1QyclRlRDJPLVZkQUZKYUNJS21YamNkRE04dDd0RTFtWXFQVUJZV05VNFdvQm9KWGFqc1FiempRa0t6UkNPVW5PM0l0QkxNSFVwcDRISGthcl9LT3dkLVBwS2kzSVE?oc=5",
+          "publisher": "Florida Politics"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Oregon",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T17:13:02.948745+00:00"
+    },
+    {
+      "id": "disp-2026-12-00381",
+      "slug": "press-release-josh-brecheen-co-chairs-house-homeland-securit-1797700381",
+      "title": "Press Release: Josh Brecheen Co-Chairs House Homeland Security Hearing on AI and Cybersecurity",
+      "summary": "Press Release: Josh Brecheen Co-Chairs House Homeland Security Hearing on AI and Cybersecurity Quiver Quantitative. Additional coverage confirmed by KOSU.",
+      "implications": "Directly impacts Oklahoma regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "OK",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Press Release: Josh Brecheen Co-Chairs House Homeland Security Hearing on AI and Cybersecurity",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanVSem1KQ3dFbXZyVTUxcXdubUFJeE5GbXhDRXhvanUtV1haUVp1QldKLWpjYWlScnlzSmJwX1BEQWthOFM1SUZRU1NjZXhOUlpYU3gtUjRueWtaREpLX3FHS1p4cDhTNzBWb1NuYlA4X01lal9TckNTeHpIZWI2QVJtQi1HaFIyakdveGVXNklhT0RERm1VVkwzWVE3ckE3dHRKRW9kOTFWLVFYZkxzMWVfWDF4OWE1U1dZUEdDeXNGSXpmX3AzQw?oc=5",
+          "publisher": "Quiver Quantitative"
+        },
+        {
+          "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYTlQazFldE4wY01GUUd5THlPbTV1eEFaNUhtZTBGSjdYV3IyMjh6S2U5czZpdTVTQWloREZqY3Z1RC1FMVRlYlotSkEwUVpoNWVYRFo5aVpNanBDWEpJZ1Bsb3lodTFIZUZMTFExbk1ScnpwdVRDWXN5c2FzUW5EUUVBUUF1aUdlRjJJWEktc3NYRUZjVkJ2ZFFldHVqOFNFOEpmNTlHRVI4QnZtUlAtdlNHQ0hhX3FtYW9J?oc=5",
+          "publisher": "KOSU"
+        },
+        {
+          "title": "The Latest: Trump administration begins tracking how AI is transforming the US economy",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZ1hZQUtvQmh5ajE0TlFIdXgxWHZaeFBubkVTWkRXdzgxTzM0dzBtX3BtQjlISGVsb2VQSG16MWZyUTlDaW9NVHFKcWd5Vy03RVZwU2g5YmNlOHdNUGRmTzl6SWhBUGVSUzZncEk5NWM4MTV1NWVzaHlON0x2YjVaR185MUJCN25mZUE3VmRmd05fYjJxXzd2cFBQdzJIZjdGZS1HMFdobGM1MTg0ZUxsazdtX1JMQXlrLXpMaVFJMkxhZldoX0hEc3h4bkxxel9aaFR4WUJsNHQwQdIB3wFBVV95cUxOcnprSG10bXNHQkZDdjJYcnZjRjFDVGhxT1pJaUlubDA4MWlRVVEzcWFDQ2hGTmt6RmFoLTNIRFZHMkpXLTNINjQ3WHVzeXd5aXlkbXZGSkUxdmZ5ckVlRUJVUlViU2gxNlA5TVdnWEl2WG1rTGxhQTJLU2xqQTRpaTB6NElXTmxXN044Zlp6NGxPTzgyQ2Q3N1hJRE9OZmFBeTVhbkxiWGVjckZrY2w0US0xRl8xZWdWOTdPeUFFWmJpMU5FOS0zWWxJdDBQTHhONWQwUG13SDZpRzUxdXNB?oc=5",
+          "publisher": "KFOR"
+        },
+        {
+          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaUsxQy0wbXBJLTVETUY1MGlna0NRYU1OczI0Qnh6VFpHdWs5VVhJSFZrNFVaMEtsOWtHRUExc29scGxFVklNRXFzZWpRVVM2UDl6VG1uMXZHN3hiWXRzaVhNU2daWnlNNFNZZUNkRzVKemxRWXgzWVViVnk2TGlQZGswb1lCYzhhVXdvakFBM1RsUWJTckMxNDJ4S1JzRGpjcllxSXdnbWhkSlhMSTVr?oc=5",
+          "publisher": "News-Times"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Oklahoma",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T17:13:01.190051+00:00"
+    },
+    {
+      "id": "disp-2026-12-00379",
+      "slug": "commerce-secretary-lutnick-shifts-blame-over-nvidia-ai-chip--1797700379",
+      "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+      "summary": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing Santa Fe New Mexican. Additional coverage confirmed by The Jersey Vindicator.",
+      "implications": "Directly impacts New Mexico regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NM",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPVEVwTkEzWTJKczhmZjFQU19odkdoYlR4S0h0aTNMZXFaR2x0OHZMZW10NV9Ed2t6LTIwYnFzb1pmdUVIRmhBb083c1plYXJnVXNJeUh2SkxEN2pzMXBTamNMQ1Zsay1jM0hkRjU2ckdVUnlHM3JMaVA3d05UZ1B4TnVvcE9YWV9Gd3dZMTRWRDBYa0ZMLWl5RV90Y21xVzRzUlpWZWRSemNNa2w4Ylh5WXV1azRhd3hjNXFxMW1RYlNlVVJvR3pUb2Yxc05SWkhaNGkyTGlGQXpxbzl5akhfaHdlSHIyU1ZDRDA0N2J0MDBOZmVRZDE3YUVfVlNLU1pqS3JtcllTZ1AwZm55akw2cUlBZlR1dE1q?oc=5",
+          "publisher": "Santa Fe New Mexican"
+        },
+        {
+          "title": "Sherrill proposes AI safety regulations as other states move to rein in tech companies",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV3I4aE5lNnBMbmtGT0J1ZlF5a1kwQmpndVl2MnZiWF8tRjMyaFdiRmoyVFU3MzRCZFhSMi0tek90MndsR1VjcXdGNVk2SVBCaTVSYnRrWXAzUFB2a3pNaVZmMzhKb0dEdkIxcUdKSzh0QlJpajZpVUtuNm9aWmhueUhtU3g5QlJwQXNtbDZlTWVHd2pVNEdGR1JfVWRQVWw3WjdhV2xndnFNUXRxcElkbUpGQlZvY29Na3NEUFIwWHJraE4wT2c?oc=5",
+          "publisher": "The Jersey Vindicator"
+        },
+        {
+          "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN3N1d1R2dURWVEF2TEk2TnlXZmx6aUh6ZDJWcTg1d1ktRFRyQ2pJS3FsVEp5ZjlERmtHdm1aNkZFT3puMTRaNmZhMXRnNjh4UDJuTEFkZHA3Wk1ycnhPVUxXdU1FYzFOdnNpNVhyNnRWcXBvaWNIX2FTSkZNQVY2M0ZrUThiT0hmcTRwdU9COWhTUl9nQlY0d0lGclluUVpOS25XbEpmTVdINUxMYi1B?oc=5",
+          "publisher": "KOSU"
+        },
+        {
+          "title": "States sue to stop advanced AI development",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WcWdScGVUbFI4RUVQaV9wN3k3TlA3MHE0cXZ0UGtnc1FaTC1OeFd5a01IVjBSckM1SFRVMkxnRm83OVhVd3RSbmhZalIzejFMY0dYLURNUDNUVHRRaUFFVVB2eWh3cEtmY280TTg4eUhhcVFveEVPQXNn0gF_QVVfeXFMTnViUWQxMDRqa3FhYlZXczVNei1Xb1JoQ3p2cDlFT2JXcXdUaFhEQnJnWGtjVlF6cjFVdFVrWml0Z1pDanVQa0JzUHZXWHJxelR0ZzBKYS1mdEFLaU9wczMtN2NzYS1reDA3OU44RVRRZVRWNmFmRU51Q1ZuSzM2Yw?oc=5",
+          "publisher": "The Hill"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New Mexico",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T17:12:59.609331+00:00"
+    },
+    {
+      "id": "disp-2026-12-00377",
+      "slug": "house-democrats-want-ai-agents-to-say-up-front-whose-side-th-1797700377",
+      "title": "House Democrats want AI agents to say up front whose side they're on",
+      "summary": "House Democrats want AI agents to say up front whose side they're on PPC Land. Additional coverage confirmed by StateScoop.",
+      "implications": "Directly impacts New Jersey regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NJ",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "House Democrats want AI agents to say up front whose side they're on",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEZaS3BRLUYtRkU4WUFsRzQxZWxwcXNmTU5pZ0NVenMycVJBd21QX29OQVZBTnV0Z3FaQm1VS0YwVEhha21admNULU1PRGYyOG9kUXVYS05wRHppY2tWMUViOWR5djNKVDNwd2RmMUVWVjRIVDBmQ2tvR1NlTl9JWElFeEN3SUs1VTQyRUJB?oc=5",
+          "publisher": "PPC Land"
+        },
+        {
+          "title": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVXNKNy1RRWtReldZczdXRHJUZkxSU2dCdmwyN3dtSWtkOEhFWXBaRlhWa1VMN3kwa2pzdkQwc3VuSk4zNTdTTlFWUERQTUlhUU9hcHYtcnREWS03YmUzMzBFQmNNY1E3Z28zT3VoSlVMOWNvM3E2eVlsSGttZThDU0tSN1RJaGZ5QnlETFVGM1FFd3JfeEZIcFYwdGFjb21ZMkhmUjQtaGEzWDRGT1QwdjJTYjloTnJCbU9fVg?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability",
+          "url": "https://statescoop.com/new-jersey-governor-unveils-ai-safety-framework-with-focus-on-emergency-shutdowns-accountability/",
+          "publisher": "statescoop.com"
+        },
+        {
+          "title": "Assembly Democrats Pass Legislation to Protect Consumers as AI Industry Continues to Grow",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS2FWWWM5Mll0NU9rdlNwc29JYWJJdWN6YkZQbGNxMVhuLWFkeGVpZWF1RU1lR2IxZ3VQVDJwT3hVVmgxb0QxS2ZtdjFtN2VvSURGQTIzRUVJTHZqMHJhQ2dBWmVaVHJSV0FuQTVFY0QxOExVTEN5dEFYZ0tpVUdJLTFBdkZGQ1JJTjh3OHRiTlNfeUNFNXZ2aXFQb1ExbHREUnNOVU5xSTFTbThmNTZfeUloeVRlcmZxbVlJQ1g2LW5jcjhobGZycVZB?oc=5",
+          "publisher": "Insider NJ"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New Jersey",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T17:12:57.800683+00:00"
+    },
+    {
+      "id": "disp-2026-12-00375",
+      "slug": "sherrill-proposes-ai-safety-regulations-as-other-states-move-1797700375",
+      "title": "Sherrill proposes AI safety regulations as other states move to rein in tech companies",
+      "summary": "Sherrill proposes AI safety regulations as other states move to rein in tech companies The Jersey Vindicator. Additional coverage confirmed by Capital FM Africa.",
+      "implications": "Directly impacts New Hampshire regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NH",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Sherrill proposes AI safety regulations as other states move to rein in tech companies",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV3I4aE5lNnBMbmtGT0J1ZlF5a1kwQmpndVl2MnZiWF8tRjMyaFdiRmoyVFU3MzRCZFhSMi0tek90MndsR1VjcXdGNVk2SVBCaTVSYnRrWXAzUFB2a3pNaVZmMzhKb0dEdkIxcUdKSzh0QlJpajZpVUtuNm9aWmhueUhtU3g5QlJwQXNtbDZlTWVHd2pVNEdGR1JfVWRQVWw3WjdhV2xndnFNUXRxcElkbUpGQlZvY29Na3NEUFIwWHJraE4wT2c?oc=5",
+          "publisher": "The Jersey Vindicator"
+        },
+        {
+          "title": "US states sue OpenAI, Anthropic and Google to stop ‘ultrahazardous’ AI",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNUxGbTU4bUtqbEFYOTNuM20xYTVfMFd0bmVyeXZHaklBSXFEem9BNVJULTJvSi1EcmM0bUVUaHFKMU1paElRV0RxMXA4TXctQ2Z1TzBOdW1vOTRjbTNSbFFFVW9iS3EwTFZsOGszUjhMUmZzSVdkU014WkpKbm1JTTBEcVZMcWZKcUR2bGVmcUI1SHU2SThtNQ?oc=5",
+          "publisher": "Capital FM Africa"
+        },
+        {
+          "title": "‘We can’t afford to wait’: State attorneys general ask federal court to halt rapid AI development",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTEZkOUsyUzI5WDl6ZlNydTVtUmhMTGdJNGRQNXJydi16UzE4TDJHbUFYdk8ycDlpOGpGZHRnbzJ3VHZOUzVoWlRsNDZ3NUJTTFJTUERQNUhSRGJEQjhiY0xwZ3pGRmt0UWx3YTZTLXhKcGp6M3JodmJiUkV1RWoySjZDM1pYbmxYVll0ZjlYRUY5Y0JBWjNIVkZCX09pMDdGNnFUYVlnX2MxSDIyRkZqZ1ZrM1dLWmRnbmlQVURZLTRCbHdaUmI2Y0lMOFJqd0J0MllMNnhDM2gwQXBjTGgwd01qVFo?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "New Mexico leads lawsuit against major AI companies for developing ‘high-risk’ models",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1dpbG5PMGNJTVRvNWlxc2s0Rml2WG5PRWJTX3pRMHg0bFo5WDZ0eW9VaFl4U1RVYkdXVzhaMG0wc2Q0eFdkT0g1dWpTQjBwSm5RNzlEa241SGZkaWdXZUg5djZCU3VJUGU3el9FS2JTRUNFc3g5Y2EzOHF4REU0QkpVRTJXUkpZWDltTDFZMEk2cTVmb0RVYzJsT0VvYndhU1AxN2JNaW1FcW5tdzFUYzl6WXkzeDlBZ2hhVVh3?oc=5",
+          "publisher": "News From The States"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New Hampshire",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T17:12:55.993722+00:00"
+    },
+    {
+      "id": "disp-2026-12-00374",
+      "slug": "the-latest-trump-administration-begins-tracking-how-ai-is-tr-1797700374",
+      "title": "The Latest: Trump administration begins tracking how AI is transforming the US economy",
+      "summary": "The Latest: Trump administration begins tracking how AI is transforming the US economy Idaho State Journal. Additional coverage confirmed by Idaho Statesman.",
+      "implications": "Directly impacts Idaho regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "ID",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "The Latest: Trump administration begins tracking how AI is transforming the US economy",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPVlZNOU5QTzhvWlZkLWUtNzFIYWFrcmM3cGh1UDUxNGJ5Vm9zRmFSaTV5cWhXOUZnMEJsS0RFN25YY1dkNGVlQUlSR0hXTjJfc2p0LWNmSkNpVEpEbjY0Qi1tZVlXZFpyUHZZSDNZZFc5bWdDZkNXXy1oci1mSUJtbXVhT3NYek9EUDV3OUdSNDh6clpWczBFYXFiaVpsU3d2NFViMk9yM3l6ZVlqZDNHMy15X2ZNRlZOUlIxMGt6YlltRFNWdjNkUFlld3dZOWdKRmJqRHdjYVl3RmJlOHVMT2UtUVJWYWVXb0Q0clNnbnhwa0lCOFRVZVJmQnVLWldaaUszRXZsLXlFYjc1QklZ?oc=5",
+          "publisher": "Idaho State Journal"
+        },
+        {
+          "title": "House scraps Pentagon, surveillance bills amid disputes over Iran, privacy",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV2x6eWRiQ0tWVUNzSnMwTkExZ2J2U0hxTXdLWkp3VF96bFFfZWp4ZVVOaHJXUkJwdEJISFRWMmNhQVhhaUlNcUlQSDZLd1J1UjVwZnJwOHJ3YlhEZzZuX3J1akRwVmF1eUl1WkI4TjVyT2VzbDFKeW9YQkZZTGlhNWlPdXp6QQ?oc=5",
+          "publisher": "Idaho Statesman"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Idaho",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T17:12:54.395515+00:00"
+    },
+    {
+      "id": "disp-2026-12-00372",
+      "slug": "data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-a-1797700372",
+      "title": "Data center tax breaks face repeal as lawmakers cite voter anger",
+      "summary": "In Republican and Democratic states alike, lawmakers say tax breaks for data centers will be on the chopping block when they begin their legislative sessions next month.. Additional coverage confirmed by The Black Chronicle.",
+      "implications": "Directly impacts Arizona regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "AZ",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Data center tax breaks face repeal as lawmakers cite voter anger",
+          "url": "https://www.thedailynewsonline.com/news/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/article_7e3cef18-12dd-428b-9448-777f93c68f50.html",
+          "publisher": "thedailynewsonline.com"
+        },
+        {
+          "title": "Arizona congresswoman introduces AI oversight legislation",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSWxaQTl0UGxtYjdXWkdKZUxub25DWVBqM0RibjRfWmhlX1p4cldSckptbVh3MXFFSHh0QnhmR3NDUGNJc0p0bUQ2bWVWbE0xTG9oaHZlb2VoUURRVjIxZXZmWFFEWmJJcXRPWHBvM1NqVGQwZlp2NXJqRE9hU2E1X2hIRlF6UDllQTF4SnBpeXFMOENEN2RaSkpGOERiWlU3QWUzRExR?oc=5",
+          "publisher": "The Black Chronicle"
+        },
+        {
+          "title": "Arizona congresswoman introduces AI oversight legislation",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2ZTSGNlYWxWSDBrRFRSNEN0dU95RE9ta3gwOFFqQkY5S0xDeTRlaENoSnFPSjJBcURIcGJ5d2xFZ3FBQ3R4UTl0REJsZVA3SjJ5X0piQ1dlSk5lMzQ3UlRXbWI2TlNydXE5OVNETS1oT1JjdlUxVzlSRDVhVE9xdDM5MjB0amhSVkdjaHhUdG1nZknSAZgBQVVfeXFMTmhqWWJ1OFAyOFpIX3dfSDJrWHJZbjBZYkpSRHphd0pldUJNaFR1S19BdVNwWXpOMW5iS04tUk9IRTRPVTc0Y29fRU1neWs1SUk0bEQxNjhmaDR2RkM2cjREVWgyNmVOT1Y2OGItREtXa0VWdElHaktaelF6RmI0VzhoVDBKX1MxTkpwbTk3MkNVQUxfR0FjUzM?oc=5",
+          "publisher": "The Center Square"
+        },
+        {
+          "title": "Arizona congresswoman introduces AI oversight legislation",
+          "url": "https://www.thecentersquare.com/arizona/article_455726cf-35b5-4a59-b481-80dda00a6aa3.html",
+          "publisher": "thecentersquare.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Arizona",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T17:12:52.592473+00:00"
+    },
+    {
+      "id": "disp-2026-12-00370",
+      "slug": "ai-license-plate-readers-open-meetings-among-topics-for-stat-1797700370",
+      "title": "AI, license-plate readers, open meetings among topics for state attorney general’s 2027 legislation",
+      "summary": "AI, license-plate readers, open meetings among topics for state attorney general’s 2027 legislation South Dakota Searchlight. Additional coverage confirmed by Florida Politics.",
+      "implications": "Directly impacts North Dakota regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "ND",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI, license-plate readers, open meetings among topics for state attorney general’s 2027 legislation",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRERfTnVzMWFzNVVmZHZPWEUyWE45bzl5RGpjdTl0b3VpdTZIaEU0Qm5tclFHR3RQZEc3SGNCZXJiZlpLOG5xMDI0ZThMd0RWVS1yWllUampxTjNXQkhJMDhZT2lrd3Eta3JHLXppTlNrN3BzaFlZanRhREN5ckRDTFo5WDRlYW5odmlHVmNrZjFRQXZkWG1YbjRRN3JuVFpILVVJcTgyQ1pSQWxFMkpaVEQ5czZsNk1GcnV0eGRRcW1KcU95Q1YyWnZlQ21aOG0xTnduX1RKQkJyMXc?oc=5",
+          "publisher": "South Dakota Searchlight"
+        },
+        {
+          "title": "Data center tax breaks face repeal as lawmakers cite voter anger",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOanJWaU5xeGwwcy10Ulh6T3k0U0l5WUVEc1NFYy16a21QVVlkS2hxNjlWYTdvbXE5Uk01N0RqN3V1c3RrQ2x0dXgwZm8yTE94Y1QyclRlRDJPLVZkQUZKYUNJS21YamNkRE04dDd0RTFtWXFQVUJZV05VNFdvQm9KWGFqc1FiempRa0t6UkNPVW5PM0l0QkxNSFVwcDRISGthcl9LT3dkLVBwS2kzSVE?oc=5",
+          "publisher": "Florida Politics"
+        },
+        {
+          "title": "Congressional votes Dec. 11-17, 2026",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSkM1WmxfWHZacFJRRzRmVUlsS3pJQmo5al8ySHVtOVAtQlB5eENTbi0zYl9lRm5SdFhyV0FwLXRzSlZ6R2tmZUM3QlJkWGowU25pM2JBaVpVQUhUa3RrbnRJRzJ6d2ZISDZFN1dvNVZEYWNvOW5QM0lQN2RWdzJSbENDVQ?oc=5",
+          "publisher": "seMissourian"
+        },
+        {
+          "title": "How North Dakota Voted in the 2026 Election by Race, Gender, Age and Education",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2phaDZET2Nnb1JQV0hGbjB6U3UzVmdlNkY0UzhXN3RULXJYZ2Z3RWRHa3FQS0RkM2xfa1BkcGZYa0RlVlIzRjhBSGVWajkyS0FZWEw3cm9KQnNNSXltTDk0cHpHTkNIcm5rdTI3SjVhdWxkTGIwbTg1Y3U5Q2w2UVEtal8zc2ZX?oc=5",
+          "publisher": "The New York Times"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "North Dakota",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-19T17:12:50.913324+00:00"
+    },
     {
       "id": "disp-2026-12-99126",
       "slug": "jin-liqun-weighs-shanghais-next-opening-in-finance-and-ai-1797699126",
