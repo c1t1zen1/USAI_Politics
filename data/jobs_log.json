@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-20T19:53:43.689731+00:00",
+      "status": "SUCCESS",
+      "topic_id": "defense_pentagon_ai",
+      "message": "Published dispatch: Pentagon Weighs $50 Billion AI Computing Budget Boost as Cloud Giants' Defense Orders Set to Follow",
+      "details": {
+        "slug": "pentagon-weighs-50-billion-ai-computing-budget-boost-as-clou-1797796423",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-20T19:53:43.115469+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_az",
+      "message": "Published dispatch: Arizona congresswoman introduces AI oversight legislation",
+      "details": {
+        "slug": "arizona-congresswoman-introduces-ai-oversight-legislation-1797796423",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-20T19:53:42.472477+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_wi",
+      "message": "Published dispatch: How Epic is helping draft legislation in its home state to oversee health AI pilots",
+      "details": {
+        "slug": "how-epic-is-helping-draft-legislation-in-its-home-state-to-o-1797796422",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-20T19:25:49.195556+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",

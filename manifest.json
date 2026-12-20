@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-20T19:25:49.187340+00:00",
+  "generated_at": "2026-12-20T19:53:43.657827+00:00",
   "stats": {
-    "total_dispatches": 254,
-    "verified_sources_count": 942,
+    "total_dispatches": 257,
+    "verified_sources_count": 952,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,122 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-96423",
+      "slug": "pentagon-weighs-50-billion-ai-computing-budget-boost-as-clou-1797796423",
+      "title": "Pentagon Weighs $50 Billion AI Computing Budget Boost as Cloud Giants' Defense Orders Set to Follow",
+      "summary": "Pentagon Weighs $50 Billion AI Computing Budget Boost as Cloud Giants' Defense Orders Set to Follow BigGo Finance. Additional coverage confirmed by The Washington Post.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "defense_pentagon_ai",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Pentagon Weighs $50 Billion AI Computing Budget Boost as Cloud Giants' Defense Orders Set to Follow",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yQUVUSFB0a1FuXzNNSy1Dc3BFQmlEbGhvRFRZSlBCRk4yakdVQnhSVGViMklfRHFYTnVmZzh0LUx3WjhuT2ktY2pQZmFQOGpPQnVwWk9FRkkwallwWVpCbVBrRWQ5em8ySEMzeUNCdFRyU0toVUE?oc=5",
+          "publisher": "BigGo Finance"
+        },
+        {
+          "title": "To boost AI capacity, Pentagon requests $50 billion for computing power",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNThyLXN3WndhZDMwX3NVLTBKaUhreGpvNDYwWUpiQ3pLX2o1V2w0R01OclFueVI0akVFNFQzR19wY3Foa294YmRmUnp6MkxiMk5wb0ZGMEZKREcwYVUwekdXYktSMHdBQzlIbk9fNzFwckdSMm5GUERpTDdWWEsxQXZxR0NGc1NuYkRNTzF3SXh4WlF0d1F0WGQ1WnQtM28xVXdnU3U1aU9udHJ0bnBxUm42Ti1IaTA0aElPb1FEYXE?oc=5",
+          "publisher": "The Washington Post"
+        },
+        {
+          "title": "DOD-led industry day, new Hegseth memo reflect Trump administration’s latest plans for Autonomous Warfare Command",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWTZGdnhpRnR5dUc3OTZxdE9OYzhocXJGQ0RQVG0yYWhGek9ONFFOVWVNUDZOSG8xYlBzUXR5WU16ekRMelJraTB4dGxXd0xtMEU5a3FFOUpXLWE5ZnlBYzlURzI2b0tWMEM3MHo5WXdwSWY5Z2dlQ08tRzVyY2RDTzREZmlvVkx2aDdxaA?oc=5",
+          "publisher": "DefenseScoop"
+        },
+        {
+          "title": "Defense bill would make the Pentagon report AI near misses until 2031",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNlBwV1VrWTJneTFpdjNLTnc5YnhOb1JfTGpoMGNjNXdJaUVqeGliV1hWTkhPdkhleEZaUUI1MllZSjZfTFZlVm96TWZFWEdVM0QyRVJfUkNlTEp6M2tqSGRZa2hXNWRvT3ZGeVJtaEJZRUNtMmdtMXRjOThBejR1a2dDX0FucjFKam1kTnV5OXU?oc=5",
+          "publisher": "PPC Land"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Pentagon & National Secu"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T19:53:43.657537+00:00"
+    },
+    {
+      "id": "disp-2026-12-96423",
+      "slug": "arizona-congresswoman-introduces-ai-oversight-legislation-1797796423",
+      "title": "Arizona congresswoman introduces AI oversight legislation",
+      "summary": "Arizona congresswoman introduces AI oversight legislation Breaking AC News. Additional coverage confirmed by Arizona Capitol Times.",
+      "implications": "Directly impacts Arizona regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "AZ",
+      "topic_family": "state_policy_az",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Arizona congresswoman introduces AI oversight legislation",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeDhZaGgtNU1rOHV1RTJnclEya2lKdGQ5NXpjOWJuNmJNR3NLRmIxa3h1dmctdDNUekRhVUYxam15cG52TnJmc2YxQ2hIRHNfTFNwdE93SWYzNUIwVHZtUXd4NEpzekFfT083MXBLQ0Jnd3BaZnpZdks1d21MQjdEODBWNF95QUxDV3Z3QUt4OFVORWpRRDEyZzBSVQ?oc=5",
+          "publisher": "Breaking AC News"
+        },
+        {
+          "title": "States rush to respond to cyberattacks, prep for future threats",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzMtTnJxR3BGSXFqQWdwRnZaeUVRclRiVzdod2J2bTViRlNzN09yVzlNR1podXlPQV9mVUQ3b3BhQk85VTNqWnhrZmJzUWEzejcyQ2ktaVVQRUlVVkhqYUxiLXVRbHVOcGdYcWRqOGFwdDFRZ0xnX2lZS3dtcDhhSXFzOHFZeml3bWhaTjkzNDZHU1l0WGJFUGxrb0hQc1BpUFVidjBDbTdJdw?oc=5",
+          "publisher": "Arizona Capitol Times"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Arizona",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T19:53:43.102769+00:00"
+    },
+    {
+      "id": "disp-2026-12-96422",
+      "slug": "how-epic-is-helping-draft-legislation-in-its-home-state-to-o-1797796422",
+      "title": "How Epic is helping draft legislation in its home state to oversee health AI pilots",
+      "summary": "How Epic is helping draft legislation in its home state to oversee health AI pilots STAT. Additional coverage confirmed by Up North News.",
+      "implications": "Directly impacts Wisconsin regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WI",
+      "topic_family": "state_policy_wi",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "How Epic is helping draft legislation in its home state to oversee health AI pilots",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU196alNZTGMzRHVXUVlNZkdNblZXQ1pPeURDUENYQlJOVWlYVWxLd2R2dEZ3U2oxWXVZaFhLZm5HWDRuRnV1LUhmMkVObHFIaTdOYnlLV0kxNFZ5NE90eFpZUW5Ha3NQRU9wckpkZE1qWk90UmN0ejRpQ053Z2JLQzQtSmhTczRLaUlMWXVUZw?oc=5",
+          "publisher": "STAT"
+        },
+        {
+          "title": "Wisconsin Gov.-elect Crowley says regulating AI will be a top priority",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRElKOEJFMExrVDJSdENxTlJDbzk1UXQ1Nm9pY2c1SlN6My10dGlmZzdOX09YUlJxRTY4Qi02eUROdUhyUEViQi1uaTZqMEUwTXdoWXVWSzRlU0hYSGdlNnN0aEF6Tl9temRlY1Q5cENTWkxJN1BxeG81WVQwbFo0TEpQWVFySFVzanBiVWtwRQ?oc=5",
+          "publisher": "Up North News"
+        },
+        {
+          "title": "The Illinois AFL-CIO & The Chicago Federation Of Labor ‘Applaud The Enactment Of Legislation To Keep The Chicago Bears In Illinois’",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOWFd2ZFdBeTJnNmJLZFYtTzBWNVRxNVhuOFhhMjZMSFlpald3LUhZNFpjcEVRT3lZcElBYldmRXhSaEo4c2JfTWVydE1WU0tlUFFiZDM4UDBKTDcwZDl5cmRHU3Rpb2IzNWVOcXdFYWM3UzY4dXJNbW5Zc0N2MzRiS1Jyelh1cGZEOFF2bGJfb014MFBCQkhXWW41Q0dkLThEWXZMWGtmTEJtSXpjb2sxR3lBeW1CX1ZremFmcWQ1SU0wRzFQcHJUSGJ3RXBuclY5SEg1bm14YzlsT21iLXoyNmVRZk0wc0ViY2M4MDFoTjlzUHNSd21pbW5yRUdKSFRhNDNQU0w1dUt6OHl6Yi04Z3RCWXp4SHI5Tk5ZSUhSaw?oc=5",
+          "publisher": "WNY Labor Today"
+        },
+        {
+          "title": "Wisconsin Gov.-elect David Crowley to sign executive order on taxes that increases take-home pay for workers",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQamdBWklxbEtjSEx2XzNTMFYxdDVOSlF6WXBlR1duZDJvY0pIYTRHZXREWmZXYzRfMWRIX3JPbUZsdDkxclJJWkdwRmVoT2ZpV3NfMlpQcEFTd3N4bHQyNGc1TG1yLUNEXzNIQmpmV1FERGJzMzNBT1czSHJRbW9IZ2dzSmx3S1FBOGM1Z2F0enJ0Qmt6R1A4WlZCZzVwX2Q4T3NxRVJBdlV6MlVScnpxaHItOVVJZEpndXFUUlZjM0NDQmNZWV8wZE1uWGRPQmZjem9laXpSUTZaZFl1ZXc?oc=5",
+          "publisher": "Civic Media"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Wisconsin",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T19:53:42.460709+00:00"
+    },
     {
       "id": "disp-2026-12-94749",
       "slug": "senator-marsha-blackburn-introduces-s-5927-ai-fair-use-clari-1797794749",
