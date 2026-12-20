@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-19T23:48:14.260477+00:00",
+  "generated_at": "2026-12-20T04:37:12.506715+00:00",
   "stats": {
-    "total_dispatches": 225,
-    "verified_sources_count": 837,
+    "total_dispatches": 228,
+    "verified_sources_count": 849,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-41432",
+      "slug": "north-georgia-lawmaker-is-fined-after-blaming-ai-tool-for-er-1797741432",
+      "title": "North Georgia lawmaker is fined after blaming AI tool for errors on campaign finance filings",
+      "summary": "North Georgia lawmaker is fined after blaming AI tool for errors on campaign finance filings Georgia Recorder. Additional coverage confirmed by FOX 5 Atlanta.",
+      "implications": "Directly impacts Georgia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "GA",
+      "topic_family": "state_policy_ga",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "North Georgia lawmaker is fined after blaming AI tool for errors on campaign finance filings",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMEJwQzQ3Um5PeWdsc21YT1NHNTlucGhaMk93cVFBY2xRLXpLM1ZkZzhndUtwSXpEVEdPVzdFX3gzN2Z1NHp0dHk4OUVfeHlMVXRncWlhRTlEendhNmdxRG5fWTI1S2Q5WF9NbmlINVc3bnh2czNEdHNEcWljOWNScFRHVVluanJaNG44WXBleXhONXlpMm83QUhyTHBrV2JkSVNWM1pIV0pzd0JSdmlMMjdWRGY1dldsY25ON3lUVU1MWFJlZEtfYkFGZnc?oc=5",
+          "publisher": "Georgia Recorder"
+        },
+        {
+          "title": "Georgia hemp ban showdown, GOP leadership clash & AI debate",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DYkFaYmlnTVF3MGpUQnVpTTVRMlNKOE1TSExjNF9pMTA4bXhvWmN6dFJONnFmRTkzMzQ4clF6Rk5IMmdvN3pkb0pqbE9JNG5MZ1BXanY4S1lsaFc1dkNRVG8zRkvSAWpBVV95cUxOTE8wUUgwVXJwUzJSdzYwT01YaVJfTEpKTThUY3d4aWZTV3ZSUHF6TVZEeko3Zzg2aW02UnZzdllWSy1RbUZhbnd3Q29QUWFUME4yakxDVHJvYUNlYllZMV9vTGM4WV9rM1lB?oc=5",
+          "publisher": "FOX 5 Atlanta"
+        },
+        {
+          "title": "State AGs say they don’t need new laws to rein in frontier AI",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "publisher": "techcrunch.com"
+        },
+        {
+          "title": "Georgia State Senator Donzella James Joins Wake Up With Dee to Address AI Safeguards and Identity Theft Ahead of Today’s Community Forum",
+          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQVzQ0bXVzb3RVdlAyMXhGQXQtb0xYckV5N3U2ZUlrNDh2Wi1PeWZkSTFLQkdpUVVMS2d3dmJDRXE1Q2xpWlFvVUV4UDI5blNOUW12YjF0cWxPZEFfNGlZZHJ2U193WG1GWktuSVlYazdCNWpWbzZMajVPT21uSTVLX2dtMC1ZYXdsNmQ3T2VKOVpNTzU2Z2dyWDlMZG5OakhmemxOekd2VzEyamNyQXdUSWxIMjRhbVp1WDY0LTBtWEUtUjNhdC1HUWpJU3ZqRlBuczNPcjM2enVnUTJtNEZFTHViYUM2SEctZjVIUTN3dFp6SkU0eWx1MWRBdUE0ZlNQWEZ3OW83LWJjb2NxNXRUd3hvRUU5TXBZNVNwWkwyRnBWbUNB?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Georgia",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T04:37:12.506404+00:00"
+    },
+    {
+      "id": "disp-2026-12-41431",
+      "slug": "pennsylvanias-ai-advertising-disclosure-law-what-advertisers-1797741431",
+      "title": "Pennsylvania’s AI advertising disclosure law: What advertisers need to know",
+      "summary": "Pennsylvania’s AI advertising disclosure law: What advertisers need to know McDermott Will & Schulte. Additional coverage confirmed by barrons.com.",
+      "implications": "Directly impacts Pennsylvania regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "PA",
+      "topic_family": "state_policy_pa",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Pennsylvania’s AI advertising disclosure law: What advertisers need to know",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWnJrMm1SRUhQcjd4N3RISURTTzI0SURjQWhMT1ZTUDV2N1luZ25kbjJ1U3FlUTJCR0x6TUtDY3Jqa3I0cE8tWmh3bG1TRE5EcUc1akVuSi1YX0NYVTEycE5RdDhpN1ZmZXpLSlRHNTQwbFEwUjBhZXRVNnRQcXJZTzZaSUJoSHptRjY0N0w5a3dMX3Qwb3pkVl96eGxQd003b3h1T1JVcFh1RVhrd2tEakNn?oc=5",
+          "publisher": "McDermott Will & Schulte"
+        },
+        {
+          "title": "New Bill and Lawsuit Show Bipartisan AI Clampdown Coming in 2027",
+          "url": "https://www.barrons.com/articles/ai-regulation-legislation-in-2027-35076764",
+          "publisher": "barrons.com"
+        },
+        {
+          "title": "Hochul Pushes to Weaken NY Data Center Bill Before Signing",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yaWRfb0hIRDZWSVpSNS1xQ0oxY2ZIRkpweEplOVVlV2JEWUpiZXFjbG0ySUZDaUx4NkhsWU94d0FZTlRjNE0xVFZYSzNhWFNTUmREZlNwbENwSC1qZE1Pb2J2TkVFSWxwYlBQc3lWUnhXdHNUQlVBYThBcmg?oc=5",
+          "publisher": "New York Focus"
+        },
+        {
+          "title": "Lehigh poll shows deep concern on data centers and doubt about AI",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcmdEZm1yamtoSXd5d3YyNWtTTnM5UUhMU3pjVXozODdURzhweTFfX1pIRzNVOE1oYkl2NHoyc2FLMzd6VEsycnRQSHhSbjF1dWJFanJCQS1sb3JRby1Cd243TURicVNWbGt6d19Na1ZuRE5hb0h3OWRISi1wQldFRnI5TTU4bUJRTEpqbUlkVW1YY2I2MEp0QUFTaWY2NGJjUFhJZ0dLQ3U4ZU1LSWFUVmp1eW9UWkRXOVU3VGc1QzduUkV3dWhvbDdB?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Pennsylvania",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T04:37:11.752231+00:00"
+    },
+    {
+      "id": "disp-2026-12-41431",
+      "slug": "telephone-and-texting-compliance-news-regulatory-update-sena-1797741431",
+      "title": "Telephone And Texting Compliance News: Regulatory Update — Senate Holds Hearing On \"Protecting Am...",
+      "summary": "Telephone And Texting Compliance News: Regulatory Update — Senate Holds Hearing On \"Protecting Americans From Robocalls\"; Senators Reintroduce Bill To Strengthen Robocalling Penalties; FCC Approves Inquiry Into Impact Of AI On Robocalling Legal 500. Additional coverage confirmed by PPC Land.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "congressional_ai_bills",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Telephone And Texting Compliance News: Regulatory Update — Senate Holds Hearing On \"Protecting Americans From Robocalls\"; Senators Reintroduce Bill To Strengthen Robocalling Penalties; FCC Approves Inquiry Into Impact Of AI On Robocalling",
+          "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxOSTYwRVp3TGM5bXNtZWNmYzJOV0g0RWF4cEg3Tkc1UGw5NmlBc1Q2Qlp3aFNLR3lwbUktUlAxMVBJN3JudmFaVVhneFR1WlNsRWxQRFRHRXhjaXZ4d0pudGNqTmZZeUpUUXdYRnRzdzZ3aEF1b2dvVWo1YVNCVU5zTVcxNW10VWh4UVJMVzVqdFJ6cnVLcm45NlRXRndxT3JhajBXdTJJUnI4OFZ2RXJBSHdmVDNFSGxTb2ZRZ1A4cDA0SGE4YzJYYVQwdDc3ZWFfLUFoUFdmaU5aVXhRVFg2MlNmMnZBOE4yUGhnanZac0l1X05Zb202bkQtRUtpTlRBbkI0UzhXcDhkclpGdnNQUDJkVFJnUE4tcEZEUHZFVjE0UXhsRHFhZmMtR1dEVlRuSHZnNTluN1VzVjdBS3dfOWFEVlRDXzhyQVlYVTBXMXZETXpoTG5kYmlISG5WM2xqaFpidS0wOUpWQTlDRXVFMndSelJXY2VUZjNOTjJpNUxyV1ZoLUFnbjk5SHY3RjRzb2o2N0RNTm9TQjY5dXlqSWtEYmNFM0J0Q19OYnNpWHJxdDB3?oc=5",
+          "publisher": "Legal 500"
+        },
+        {
+          "title": "Guthrie and Pallone want a national AI law in 2027, not a new committee",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFlyRGRqOTZhSzRHMnZ2NS02YWFHc3J0VGNnVFd6YmFWdHE5OFJxLU9Wc0pkeURtRi1SVFVQTDZRdkR6LVM5bnp5amotNGpOcnJyT2Q2eUFXckRJZlpqbUJjcHFVZ3ZDUHdrZGJ3NjJLTUJCNWJzc1F3UEVZOGx6U3RxQV9tRVlFT0F0SE5TNHhVQQ?oc=5",
+          "publisher": "PPC Land"
+        },
+        {
+          "title": "Senators eye more funding, stronger role for NIST AI center",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYVNzVk96eFd3cHRtMFpFUVBKd2NfeEJtOVdtNnNFbzZRZkxSYjRjQkxDQzJaaFFMc0h1RkNJd1JKVUhHX1pHdlE4eFZFWWpwbndKT0pvZDFpakhpdzdiQjlhTjVzMlJ0RTU5ZXBWTmtQU3dXenN6aFl0R2lQZzlkU3ptSktocXNYaXlwM0ZZUVdPYmNzMXNvLUE1MGk2THBRUXotVExWXzZ1Z0p6TE9NX2tPdWo?oc=5",
+          "publisher": "Federal News Network"
+        },
+        {
+          "title": "House Democrats unveil an ‘AI Bill of Rights’",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQelZ5cXNFbDlCRWFVbXBOY3hFSzdDMm5WTDRvUkswSGwxdUVRa2JpdFl0ZWh1ZkpBNVh6OEM2YlhSSk9HeTBVaC1IMnE1WXJKYXQ5ZWs2LWN0RlF1bWltc2xnUzN3MC1JVXFIT0lhSVZDZkxRVTBXTzJiT3hIRlVKOFZEV0wzMzNIOG1vME5PRDUtbEV3cDBB?oc=5",
+          "publisher": "The Washington Post"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Capitol Hill AI Legislat"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T04:37:11.036856+00:00"
+    },
     {
       "id": "disp-2026-12-24094",
       "slug": "amazon-plans-nuclear-powered-data-centre-campus-to-fuel-ai-n-1797724094",
