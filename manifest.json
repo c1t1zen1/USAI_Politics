@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-20T16:01:55.617831+00:00",
+  "generated_at": "2026-12-20T19:25:49.187340+00:00",
   "stats": {
-    "total_dispatches": 248,
-    "verified_sources_count": 920,
+    "total_dispatches": 254,
+    "verified_sources_count": 942,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,248 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-94749",
+      "slug": "senator-marsha-blackburn-introduces-s-5927-ai-fair-use-clari-1797794749",
+      "title": "Senator Marsha Blackburn introduces S. 5927: AI Fair Use Clarification Act",
+      "summary": "Senator Marsha Blackburn introduces S. 5927: AI Fair Use Clarification Act Quiver Quantitative. Additional coverage confirmed by Vanderbilt University.",
+      "implications": "Directly impacts Tennessee regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "TN",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Senator Marsha Blackburn introduces S. 5927: AI Fair Use Clarification Act",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPczdlSWxjR3phRGJ2cHp4dnpxSUNpMjAySzBZYkFSb3o5RndGSjFybzJNMkJMbDh0Q3U4NzBMeG1Oem9ETlVXaldSMTF3bEdfU1hOWHVzVExvaUk4Y1F6RjZPbUg0X3pwZ3ozZ1N6THJxV2RWMG5nczNPOHFPNkdSTDFvR2Z3XzQ3NWVPbkdLMHdqUllmenMzWlNNem1rLWhrWkxEWlc5MF8zNDJsYWc?oc=5",
+          "publisher": "Quiver Quantitative"
+        },
+        {
+          "title": "Vanderbilt Poll: Economic anxiety drives widespread view that country and state are on wrong track, unites voters on affordability and AI",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNWxJN1otQlhQaXBHSVN1UmFqTTV5cU5GS2JBMWp1QTBra0lRTjN6WTFMS3o2emVwZHViYmxlQUY4WmFaZ0pHYXVjZkpELVB3RnN6emp3MEYxcll0NG1sOXZUN1ZNYzI3eFdwOXNNczhBUkpxOThrMGE0b0pKYnVpOEx6eVNoU3NEbWlfSlVQNTBydlNRN3lvYjZoNVNiWjZ0RlFYeWRVRkktdkdXMmN0U0xpOVpSX0JwdEh5Q2UtRUZpaHF0a1VTdFB0b21oNzFFd3pWbEdPZDBTbmNNOWxySm8xMklmdjEtM3d0ejRvR1N1UWtkTFJBSzlOblZLWXg0WHNLdTZn?oc=5",
+          "publisher": "Vanderbilt University"
+        },
+        {
+          "title": "Vanderbilt Poll finds economic anxiety rising amid bipartisan agreement on AI regulation, grocery tax elimination",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNSDh6LWhZbXFBYWFyZkZpUjlZRzhJQnlRMXNzN3A5VWlCTTZaanlhbmZ3Xy1qZXJRbXRncFpiMnVId3BUc3ZFSnBjMmdhQ3FlV0R4Q01XZzBJdlZ2MkFkNGNka0E0ZEpGWHJwbFF0a1B2Vm40Q3VESGI3NzhKdmRtdE5PLUhYenVWWGpTUGY2X3l1aTM3ay1HTjlKbWZlSE9SRlFHQWlHX1c0cU56cUZzcnN4LUlyTUNhSUs2cjlXbDQtcmZaOG9rY0p3U2NabWN1aXZCai1GWHRxb0x1LWhYSG13TUxJZHQySkVXc2lwUzVtMzdVanBHT2w5eHZLODB1bzd2bHhlZjFraHJtZUZhMkpWdjE?oc=5",
+          "publisher": "WBIR"
+        },
+        {
+          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOFNEem12Z3hMUnROcl9KUDBubkYxSmhvcVdLU1VTdWU2R01EQ09PVEZrVlVGYzFyT0hEQ0lvOHE1UWZlWGxIem85QzFBS1hYbURKV3pTdUltRXVacFJCc2IzVGt5SkNhNU9NRGhRYzFVaTdEaFkzYURQMW5oSGxTUF94SlpzQkNqX3hpWlg0TU9pc2cyNnFVNERjWlRnRUZYSHM3SzdoLVF6TjFUcjJfaWhPSENxT2dORVHSAboBQVVfeXFMTThTRHptdmd4TFJ0TnJfSlAwbm5GMUpob3FXS1NVU3VlNkdNRENPT1RGa1ZVRmMxck9IRENJbzhxNVFmZVhsSHpvOUMxQUtYWG1ESld6U3VJbUV1WnBSQnNiM1RreUpDYTVPTURoUWMxVWk3RGhZM2FEUDFuaEhsU1BfeEpac0JDal94aVpYNE1PaXNnMjZxVTREY1pUZ0VGWEhzN0s3aC1Rek4xVHIyX2loT0hDcU9nTkVR?oc=5",
+          "publisher": "WSMV"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Tennessee",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T19:25:49.187113+00:00"
+    },
+    {
+      "id": "disp-2026-12-94747",
+      "slug": "lawmakers-must-urgently-protect-healthcare-data-in-the-ai-sa-1797794747",
+      "title": "Lawmakers must urgently protect healthcare data in the AI sandbox",
+      "summary": "Lawmakers must urgently protect healthcare data in the AI sandbox The Hill. Additional coverage confirmed by Financial Times.",
+      "implications": "Directly impacts Utah regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "UT",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Lawmakers must urgently protect healthcare data in the AI sandbox",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVFRieHdxQ0xRZGItYTdVaW1YU2F5T195TjNFVDFmbzdMQnBsTzB2VHctNG5kMzF6dk1Rc1VtcTdvRC00QUlHbzdfNXQ1SmF4N0VQREpEOVIwUzhLeGdULXNGVkN4b083dVNlc2otZVFFMWE0a3ZtSkF2M05SMnpNM0FpdTVYT3oxYlhV?oc=5",
+          "publisher": "The Hill"
+        },
+        {
+          "title": "The people who really write the rules on AI",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQlRPNkVQTVdoUWQydWFqQThjTldZSy1rdm4zTEdNMHlIRE0yRnk2WV80Q1lnbENrbU5hNTRqdlgzN0RhSDVHWHZuZ1NDdEg4dU9fcjlpUzhFdk1fMU5aSVZpbGU4cDhBcHAxZHYtUHZFcFFtNjhCbVB3ZmhIeldGclBHR3U?oc=5",
+          "publisher": "Financial Times"
+        },
+        {
+          "title": "2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlpIaENOUE9XLVVMYnZDQ0taQVkyREdmUXV5ZzYzZkQxTGhzbkdMMGhCU0JSeDFWWFUtdnc3M3FoS1QtMkdrbHpCZVFtdGdrb3JGLWFsV2t2blZIa0JLMk9TLWtUTE5tUEE?oc=5",
+          "publisher": "Britannica"
+        },
+        {
+          "title": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2FSUkZESzd6WTFseU1MMEJqTVcyN0cybDNDSVNBZFd4NWp6c2w4UzRIam1qLVZrWjZESFVYUXo1eG5GWWhNUzFyZW96Yjcza2dPVGhmZXlRSzFpVS1qSmpHa2FCYy1iSlIxSmJFLXhWTDZhZlVGbGhSSFI4djlqa3daSi1nMmVJRkVZNWprZGdlZFV0cmxuXy00Z0Q3ZnE3REtyMEVBZWhWeVZuZ0lzZlZqUQ?oc=5",
+          "publisher": "Utah Public Radio"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Utah",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T19:25:47.599014+00:00"
+    },
+    {
+      "id": "disp-2026-12-94745",
+      "slug": "king-bill-seeks-to-hold-ai-developers-liable-if-models-used--1797794745",
+      "title": "King bill seeks to hold AI developers liable if models used in cyberattacks",
+      "summary": "King bill seeks to hold AI developers liable if models used in cyberattacks Maine Public. Additional coverage confirmed by Bangor Daily News.",
+      "implications": "Directly impacts Maine regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "ME",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "King bill seeks to hold AI developers liable if models used in cyberattacks",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcjFZcjJoelozSjJjNnp4bE10QVZ5UVpmcE9mT0hKUXo5VXVHQjRjZ1JIeGo1Y25MZnVzU3M4TnFRM1NZR1RucFowcHRrR0dpSHBfQlJmRGRTZTE0QzNnaGpfMnZFTlpGcjc5M0dQWnZ0bmFUbmtjVm1WdERwQ0JBaHMtV2w3ZWdOcXoxOTFlc0M5UG9SUUs2UUdlMnFqRjRTcENJYWZ2Nk9PNDBVSVNPWUt5RldiMUVtZW5JS0hydE0?oc=5",
+          "publisher": "Maine Public"
+        },
+        {
+          "title": "Maine lawmakers race to rein in AI before it pulls further ahead of government",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZTNQci1Pc1didWlKZDd0WHM3aTFKNHh4dGFWOXJDNGljTU1lWEpNYUdWTURJbXB4STdJWWtmRjhVZEU0SmpPSENtcW0yem1pNkJoRVBqM3d4UXozckhqYllDblg4aVEtbmlfYkVwQXJxZnhqMjVWemhTZ2UySUN6SDY0dS1YcmR3bFJPZ0ZxTEtuQ1ltb2wwNVc0TmZZOHBTLWJONmpBSHNxN1A1M3dvLTJsaV9ERF9FekE?oc=5",
+          "publisher": "Bangor Daily News"
+        },
+        {
+          "title": "How Angus King plans to chip away at AI cyberattacks",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOUZDaXBSTFhodWcwRzJzc2YxTEVibXVtWjVpcWx5QTNFMEVQQUx4OG03MVh3TkpQejBxLXIzbmV6YzdSd0YtcURVaEZQSzJsUlVpa1VmU1lPUU4xWmRoOUwxRUJ6TDZObktSSW9tZ2dpVmh4U3dGMUpGd25vVlZ5VDVOYzZKSzdoS1dzVWh3bjUwSDdHbTNV?oc=5",
+          "publisher": "The Portland Press Herald"
+        },
+        {
+          "title": "AI, license-plate readers, open meetings among topics for state attorney general’s 2027 legislation",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcWJBRXlPcnQxVUhEd1VneUp6QTBhdTdnOXU5NlFZdV83N0hFTWNURUE2T3ZLLXQ4Q0JaVHUwWkVPWXZnZlhZdGlxeElMa1hrRDctUEREZlJGTDJCS2V4U2dWdGdXSURkOWsteGtva1RuN1NzNDBwZ2k4S3VjRjRGQXB3MVZfdDNZT0tERFBMLUpzVWM3aGVCME5uV0hwa2J2cmg4dC10VDhwVDUya3FMWXkyRjZpYkNKMnpsbG1ETQ?oc=5",
+          "publisher": "News From The States"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Maine",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T19:25:45.959110+00:00"
+    },
+    {
+      "id": "disp-2026-12-94742",
+      "slug": "wisconsin-gov-elect-crowley-says-regulating-ai-will-be-a-top-1797794742",
+      "title": "Wisconsin Gov.-elect Crowley says regulating AI will be a top priority",
+      "summary": "Wisconsin Gov.-elect Crowley says regulating AI will be a top priority Up North News. Additional coverage confirmed by Gulf News.",
+      "implications": "Directly impacts Wisconsin regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WI",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Wisconsin Gov.-elect Crowley says regulating AI will be a top priority",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRElKOEJFMExrVDJSdENxTlJDbzk1UXQ1Nm9pY2c1SlN6My10dGlmZzdOX09YUlJxRTY4Qi02eUROdUhyUEViQi1uaTZqMEUwTXdoWXVWSzRlU0hYSGdlNnN0aEF6Tl9temRlY1Q5cENTWkxJN1BxeG81WVQwbFo0TEpQWVFySFVzanBiVWtwRQ?oc=5",
+          "publisher": "Up North News"
+        },
+        {
+          "title": "Who will govern AI in the Philippines? Inside the proposed National AI Governance Act",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaDZQLWJhSGVZYmpZZHh4dF95VUR5cjBUeHg4Z0ZIVmktbHJPTUF5TV9uMVBtZ2NkZGtYdG1HbFJ3b3JSZEIyY3RSNHZtM2hsbkhIcUExX25fMWRTRWNsZzdBczE2VTVDMUdRYko1V19Qa19MMDhDaFRVRmxMOFVnT1daNGtXdFY2cFI5YjZzVFc5S0ZnUmQzWE9hMlpGZXBPcXcyeHVxUU8xRTlIVFB0R1RaaEZQb2ZNS1pkajNTZWszQ03SAdMBQVVfeXFMTWFrdmkwQVlfbmlpTHRVdzJLaUgwWHk5THYwdHh1RWh1MEplSTNkSnV0U2lKTk5mSVBCd0ROYUE1Q0VwUi1USGNJZkpYVGsxUzBhY2dRdFcyMHZaMlNfV043cngtUmVqcmttQnVNUHB5ZjZTb3hmLUZQcXF1NHBWNHRJa0gySHQydTNabm82TkdyNjAxNlhEbTBrMWdiT0pydzNlRURVZjZPZUtLRmpFVVkzWmRkaHlDMEYwd2E3S0JBdDNTMXg0bzRPdXJycGctczg2aw?oc=5",
+          "publisher": "Gulf News"
+        },
+        {
+          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSEtwbGJqTW84eGdVcU42QWdIXzBfZTl4X2NCbDZOWG16TDZUVmJfQVpZOVRSYUJmZ2ZsdjBPNUgwRUxKX0ZYV1ZGNFVTQVo1Y21YN0FNZ2ltRTR0SFp2Y25KVXpONHFZckxBdkl0eTNlcFltRGExN0U5Q2VhV1NjM2RveE5HV2c0N2JoVHhrTllyeWRrX1liaGpiOHNNbzVTN3NTd2xfd2s0dzh4OWtwbF9waU00ZnNFNUhYbV9YdG51Wkl6Sl83bERVb9IB0AFBVV95cUxNZkJaaXRIX3dnNWlYN3B5RDdqZVUxWWV0LUtvVjNWS3JWVDlkckpueEJZcFVRbVFQcmN6elNfWnV2WV9DSTNfeGZpeDFFUXVXVy03Q040T0pETmxCMHJFMVZwOVFBQlJibV9RRzlVT2p1cGFrTDVwUTh5Rmx5MFJPODNkcnhwT2pscHlxZzNHVkxOaU94T2NCcUExT3RndHZTMzBFSmk5dnhyWXlxcVdudzdfTUYzS0hma01mYU5MSndkYVUtUllLblRhR3g1cHRv?oc=5",
+          "publisher": "WFRV Local 5"
+        },
+        {
+          "title": "Neubauer Committee Roster Lists Assembly Democrats for 2027-28",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVGlXdDJ2RGdJNGtjQkZrbTdwejNQaHJidzg5Yk1mMVdHRmVJbWd1OE9wM2VZVGtuZ2l1c1BtOEljQXBIV2FBWXJsd28xNkNSNHBDUTJMS2RPOUF4azJDOEdTSkhsNkluMXlJUncxQmEyWWc5d2R2NVJUVkdkb2FGbHlKRVNNQQ?oc=5",
+          "publisher": "Wisconsin Right Now"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Wisconsin",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T19:25:42.567350+00:00"
+    },
+    {
+      "id": "disp-2026-12-94740",
+      "slug": "maryland-declares-state-of-emergency-following-ai-driven-cyb-1797794740",
+      "title": "Maryland Declares State of Emergency Following AI-Driven Cyberattacks on State Systems",
+      "summary": "Maryland has declared a state of emergency following a series of artificial intelligence (AI)-driven cybersecurity incidents that have disrupted state government operations, highlighting the growing .... Additional coverage confirmed by shattered.io.",
+      "implications": "Directly impacts Maryland regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MD",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Maryland Declares State of Emergency Following AI-Driven Cyberattacks on State Systems",
+          "url": "https://www.hstoday.us/subject-matter-areas/cybersecurity/maryland-declares-state-of-emergency-following-ai-driven-cyberattacks-on-state-systems/",
+          "publisher": "hstoday.us"
+        },
+        {
+          "title": "31 States Regulate Election AI, 19 Don’t: What’s Next",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmROdlhaYzBJa1kyQ3F5RlhQd1dWS2lsaVpIQkUyT2FUazlmbjNxOGJoM3c5anlrWndTSVBQcFZ2ekZaTkg2eEs5bHVlQ280NEUwNGFsX01rcWJnckNWMS1tbzZUN2hYaURIMUlSdUhnMGpYdEZwTlFUSHNkTXRQZXZ6ZFhFM0NOZmd4VEhB?oc=5",
+          "publisher": "shattered.io"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Maryland",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T19:25:40.799339+00:00"
+    },
+    {
+      "id": "disp-2026-12-94736",
+      "slug": "senate-passes-sweeping-ai-chip-export-controls-house-vote-ne-1797794736",
+      "title": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
+      "summary": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next Newsweek. Additional coverage confirmed by qz.com.",
+      "implications": "Directly impacts Washington regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUZHVk5nUktVUWZ0QWpyWV82cFphUEJZbldKM3lXUTVjakl4RFJKSnhiRHBVaHRvZ1llQVhZTzVPelhGWTlPSGRqbkdGTXdFRjdvdFJ3ZU92NHlFcWNETy1pcnZvd05LSGh3NVc0azUwSFB6QkxDVnpKek5QVTI0dEhGZlRJbjRz?oc=5",
+          "publisher": "Newsweek"
+        },
+        {
+          "title": "OpenAI's Sam Altman has pushed Washington for AI rules since 2023",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZG5vcnRVSmM3T2Q5VFhDU2xxRkZOM1JpYm5CemhJN0lhUlBOa29mNEVwYjl6WkZaLVNBXzdHRlB6S0t4Xy1LelJWNmwzaVIzVlVOd3FwVjB5b2lUV1ZZeUJDWV9nQk02MGhmaG5KcWZuaElnUjJLTkNka0FXSlliRTNxeXdvdw?oc=5",
+          "publisher": "qz.com"
+        },
+        {
+          "title": "Cassidy, Shaheen issue final warning to Trump on AI: Confront China from position of strength",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNWpUUEpISVJHdDZVdi1PMGs4UTRvcjJUUzZOMV8wS3VmdWlGc3ZPN1BNVW4xcjhtdGlqNDItRE9oQUU3WnVnYTZxSVBrelpoWHloVXRzN3JVSXc4ZkFOcGU1QTFsTDM5VFFiV1RyZ25CcHdqU21sUlZ1RzVJdTB0M2w4dGNBWU1rVjFvOXk5TVdaZ9IBlwFBVV95cUxPWUctQ2FKZUVtQmF3T2dZWkx5bEVELTNpUUZzZlZXbmxTYU1WQlpVWmRaMGNyWXJJMnh2REpER1Q4MDNJX3hsRU9OR1hyMWNTcXFGb3RySFY1UVhLUmxoTDA3dE1JMEV2bzVKdDVDYUpvdHd0NE9LMXJmRVV1dW9yQ0J3aUpwT3JpS3JaalpwUXl5ZkdBYk5j?oc=5",
+          "publisher": "The Hill"
+        },
+        {
+          "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ21lOUNlclhqdUJubUF2UUxHWkxNbmFhdHFPTXlDQXFWQ29ieFBFLXlzSHRHNEc2QVdYU0F6bTJoR01RZnd2VW10ZXB6dzBNX3FBWXVucHZlUXFFdlRXbktUOEpnVnVISWRYckRLT1cyMDg3eV9FWkFyb1g3ck5ZaDA2V18xZw?oc=5",
+          "publisher": "Boston Herald"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Washington",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T19:25:36.140616+00:00"
+    },
     {
       "id": "disp-2026-12-82515",
       "slug": "congress-is-poised-to-take-the-lead-on-ai-regulation-in-2027-1797782515",
