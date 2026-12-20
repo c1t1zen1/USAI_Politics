@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://usaipolitics.com/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -10,6 +10,24 @@
     <loc>https://usaipolitics.com/sponsor.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/north-georgia-lawmaker-is-fined-after-blaming-ai-tool-for-er-1797741432.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/pennsylvanias-ai-advertising-disclosure-law-what-advertisers-1797741431.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/telephone-and-texting-compliance-news-regulatory-update-sena-1797741431.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://usaipolitics.com/html/amazon-plans-nuclear-powered-data-centre-campus-to-fuel-ai-n-1797724094.html</loc>

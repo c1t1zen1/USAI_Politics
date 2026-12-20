@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-20T04:37:12.693382+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_ga",
+      "message": "Published dispatch: North Georgia lawmaker is fined after blaming AI tool for errors on campaign finance filings",
+      "details": {
+        "slug": "north-georgia-lawmaker-is-fined-after-blaming-ai-tool-for-er-1797741432",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-20T04:37:11.767262+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_pa",
+      "message": "Published dispatch: Pennsylvania’s AI advertising disclosure law: What advertisers need to know",
+      "details": {
+        "slug": "pennsylvanias-ai-advertising-disclosure-law-what-advertisers-1797741431",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-20T04:37:11.051420+00:00",
+      "status": "SUCCESS",
+      "topic_id": "congressional_ai_bills",
+      "message": "Published dispatch: Telephone And Texting Compliance News: Regulatory Update — Senate Holds Hearing On \"Protecting Am...",
+      "details": {
+        "slug": "telephone-and-texting-compliance-news-regulatory-update-sena-1797741431",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-19T23:48:14.448244+00:00",
       "status": "SUCCESS",
       "topic_id": "ohio_ai_politics",
