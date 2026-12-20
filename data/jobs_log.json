@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-20T16:01:55.637853+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_mi",
+      "message": "Published dispatch: Congress Is Poised to Take the Lead on AI Regulation in 2027",
+      "details": {
+        "slug": "congress-is-poised-to-take-the-lead-on-ai-regulation-in-2027-1797782515",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-20T16:01:55.060902+00:00",
+      "status": "SUCCESS",
+      "topic_id": "data_center_energy_politics",
+      "message": "Published dispatch: Data Center Moratoriums (2026) — Which States Are Restricting Data Centers?",
+      "details": {
+        "slug": "data-center-moratoriums-2026-which-states-are-restricting-da-1797782515",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-20T16:01:54.490576+00:00",
+      "status": "SUCCESS",
+      "topic_id": "super_pacs_tech_lobbying",
+      "message": "Published dispatch: Anthropic employees donated more than $1.1M to Congress — including most senators who pressed Nvi...",
+      "details": {
+        "slug": "anthropic-employees-donated-more-than-11m-to-congress-includ-1797782514",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-20T12:41:47.732107+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
