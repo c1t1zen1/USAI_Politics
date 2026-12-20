@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-20T05:23:16.286949+00:00",
+  "generated_at": "2026-12-20T10:41:48.056056+00:00",
   "stats": {
-    "total_dispatches": 235,
-    "verified_sources_count": 873,
+    "total_dispatches": 238,
+    "verified_sources_count": 885,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-63308",
+      "slug": "artificial-intelligence-and-the-climate-challenge-1797763308",
+      "title": "Artificial intelligence and the climate challenge",
+      "summary": "Artificial intelligence and the climate challenge Jamaica Gleaner. Additional coverage confirmed by ABC News - Breaking News, Latest News and Videos.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "fec_political_ads",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Artificial intelligence and the climate challenge",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWUVjRGxGTVBtcW90NWQxWS1RT0dWdzhfM1JQSFJBeFNBMXhtVWt3OHBydWlkM2dGT0Y4T3F5WU9iRHhBM0RyVF9SUVJfSlBtWFFiU3lDU0x5S1IyaDZEZngtWlhrRko5RnRtZmN5aHlTSjBHY1NFc3hqbS1jNWxNTmNVWmF1bzN2YWl0dlRNVVFMUXhDQjc1RjVZNA?oc=5",
+          "publisher": "Jamaica Gleaner"
+        },
+        {
+          "title": "President Donald Trump announces creation of 'Super Intelligence Force' AI task force - ABC News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3dJODJ0VnUzb3h1TEFnMjNya292VzlNODgyUzZHYkR1eVJ1VE9QdHRmM1A5VGhNcjR4ZUw5bnBCQzdOaXRfd0FEbEYwNVJmU2NlbjRFVnVLZGJQYkpVRUYxSENsT0lKQVhtMUZ1TkVhaWI5MXRSSmFSQTM5dFo4NDdYaFVtb0V2X3QtcmxwaXhTaUtRT2pXUVRaZUI0a0xObnhmdlB5Q0hNTVViMDEzWWJBSEfSAboBQVVfeXFMTWNUMjlJXzBRWF9MbENnMkFVWVV2dS1ld2Y4ZV9hXzRCTFNaM0Zhdk5uZWt3ekMxMDZpTTdMazl6WEF6LW1IYzhDLTU5MkJWX29GRHVqS0xYVlhjTmFrVE9JYmx1OFBrUlBnVW1TS3UtMk1GLU9mY1c1NnlnZHRNLUhNUVdobzNBckRLVTF0ZHlBdk9LVmJXWUY4Y1BaUWpTb3B1OGNQdlRJb2ZhMGlyaXc0YkVGSlduaDN3?oc=5",
+          "publisher": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWtWWXlhRGNLNUkzWDREbnpoYWtnQVZBX3dod1BoZ01ZNExWbVk3RERRU01nMnUtMmNkV2M2NktTcFBKZWF1cFh4OHczZ3YwdkFyY1BrbnIxNmIzMEl5NWs2dkFwWVZkMkNYVTJPeHRBV0lwV0FCY013a2FxSVdSYS10TTg0SU1QWGRKN1pxeTM3dUJJa2wyUzJqbkpjUFZuZkNpVjJFVk12MVVoV3J3aA?oc=5",
+          "publisher": "Bloomberg"
+        },
+        {
+          "title": "Opinion - Will the AI companion era make us better or worse people?",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVG5xM1o5VDc5azdEZDlFdXIzUUU2NWZfVWR5eEhpWXRhMUZiN0sxRklkTlRCaUNDVmFXQmZGLXNtNUM1UURGeFVxRG9VdUE2ZF90OVFBSTA5aW4wOWxSb3NINFZoWmtaaDJUS3RfZm1fUE1rYTA1MXJmM2EyNF9DX3R0b19IQmtUdjVHdGFYbVA?oc=5",
+          "publisher": "Yahoo"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "FEC & Campaign Finance A"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T10:41:48.055740+00:00"
+    },
+    {
+      "id": "disp-2026-12-63306",
+      "slug": "president-donald-trump-announces-creation-of-super-intellige-1797763306",
+      "title": "President Donald Trump announces creation of 'Super Intelligence Force' AI task force - ABC News",
+      "summary": "President Donald Trump announces creation of 'Super Intelligence Force' AI task force ABC News - Breaking News, Latest News and Videos. Additional coverage confirmed by Jamaica Gleaner.",
+      "implications": "Directly impacts Texas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "TX",
+      "topic_family": "texas_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "President Donald Trump announces creation of 'Super Intelligence Force' AI task force - ABC News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3dJODJ0VnUzb3h1TEFnMjNya292VzlNODgyUzZHYkR1eVJ1VE9QdHRmM1A5VGhNcjR4ZUw5bnBCQzdOaXRfd0FEbEYwNVJmU2NlbjRFVnVLZGJQYkpVRUYxSENsT0lKQVhtMUZ1TkVhaWI5MXRSSmFSQTM5dFo4NDdYaFVtb0V2X3QtcmxwaXhTaUtRT2pXUVRaZUI0a0xObnhmdlB5Q0hNTVViMDEzWWJBSEfSAboBQVVfeXFMTWNUMjlJXzBRWF9MbENnMkFVWVV2dS1ld2Y4ZV9hXzRCTFNaM0Zhdk5uZWt3ekMxMDZpTTdMazl6WEF6LW1IYzhDLTU5MkJWX29GRHVqS0xYVlhjTmFrVE9JYmx1OFBrUlBnVW1TS3UtMk1GLU9mY1c1NnlnZHRNLUhNUVdobzNBckRLVTF0ZHlBdk9LVmJXWUY4Y1BaUWpTb3B1OGNQdlRJb2ZhMGlyaXc0YkVGSlduaDN3?oc=5",
+          "publisher": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "Artificial intelligence and the climate challenge",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWUVjRGxGTVBtcW90NWQxWS1RT0dWdzhfM1JQSFJBeFNBMXhtVWt3OHBydWlkM2dGT0Y4T3F5WU9iRHhBM0RyVF9SUVJfSlBtWFFiU3lDU0x5S1IyaDZEZngtWlhrRko5RnRtZmN5aHlTSjBHY1NFc3hqbS1jNWxNTmNVWmF1bzN2YWl0dlRNVVFMUXhDQjc1RjVZNA?oc=5",
+          "publisher": "Jamaica Gleaner"
+        },
+        {
+          "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWtWWXlhRGNLNUkzWDREbnpoYWtnQVZBX3dod1BoZ01ZNExWbVk3RERRU01nMnUtMmNkV2M2NktTcFBKZWF1cFh4OHczZ3YwdkFyY1BrbnIxNmIzMEl5NWs2dkFwWVZkMkNYVTJPeHRBV0lwV0FCY013a2FxSVdSYS10TTg0SU1QWGRKN1pxeTM3dUJJa2wyUzJqbkpjUFZuZkNpVjJFVk12MVVoV3J3aA?oc=5",
+          "publisher": "Bloomberg"
+        },
+        {
+          "title": "Opinion - Will the AI companion era make us better or worse people?",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVG5xM1o5VDc5azdEZDlFdXIzUUU2NWZfVWR5eEhpWXRhMUZiN0sxRklkTlRCaUNDVmFXQmZGLXNtNUM1UURGeFVxRG9VdUE2ZF90OVFBSTA5aW4wOWxSb3NINFZoWmtaaDJUS3RfZm1fUE1rYTA1MXJmM2EyNF9DX3R0b19IQmtUdjVHdGFYbVA?oc=5",
+          "publisher": "Yahoo"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Texas",
+        "Texas AI Legislation & E"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T10:41:46.828411+00:00"
+    },
+    {
+      "id": "disp-2026-12-63305",
+      "slug": "openai-funds-local-reporters-on-its-own-legal-and-lobbying-t-1797763305",
+      "title": "OpenAI funds local reporters on its own legal and lobbying turf",
+      "summary": "OpenAI funds local reporters on its own legal and lobbying turf BizPac Review. Additional coverage confirmed by Sacramento Bee.",
+      "implications": "Directly impacts California regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "CA",
+      "topic_family": "california_state_ai_acts",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "OpenAI funds local reporters on its own legal and lobbying turf",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdU1HUUlPQXlidHJ0V1FsalZQdENITEFzZndKS2NZUWNoaGh6OUNvYUVxVWxkX0dlMk1oT2hlcE43VjNHbWF0UjVWcVRxTE5kN1RscWhZU1NXQTBDai1zalRCR21SVFhkdmhTdi1rYmVpS2tyX1JiX2tIRjl0QlYzMlZFMmZudU5pNW1DeGV2TkpvX2JtY210dmJqeUNKaUNFQ3NxbjB3Xy1Lem9WX19pSDdn?oc=5",
+          "publisher": "BizPac Review"
+        },
+        {
+          "title": "As California lawmakers tighten AI rules, OpenAI tries to improve cybersecurity defenses",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSXFBTXMyV3g2VUJCYVB4aHZoV1dfYkE1UTd2MlE0ZkJtdlJtWXpsT3JwdElXZFhzODJ4MHVZcGhVUVhxbC00RFBTbFdJNUo4ZWZZcXdLTGp1SVpJZExJNjN0eFNhTzVZTHZWcWhBV2FCOXA0cUZFNlNTdlJXSS0ta24tZnhtT3hNdWdj0gGLAUFVX3lxTE9CMjl1SGp5X21FTnl6VnhhNVpkalFmRzRRRVRkb2dNeG80SzY2ZURqVEhIWTFGS2V0WEE2bHpDZTdiRW9Ib1FiMFlGTGhod2htcTZIZ2I3dlhCSzFDNjdnRzdTRnFSbU5ablYyUTRmTzh3RmpocjMxWHBUZnFyR2U1aWtNQlVVV0NOSE0?oc=5",
+          "publisher": "Sacramento Bee"
+        },
+        {
+          "title": "California’s AI Sector Liked Newsom. Becerra Maybe Not So Much",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVJHZVFtSlJFdU5SOE1VUXo4QWo4NW9SSU9UUFMyQUZaUTJyQXpBekhMV25xRElfLVZGQ0M3N2I3eFZUV0YybGhOdFZ0RjN5VjhFbzYwdVNPYzkwVi1XSTFMZ1g3eXRJTmppdVA4WXdTeHNaVklhWmJKNXk0Y2ZaVGRtWXBGbC1HNmtPWGE0elVScE9qeVB6ZUtZOWU3eFhLOV84UUZKaE92NjVjYUs1WVpaVnU?oc=5",
+          "publisher": "Bloomberg.com"
+        },
+        {
+          "title": "Bill would keep employers from using AI to exploit workers",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRnpMeTRWUTBhV2Fzek5xVXAwMjBnUW40ZmlWQmRnR18wQkFyS3dTMDlrNnhqcnlKUVpFc2x6bVVDN1FLZUVBanlaMFFDZjcySG52VDVHQzRscEZ3bUJ4VG53X2hzcWdRT0pIdFFjeFdIS0RhOW43VTBBRlZ6MG9mdkRzcFhtbWZ4TlhxU2NoVnhMUWs?oc=5",
+          "publisher": "The San Joaquin Valley Sun"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "California",
+        "California AI Regulation"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T10:41:45.436530+00:00"
+    },
     {
       "id": "disp-2026-12-44196",
       "slug": "31-states-regulate-election-ai-19-dont-whats-next-1797744196",
