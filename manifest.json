@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-20T19:53:43.657827+00:00",
+  "generated_at": "2026-12-20T23:17:35.636783+00:00",
   "stats": {
-    "total_dispatches": 257,
-    "verified_sources_count": 952,
+    "total_dispatches": 260,
+    "verified_sources_count": 964,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-08655",
+      "slug": "the-evolving-politics-of-ai-1797808655",
+      "title": "The evolving politics of AI",
+      "summary": "The evolving politics of AI London School of Business and Research (LSBR). Additional coverage confirmed by Los Angeles Times.",
+      "implications": "Directly impacts Nevada regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NV",
+      "topic_family": "state_policy_nv",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "The evolving politics of AI",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kRGJzS1p3R3U1ZDNFTEtZMXd6bVdVSDhjSnZkVnZFWFZXSEVzbkVNZms3dGtiZlRHa0lCa0pjbHl0SE14QUg1YlJDUEQ5Z2dfdzdIXzFuRG9oeXR0WVF5R3pB?oc=5",
+          "publisher": "London School of Business and Research (LSBR)"
+        },
+        {
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYlpONmNlSWE0eFp3eFpENTZSSllnb2tEZmxlcmdqUG01Y2V6bjhQVzFBX00xLUdxMUxOQTVXTVk0bTVVN05XZElvcHY2MVRZOW9ydEF2STBZZWxwQnFsUkt2dmJYaGNBd1NmRXJLUExkMHBMQkJuX2ZpVE5NNlpwWU9jNE52ZWRucGtoNzlKUXQya2lrSnBnckh0VUx5SjVsVTdHYzVVcjg0R2gyYlFCLWVMSzhBNDRhRXNhRnNfOWU1cVprSXdKOENwbnpMalFsNndZ?oc=5",
+          "publisher": "Los Angeles Times"
+        },
+        {
+          "title": "The AI Threat Is Real. Congress Must Act Before It’s Too Late | Opinion",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1BmMmFjVVBMU2tJMjdmQkNoeTBzS0JKMDZ1eFNMeUZmNVltVzVxTGhwQl9ZekdDSDF1M1dkY3k3MEl1UnF2SU5PN1RDeGJrcHltR1dTSHFSS3NrX0hoT0t5Y3ZSeVoyU1A5Wk40OUJjX2JxY2ZvSXBhTE8tY1oyQzhWUTFMdl9sOVEzenhUU2pOY05TVGtuOUIzZDhrZ1lDa1Vj?oc=5",
+          "publisher": "Newsweek"
+        },
+        {
+          "title": "President Donald Trump announces creation of 'Super Intelligence Force' AI task force - ABC News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3dJODJ0VnUzb3h1TEFnMjNya292VzlNODgyUzZHYkR1eVJ1VE9QdHRmM1A5VGhNcjR4ZUw5bnBCQzdOaXRfd0FEbEYwNVJmU2NlbjRFVnVLZGJQYkpVRUYxSENsT0lKQVhtMUZ1TkVhaWI5MXRSSmFSQTM5dFo4NDdYaFVtb0V2X3QtcmxwaXhTaUtRT2pXUVRaZUI0a0xObnhmdlB5Q0hNTVViMDEzWWJBSEfSAboBQVVfeXFMTWNUMjlJXzBRWF9MbENnMkFVWVV2dS1ld2Y4ZV9hXzRCTFNaM0Zhdk5uZWt3ekMxMDZpTTdMazl6WEF6LW1IYzhDLTU5MkJWX29GRHVqS0xYVlhjTmFrVE9JYmx1OFBrUlBnVW1TS3UtMk1GLU9mY1c1NnlnZHRNLUhNUVdobzNBckRLVTF0ZHlBdk9LVmJXWUY4Y1BaUWpTb3B1OGNQdlRJb2ZhMGlyaXc0YkVGSlduaDN3?oc=5",
+          "publisher": "ABC News - Breaking News, Latest News and Videos"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Nevada",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T23:17:35.636441+00:00"
+    },
+    {
+      "id": "disp-2026-12-08654",
+      "slug": "congress-rushes-to-tighten-ai-export-controls-in-aftermath-o-1797808654",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "summary": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations Los Angeles Times. Additional coverage confirmed by London School of Business and Research (LSBR).",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "voter_targeting_llms",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYlpONmNlSWE0eFp3eFpENTZSSllnb2tEZmxlcmdqUG01Y2V6bjhQVzFBX00xLUdxMUxOQTVXTVk0bTVVN05XZElvcHY2MVRZOW9ydEF2STBZZWxwQnFsUkt2dmJYaGNBd1NmRXJLUExkMHBMQkJuX2ZpVE5NNlpwWU9jNE52ZWRucGtoNzlKUXQya2lrSnBnckh0VUx5SjVsVTdHYzVVcjg0R2gyYlFCLWVMSzhBNDRhRXNhRnNfOWU1cVprSXdKOENwbnpMalFsNndZ?oc=5",
+          "publisher": "Los Angeles Times"
+        },
+        {
+          "title": "The evolving politics of AI",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kRGJzS1p3R3U1ZDNFTEtZMXd6bVdVSDhjSnZkVnZFWFZXSEVzbkVNZms3dGtiZlRHa0lCa0pjbHl0SE14QUg1YlJDUEQ5Z2dfdzdIXzFuRG9oeXR0WVF5R3pB?oc=5",
+          "publisher": "London School of Business and Research (LSBR)"
+        },
+        {
+          "title": "The AI Threat Is Real. Congress Must Act Before It’s Too Late | Opinion",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1BmMmFjVVBMU2tJMjdmQkNoeTBzS0JKMDZ1eFNMeUZmNVltVzVxTGhwQl9ZekdDSDF1M1dkY3k3MEl1UnF2SU5PN1RDeGJrcHltR1dTSHFSS3NrX0hoT0t5Y3ZSeVoyU1A5Wk40OUJjX2JxY2ZvSXBhTE8tY1oyQzhWUTFMdl9sOVEzenhUU2pOY05TVGtuOUIzZDhrZ1lDa1Vj?oc=5",
+          "publisher": "Newsweek"
+        },
+        {
+          "title": "President Donald Trump announces creation of 'Super Intelligence Force' AI task force - ABC News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3dJODJ0VnUzb3h1TEFnMjNya292VzlNODgyUzZHYkR1eVJ1VE9QdHRmM1A5VGhNcjR4ZUw5bnBCQzdOaXRfd0FEbEYwNVJmU2NlbjRFVnVLZGJQYkpVRUYxSENsT0lKQVhtMUZ1TkVhaWI5MXRSSmFSQTM5dFo4NDdYaFVtb0V2X3QtcmxwaXhTaUtRT2pXUVRaZUI0a0xObnhmdlB5Q0hNTVViMDEzWWJBSEfSAboBQVVfeXFMTWNUMjlJXzBRWF9MbENnMkFVWVV2dS1ld2Y4ZV9hXzRCTFNaM0Zhdk5uZWt3ekMxMDZpTTdMazl6WEF6LW1IYzhDLTU5MkJWX29GRHVqS0xYVlhjTmFrVE9JYmx1OFBrUlBnVW1TS3UtMk1GLU9mY1c1NnlnZHRNLUhNUVdobzNBckRLVTF0ZHlBdk9LVmJXWUY4Y1BaUWpTb3B1OGNQdlRJb2ZhMGlyaXc0YkVGSlduaDN3?oc=5",
+          "publisher": "ABC News - Breaking News, Latest News and Videos"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "LLM Voter Microtargeting"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T23:17:34.472974+00:00"
+    },
+    {
+      "id": "disp-2026-12-08652",
+      "slug": "nj-attorney-general-secures-privacy-ai-safety-protections-in-1797808652",
+      "title": "NJ attorney general secures privacy, AI safety protections in Character.​AI bankruptcy sale",
+      "summary": "NJ attorney general secures privacy, AI safety protections in Character.​AI bankruptcy sale WRNJ Radio. Additional coverage confirmed by msn.com.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "state_ags_antitrust_ai",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "NJ attorney general secures privacy, AI safety protections in Character.​AI bankruptcy sale",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb3VUSjFadHo0VVBBMW5Kb1AyYzU4X2RDYk4xMFQ0c3BOTFcwU0ZFNE9MbjhDNFcwRGprQVBnb2pMeXJfc3RsZEhMRXJzNFBOMHVpbWhtMXVMNEJqT01taDBOSFBqdjc3cXBad0dsdFpOLVhxQ3FfUWZ6RERFWXdQdUVZYjZ5T2tNSW4tOUxZSHhZRUVJZ09sdWFVX244Njd3TjhBci1fQ2ZpQkU3bE5RTGxR?oc=5",
+          "publisher": "WRNJ Radio"
+        },
+        {
+          "title": "State AGs are gaining power. Here's why it matters",
+          "url": "https://www.msn.com/en-us/news/other/state-ags-are-gaining-power-heres-why-it-matters/ar-AA2jVod8",
+          "publisher": "msn.com"
+        },
+        {
+          "title": "Attorney General Raoul Secures Major Privacy And Ai Safety Protections In Character.AI Bankruptcy Sale",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNDBRVjNZcHlGS2xCb3g4UDkydzA4SGc5N21Tdy1KMHlpcnlWUVZSVV9BNXBTRWlmMVNxRTF1eHdNZTRSVHZqdFhxdkhVSDVMUUMzekFXb1dtN3hUY2FudHdnREs0bDN5eEVmQXlVd0NQckludHNZTWVLX0RPNE9tTTlsMWNBZXJzSk9YRVl4cXhJVjRRY2VOUThnLU10N3gzMjdNWUVldTBiQ1l3QTkwOXc2Z3I2cTJlU3NJX0cyNVRfbHhkZjFMdDljMWhVWDFhbnpjRnlLYTdJdU94em1ER21FTHBhZlk?oc=5",
+          "publisher": "RiverBender.com"
+        },
+        {
+          "title": "Attorney General Hilgers Secures Major Privacy and AI Safety Protections in Character.AI Bankruptcy Sale",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMDNBV1Y0bkZLUXhsR0duZG9zaERfcE80SU4yZ2tyRDNBNG4wWUVpV0twRkpyN1k2MVN5bHl2Qnc1aUNOeWZtY3NlNFFIRjZuS3d5eTVJdmV0X3BZS3EyMnBxMVNlUmxOamJQWVNqYmdib2VIOUl0VGhrVUJLUTNnWC1vQk5CR0t3UjViM24xRG5kMGhWTFZVNHlPZzYtWndWcWFyY2tWRnBILXp4aG9JZnV3VHhKaDZNRC1idWhuVHRfWnlEYXJCbW53?oc=5",
+          "publisher": "chadronradio.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "State AGs & Tech Antitru"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T23:17:32.533902+00:00"
+    },
     {
       "id": "disp-2026-12-96423",
       "slug": "pentagon-weighs-50-billion-ai-computing-budget-boost-as-clou-1797796423",

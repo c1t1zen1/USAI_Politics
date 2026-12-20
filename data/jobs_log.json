@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-20T23:17:35.653116+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_nv",
+      "message": "Published dispatch: The evolving politics of AI",
+      "details": {
+        "slug": "the-evolving-politics-of-ai-1797808655",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-20T23:17:34.536219+00:00",
+      "status": "SUCCESS",
+      "topic_id": "voter_targeting_llms",
+      "message": "Published dispatch: Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "details": {
+        "slug": "congress-rushes-to-tighten-ai-export-controls-in-aftermath-o-1797808654",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-20T23:17:32.784052+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_ags_antitrust_ai",
+      "message": "Published dispatch: NJ attorney general secures privacy, AI safety protections in Character.​AI bankruptcy sale",
+      "details": {
+        "slug": "nj-attorney-general-secures-privacy-ai-safety-protections-in-1797808652",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-20T19:53:43.689731+00:00",
       "status": "SUCCESS",
       "topic_id": "defense_pentagon_ai",
