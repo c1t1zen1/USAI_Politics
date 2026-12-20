@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-20T10:41:48.056056+00:00",
+  "generated_at": "2026-12-20T12:41:47.724426+00:00",
   "stats": {
-    "total_dispatches": 238,
-    "verified_sources_count": 885,
+    "total_dispatches": 245,
+    "verified_sources_count": 912,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,295 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-70507",
+      "slug": "illinois-nation-leading-ai-regulations-take-effect-jan-1-1797770507",
+      "title": "Illinois’ nation-leading AI regulations take effect Jan. 1",
+      "summary": "Illinois’ nation-leading AI regulations take effect Jan. 1 WAND. Additional coverage confirmed by CIProud.com.",
+      "implications": "Directly impacts Illinois regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "IL",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Illinois’ nation-leading AI regulations take effect Jan. 1",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdG91OE9xLUNmOHNvb09DZ3I2RUJfY1pyS1JCNGM3a2dBc1dYb1hTTUNBQU1pelZNTXNWMEFsYVF4TDdjekpsX2ZnUVRHRUpUM0tJWlppcWNUcnY4SFRsUk8wM3dKWFJNanhaal9NX0NVY0J4RVpDNWFkMGJuNEdMSk83NGp5T010clJiUWREYUlwenVjc0HSAaoBQVVfeXFMUDNwd0FiNWIwbHVPbDRZUE5tTG5tYk1CUGVuRjhrZ3FWeE9IQWtDYTlRQngwbmdpZS1oOEpkSWxVU3JlX1lqcjhFdEpTQkk1bEVoZFZiSnF1OUQ5YTF2YnJGazBoQUVId3BqN3JkeklSN0h3NjFyYjNHY1J6Zk9peXI1QjVPWGdlUFlTOTFhTVZuM3hEeU5LOUJJQmw0RXg5TVl4bmU4NER2Wnc?oc=5",
+          "publisher": "WAND"
+        },
+        {
+          "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSFdpZEVpLTlSTUZCZXJ4eTVDRnZTeVRLcmx1NG1vUWhtRmhGcURpcVQ3Yk5wbTdqbEZMeVpaOG5kcHprWGZyZjlvSkd2RnhTWFZSMkpvQ1hnMWJwMlp1V3pDRW1ISDgtU0w5QlJKTGhGaTM0dS1MRDl1VGgtUDJNZTAzWXpOZm4tTl95WkFaM0F3S29faVRpLWJZVHVCeXVmbHRnREVHWklUVDFJMUZ3R01NSm1FTk1ISW44NzlUS2stUUVVaUNZQ2dFeGR6M1JqY1ZKRTNLOW3SAd4BQVVfeXFMTmpBaDd3V0N3VXpaVDgyMW1YXzA4ZE8xQVNnUTZrbjhib2tJNzVIcE9EODNyWHZLandla056bmx1aVdfcjZGM1EyNFl1YW02MnJoZG55aU4zX3NyRjVuYkZSSXpzbW14WWNSVUIyYU1yYzdtbkF5N2lDeHJaNDlmYUVHWHFYVkdJZVF4bkVBaUxDVjNmVUpKXzF4X1ZuUmVENkxsU1g5dTQya3FuVFBIQ05faDJkdG5aLVpHeEVDQTNlMUEzZHk4OGstQ21iUFZGLU5xRE9KN1l4NHA5bmlB?oc=5",
+          "publisher": "CIProud.com"
+        },
+        {
+          "title": "AI Company Audits Under Illinois Law Could Raise the Bar for the Industry",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWFlLUVPNTdrcXZWU05IanZ1angyWVFzd1NOZzJsc3FNTTVRQjdOR2FFemJhOVBPamhLV2JYdjRmTFBWS0NEb0xXTkhXN1QtWmNnbVVsUS00UXB5bG54RUZoNjJVUm4zcnZQb1JFMGpfYTNJNG1jQzNuMkF5UHE0a2dfdXBmVkp3aHMyZWFlOWc3dmJnQWxuMkNucTZvdVpENUdfZS1XT2JHQ1FtWnhF?oc=5",
+          "publisher": "Lawfare"
+        },
+        {
+          "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IalJ2RmNXeFdyR3JKRzJHZmxRSk80YVJCVi1DWnJ1allJZXpBam9sd2c3WWVBQzVWOFQtaHRmQmxmdHlhcDJRUUNROW9yUFkwVWpWbFdzVnRGQTZaWGo3YnNJOHVuNUhoN05PeU5WNklhZGtnbW51MzJB0gF_QVVfeXFMT1lpV1FxaVdZQ0MwWW5pUUhMcllxOEgyOXp5THV2emwyaGR4T0drRnYwQTcwYjFDSENSSkJ2WWhoVFFjOGpXbVBjdmxGNjktX0FFWTMwZ2pEd2ROSTNwdU9jamY5NV9iT0JBSjlMQ0FCYXVrbndrb2xuRVNOOUd5Yw?oc=5",
+          "publisher": "CNBC"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Illinois",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T12:41:47.724140+00:00"
+    },
+    {
+      "id": "disp-2026-12-70506",
+      "slug": "metas-louisiana-ai-push-triggers-a-15-billion-power-buildout-1797770506",
+      "title": "Meta’s Louisiana AI push triggers a $15 billion power buildout reshaping the state’s energy grid",
+      "summary": "The post Meta’s Louisiana AI push triggers a $15 billion power buildout reshaping the state’s energy grid appeared first on When In Your State.. Additional coverage confirmed by theverge.com.",
+      "implications": "Directly impacts Louisiana regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "LA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Meta’s Louisiana AI push triggers a $15 billion power buildout reshaping the state’s energy grid",
+          "url": "https://finance.yahoo.com/energy/articles/meta-louisiana-ai-push-triggers-171000908.html",
+          "publisher": "finance.yahoo.com"
+        },
+        {
+          "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "publisher": "theverge.com"
+        },
+        {
+          "title": "New Orleans City Council sets data center rules, restrictions",
+          "url": "https://wgno.com/news/louisiana/orleans-parish/new-orleans-city-council-sets-data-center-rules-restrictions/",
+          "publisher": "wgno.com"
+        },
+        {
+          "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IalJ2RmNXeFdyR3JKRzJHZmxRSk80YVJCVi1DWnJ1allJZXpBam9sd2c3WWVBQzVWOFQtaHRmQmxmdHlhcDJRUUNROW9yUFkwVWpWbFdzVnRGQTZaWGo3YnNJOHVuNUhoN05PeU5WNklhZGtnbW51MzJB0gF_QVVfeXFMT1lpV1FxaVdZQ0MwWW5pUUhMcllxOEgyOXp5THV2emwyaGR4T0drRnYwQTcwYjFDSENSSkJ2WWhoVFFjOGpXbVBjdmxGNjktX0FFWTMwZ2pEd2ROSTNwdU9jamY5NV9iT0JBSjlMQ0FCYXVrbndrb2xuRVNOOUd5Yw?oc=5",
+          "publisher": "CNBC"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Louisiana",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T12:41:46.085310+00:00"
+    },
+    {
+      "id": "disp-2026-12-70504",
+      "slug": "kentucky-ag-joins-3-other-ags-to-sue-high-risk-ai-companies--1797770504",
+      "title": "Kentucky AG joins 3 other AGs to sue ‘high-risk’ AI companies seeking safeguards",
+      "summary": "Kentucky AG joins 3 other AGs to sue ‘high-risk’ AI companies seeking safeguards Kentucky Lantern. Additional coverage confirmed by thehill.com.",
+      "implications": "Directly impacts Kentucky regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "KY",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Kentucky AG joins 3 other AGs to sue ‘high-risk’ AI companies seeking safeguards",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUjM4Vm9IRncwWTFqSmVnZ3ZqWXpHdk4wNlBqckZlSUJzbGJBeGxXQmNIaWtaZDVMQTdieGp1RmdHTnY4TU1FMHJRbTdnN1JVanBobzIwNU1qTlBaS2pWcXU3d3VrMnlRWHhJckxUTHJ2eUlBQVU2SU95NkcwX1BGODZJMGc0bHpjdnpMWUlJQVl2SlB4RzFybGVGLThlcWptQS13SGRwZFVYbzlMS3VWZkVQTHc0eTFoYjQxeC1Lbw?oc=5",
+          "publisher": "Kentucky Lantern"
+        },
+        {
+          "title": "Jeffries lays out ‘AI Bill of Rights’ as Democrats jockey over technology’s jurisdiction",
+          "url": "https://thehill.com/policy/technology/6285210-democrats-unveil-ai-bill-rights/",
+          "publisher": "thehill.com"
+        },
+        {
+          "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+          "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+          "publisher": "cnbc.com"
+        },
+        {
+          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUZKZnJZbU95RWpOb1VXQ2RDQkhqTV8xc1hOdnFQZ3doM0Y2Vk1ZRzRhazNjODdMNUd3QUoxdjdCc0VmQkF1eFVvWWZLa2xDYUszbDRlWlg4YXYzR2tGTnJwVUZCZjgtRVZ6RS1QbXMtYS1zX2JvSTVsZ0NWdEI2NmF1Qk5Cb0NjS254TFFvQXZXcVNFQ0NpZDg3RWtVS19pYmwzZDhtcE9aSkg5OUhja2NVQUwxcDNVaHfSAboBQVVfeXFMTzlGSmZyWW1PeUVqTm9VV0NkQ0JIak1fMXNYTnZxUGd3aDNGNlZNWUc0YWszYzg3TDVHd0FKMXY3QnNFZkJBdXhVb1lmS2tsQ2FLM2w0ZVpYOGF2M0drRk5ycFVGQmY4LUVWekUtUG1zLWEtc19ib0k1bGdDVnRCNjZhdUJOQm9DY0tueExRb0F2V3FTRUNDaWQ4N0VrVUtfaWJsM2Q4bXBPWkpIOTlIY2tjVUFMMXAzVWh3?oc=5",
+          "publisher": "WKYT"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Kentucky",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T12:41:44.340225+00:00"
+    },
+    {
+      "id": "disp-2026-12-70502",
+      "slug": "the-latest-beijing-says-trump-told-xi-hes-willing-to-send-mo-1797770502",
+      "title": "The Latest: Beijing says Trump told Xi he’s willing to send more AI chips to China",
+      "summary": "The Latest: Beijing says Trump told Xi he’s willing to send more AI chips to China FOX4KC.com. Additional coverage confirmed by KCTV.",
+      "implications": "Directly impacts Kansas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "KS",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "The Latest: Beijing says Trump told Xi he’s willing to send more AI chips to China",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQU9pNzNiNWFpTWNRelRMaEVYMlhvVFoySUMyb3loOHpxOFExeng0ekFaX3MzaFd6VFM1a1ptb0xIUFJJWmR4S0k0WXNHeVFoRGNaT28tdnNLTDZOc1llVWdjOTVCTTVxRDZlMlVNbzI4UWNuVDNVSFV5eGtDcnVkc0toUjB3cEMxaU4wSHV2b0lsTmVONnRYbnhRT2F1M2NVX2RqSlI5OEN5X0hHZzVCTFl1ZWJSZmNlNE8yT2lWd05lRlBEd0VPRllqYmxtdFpuMHdvOWVnNGpUcnZ00gHiAUFVX3lxTE5Xb3pxY1VTX2plQXh0VmNFX0RvOW8xMTdaTXk1Rnhkc1NXUDQtWXBoZmNvRDJqS2hHMzZTMTcwbUcydjdrQWYzS3NFVGNzTUZ3MGRsbVFZVXlOT2NoNUZaclNUc3RRNHZCdHJDQktlUllQLWtuWE9ST2tRUERCNE5sTkRRVk96NHpGWExtTGVqeld5SGtGMEw2YWJZSTN2V2VqenRDR2pnN2dULWRQUlhXcm1UdEJXRUpPQXQyVzJUcC1OT3U1RnUzZzhIajAxTFhIUF9HbFVxSmwxTkJLaE5LV0E?oc=5",
+          "publisher": "FOX4KC.com"
+        },
+        {
+          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUEpxRFptd0dBLU9hRlFwVlpVT00xR3RBR0U3c1phVFltVFFmUWxEZDI4cURRQ2lWdFhyTWc4VGhmdkhwSm5FX3MyRWd6UnZWSll5VkVGemY0aS1hRnJxbFdiTlF2c3pBNlZVNFhCdWJ4N3hsQWpZUWdoa1ZtNWNQRU9YS2pFblQtTTZiMElDcWl2ZDFnUzdYeVlJN2t5SERlNnpNN2IxUdIBuwFBVV95cUxPa2Z1dnlOMkFWUlhwZnlHbGh6VGYyLTdkcWU3Yy1aTENXTDl6YWRYUWxmQV9VVVBJaXFfNkdmeWFXUHgyam1xSTRHWFFRVEgzQ0U4ODFqbFNUaTFWaWNYWGVpeFdFc0xOemZqMkxwZms2eXRFX2p5eUk4OEY5ai1lS0t5R3FzQ3huaEtEZzFjaDB3RWozWUtld0hQbmo5dTVtaE5YbTVsVXh5dDlfdGRBZ2JUS2FqWHVtMGJF?oc=5",
+          "publisher": "KCTV"
+        },
+        {
+          "title": "Senate advances farm bill toward passage",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOHVLTmJ3UFlWWDNHVERPZVNTV1JfM0JPVlg1SHc4ZHJqejFBM0h6dFhVcnpXM1RiT2k5RVVmTk92eTRwN09oUUlHYXhvc3RSMUpqcUtwQUpHbGdHOWR4LXMxNmE1SXZET1M4eFp0aEo5bzJxS0hySlUtektXaEpMYw?oc=5",
+          "publisher": "Kansas City Star"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Kansas",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T12:41:42.642304+00:00"
+    },
+    {
+      "id": "disp-2026-12-70500",
+      "slug": "indiana-lawmakers-know-data-centers-are-unpopular-but-dont-e-1797770500",
+      "title": "Indiana lawmakers know data centers are unpopular. But don’t expect much to change",
+      "summary": "Indiana lawmakers know data centers are unpopular. But don’t expect much to change IndyStar. Additional coverage confirmed by wndu.com.",
+      "implications": "Directly impacts Indiana regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "IN",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Indiana lawmakers know data centers are unpopular. But don’t expect much to change",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdGViR3hVeHFJWkNKdlItdG5sX0o0a3VvVWdkWU96ai1rQmxyV0pTeGFSVHNhNjNNT3ZPN2wzQWNjeDhCX0tTcXlKVG1QM2JOV21ITFdaWWszMkFSbmNfcTZlTHNicE9SZzNlTW5vRlBZWElsaF9NcjR5NEhRSkxkTFVOdlY3WE1NN0R1d3BmSWFZckVJSk9OVENWSGlxam0tNGNJc3I5ZHJ6YTlEUk1FY3JHdGlCSVlzSW1OYy1fWUZPRjhS?oc=5",
+          "publisher": "IndyStar"
+        },
+        {
+          "title": "South Bend council votes 8-0 to set new AI use guidelines",
+          "url": "https://www.wndu.com/video/2026/12/16/south-bend-council-votes-8-0-set-new-ai-use-guidelines/",
+          "publisher": "wndu.com"
+        },
+        {
+          "title": "Delaware’s AI Commission to seek independent review of draft legislation on AI-managed companies",
+          "url": "https://www.delawarepublic.org/science-health-tech/2026-12-16/delawares-ai-commission-to-seek-independent-review-of-draft-legislation-on-ai-managed-companies",
+          "publisher": "delawarepublic.org"
+        },
+        {
+          "title": "Lawmakers and advocates press Hochul to sign data center bill without changes",
+          "url": "https://www.msn.com/en-us/news/other/lawmakers-and-advocates-press-hochul-to-sign-data-center-bill-without-changes/ar-AA2jCH6T",
+          "publisher": "msn.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Indiana",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T12:41:40.987459+00:00"
+    },
+    {
+      "id": "disp-2026-12-70499",
+      "slug": "brazils-congress-approves-a-22-member-committee-for-ai-and-d-1797770499",
+      "title": "Brazil's Congress approves a 22-member committee for AI and data protection",
+      "summary": "Brazil's Congress approves a 22-member committee for AI and data protection PPC Land. Additional coverage confirmed by NY Carib News.",
+      "implications": "Directly impacts Delaware regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "DE",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Brazil's Congress approves a 22-member committee for AI and data protection",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkE5Z19Uc3BDR1FENUkyVVVSNHMxZkIxZmxZZkR1eVVaX2FSRjZTd0E5aFhWRGNJQ3RlbHlkY2VFamJJTVg5Y1BaVF81bldNOWUwZzhQdEM2TXJjNVBOTnRkU1ZxV3lIanduV0N0bkplWUpSUFhWVS05OWRoYlluY081Z3duWU1DTC1sYjFiOUZ2OURqVUsw?oc=5",
+          "publisher": "PPC Land"
+        },
+        {
+          "title": "AI Bill of Rights Released by House Democratic Commission and the Innovation Economy",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZjBoSS1fMDFYeHAzQjQ1TU5lal9Ic3JNRjUxWEJ1MzNocDVFWUxIdkhwd3hINVhHSGZXdjhURnlMMWh2RFhBWWFsczA2ZWh2MVpIdHdNTTRSVWhTX3MwbkJ4RjdKM0ZvMl9VNUs3VjlONEx4MGR3UnFsdE9FNTRLa2dHR1BmajM1TVhLU2UtSEFqemlJZkhZdmFYWkJTazg1R3VXQ0JUVjNJb2d4S3c?oc=5",
+          "publisher": "NY Carib News"
+        },
+        {
+          "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IalJ2RmNXeFdyR3JKRzJHZmxRSk80YVJCVi1DWnJ1allJZXpBam9sd2c3WWVBQzVWOFQtaHRmQmxmdHlhcDJRUUNROW9yUFkwVWpWbFdzVnRGQTZaWGo3YnNJOHVuNUhoN05PeU5WNklhZGtnbW51MzJB0gF_QVVfeXFMT1lpV1FxaVdZQ0MwWW5pUUhMcllxOEgyOXp5THV2emwyaGR4T0drRnYwQTcwYjFDSENSSkJ2WWhoVFFjOGpXbVBjdmxGNjktX0FFWTMwZ2pEd2ROSTNwdU9jamY5NV9iT0JBSjlMQ0FCYXVrbndrb2xuRVNOOUd5Yw?oc=5",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Upcoming AI Legislative Framework In Delaware",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdjlSS1JXUEEwLWhQdjJmbHFtVVYwbjFSeVEycG92UjhQUXl6YkNJNXBtYmV6TktsaWZvM3ZNZXRvS2NwRlRIU3dpRmktZ2lrV0lKZ3lZU0YzVFNQd3k3Q2VTdjlmQWVRaGJhSHVLNGJ5MDRqUEFXZU5HWEdMQlBBdmhzbw?oc=5",
+          "publisher": "townsquaredelaware.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Delaware",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T12:41:39.301655+00:00"
+    },
+    {
+      "id": "disp-2026-12-70497",
+      "slug": "iowas-sunshine-board-reaches-for-its-window-shades-iowa-publ-1797770497",
+      "title": "Iowa's Sunshine Board Reaches for Its Window Shades: Iowa Public Information Board's Staff Enacte...",
+      "summary": "Iowa's Sunshine Board Reaches for Its Window Shades: Iowa Public Information Board's Staff Enacted an Undisclosed Policy to Replace Public Employee's Full Names with Initials, Due to AI Searches … a Year Ago River Cities' Reader. Additional coverage confirmed by Florida Politics.",
+      "implications": "Directly impacts Iowa regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "IA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Iowa's Sunshine Board Reaches for Its Window Shades: Iowa Public Information Board's Staff Enacted an Undisclosed Policy to Replace Public Employee's Full Names with Initials, Due to AI Searches … a Year Ago",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb1BOV0FhSEQ5WTVWT2FUd1FWMFdvbHZvRkNhSEdBOFUzb1ZmTkp6UG1ZWlg2ZVR3MVNOV3hwRDUzTEV4Z1lGc0ZOdGdmeDBQMUZCUERxWGx1R2hSeTEtRDdSeGFZNGJReDdFZjdMU0ZVNEwzQjFfLTFMS0N1ZzJIR2NpNHZLeS1oU3V4RDVSVQ?oc=5",
+          "publisher": "River Cities' Reader"
+        },
+        {
+          "title": "Delegation for 12.18.26: Water works — Scott — sextortion — Star power — robocalls",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONU8xcXpVNmg1amNyakgyOHZHc1BxSWVOWnhjbG1XSktoNjIxM3FRV2tLbHNQSG13YWRvT0FTc2l3TUN6dl8wTk1Uay1kUTU5cG9Yay1oTl9ZSHFVVzM4dUdvQlNDcVljUTR1TEd2dVZMRk5PbmU3NWVqZjgzT3A5X1N5bHRLaEFVeERZVmg4V3FHQVhiOUIwb3BmRmk4WHBNa205YlNqd0VGSXMyQ3VDd29XMzBQcEt3aUE?oc=5",
+          "publisher": "Florida Politics"
+        },
+        {
+          "title": "CBIA Adds Technology Policy Advocate",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjljSl9hR1VQQkpfVTBkbnhQUVBPbFdYU0U4bWNaSkNWRzdmaUhEa19HRk13TjMybjdzcU5paU0tbTdUVXJ0ajB0S2xjNjV3VGp1cDA1ODZaNzdZTjFOZmgyYzBhWXJJOE1ZaTZrYXFTTlRIYVRkOXc2c1pLMVFWYQ?oc=5",
+          "publisher": "CBIA"
+        },
+        {
+          "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdlpob2xYT1V4dE5DWjN6Y21SaktrdHZzZDdBMFIxUEZ4Wm96U2UxUkV5WlZLR1NUX1daMHM3QTJUTEpDSlRsN1dCajI0cGRfeFZ0SG5nWkx2bUZKZ1hZSjk4cTFUOWhVN2pEWXg5Wm1GU2lybnJqQXh0WHhfRndPdWdOOTBJOTZic05pYklWR2NlUElSclYwaUhYZDllS2pRM2ZOYjdhdlVQTnV5RzE0bXFTaFZSLW9lQnI3aTNuc0xaYTJYMWRjeDRrTGE4Zw?oc=5",
+          "publisher": "Iowa Public Radio"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Iowa",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T12:41:37.546828+00:00"
+    },
     {
       "id": "disp-2026-12-63308",
       "slug": "artificial-intelligence-and-the-climate-challenge-1797763308",
