@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-20T12:41:47.724426+00:00",
+  "generated_at": "2026-12-20T16:01:55.617831+00:00",
   "stats": {
-    "total_dispatches": 245,
-    "verified_sources_count": 912,
+    "total_dispatches": 248,
+    "verified_sources_count": 920,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,112 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-82515",
+      "slug": "congress-is-poised-to-take-the-lead-on-ai-regulation-in-2027-1797782515",
+      "title": "Congress Is Poised to Take the Lead on AI Regulation in 2027",
+      "summary": "Congress Is Poised to Take the Lead on AI Regulation in 2027 Bloomberg. Additional coverage confirmed by StateScoop.",
+      "implications": "Directly impacts Michigan regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MI",
+      "topic_family": "state_policy_mi",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Congress Is Poised to Take the Lead on AI Regulation in 2027",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGlQVlVPa2JEd0RpeFMyOHREYWJRWGlhZGZTWU1iQ21fY2NLWkdwWHZOOFNNQ0xBTWNGcklaaWRMTzczaTdvSWNiY0tVcDZNY3M1TXhzSFlRMlNTVnM5RU1LUGp6RTU3bVQzanZZWDRtZElnM0NTcG9lcEFzRTZ5ZVF2U0NlaDJtQW9zZDVFMFlmaGFHTVZrYWFFTkE5T1dacFBEMVpOQnVkOGZkUFJXblU2QV8?oc=5",
+          "publisher": "Bloomberg"
+        },
+        {
+          "title": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVXNKNy1RRWtReldZczdXRHJUZkxSU2dCdmwyN3dtSWtkOEhFWXBaRlhWa1VMN3kwa2pzdkQwc3VuSk4zNTdTTlFWUERQTUlhUU9hcHYtcnREWS03YmUzMzBFQmNNY1E3Z28zT3VoSlVMOWNvM3E2eVlsSGttZThDU0tSN1RJaGZ5QnlETFVGM1FFd3JfeEZIcFYwdGFjb21ZMkhmUjQtaGEzWDRGT1QwdjJTYjloTnJCbU9fVg?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "Western Lawmakers to Advance Data Center Regs",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaThoVTlZMDFJdFZyMnVCUENoS0luSjNsVnh3Y20yb0NGSFNWMmhUS1JhWWxXbmRLakVMZ180TVFFZDcxTTlXNUhBQ0Ffa0pfUGppNkE1YnoyUGFXM2kxaFprcGhocGVFV0tlazVZMURGLWlHUmRmTF9vSFp5Q0NIUVdxeVpaTVE?oc=5",
+          "publisher": "RTO Insider"
+        },
+        {
+          "title": "AG Dana Nessel says lawmakers should enact data center moratorium",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRFBfUVgzZ3V6TDlwdk1WaTZrc2k1YW5Ec0tnTlNfbmY0bHFwTEdrNnRJQTNLbDJiVlJyQk8tdVB1UVdUTnctY2w0WHV4SEUwX19CLTZDQnFfOHJhTDBaTE9mLWtnWnRSakx0dzZvVDh6aFZBWERVVnJKLXpKVVJQYkUyLTlTOC11U1ZSY2xzMEhxYy1vb3RETDZ3VHd2c2ZOOUYzVXRqcGdiTFZMbkZVNDR5TkhzY00wVlJBcmJORU5LUFpLekVPSUw4VjE?oc=5",
+          "publisher": "The Detroit News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Michigan",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T16:01:55.617474+00:00"
+    },
+    {
+      "id": "disp-2026-12-82515",
+      "slug": "data-center-moratoriums-2026-which-states-are-restricting-da-1797782515",
+      "title": "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers?",
+      "summary": "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers? Electric Choice. Additional coverage confirmed by Americans for Prosperity.",
+      "implications": "Directly impacts Virginia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "VA",
+      "topic_family": "data_center_energy_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers?",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50QXY4N21nUVZ3TEZKY0tSNVhvOGpGNkpyelNfNnl1S0pFNEVkNTVxTlpJMzZNYUp6REwzalNmOFo1RzQ5THVVRVJ4dDBaSVU3Znd2ejhsd2lnOGQwVWF0UlVmaXExdw?oc=5",
+          "publisher": "Electric Choice"
+        },
+        {
+          "title": "AI, Energy and Emerging Tech State Policy Playbook",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdjNwLW1sYzdPUWRNZlVNck5OU2JpUU5PLWdnbEJXTTdvTjF2U2ZOY0pldUVJV2JDZ3gyR0hzSVpkYXc4ZHNxeTBLN2ktajhMMFhsS3pfZm1hV3dmclNQMXFTTERpQjVGbGhZTW93NktZakhsX2dHbm5IaDRnbXBaOXV4ZzdHdlUxMmhIa0RJSi1tR3BLeXRORmZIR05GNkxS?oc=5",
+          "publisher": "Americans for Prosperity"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Virginia",
+        "Data Center Politics & G"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T16:01:55.040341+00:00"
+    },
+    {
+      "id": "disp-2026-12-82514",
+      "slug": "anthropic-employees-donated-more-than-11m-to-congress-includ-1797782514",
+      "title": "Anthropic employees donated more than $1.1M to Congress — including most senators who pressed Nvi...",
+      "summary": "Anthropic employees donated more than $1.1M to Congress — including most senators who pressed Nvidia's Jensen Huang New York Post. Additional coverage confirmed by OpenSecrets.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "super_pacs_tech_lobbying",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Anthropic employees donated more than $1.1M to Congress — including most senators who pressed Nvidia's Jensen Huang",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSDBUM1hIOHVCcmc3YUN4VS16R2MtX19zcWNLd3B0TE5ZZTBaTjQxbzdZdDlYLUFJck55TzVSM0RSYlQ5aFl4eDJGUGxQNUJRQm5POGpjLThBdG1SNzhTc0dEeGdETTBMeVVEdnNWNmNsUWJQMHc3SFJ4TXZTazhoWC15ZWU1V0dGTlI0N2dXcjFZMEk3Y3dpWnY0cXM5RXBYQkRMZllWTlV5TlBoam1mQmRfZjJOWEN5S2J1bVBVbWsxWjlqbndHcnV0bjAwckVXVjlZRGdlV1Y?oc=5",
+          "publisher": "New York Post"
+        },
+        {
+          "title": "2026 midterms: Which campaigns spent the most per vote?",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXAta0ZObVl4a0MwZHBBZG45UG5aRmNfYlZoZlo1ZGJEUFE5MVNHOFJfbUtvaWw0dmx6NmNEUHdxcjJSUFpYTVp2cTJWdFZyZFBYU2RMY0YzbXNtU3YzMXh3QVY3a3dZVDRQMGFaM29jQmVjTk1pa3hvMEloOTlZV2w3SGxvSzRtX0wzZkkzWjBMczJJcnZxVmVsTHF5M09LZDNaQ1pOS2tIeXJOTU1VcFZNcjRnQWg4WUFTVkR6N0w0Zw?oc=5",
+          "publisher": "OpenSecrets"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Tech Super PACs & AI Lob"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-20T16:01:54.470300+00:00"
+    },
     {
       "id": "disp-2026-12-70507",
       "slug": "illinois-nation-leading-ai-regulations-take-effect-jan-1-1797770507",
