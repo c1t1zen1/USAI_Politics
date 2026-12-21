@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-21T12:51:28.195486+00:00",
+  "generated_at": "2026-12-21T21:11:55.462933+00:00",
   "stats": {
-    "total_dispatches": 280,
-    "verified_sources_count": 1044,
+    "total_dispatches": 287,
+    "verified_sources_count": 1070,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,290 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-87515",
+      "slug": "house-dems-urge-jeffries-to-back-ai-select-committee-1797887515",
+      "title": "House Dems Urge Jeffries to Back AI Select Committee",
+      "summary": "House Dems Urge Jeffries to Back AI Select Committee Yahoo. Additional coverage confirmed by WZZM13.com.",
+      "implications": "Directly impacts Pennsylvania regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "PA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "House Dems Urge Jeffries to Back AI Select Committee",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdnZOdjBsel9xbU5wMGZwOVoybHZKUEZDT0Nfd2Z6LXpIa1hRT1dKMUJKTS04QlhCdGNMSFRNRjNuYVRGWWRxcnEtMGRDcHpFSlZsLWtydkhoeXA0NGRNT05PWGRnLTBqUE5LZVdmRFRCcWpPSVlSV1YwblFpN1U4TTF5RFhPUVBnek84Yzk3TFFMTEk?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcGJ4SnI1WThmV2tXV3dWbkdVdXd6WGtmN2JRLU1KNzRJeDVvYVdKX1pMd1ljUUR6YzRjLXV2YUQ3THdTX2dwNEpISFl2WmZndmE4dTlTQ3dqX0JUNFF0N2JlSDlKN3U1dDE3b2ExZXVUZGowUzdoY1M4dVFKNW8wSFZGX2pDenFEYzc1OHBkN09qVXZDdnp0R3ZBNGxYc2Ywb2MyQlh0ODFSRVFqZEhHRXR0WW9TNXM2WGJTRWdhZVdaWnlDaUVNVWR2bFdObl9wWVpScVdabEViU0htVmhzdXRRaw?oc=5",
+          "publisher": "WZZM13.com"
+        },
+        {
+          "title": "The Latest: Trump administration begins tracking how AI is transforming the US economy",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQakZ5c3RNR2hXMFRGcEE5QXlFUkVVTENTNEI1QS1aaktWOXNtVWYxeWhLeU4yT0RwSFJFNng0Z1NiaXhiTFYtS2dIYm1YY3ZJamJ0SmN3ZlBRS3h3bmVncGJLaHZIX2tqcHZWNjdrc3lOUkIxUF9jdklMa2o5Zks0Mmc3SG94aWRJTWJ5ZjlNY3F1ZGhVcC1pLVBMQU9ITFc5MDVGVXpOZUF3REYzMHFoRXVZMzd1ZWowRUxFTkRkT0Y4ZGNtX1A5cFBLeF9wdnJ3MWpwQ2xWWFdENUNWX2hVYzZPd0ZpVE9KOEtkcXBwR3hlTzg3TVHSAfsBQVVfeXFMUC0yZ044QjNpbDI2N2FJelFacHRQZjlGX0Ryblh5X1lITGlxTkxLSEdqcnVraWxWRkNiUUZTaDdsaVFnZWh1bWpXSUtfUF9RWV8yalk3ZjBKTFJHZnUtdzZub1VLT0tfQ2lhOUtVQzVBR1FsZUdSNDd0RkV6T185YVp0ZjBleWZwQVVBWVBtcTBqdmhHUXR4LTB1cURPUGJDcUMzZGd1b2EyUXFBdWpTc2hZb19jMkkzSDIxRHUwRnRSRktxcUdaMFVSWHhNc3Q0U3BOdDF1cEZPMTZSVU1vcmRHWWpGYWZhYlEtZ2pRY04xVXU3dmIzMkw3OE0?oc=5",
+          "publisher": "myMotherLode.com"
+        },
+        {
+          "title": "GOP Senator Reveals Why Dems Stalled and Tanked the Defense Bill",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRDJsalBkdjlub2JkN2wyWDcxM3Y4UmtFRVFScHFHR1BaTExhSTdaUG9wLW0zc1ZaTy1ITDJTcXVnbFB0RzZ2Qk1abWNWOW1YN0RSWVR0NnVoVkEzaTh2b3ZxY3Y1TE5aeU4tLU1CVFRXdzlpUEdCSU9DTlB2TWtIV2F5aFJFVFBNRXdWbnJVS1plckxmWGF6NXp0dnFFdGxwZEZGNC1mdGpjb0lrdl8xUVQ5UUNyYnRpZnZwWQ?oc=5",
+          "publisher": "Townhall"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Pennsylvania",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T21:11:55.462673+00:00"
+    },
+    {
+      "id": "disp-2026-12-87513",
+      "slug": "candidates-wife-used-ai-to-flag-ohio-election-discrepancies--1797887513",
+      "title": "Candidate’s wife used AI to flag Ohio election discrepancies. Who first found missing ballots rem...",
+      "summary": "Candidate’s wife used AI to flag Ohio election discrepancies. Who first found missing ballots remains disputed StateScoop. Additional coverage confirmed by RealClearPolicy.",
+      "implications": "Directly impacts Ohio regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "OH",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Candidate’s wife used AI to flag Ohio election discrepancies. Who first found missing ballots remains disputed",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNWdtRVVaN1hENDNKWU5HZFdkNmItajBRQzZJc0ZpbjdtX08wSGFUWVM3NDRJdV9LYVROb2RHSmZFUV9RUmtvMzZJak05MWxsNzZtTjVmaEpjTzBOYnRtb1otTlRQRHJLaWJxeVNab0FuaGN6Z0NJV3dIS1FqQkdCa3BLM25POU5iWEhrRnV3dWE1dTFMNjI3dGVfbWlFOFZ0YUVpRDl6UWZZUDdIc0dtQ01zY1BZVzlWSElWd0FGWl9kRmphV014ZENEbGs?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "The Great AI Divide",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWjVCMEZXdGw4d0RrR1VuRUo3S29URFFqTFpHRTM0OGo3NHFLUVl4dGJ4bS1KMkdMejJOWTNyS0hSaEpsOEE4ZURuWVEteTJIMDJzRDhiOUFPc0xxM3dfdXA4MHEyU3V2cnNNVG4tN1Rwd0NHbnVzNlRVc2dldFpqR3pvRzI4WUVLVnlYRUdjV21GMWJzSjctNTJ4QjRXZ0dyNFBTUjBSYXRzcnNlMUdfVkFqSW1KTXJibHoyekZpVlhWR2djYV94TWxEb285N1lPM2lJVzMwcmU?oc=5",
+          "publisher": "RealClearPolicy"
+        },
+        {
+          "title": "Findlay’s Fight Over City Hall’s Own AI Use Now Belongs to a Committee",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUkRGNmVseHFVc09jcHB3U3MxeTgwSGptUEhyOXpXbEM4dWNYVGw4VUVHeWRjRkhGT0VrOFJIdXFDWVdkbGFfa1pzOU1rODhubktMbXl2Q1VZbzFKTDlhX082cnFrbXdjUUU1dDBqZFVOZWNrN3JCRWdNMkZrX2lod1YtOUpSdmpNU0E0U1Vxcm5hMXZPRFhjVUJNSWlBQjZLc2lnT3JXaUYwZzdSWU5tTVZOR2xGTGJ0MEhkS3RsUlVaYUtPcFJLaUxFVEJiWTVw?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "Chips export controls pass Senate, head to House for votes",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbTRITTJvNTh6bGRyT3lKa1hMOW1hbFVjUTBPN1pIajdPSHFmbW5mMmU0dTN5R1I1bGxUQlRaTjJJQkNZbDM3SHVjTjg1UjNyQ1pvNkVueGFBM1V3U3lkcG9zUEVUYUh5OXRhaG9NTThNZnpYWk5uLW1PMWlCcHA2QmVmLXEtSTROR083ZGFnSUlObVRTeEQwaHJXbTNIM0RtaFVfYTZlMFF4ZHFpRVlDZFVn?oc=5",
+          "publisher": "New Hampshire Union Leader"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Ohio",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T21:11:53.743737+00:00"
+    },
+    {
+      "id": "disp-2026-12-87512",
+      "slug": "anthropic-employees-gave-12-million-to-19-senators-who-quest-1797887512",
+      "title": "Anthropic employees gave $1.2 million to 19 senators who questioned Nvidia CEO Jensen Huang | Hin...",
+      "summary": "Anthropic employees gave $1.2 million to 19 senators who questioned Nvidia CEO Jensen Huang | Hindustan Times Hindustan Times. Additional coverage confirmed by South Dakota Searchlight.",
+      "implications": "Directly impacts South Dakota regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "SD",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Anthropic employees gave $1.2 million to 19 senators who questioned Nvidia CEO Jensen Huang | Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQanYyeVV0azA1Szh0QlJuaklvQ3ZCMG5YNldCY0tGc29jbUtKSlAxVTZzbjN5VDRzay0wR2VocVRZQmgweG80M1JfZERGVmxqZVVwdmhOWHdYNFNWV3ZmbG0xT0k5VC1YTmNtNFRUdGtCUGNTZkdmM0g4bzlqWTFFMDRuYnJJTURYM3hfSXJtLUFfak9FeDNPUEJWNlEwNC1wMkhTXzFzaExDdGt6ampoaG1mZm9ZOVgwaUtDbmlGYk5FQUJ5WS1jSlc3UHpMVThwaDNiTU1ralpqTUVNWWZhM2hCZ05IOWwxRW03SzJYOXpfV2vSAfgBQVVfeXFMT250QlZhOVFEUmZKOVYtNlFQNlA2R1pQeUlQOEs4bFZ4T0Nvbk1pMVktc3o5LXpiZ3JCN0FoT04zQzB5dzk0S1JTeTJkcHA0cmZBbEN3NmIzRDUwUklXd29hbVdDT3VjQjJpWjE4a2E5cHdwNzBENUhKaUVwc3FiMjd1NnFJaHdqWmY2NlJzVkQ3YWo0cFZBRUdPclpBZGZ0NGFWM1JwYkhCRWR2enpYeDNfRlItUl9RdDJiTndydGZod1FEOTRvY3ozWDVjOG1iRUt4ZjJSN0poR3pJdmZMc3hYNzl4NDA0QTJqMmVkazlYTGRnQmlWS2U?oc=5",
+          "publisher": "Hindustan Times"
+        },
+        {
+          "title": "AI, license-plate readers, open meetings among topics for state attorney general’s 2027 legislation",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRERfTnVzMWFzNVVmZHZPWEUyWE45bzl5RGpjdTl0b3VpdTZIaEU0Qm5tclFHR3RQZEc3SGNCZXJiZlpLOG5xMDI0ZThMd0RWVS1yWllUampxTjNXQkhJMDhZT2lrd3Eta3JHLXppTlNrN3BzaFlZanRhREN5ckRDTFo5WDRlYW5odmlHVmNrZjFRQXZkWG1YbjRRN3JuVFpILVVJcTgyQ1pSQWxFMkpaVEQ5czZsNk1GcnV0eGRRcW1KcU95Q1YyWnZlQ21aOG0xTnduX1RKQkJyMXc?oc=5",
+          "publisher": "South Dakota Searchlight"
+        },
+        {
+          "title": "AI, License-Plate Readers, Open Meetings Among Topics For South Dakota AG’s 2027 Legislation",
+          "url": "https://www.yankton.net/community/article_c2b55503-f8f3-4784-8bcf-c38b1391f00b.html",
+          "publisher": "yankton.net"
+        },
+        {
+          "title": "Jackley announces five-bill legislative package before leaving Attorney General’s Office",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTGZiM2d2LWVqTXRsam0yOHpIQkpHWkZRTWJuTGd0LVFDekstRjgxVGx2cHM5UzNvLTY5OG8wTzYxdEphUl9nQXRlanVZWXFHQmZRenNSSmp0bU5jYjI2dVVsaWVjRkRqcUI2N0VxWXpBT1hVX2puYURGb1VCSlhOTUJFTms4ZFpQc2pYSlVZcFZLbHZCNGl1YW5lNjJsTlpoN25oTDRKaTI2QmtzY3hUQnl0VEVhQ3I5Y0lUUlRCSdIB0wFBVV95cUxNYzNZY21abVNoOWxKeUNPS2VLYWhCZml2T012SVM2R2N3WUNHaWdxSkFNal9iMjRMU1M2c1E2Q3lPT0Z3OG1HU0NMUkxRLS1udTQ5V2xMaFRhWlNxVHg4T0thWUZ0OXlvY3FBUEgzbmFNX05tUUFINk9rRnY5aEFqcFgwT1MzZzYyVnJmU2ZuWmVNR3VNZFhjN2dTSzN1SF9jUjFDbFBCR1BDTl9sNUtGWURITGRXMko2YU5hNnBxSlAzc0Q4dTZMRzBsaHZiSFFMM0NF?oc=5",
+          "publisher": "KOTA Territory News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "South Dakota",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T21:11:52.033443+00:00"
+    },
+    {
+      "id": "disp-2026-12-87510",
+      "slug": "data-center-tax-breaks-face-repeal-amid-voter-anger-1797887510",
+      "title": "Data Center Tax Breaks Face Repeal Amid Voter Anger",
+      "summary": "In Republican and Democratic states alike, lawmakers are saying that tax breaks for data centers could be eliminated when they begin their legislative sessions in 2027.. Additional coverage confirmed by NewsBreak: Local News & Alerts.",
+      "implications": "Directly impacts Wyoming regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WY",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Data Center Tax Breaks Face Repeal Amid Voter Anger",
+          "url": "https://www.govtech.com/policy/data-center-tax-breaks-face-repeal-amid-voter-anger",
+          "publisher": "govtech.com"
+        },
+        {
+          "title": "Defense bill fails to advance in Susan Collins’ final Senate vote",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVnNac3RyUFFscDBqc2hnc1kydE5vcVc4YzRVTWJCYnRqR2tlMGhFUkFuSnIyNFVxSWpRdUhTLWVrTjFyWFFaUk9tRDM1OEs0SmJVUmRLRlRjRld0OHpJRU9Bc3BJbTAxQnJaYU15OEpIQkZJZVlHVUt3UmZ4OGhxNktobkREQmduSmozQ25mTzdRaWZOQ01tZ1Bja1hTeUlNQnZ5SjhERXpmaGdkblB6U3lMQ082Mkt4Q3owWTV3YUZOZEhFeVhHM2ln?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Wyoming",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T21:11:50.197694+00:00"
+    },
+    {
+      "id": "disp-2026-12-87508",
+      "slug": "is-america-becoming-a-country-risk-for-data-centers-commenda-1797887508",
+      "title": "Is America Becoming a Country Risk for Data Centers? | Commenda Media",
+      "summary": "Is America Becoming a Country Risk for Data Centers? | Commenda Media Howl.link. Additional coverage confirmed by Myrtle Beach Sun News.",
+      "implications": "Directly impacts West Virginia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WV",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Is America Becoming a Country Risk for Data Centers? | Commenda Media",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1oS1NJV3Z0MHFOQ0EyakYzeHV2X3liSGdFTjcwQVoyQlJzM2FxTUs4NWVMU1Z3TThici1j?oc=5",
+          "publisher": "Howl.link"
+        },
+        {
+          "title": "Trump singles out 3 states for data center development. See where",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XckFzOFpqLTdRaXRkM2NfSE9kME8xRklVNnMwbVZ5VlhISFlPV0ZqM2diOU10ZnlKS1I5NmVvcjYwa0JMVHJHYkNLVVVybXgzem9lVUxhTUxJalk1ZDhmbDl1T29aV0VUYWFhSE40SElQdTJ6d3VDMg?oc=5",
+          "publisher": "Myrtle Beach Sun News"
+        },
+        {
+          "title": "Trump Suggests Building Data Centers in Few Remaining Red States",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xSkpzYkpQeC1iNDJjbDNpdlRfYTh0SjFBdjVabWNwSElpWEdkMWpGVGVZQ1BiRXBHaHI5NXFYR0tRdTRYRFRNRVVWZkRQelRXTDZ6NUo3QXl2UW04UkV3?oc=5",
+          "publisher": "The New Republic"
+        },
+        {
+          "title": "House to take up bills aimed at tightening AI export controls in wake of Nvidia investigations",
+          "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+          "publisher": "cbsnews.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "West Virginia",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T21:11:48.421724+00:00"
+    },
+    {
+      "id": "disp-2026-12-87506",
+      "slug": "new-jersey-assembly-passes-ai-bills-on-chatbot-liability-dat-1797887506",
+      "title": "New Jersey Assembly passes AI bills on chatbot liability, data privacy",
+      "summary": "New Jersey Assembly passes AI bills on chatbot liability, data privacy NJBIZ. Additional coverage confirmed by News From The States.",
+      "implications": "Directly impacts South Carolina regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "SC",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "New Jersey Assembly passes AI bills on chatbot liability, data privacy",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZTXJjSEMzclpPQnVMRm5JeUV3WUJONUphUXYwaFI1bG9BRlZ6OXFlUVVfb3BiV1ZqYjRRZmxCRDFtQ2tyVXVjOUJNQVFXVkZpMmFGTXFURG9kZ1dCVl9KdDUweGhPdGVxNkFFR1hQcjF6d19DdUhQQ3h3?oc=5",
+          "publisher": "NJBIZ"
+        },
+        {
+          "title": "AI regulations, consumer measures among new 2027 laws",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdmpSS0xLbE9mUzVqcEowRjdLV2pCTVZkb1lhMDlSclhDa3VmdE9IWE14UU4zR3RZMUl4dVd4Sm1wUE9wWHA2UmQ4UEZUMzROaU5YRGZLUGZzNEZqeFdqb3NVdUhkckplTi1qbjdHVlNVZzBzOEc4bkJKNnJDQ1YyRGN6TnRtbWc2YjV3THlDell5Ti1Pd2xRM3BR?oc=5",
+          "publisher": "News From The States"
+        },
+        {
+          "title": "Press Release: Pat Harrigan Co-Leads Bipartisan Bill on AI Security Funding",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOekN6RUN0NnpUNlJXSnVOaWdfN3FySFNpTmxLSzVOMXp5dWNhY2NDTlBGTmtlbFVOV3lIR3lPN3kxRFdJMHd3RTVoWTFWclR5VTl1eXg5OTNVenBwUGhLQWt3d1lJcEV0eDJZeFZMUFlSM0xobTZJSlItd1p5QUFsTkxzanJISHpxYkZDYlNMaEtvSGhXZENMMnJHQm5keE4tVnRxaXVPQnNaOUFIM2Jv?oc=5",
+          "publisher": "Quiver Quantitative"
+        },
+        {
+          "title": "From AI to affordability, state attorneys general set to tackle top voter concerns",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPODJZOWhLcDlmNzg0Tjh6UDFJVW9ISzRsa3dXbDJkbnVSTHBWQ2prSUhMSnFOblNGNmQ2VDNjQUhZRGFuMEpheDllLVVlQTBTekVBaUlYS1JldXdDVGhXRmZXdmp3TXVIVGxkVXJNc21oYlF4alRxMFdTcGV0cHN6ZXY1OE50VnFONnVyb2J2emdNMmtob2R2ekQwRXRCTTIxZUJnbUJ5X1lxRW5YMHI4YWVHWmpqdw?oc=5",
+          "publisher": "Stateline"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "South Carolina",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T21:11:46.599623+00:00"
+    },
+    {
+      "id": "disp-2026-12-87504",
+      "slug": "house-to-take-up-bills-aimed-at-tightening-ai-export-control-1797887504",
+      "title": "House to take up bills aimed at tightening AI export controls in wake of Nvidia investigations",
+      "summary": "A trio of bills had wide bipartisan support and passed without objection early Sunday during an overnight session as senators wrapped up their work for the year.. Additional coverage confirmed by newsweek.com.",
+      "implications": "Directly impacts Nebraska regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NE",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "House to take up bills aimed at tightening AI export controls in wake of Nvidia investigations",
+          "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+          "publisher": "cbsnews.com"
+        },
+        {
+          "title": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
+          "url": "https://www.newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240",
+          "publisher": "newsweek.com"
+        },
+        {
+          "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+          "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+          "publisher": "cnbc.com"
+        },
+        {
+          "title": "From Medicaid Work Requirements to a Possible Government Shutdown: 10 Battles Awaiting the New Congress",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUW5tclBubU1pdDhJZ005ZFZyd3BjbmRJclF5Z2xUTVM2aWd0aE9yRUd4dnV5SDVUWVdBQUZCcjVTZ2tRWDYyT29pdmttUlAtRmdwLUxJaFFVU3ZmeE4zejh2Sk1STk1aMk5adDkxRHZmR1ZISXUwOUJKU1JKRVROQXFTMDdpOTcyWVlKX285ZnVDcHpxd0RwSVpNZmJPZE9EcF9sV1B0UTRaelNyc01YMWh6UGRXdUM2WjNzbE5JaEl0YUVvNjdR?oc=5",
+          "publisher": "inkl"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Nebraska",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T21:11:44.936701+00:00"
+    },
     {
       "id": "disp-2026-12-57488",
       "slug": "did-ai-generated-attack-ads-backfire-on-candidates-using-the-1797857488",
