@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-21T05:03:16.217899+00:00",
+      "status": "SUCCESS",
+      "topic_id": "florida_ai_legislation",
+      "message": "Published dispatch: Business demands answers on cheap Chinese AI models",
+      "details": {
+        "slug": "business-demands-answers-on-cheap-chinese-ai-models-1797829396",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-21T05:03:14.320653+00:00",
+      "status": "SUCCESS",
+      "topic_id": "new_york_state_ai",
+      "message": "Published dispatch: Hochul Vetoes NY Bill to Ban Replacing Journalists With AI Tools",
+      "details": {
+        "slug": "hochul-vetoes-ny-bill-to-ban-replacing-journalists-with-ai-t-1797829394",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-21T05:03:13.724895+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_nc",
+      "message": "Published dispatch: Press Release: Hakeem Jeffries, House Democrats Release AI Bill of Rights",
+      "details": {
+        "slug": "press-release-hakeem-jeffries-house-democrats-release-ai-bil-1797829393",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-21T00:32:08.973727+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1940,33 +1970,6 @@
         "slug": "how-ai-deepfakes-threaten-the-2024-elections-1791709525",
         "model": "Deterministic Multi-Source Engine"
       }
-    },
-    {
-      "timestamp": "2026-10-10T08:21:49.161635+00:00",
-      "status": "SUCCESS",
-      "topic_id": "congressional_ai_bills",
-      "message": "Published dispatch: AI Legislative Status",
-      "details": {
-        "slug": "ai-legislative-status-1791620509",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-10-10T08:19:17.283268+00:00",
-      "status": "SUCCESS",
-      "topic_id": "white_house_exec_orders",
-      "message": "Published dispatch: War of words: Newsom orders California to say AI after Trump’s ‘superintelligence’ decree",
-      "details": {
-        "slug": "war-of-words-newsom-orders-california-to-say-ai-after-trumps-1791620357",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-10-10T08:18:49.050002+00:00",
-      "status": "ABORTED_UNDER_SOURCED",
-      "topic_id": "white_house_exec_orders",
-      "message": "Under-sourced (1/2 sources)",
-      "details": {}
     }
   ]
 }
