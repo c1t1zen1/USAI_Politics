@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-21T00:32:08.965066+00:00",
+  "generated_at": "2026-12-21T05:03:16.180543+00:00",
   "stats": {
-    "total_dispatches": 268,
-    "verified_sources_count": 996,
+    "total_dispatches": 271,
+    "verified_sources_count": 1008,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-29396",
+      "slug": "business-demands-answers-on-cheap-chinese-ai-models-1797829396",
+      "title": "Business demands answers on cheap Chinese AI models",
+      "summary": "Business demands answers on cheap Chinese AI models AFR. Additional coverage confirmed by NBC News.",
+      "implications": "Directly impacts Florida regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "FL",
+      "topic_family": "florida_ai_legislation",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Business demands answers on cheap Chinese AI models",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUG10TXJma2JVejhEZktROTI5U29kdUFPRTZHN1JUYlVEdDdpU3VqVk5YTXB5bC1fSWV3UW96bDRQTjBGcTNFSHF1WmNwVE9qNEVpQUkxUzByNFA2a1R4bDRUMlNmV194RHE3eVBvZzFHYUt6TjBmcFlZUnhXRjhvUVZ0TzVaZGZXOFZ6MEdRT1gzNXF5NjN3Sk5xQXdSZVFwT3g0U3BQdw?oc=5",
+          "publisher": "AFR"
+        },
+        {
+          "title": "Democrats praise Timothée Chalamet’s plea for AI guardrails on ‘SNL’",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbzM5RnQyblVKOEpUenJkeE1DUjZBVC12QjBweXpKdHAyTUVjeTNpX0hfS3lLVzFHeHhvMTR4UWc4UFRYSU93aU84YXdYN3plY1FmZmNXQmM0V040UzJHSE53ZFFPd3hWWTRFZDlxRXZsU0F0MW1fckdIWWxBU25DSG1JWUVGU1ZEdzdMeURlYUdkV3ZRdmF2YUVmUGxtS0t1WWZ2dU1ZNDdtUXNzMTVvMg?oc=5",
+          "publisher": "NBC News"
+        },
+        {
+          "title": "Not even AI can tell us how fortunes will move for Albanese, Taylor and Hanson in 2027",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTNjYXJvQnhBeTFqVE9TZzNiQWNIQ1ZWUy14T3c3YzV6VTBwZGphNzY2bTVmM3o1ejdtc1Y0Y3I0YTBNb2dweGJDaGJmZUY0NnYyLXZPYlpLR01wV09yY1VEeEpTZUZTQjM2OFpRQ25RcnpoejhRQ3haenEzaGhfYVBhNXdNUlFVV3hWdDMyMjItS0hiOEIyY1ItM1VBVHA0d3pVa1U5d0ZQcXNVWUE?oc=5",
+          "publisher": "Switzer.com.au"
+        },
+        {
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGZMNGM4VmtfTmtQM1R1czlwUzNfZlJNSjNWMm5nOWZvRk5HMGszcHBscVdVdUE0X0J5cjNpZC1xVWNYN1doLXZ0Q0V4LXpyLVlfaXpUOVpKZFpoSDgzUUJuNThaNnN6eHlEZGpEQlR5R0FScThUZTFCUldPaXlKMHlIRWZibWtpREc0UHVFcl9MM2paRDU2c1lDc05xTmwwdUxPYkdsbnlXUEl0enRnRjF5c3RwaHRVQ3V3Q0hn?oc=5",
+          "publisher": "PBS"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Florida",
+        "Florida AI Laws & Campai"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T05:03:16.180265+00:00"
+    },
+    {
+      "id": "disp-2026-12-29394",
+      "slug": "hochul-vetoes-ny-bill-to-ban-replacing-journalists-with-ai-t-1797829394",
+      "title": "Hochul Vetoes NY Bill to Ban Replacing Journalists With AI Tools",
+      "summary": "Gov. Kathy Hochul (D) vetoed a bill to regulate news media companies’ use of generative AI and ban them from displacing human journalists with the technology.. Additional coverage confirmed by prospect.org.",
+      "implications": "Directly impacts New York regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NY",
+      "topic_family": "new_york_state_ai",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Hochul Vetoes NY Bill to Ban Replacing Journalists With AI Tools",
+          "url": "https://news.bloomberglaw.com/daily-labor-report/hochul-vetoes-ny-bill-to-ban-replacing-journalists-with-ai-tools",
+          "publisher": "news.bloomberglaw.com"
+        },
+        {
+          "title": "Hochul Vetoes Surveillance Pricing Bill in New York",
+          "url": "https://prospect.org/2026/12/19/hochul-vetoes-surveillance-pricing-bill-new-york-lobbyists/",
+          "publisher": "prospect.org"
+        },
+        {
+          "title": "Hochul Vetos Bill to Ban Surveillance Pricing in New York",
+          "url": "https://www.nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html",
+          "publisher": "nytimes.com"
+        },
+        {
+          "title": "Hochul Moves To Water Down New York's Stop Deepfakes Act Before Signing",
+          "url": "https://hoodline.com/2026/12/hochul-moves-to-water-down-new-york-s-stop-deepfakes-act-before-signing/",
+          "publisher": "hoodline.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New York",
+        "New York State AI Policy"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T05:03:14.307669+00:00"
+    },
+    {
+      "id": "disp-2026-12-29393",
+      "slug": "press-release-hakeem-jeffries-house-democrats-release-ai-bil-1797829393",
+      "title": "Press Release: Hakeem Jeffries, House Democrats Release AI Bill of Rights",
+      "summary": "Press Release: Hakeem Jeffries, House Democrats Release AI Bill of Rights Quiver Quantitative. Additional coverage confirmed by RealClearPolicy.",
+      "implications": "Directly impacts North Carolina regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NC",
+      "topic_family": "state_policy_nc",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Press Release: Hakeem Jeffries, House Democrats Release AI Bill of Rights",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR0o4dzRPeWVJR1JpSGNyNWFJX3lQcXB2X1lidmRQZ3BWT0E3eDRwa2NsTmw1SGxtcE9DRWVKYWZnSVdXVHJWTFN2QmhRY0taZy1xSWppUU9xMzdtTklqdEpQQUh2YnYwQ21hVU8xVVBkNUZyMklROXdjcXZOOUkyNjhoNnFuck1CbGgxUmp6bmtPTXExbGk1WE1pOUZjT0tfWFdhbm1nMzRVWlVPdHhJ?oc=5",
+          "publisher": "Quiver Quantitative"
+        },
+        {
+          "title": "The Great AI Divide",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWjVCMEZXdGw4d0RrR1VuRUo3S29URFFqTFpHRTM0OGo3NHFLUVl4dGJ4bS1KMkdMejJOWTNyS0hSaEpsOEE4ZURuWVEteTJIMDJzRDhiOUFPc0xxM3dfdXA4MHEyU3V2cnNNVG4tN1Rwd0NHbnVzNlRVc2dldFpqR3pvRzI4WUVLVnlYRUdjV21GMWJzSjctNTJ4QjRXZ0dyNFBTUjBSYXRzcnNlMUdfVkFqSW1KTXJibHoyekZpVlhWR2djYV94TWxEb285N1lPM2lJVzMwcmU?oc=5",
+          "publisher": "RealClearPolicy"
+        },
+        {
+          "title": "Minnesota Gov.-elect Klobuchar vows to work with the Trump administration",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRDhoWnJVOVBSWC1Wb0xVUmlaUm1KWUN3a1BPNmFVR0hneGtickY5ckFsc1pJWlVQVGI2T3o0V1htem4tNVA1YkpjYzZnaVBqbVJoSmNRRGNSQ0QxUklONFh3bFRkdE54N1ZnV2R0U0R0MV9KMW1GWDBEbXNHSGRWOExZYXFMaEQ5SWhIclc5VlhRNUxWY3FpazFzNXNwQldJRUgzbkVzWUk1ZENHU01hM0cySHNzZEIzbmRvdGJVMlJ6V0tOczFN?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlpIaENOUE9XLVVMYnZDQ0taQVkyREdmUXV5ZzYzZkQxTGhzbkdMMGhCU0JSeDFWWFUtdnc3M3FoS1QtMkdrbHpCZVFtdGdrb3JGLWFsV2t2blZIa0JLMk9TLWtUTE5tUEE?oc=5",
+          "publisher": "Britannica"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "North Carolina",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T05:03:13.711689+00:00"
+    },
     {
       "id": "disp-2026-12-13128",
       "slug": "states-sue-openai-google-meta-to-stop-high-risk-ai-models-1797813128",
