@@ -2,6 +2,33 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-21T12:51:28.730537+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "foreign_influence_disinfo",
+      "message": "Sources not AI-politics related",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-21T12:51:28.209270+00:00",
+      "status": "SUCCESS",
+      "topic_id": "court_challenges_precedents",
+      "message": "Published dispatch: Did AI-generated attack ads backfire on candidates using them in the 2026 midterms?",
+      "details": {
+        "slug": "did-ai-generated-attack-ads-backfire-on-candidates-using-the-1797857488",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-21T12:51:27.621276+00:00",
+      "status": "SUCCESS",
+      "topic_id": "colorado_ai_act",
+      "message": "Published dispatch: Colorado's AI Anti-Discrimination Law",
+      "details": {
+        "slug": "colorados-ai-anti-discrimination-law-1797857487",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-21T10:56:24.031264+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1942,35 +1969,6 @@
       "message": "Published dispatch: Texas Lawmakers File Bills to Regulate AI",
       "details": {
         "slug": "texas-lawmakers-file-bills-to-regulate-ai-1796779224",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-09T01:20:22.398679+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Helsing Doubles Lobbying Amid Debate Over Military AI Oversight",
-      "details": {
-        "slug": "helsing-doubles-lobbying-amid-debate-over-military-ai-oversi-1796779222",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-09T01:20:20.720125+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: AL sources not AI-politics related",
-      "details": {
-        "state": "AL"
-      }
-    },
-    {
-      "timestamp": "2026-12-09T00:02:00.766924+00:00",
-      "status": "SUCCESS",
-      "topic_id": "midterms_battleground_pa",
-      "message": "Published dispatch: Look past US ‘blue wave’ to corporate earnings, AI demand: DBS",
-      "details": {
-        "slug": "look-past-us-blue-wave-to-corporate-earnings-ai-demand-dbs-1796774520",
         "model": "Deterministic Multi-Source Engine"
       }
     }

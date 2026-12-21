@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-21T10:56:24.021220+00:00",
+  "generated_at": "2026-12-21T12:51:28.195486+00:00",
   "stats": {
-    "total_dispatches": 278,
-    "verified_sources_count": 1036,
+    "total_dispatches": 280,
+    "verified_sources_count": 1044,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,90 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-57488",
+      "slug": "did-ai-generated-attack-ads-backfire-on-candidates-using-the-1797857488",
+      "title": "Did AI-generated attack ads backfire on candidates using them in the 2026 midterms?",
+      "summary": "Did AI-generated attack ads backfire on candidates using them in the 2026 midterms? FIRE | Foundation for Individual Rights and Expression. Additional coverage confirmed by shattered.io.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "court_challenges_precedents",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Did AI-generated attack ads backfire on candidates using them in the 2026 midterms?",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX3pMRE1hckdvNGRMOW81dk5FOTlyTTU2SHlhbUdWaEVMbG9lNktna2owYWdZNGdoOFdNaW1KeXQ5akdVa29jMFVFTmYyMjZJZFpPNENyQThfQWQ4Z1lqWjgzeEdhSkdrY3FBd3dQa1pVTkRVc1dEUEdrSUhtRlpNN0NWZkpVcHRnb2RReUIzSExuWFZIZ1JkbklLdm1vLUk?oc=5",
+          "publisher": "FIRE | Foundation for Individual Rights and Expression"
+        },
+        {
+          "title": "31 States Regulate Election AI, 19 Don’t: What’s Next",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmROdlhaYzBJa1kyQ3F5RlhQd1dWS2lsaVpIQkUyT2FUazlmbjNxOGJoM3c5anlrWndTSVBQcFZ2ekZaTkg2eEs5bHVlQ280NEUwNGFsX01rcWJnckNWMS1tbzZUN2hYaURIMUlSdUhnMGpYdEZwTlFUSHNkTXRQZXZ6ZFhFM0NOZmd4VEhB?oc=5",
+          "publisher": "shattered.io"
+        },
+        {
+          "title": "Third Circuit Affirms Dismissal Of Defamation Claim By \"Trump's Mini-Me\"",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbDZ3UFlvSndCc3VyV2FZV1dhTkx6LTd3NWw0VF9mNTI0X3V3dUZESzVVcUZNaG5KUDJFV25fWHBmdW5WVUJxWUx0NGJ5VDU2TW96WjBPcnZwMkNaNDJNS0FUYTNLTndDTFJ5YXNnMWpKUFBGZm1GTkdmOGMtcVp3dmMxNHltOVIzSEV5QUpIbzV2ajVZWTFNUlBYb2RDQk52YmxHTkxOV21ZOWlrelBnajU1a05STnEzLW5ZM05sOGJUdHh6d2JkUnY3T2ZQZFA1MGhnZGpPUi1XeHRpaUFFMk0zbFNadGdoQUJB?oc=5",
+          "publisher": "Legal 500"
+        },
+        {
+          "title": "When video stops being evidence",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Kc0lSVlNENm9KNkNLaS1HamtZV0xoUDdpckFCOUh1WTl6QURMTDNNRlpGbkxIVVBRYVIw?oc=5",
+          "publisher": "Howl.Link"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Courts & Judicial AI Pre"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T12:51:28.195189+00:00"
+    },
+    {
+      "id": "disp-2026-12-57487",
+      "slug": "colorados-ai-anti-discrimination-law-1797857487",
+      "title": "Colorado's AI Anti-Discrimination Law",
+      "summary": "Colorado's AI Anti-Discrimination Law Legal 500. Additional coverage confirmed by Snell & Wilmer.",
+      "implications": "Directly impacts Colorado regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "CO",
+      "topic_family": "colorado_ai_act",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Colorado's AI Anti-Discrimination Law",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQm9sYm9kSHk2OXp4dDUybURYLTFvdnFnYzFkUHRIXzZ1RDFJblVmUkFfZkc3MjYwU2xiMFBSbVVROXUxcWhkUVpOR2dHekVuS2M4a3NOcVVfVE9fYUZLUV9zMVp2YTI0YVBuVE9pMW5UY1ZGelhHUC0tRnltSnVrX3E1MUtpMDV1ZFRJMzBQbWR4dG51ZmVnY0JGOGR4QlRCRHc?oc=5",
+          "publisher": "Legal 500"
+        },
+        {
+          "title": "The AI/SI Patchwork: What Employers Need to Know About Emerging State Laws Governing Artificial Intelligence and Super Intelligence in the Workplace",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNVmNBeWIwRTNNMnhhelk0R2MwTlh6bXBqMlA2dmYtRFFNMG9yck5xTlNRZEM0MHlURGhxUkhxVWpZVUp2c0lvaVIyUDBDazZpamNLTG9Hb1VMVE1nTjlRSXlOUldkU3QzRFk0RUtXWHd2eE9va1ktN1N0bTZZNmZfeHNId1hBUUlLVEFsaVM1MjMycXNNOVBJdFdqZGo0WXVqUmt0VlVpLUpOamJfdjRlbHlzbEdMQ2RrWVUwWnhPaUpsZGVOZkxWdXBlRU5xNGw0U24wLWpUNlJ2T3ExTnQtTlNjbTZ6V190Q1ZvdE9QTHNuT3g3MEx5OXZacjBpejdwT2RmZ3dPeEpSeDRaSnJV?oc=5",
+          "publisher": "Snell & Wilmer"
+        },
+        {
+          "title": "Who’s Minding the AI Store? What Washington Can Learn From the States",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWtzQnN2Q0RXbjVHeDI0c0NMRF9vWUZWVHN4alZ5MnRRNGdQN2NZRDltcjg0VDFqU1VuYWQ2OFgyWmNadU9zSmdNREtRX0ZHaWxRTHZNSUVyQkRzMGVHeFEzRWtmdUQ5b0pWRXkxQU5QbXJpRFphMTFlUDhYdmczNEpHS2Z5eE1WdXd2SC04bkhhTXI5eG51SHJ5UHUyUU9nZ2NUanBB?oc=5",
+          "publisher": "Better Markets"
+        },
+        {
+          "title": "Set for January enactment, new AI rules still creating questions for employers",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWExEWWI5M2syWTM1bGFzZGEtUldXdTlEOHdqRUw5ZEZtbFEzengwT2xGZ0VrZUd5UWpsenV5NVh3eFVDeGR1ME44Y0pvLWpTZjMxYXJCSDhCSFZoeUZIYXhaOEZMMHZyT1lmMkt2ZmNvSDVuRkRBdFdWOXhoLS1vMFRiQ3E3MWFROThnSE81Vnk3X1FOYnVfa1F0Z0RvZmZOT25TdA?oc=5",
+          "publisher": "The Sum and Substance"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Colorado",
+        "Colorado Landmark Consum"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T12:51:27.607427+00:00"
+    },
     {
       "id": "disp-2026-12-50584",
       "slug": "four-states-sue-anthropic-openai-and-others-to-halt-high-ris-1797850584",
