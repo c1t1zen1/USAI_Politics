@@ -2,6 +2,86 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-21T00:32:08.973727+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: States sue OpenAI, Google, Meta to stop high risk AI models",
+      "details": {
+        "slug": "states-sue-openai-google-meta-to-stop-high-risk-ai-models-1797813128",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-21T00:32:05.724832+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Senate passes college sports overhaul and key surveillance bill, but fails to pass defense policy...",
+      "details": {
+        "slug": "senate-passes-college-sports-overhaul-and-key-surveillance-b-1797813125",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-21T00:32:04.023639+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Sen. Josh Hawley moves to stop American AI tech from being exported, diverted to China",
+      "details": {
+        "slug": "sen-josh-hawley-moves-to-stop-american-ai-tech-from-being-ex-1797813124",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-21T00:32:02.225979+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: House Democrats plan early vote on 'AI Bill of Rights' to guide regulatory policies",
+      "details": {
+        "slug": "house-democrats-plan-early-vote-on-ai-bill-of-rights-to-guid-1797813122",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-21T00:32:00.548204+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: What We Know About the Senate's AI Chip Export Controls on China",
+      "details": {
+        "slug": "what-we-know-about-the-senates-ai-chip-export-controls-on-ch-1797813120",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-21T00:31:58.898498+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: PJM Warns of Rolling Blackouts in Washington DC as Data Center Demand Surges",
+      "details": {
+        "slug": "pjm-warns-of-rolling-blackouts-in-washington-dc-as-data-cent-1797813118",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-21T00:31:52.366170+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Who will govern AI in the Philippines? Inside the proposed National AI Governance Act",
+      "details": {
+        "slug": "who-will-govern-ai-in-the-philippines-inside-the-proposed-na-1797813112",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-21T00:31:50.653338+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Senate's marathon final session brings major wins and setbacks for Trump",
+      "details": {
+        "slug": "senates-marathon-final-session-brings-major-wins-and-setback-1797813110",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-20T23:17:35.653116+00:00",
       "status": "SUCCESS",
       "topic_id": "state_policy_nv",
@@ -1883,13 +1963,6 @@
     },
     {
       "timestamp": "2026-10-10T08:18:49.050002+00:00",
-      "status": "ABORTED_UNDER_SOURCED",
-      "topic_id": "white_house_exec_orders",
-      "message": "Under-sourced (1/2 sources)",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-10-10T08:18:26.478019+00:00",
       "status": "ABORTED_UNDER_SOURCED",
       "topic_id": "white_house_exec_orders",
       "message": "Under-sourced (1/2 sources)",

@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-20T23:17:35.636783+00:00",
+  "generated_at": "2026-12-21T00:32:08.965066+00:00",
   "stats": {
-    "total_dispatches": 260,
-    "verified_sources_count": 964,
+    "total_dispatches": 268,
+    "verified_sources_count": 996,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,342 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-13128",
+      "slug": "states-sue-openai-google-meta-to-stop-high-risk-ai-models-1797813128",
+      "title": "States sue OpenAI, Google, Meta to stop high risk AI models",
+      "summary": "The attorneys general of Kentucky, New Hampshire, New Mexico and Rhode Island sued multiple U.S. and Chinese AI companies to force oversight of AI.. Additional coverage confirmed by reason.com.",
+      "implications": "Directly impacts Montana regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MT",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "States sue OpenAI, Google, Meta to stop high risk AI models",
+          "url": "https://www.usatoday.com/story/tech/2026/12/16/attorneys-general-sue-ai-companies/93259977007/",
+          "publisher": "usatoday.com"
+        },
+        {
+          "title": "4 State Attorneys General Want a Federal Judge In Rhode Island To Set America's AI Policy",
+          "url": "https://reason.com/2026/12/17/4-state-attorneys-general-want-a-federal-judge-in-rhode-island-to-set-americas-ai-policy/",
+          "publisher": "reason.com"
+        },
+        {
+          "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models",
+          "url": "https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252",
+          "publisher": "apnews.com"
+        },
+        {
+          "title": "State AGs say they don’t need new laws to rein in frontier AI",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "publisher": "techcrunch.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Montana",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T00:32:08.964757+00:00"
+    },
+    {
+      "id": "disp-2026-12-13125",
+      "slug": "senate-passes-college-sports-overhaul-and-key-surveillance-b-1797813125",
+      "title": "Senate passes college sports overhaul and key surveillance bill, but fails to pass defense policy...",
+      "summary": "Senate passes college sports overhaul and key surveillance bill, but fails to pass defense policy package KAKE. Additional coverage confirmed by Newsweek.",
+      "implications": "Directly impacts Mississippi regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MS",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Senate passes college sports overhaul and key surveillance bill, but fails to pass defense policy package",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPTXZXQ1hiUVJHTXdwUkZNVmgyRFNocFVqOEdzZzFsVmdJeHJiZnVuRGpKdjBrZHQtV3ZUX1J4QWJaVnlMeXVEWXdZMGxpQ3NLaWJmQThhNEx4SjNreUxJZS1LVUxQSVN5OUxIVk5nLVViZ1NXZEk0dy1RejVJZ0NiTEtJYjJVZnVVQXc3MzBCNS1veHJ2WmJ4TmRTODRONVVZVXlqMFBBQnRnSUpIdzdiTEFiSkIzdk1ha2Rib0JHSmZMcW9MTjVXencyaEVHTHA2QXBpejVWajBEWVhXME1yUFZWOVJiUmxOcHVWd0lfaW1JN0Rwc0MxSzlzb2FyODZ3UFFOa1Rnb3RoTmtEa1ExUks1LVA?oc=5",
+          "publisher": "KAKE"
+        },
+        {
+          "title": "Senate's marathon final session brings major wins and setbacks for Trump",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZzZrRXZOeFdBYnlfUEJYcnQ3UktRWHZGcENIR2dqVDMya3VIbDBxQms4RE4tbWU2dVgwZ2xpQnVPQkNnT2twVEItTHNWTms5c1ZiUVQ3TnhZc3g3Q04wU1htSWNHeENsckdBQWhzLV9ROHp5eGJhUXRTNE8xSGk1TGJrZG9Rb1hkdUxodA?oc=5",
+          "publisher": "Newsweek"
+        },
+        {
+          "title": "Defense bill fails to advance in Susan Collins’ final Senate vote",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVnNac3RyUFFscDBqc2hnc1kydE5vcVc4YzRVTWJCYnRqR2tlMGhFUkFuSnIyNFVxSWpRdUhTLWVrTjFyWFFaUk9tRDM1OEs0SmJVUmRLRlRjRld0OHpJRU9Bc3BJbTAxQnJaYU15OEpIQkZJZVlHVUt3UmZ4OGhxNktobkREQmduSmozQ25mTzdRaWZOQ01tZ1Bja1hTeUlNQnZ5SjhERXpmaGdkblB6U3lMQ082Mkt4Q3owWTV3YUZOZEhFeVhHM2ln?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "Court Dismisses Harrisburg Chapter 9 Petition - Rules Harrisburg Not Authorized To File",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdmZwalUzc0F2MXhHY0ZOdENEWkd2a214T2tNWTg5aHpORzhwc09zRnFoMDNMNVVaYXYyaVpGbDNIRHVNcUFNYk1CNEVGU3JzbmJHUzdxV3RjX3VjZE5DX1RuNjdHNnNCajJtR2VFZ1hjMkVPUnQ1WGJtOHpWZDhaUnRPek1TUk1YWGFHNFBuOGpRSDJFZ0x5M3Rhei1sRDhHRk04bFFyczFqaG1YVFdMVEVaX1p1dVlpTWl5WTR2M3J6QUlSLWRTa2hNUEVINUlaNWQ4bV9VdHFXM2pvalI0?oc=5",
+          "publisher": "Legal 500"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Mississippi",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T00:32:05.716446+00:00"
+    },
+    {
+      "id": "disp-2026-12-13124",
+      "slug": "sen-josh-hawley-moves-to-stop-american-ai-tech-from-being-ex-1797813124",
+      "title": "Sen. Josh Hawley moves to stop American AI tech from being exported, diverted to China",
+      "summary": "Republican Sen. Josh Hawley of Missouri is introducing the No AI Chips to China Act on Monday to prevent the export or diversion of AI technology.. Additional coverage confirmed by Newsweek.",
+      "implications": "Directly impacts Missouri regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MO",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Sen. Josh Hawley moves to stop American AI tech from being exported, diverted to China",
+          "url": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/",
+          "publisher": "cbsnews.com"
+        },
+        {
+          "title": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUZHVk5nUktVUWZ0QWpyWV82cFphUEJZbldKM3lXUTVjakl4RFJKSnhiRHBVaHRvZ1llQVhZTzVPelhGWTlPSGRqbkdGTXdFRjdvdFJ3ZU92NHlFcWNETy1pcnZvd05LSGh3NVc0azUwSFB6QkxDVnpKek5QVTI0dEhGZlRJbjRz?oc=5",
+          "publisher": "Newsweek"
+        },
+        {
+          "title": "Missouri lawmaker proposes new data center regulations as utility rate concerns grow",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMHREamMwNEphbUh2TFAzZVVKTEVZb3lNV2JGWWtURG1oZmY1WVVXbE1rVG1jT2dxUnBqck5lbnJoOWdpV1R1SzVpQnlkTmwzQUh2OWREZzk1aWdHWHlodVB4dWllMlZwMDdDZ1ByQmloMkpiUmk4TVBjci1zZlRFNEZ3c2l6X2pxc2wyWndQTnhKVU5nUS1oc0prYUVlZmliNy1YNGQyTEM3ZFJJd3FFcUZkY01EcUUxRFhaX0paZklxRFJxNnEwbF9PMWg?oc=5",
+          "publisher": "ABC17NEWS"
+        },
+        {
+          "title": "Defense bill fails to advance in Susan Collins’ final Senate vote",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVnNac3RyUFFscDBqc2hnc1kydE5vcVc4YzRVTWJCYnRqR2tlMGhFUkFuSnIyNFVxSWpRdUhTLWVrTjFyWFFaUk9tRDM1OEs0SmJVUmRLRlRjRld0OHpJRU9Bc3BJbTAxQnJaYU15OEpIQkZJZVlHVUt3UmZ4OGhxNktobkREQmduSmozQ25mTzdRaWZOQ01tZ1Bja1hTeUlNQnZ5SjhERXpmaGdkblB6U3lMQ082Mkt4Q3owWTV3YUZOZEhFeVhHM2ln?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Missouri",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T00:32:04.015245+00:00"
+    },
+    {
+      "id": "disp-2026-12-13122",
+      "slug": "house-democrats-plan-early-vote-on-ai-bill-of-rights-to-guid-1797813122",
+      "title": "House Democrats plan early vote on 'AI Bill of Rights' to guide regulatory policies",
+      "summary": "House Democrats plan early vote on 'AI Bill of Rights' to guide regulatory policies Washington Times. Additional coverage confirmed by StateScoop.",
+      "implications": "Directly impacts Minnesota regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MN",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "House Democrats plan early vote on 'AI Bill of Rights' to guide regulatory policies",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTHF5eGctcWpBbXd6RkFyRTkxVHlMd19XZG1lZzAwMkZxdDdvWWtlTXoxcHhZaXF6bUY1Y0FvUlNTbW9HX3lJSkJQbk5WLV9vdHBwSmhvUkpfTG9zblZkRVNMdFpTemZpVGpXMkI1SHM2YmlYTVZDT1NWdG9oOVQ3dDFyWlVMeVlua29UMmQwQUc4SHlneDZEb0tGSFRleWF0Vkw4c3lHblI3b196aGxlRmNqWQ?oc=5",
+          "publisher": "Washington Times"
+        },
+        {
+          "title": "Minnesota tech council urges next administration to build on cybersecurity, AI and digital services progress",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnR4ZlgxdnhJLXV0VkExZ0VjY0lBNkFlTEZYeUkzUjBObU56VUIzdkF5T3lKd2xqNVZHTlZuQzBLcF9xQnVYbWFPQ1BDeU9ZRVhVa2ozMUNvQlBmWXZoX0RyaElqME9LS2ZDcFdOY3ljV0RoMVBrNlVYbWRKeXg2cXhFM0hDa2lsM3NGWEx0T2NGVDBkNTdkbTgyZTV0Y0cwc2t2dUJoZENoR1puLUhNVjBYOHR0ejZyVUlvVUFrQkJQV1VmTVJkRjk3UQ?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "New lawsuit seeks footage of Ilhan Omar home search as court records reveal special search",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNHkwc0lSSFNENlctb0ptMGYxcmpwc19NM0xUUG5FdHMzQ2RwZHBXekQtRnUwTTdLRzlzSEdwR3dsaEJKdkEwQ3Y2TkxoUlNqZjR4M1FQNlhvU2pINURQb3BZYjVOVHo3dHVUSUhKUWdjdXFFazJaNk5aV212RURoRDNRREZCTXlmaW5yeTkxTnoxT2JuTG5pMjFVZ3c3YWR1eXZUSDRsUXZuY3pkTm5zcmNaRUh4Q0cyaUtHcWw5TUtTcDhhX29McUNlYzE1YWtjMjdkVmZR?oc=5",
+          "publisher": "KATU"
+        },
+        {
+          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLUp6ZEZ4T3c4VWhBbmNoZjYxcXNRQmdHV0dLQmxaWnlvNkthZWgyWndnc1ROVFhhTUpaQndxRk43ejY1SlZ3NTF2UkxuRE5US3M3OXJrTmdBSUIydDZ0RWlNNXFRZ1QteWZaVkdQYzR1WW1WOENQX3psaWRJNGxFU1NoMGxPMmFPMko5dGYzYXYtdEd6bVlZaFpnUW5ZbW5zWi13QU91QmRySzVUV0tLdQ?oc=5",
+          "publisher": "Audacy"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Minnesota",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T00:32:02.217619+00:00"
+    },
+    {
+      "id": "disp-2026-12-13120",
+      "slug": "what-we-know-about-the-senates-ai-chip-export-controls-on-ch-1797813120",
+      "title": "What We Know About the Senate's AI Chip Export Controls on China",
+      "summary": "What We Know About the Senate's AI Chip Export Controls on China Around Prague. Additional coverage confirmed by Newsweek.",
+      "implications": "Directly impacts Massachusetts regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "What We Know About the Senate's AI Chip Export Controls on China",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb21NSDhBd01JNDZoVVFqNm1yRGFYTllMNTJFa2JmWERqQ0RrWFNQa29KWURlaXQ4enVVLUZhbVlNMnhSWS10V1VPdlNyeERFMEU2UTBRdGdRUE1BbjZhS1Y3Z2NNNDJ3ci1wS3VWMk5qMTJIY2NFNnZHejAxMjFMSmpGQVNTTFBqeHRQUUhKZTNLbHBxSzBVd0lhODRqUW9i?oc=5",
+          "publisher": "Around Prague"
+        },
+        {
+          "title": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUZHVk5nUktVUWZ0QWpyWV82cFphUEJZbldKM3lXUTVjakl4RFJKSnhiRHBVaHRvZ1llQVhZTzVPelhGWTlPSGRqbkdGTXdFRjdvdFJ3ZU92NHlFcWNETy1pcnZvd05LSGh3NVc0azUwSFB6QkxDVnpKek5QVTI0dEhGZlRJbjRz?oc=5",
+          "publisher": "Newsweek"
+        },
+        {
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Senate passes college sports overhaul and key surveillance bill, but fails to pass defense policy package",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPTXZXQ1hiUVJHTXdwUkZNVmgyRFNocFVqOEdzZzFsVmdJeHJiZnVuRGpKdjBrZHQtV3ZUX1J4QWJaVnlMeXVEWXdZMGxpQ3NLaWJmQThhNEx4SjNreUxJZS1LVUxQSVN5OUxIVk5nLVViZ1NXZEk0dy1RejVJZ0NiTEtJYjJVZnVVQXc3MzBCNS1veHJ2WmJ4TmRTODRONVVZVXlqMFBBQnRnSUpIdzdiTEFiSkIzdk1ha2Rib0JHSmZMcW9MTjVXencyaEVHTHA2QXBpejVWajBEWVhXME1yUFZWOVJiUmxOcHVWd0lfaW1JN0Rwc0MxSzlzb2FyODZ3UFFOa1Rnb3RoTmtEa1ExUks1LVA?oc=5",
+          "publisher": "KAKE"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Massachusetts",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T00:32:00.539905+00:00"
+    },
+    {
+      "id": "disp-2026-12-13118",
+      "slug": "pjm-warns-of-rolling-blackouts-in-washington-dc-as-data-cent-1797813118",
+      "title": "PJM Warns of Rolling Blackouts in Washington DC as Data Center Demand Surges",
+      "summary": "PJM Warns of Rolling Blackouts in Washington DC as Data Center Demand Surges Aktualita.co. Additional coverage confirmed by Global South Opportunities.",
+      "implications": "Directly impacts District of Columbia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "DC",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "PJM Warns of Rolling Blackouts in Washington DC as Data Center Demand Surges",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTHRDNnRsTXJpdmlqU2RYNHB2YllySVhJeVNlZ0VVamRzRXVIVEFQNldoM1ZKci1ocDlaUlYwQlBONGRiZEtXTzg5cmw1ME5iWG9VbWF0ZkprcXpndC0tWHUwV1Q2cFFUNjg5eHRCUThtMzU2eEF2cHZhcjBEMkxtSA?oc=5",
+          "publisher": "Aktualita.co"
+        },
+        {
+          "title": "Public AI Policy Fellowship 2027: $1,000 Honorarium for Policy Professionals in Washington, DC",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16YkV4LVBKaUwyelRMZ2pJcTVxRFZqeEJDYzFQWkVnT3VsR3g4TlU1Vl9XckhlcHFwT3NvM2NIOS1CNW05UWF6a3ZaYnc5RktMUlV4WElpdHBvWjBJYnZUTGpNVDh4dTdVTUdzSEdQSktfUmF1RHc?oc=5",
+          "publisher": "Global South Opportunities"
+        },
+        {
+          "title": "NJ attorney general secures privacy, AI safety protections in Character.​AI bankruptcy sale",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb3VUSjFadHo0VVBBMW5Kb1AyYzU4X2RDYk4xMFQ0c3BOTFcwU0ZFNE9MbjhDNFcwRGprQVBnb2pMeXJfc3RsZEhMRXJzNFBOMHVpbWhtMXVMNEJqT01taDBOSFBqdjc3cXBad0dsdFpOLVhxQ3FfUWZ6RERFWXdQdUVZYjZ5T2tNSW4tOUxZSHhZRUVJZ09sdWFVX244Njd3TjhBci1fQ2ZpQkU3bE5RTGxR?oc=5",
+          "publisher": "WRNJ Radio"
+        },
+        {
+          "title": "Second Google engineer resigns publicly amid AI concerns",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTW4xdFRUeGtuM2dNRUVSYWJoMHhEWEg4X2hGME92VVRFZGxsTGtXa3k0bEo5TWlUWDdUT3puOHp3UFcyamYwbkZZSmVfajBhd0N6SGF6WFlqdW00bGltODFoMnhpcUxUUjhtek4xV0lNQk9oZGoxX1dZajVRSXVlODB1TVM1T1hkaHJTamgxbjdZUzhNamowYWxkWVJOc3BmSjZTY1YwM3paR3FIa2JlMW9B0gG3AUFVX3lxTE8wdzJaRjF1RGktRUxrcWljU3JueGlZX0FtNDFwUXdYaHJzYUxhaDJ0Y1p3cHlacGpnclRWeUFhd1dLOEQyOVh4WWhkMlVELWlkdzdhSjBkZEgtbVNsbWpjY2k3TTNucHEyWEpwckZ2U3BZR1VzNDY0NFFqaEl4alBXb1lRZndFbVZoMk5MVWF4Tkg0bFFyOFVQZlVsalc2REVZMDIwUXZwZ2lFbDZJZjFEYnBrOHJ6SQ?oc=5",
+          "publisher": "DC News Now"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "District of Columbia",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T00:31:58.888968+00:00"
+    },
+    {
+      "id": "disp-2026-12-13112",
+      "slug": "who-will-govern-ai-in-the-philippines-inside-the-proposed-na-1797813112",
+      "title": "Who will govern AI in the Philippines? Inside the proposed National AI Governance Act",
+      "summary": "Who will govern AI in the Philippines? Inside the proposed National AI Governance Act Gulf News. Additional coverage confirmed by Newsweek.",
+      "implications": "Directly impacts Arkansas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "AR",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Who will govern AI in the Philippines? Inside the proposed National AI Governance Act",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaDZQLWJhSGVZYmpZZHh4dF95VUR5cjBUeHg4Z0ZIVmktbHJPTUF5TV9uMVBtZ2NkZGtYdG1HbFJ3b3JSZEIyY3RSNHZtM2hsbkhIcUExX25fMWRTRWNsZzdBczE2VTVDMUdRYko1V19Qa19MMDhDaFRVRmxMOFVnT1daNGtXdFY2cFI5YjZzVFc5S0ZnUmQzWE9hMlpGZXBPcXcyeHVxUU8xRTlIVFB0R1RaaEZQb2ZNS1pkajNTZWszQ03SAdMBQVVfeXFMTWFrdmkwQVlfbmlpTHRVdzJLaUgwWHk5THYwdHh1RWh1MEplSTNkSnV0U2lKTk5mSVBCd0ROYUE1Q0VwUi1USGNJZkpYVGsxUzBhY2dRdFcyMHZaMlNfV043cngtUmVqcmttQnVNUHB5ZjZTb3hmLUZQcXF1NHBWNHRJa0gySHQydTNabm82TkdyNjAxNlhEbTBrMWdiT0pydzNlRURVZjZPZUtLRmpFVVkzWmRkaHlDMEYwd2E3S0JBdDNTMXg0bzRPdXJycGctczg2aw?oc=5",
+          "publisher": "Gulf News"
+        },
+        {
+          "title": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUZHVk5nUktVUWZ0QWpyWV82cFphUEJZbldKM3lXUTVjakl4RFJKSnhiRHBVaHRvZ1llQVhZTzVPelhGWTlPSGRqbkdGTXdFRjdvdFJ3ZU92NHlFcWNETy1pcnZvd05LSGh3NVc0azUwSFB6QkxDVnpKek5QVTI0dEhGZlRJbjRz?oc=5",
+          "publisher": "Newsweek"
+        },
+        {
+          "title": "Arkansas survey reveals widespread gaps in AI policies as government employees adopt new technology",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb29sd0l5Xy1vZXRIdHgzM1FjUTZJOGl5MFNiN1BVZV96dnJ1bDl4S2VRMGRsYzJjTmxwRzlfNXpJWmlqb0kxUU9JaXJrLUNhSFNiYUNQcDRVUnBtWUZfTjJnWWRPTmlvaVAyMkk0N1Z0QkplanZmeWVTX1VKWGczSF9Pemh2ZDBlVlpjU2I3TTdNcXdZMHlMWg?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Arkansas Sen. Tom Cotton Warns Of Narrow U.S. Lead Over China In AI Race, Blasts Democrats Over FISA Vote",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdGZUSjh6Z2EzcnhFVDJqQl9QTlBPYjNPSFdNalk3Yi1qa3dEeERXVVYyWHp3UDRCSHhhVWV4WF9LQVFtOElxRjlzSXlTRW1tblg1emtSbXp0TllRV2s3NUFDakhTODUzYmthT0ttTWxveGUzY1Y5TkdEUGxpTm01SjNaY0QwdXNCVEtKSi1sMUF0RlQzZkJ0RGNmMEVVdzdvWVVjb2x5THJMVlJnZ1d1WE01dHd4dERQUGszaVo5MTFCX0tGUTI2akhoR3ZYQi1vb2tpdF9yTVB1VERsVVNkMTBncERlY3EwYVpqbEtKVXZGZmN4UTJiWGxfT3VFVEU?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Arkansas",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T00:31:52.357736+00:00"
+    },
+    {
+      "id": "disp-2026-12-13110",
+      "slug": "senates-marathon-final-session-brings-major-wins-and-setback-1797813110",
+      "title": "Senate's marathon final session brings major wins and setbacks for Trump",
+      "summary": "Senate's marathon final session brings major wins and setbacks for Trump Newsweek. Additional coverage confirmed by The Alabama News Wire.",
+      "implications": "Directly impacts Alabama regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "AL",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Senate's marathon final session brings major wins and setbacks for Trump",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZzZrRXZOeFdBYnlfUEJYcnQ3UktRWHZGcENIR2dqVDMya3VIbDBxQms4RE4tbWU2dVgwZ2xpQnVPQkNnT2twVEItTHNWTms5c1ZiUVQ3TnhZc3g3Q04wU1htSWNHeENsckdBQWhzLV9ROHp5eGJhUXRTNE8xSGk1TGJrZG9Rb1hkdUxodA?oc=5",
+          "publisher": "Newsweek"
+        },
+        {
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQLU15VWloNkFLNXZPYzZQYVAxUWlwYkFaazRsUmUyRGpZQlNMSkp1RVhQdmZLU2xoMnh1X0xfMHYyTldWRmNVejZZM2RIVzVLQlBmSnBDaGpsNk9rckFwalRwVHpud1pxR0h6dDVOY2ZidHI3ME00QXBmNlhDZXdUWTBMemYzaHlQYzdKY2FBOUNJU3FsODJISlc3OEFkQkJITm9zdlNPTUpweGRBSnhSdHg2d1hBeVhzR19EUlFuRzNYV0FkZGF4UVdld08tNmdnNTZvelRlWnNmdFRYc0prZmJwRzRrS08zb0gwZnlLYjNtQ01hdkFkX0NnLTQ5THRFWVMwUDk3aWlzZnBUYjQw?oc=5",
+          "publisher": "The Alabama News Wire"
+        },
+        {
+          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTjk3NnlSVlpWNDU3M042TThoRVNaeTF1NWNuNVc5Nnpfc0MxSGVLaUU0V0NBY2VGY3pfRTN6dVFsejNEM0VBRDh1aC0zUXBIVVlZa1BJNFVRRkFyNkdTQ2xQdDdUdUhhTWZGbTJneDlQbl90TVdFd056TkRhYi1TWWlzdjYwWFhhcEU3QmM0MXZXQ0RjVVI4MkVnSmc4eHVldGxIOVotbGczYXBlbWxRMG9aalFLX3Jtb3ZaRms1OElaekdHU2syMlg4SGFjM0JrakxxbndkWjM5d9IB3wFBVV95cUxPTVVhdlItZDJkZE5MSzJSbE9za0RCcXAyb0NMSGRJaFVFSVdpV2lCZG0wV0xPRFBWemNiMFNPNG53aF9aS0Fxb09ZQ3MwQ3VVOGZyNzNNWXpsR2Y5TmlPd3J4YnVNUDNUYkdrcEs3RkVYbUhEM0ZVRzR3NVVrenpaTjhkbFNPMzBCODBNS0N1RXRjc0hwVFhXaWdTM2FGMEtGdzZjNXJmWVBTOGpJVnhYNEVlY0N1ZnIxRUlXY0hVOTBwTkhZQy0wdGN1TXdSaUJYVFNSRE5EWXJjMDhOR2VN?oc=5",
+          "publisher": "Alabama's 42"
+        },
+        {
+          "title": "Sen. Tommy Tuberville: Only senator to vote against overriding Trump’s veto of the Epstein bill — here’s why",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ2hrTnpFbXFwZmxRVE1pUGx6d2ItaEREWDBaWk5qRFliZnFYUjJMSFRXMTJ0Vm5uTEpHSF9WR3ZuQzhweVM3cjE0d0J0LTczcDRGbW1mdEpVaHVNWUw3aTdrT0FwLW8yWS1ubGFrdTZNbVJlbXIzWVJPUEFOaFdvdXhEd1dXRFI1Mm9RSzNRZzhaS1BhazBWM1ZzeFFVRG14am53bUFtS0dEOTZ0Qm90SlRRYXg1eUZUTjF4eWNVaGZCSTl2c3fSAdoBQVVfeXFMTnJrNXl1ZHI4cjk4aDZmalp1N0wxZ0FaNGhSbGtXUUo2aGdUTWlQWXRpR3hXc1JVbUx4Mk9rMTd5Zmw0cXp2T1RzUXdVVGxvQXlFTGRCY1ZlMjUyQ0lfRkp0M3lXVFdDcUx1RGgzWmZUVndXQlRLM0JLeVFzNXEyU2ppWW9DbEFCWjMzSW94eEtJRU5hV1BrbEdFdFlCdWR4YmVLX0Y3Nzhham82R3FNcXFHaUptVVpTOEtaQkcwTWM3d015ZXczQVZXTFd5LXFpOEJXbHdHQUE4SHc?oc=5",
+          "publisher": "WAND"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Alabama",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T00:31:50.645481+00:00"
+    },
     {
       "id": "disp-2026-12-08655",
       "slug": "the-evolving-politics-of-ai-1797808655",
