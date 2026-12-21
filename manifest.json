@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-21T21:11:55.462933+00:00",
+  "generated_at": "2026-12-21T21:37:05.567396+00:00",
   "stats": {
-    "total_dispatches": 287,
-    "verified_sources_count": 1070,
+    "total_dispatches": 290,
+    "verified_sources_count": 1080,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,122 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-89025",
+      "slug": "what-canadians-fear-trump-remains-the-greatest-perceived-thr-1797889025",
+      "title": "What Canadians Fear: Trump Remains the Greatest Perceived Threat, but AI Is Rising and Canadians ...",
+      "summary": "What Canadians Fear: Trump Remains the Greatest Perceived Threat, but AI Is Rising and Canadians Are Divided Over What Threatens Their Future Abacus Data. Additional coverage confirmed by The Press Democrat.",
+      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "topic_family": "global_nato_defense_ai_doctrine",
+      "category": "global",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "What Canadians Fear: Trump Remains the Greatest Perceived Threat, but AI Is Rising and Canadians Are Divided Over What Threatens Their Future",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOd0NJTGpGVUZFeUlXZTJobUxmbl9ScjVpUWNFUXhaUEcwd056Q0NRWnVRcEI3ZWN3Zm5nLWY0WVhVMnk5UnRhbG5Ia2FSdDdQWTNWeG5EM2xFTEYxUVJxR0ZTTS1iSEdTQlQzN3JlcGRNS05rTGRqUHRWZWgwY2VzaXBDYS1zUTE2dE5rd1BiQ3dMV1NLUTM0ems0R2lsN2hiR1VmZjNtMHpWMFBMYXRnc1dpZ0FqMHBiNENBYXc0eGRydEdWX1E0eWNrdlc4cmRzakUzRlpEVU1fTlcxUFBwZUtJN0dBelVybmdZdmEyVGJkTTF2?oc=5",
+          "publisher": "Abacus Data"
+        },
+        {
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX3J0bXVfckwtSTJaMnFaM3JIbW81VXItbGRoUVh3emtzYWp6WDRDZUV5U2ZHQjlTaUtNSF9BM3RmZG1PVUpYYzd2NkZTcE5wUW5fZzcyTUhITWp4SjFUYlJDNTg0MXFSVmVVWGlOVC14MlVfSFNrbnlhS0ZrVHlXbFdn?oc=5",
+          "publisher": "The Press Democrat"
+        },
+        {
+          "title": "How Arkansas’ Finance Department Plans to Use AI",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeVlCSUNyQklJazFFWUxjbEh1Yk40ak5Bd3JWTXl3TzNtY0h0UThaNkkwSHlUU0JzY2hZZDJGTEFOTS1ZM2NTS1NuckctNTdCSnFFVUxaVVlnT3ZqQk43MDlCQVg4Yk5BMDBtbnRRREZvcEZFQlE4UEc0WEtSTnZyeVEwejFFUjh0ZXhLQlJHWDdZWUE?oc=5",
+          "publisher": "Arkansas Business"
+        },
+        {
+          "title": "Silicon Valley’s latest AI feud is a preview of the politics of 2027",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRV8ydUJZVE9kMFBhZVN2NF9OdEZNWW1XdWIyaTQ5ZGd5WWlYNENfTVFxbmpONTA3TVhma1hUUFF4N3RFa05OUzNxQTl1WXBsd2c4WVRqdWFMYl9IS1NMRU5BZENEZFZPNW9mUElGMFZzQkg1R0RtdDRZZmFRTnhXLWhmQjhBclIxSlc2emVMYzFNRkFmOE1pN1BMN2hKRjRDX2E2UXM0cFg2bjkwLUFTV3VTVUFDZXRUNElKUkw1bkhCQ2pNSDJFQW9TSVE5RURfZ0tuZVZxLWMtUQ?oc=5",
+          "publisher": "Capital Brief"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Global",
+        "NATO & Global Autonomous"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T21:37:05.566997+00:00"
+    },
+    {
+      "id": "disp-2026-12-89023",
+      "slug": "china-threatens-retaliation-as-us-moves-to-put-a-tracker-on--1797889023",
+      "title": "China threatens retaliation as US moves to put a tracker on advanced AI chips",
+      "summary": "China threatens retaliation as US moves to put a tracker on advanced AI chips India Sentinels. Additional coverage confirmed by Azat TV.",
+      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "topic_family": "global_us_china_ai_competition",
+      "category": "global",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "China threatens retaliation as US moves to put a tracker on advanced AI chips",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFV3TWtpMUtBV0ttWkJXSVluLWI5Y3pfUEJLVnF3ampjY01YWFdualFqS19vTDNPelhVWHV3Skh6TzNwRXlockxvaUliM1hSSTlyemt2YnFaSkladEtvUmdzZ2RDVlR4QWJmOTI5VUEtYkR6WFRUN0dzN1NCMWpRLVFoNEdyT1BIRXhxRldwdXQ2bmFnTGJvbllZdmJZckVlVzhGc3Z0Q0VyUTV3WjFET054VzFybTBXYUd3?oc=5",
+          "publisher": "India Sentinels"
+        },
+        {
+          "title": "US Senate Passes Bipartisan Export Controls Targeting China’s AI Capabilities",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtSnJwZEJtMHBselhSSVBJeWtJWTk4QWxOekdzUTk2Q1IyVWNPZ2ZpWUFrclVYQUdUWDJNLUlOQTZHUzJMMDctbDZJaXc3YkYtWGNHR09XbmVJZFc1STdKSmtobGlXc2ptZUt6eDBxRmFqbHVDaG5R?oc=5",
+          "publisher": "Azat TV"
+        },
+        {
+          "title": "China accuses US of 'abusing export controls' in response to proposed chip restrictions",
+          "url": "https://www.msn.com/en-us/news/other/china-accuses-us-of-abusing-export-controls-in-response-to-proposed-chip-restrictions/ar-AA2k4efJ",
+          "publisher": "msn.com"
+        },
+        {
+          "title": "House to take up bills aimed at tightening AI export controls in wake of Nvidia investigations",
+          "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+          "publisher": "cbsnews.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Global",
+        "US-China Geopolitics & A"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T21:37:03.533472+00:00"
+    },
+    {
+      "id": "disp-2026-12-89022",
+      "slug": "europes-ai-sovereignty-push-what-us-technology-companies-nee-1797889022",
+      "title": "Europe’s AI Sovereignty Push: What US Technology Companies Need to Know",
+      "summary": "In June 2026, the European Commission (EC) released its European Technological Sovereignty Package, placing technological sovereignty at the centre of the EU’s digital strategy and identifying reduced .... Additional coverage confirmed by Legal 500.",
+      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "topic_family": "global_eu_ai_act_transatlantic",
+      "category": "global",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Europe’s AI Sovereignty Push: What US Technology Companies Need to Know",
+          "url": "https://www.cooley.com/news/insight/2026/2026-12-16-europes-ai-sovereignty-push-what-us-technology-companies-need-to-know",
+          "publisher": "cooley.com"
+        },
+        {
+          "title": "An Overview Of Transatlantic Cooperation In Competition: Gaps And Bridges",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbS1WYko0eVJhUk1QMkswR3dSQVhmeUtqanVETk13T0dCcVVhaVJtbHc5Zzk1cGdtNW5FY19vRzNyRlVCclB0dmcwVVZ6cTRkRUlBT0pST2xlWk1YMlk3bGhXaF83d1pYVlF0b2J6ZlVFMGJNOGdmWHNpelc2WVFJR25hbTFfUWtFOWdGWGItb3RUSHQ5V0hOazRjc1RlYUVmbmtDdGx4a0VlSVBVU0dvb0hLSUZUc05pSGtpdlQ1WTRkOGtxY0FZSEplaTVxQlB5aUZnekVYVUttdw?oc=5",
+          "publisher": "Legal 500"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Global",
+        "EU-US Transatlantic AI R"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T21:37:02.674704+00:00"
+    },
     {
       "id": "disp-2026-12-87515",
       "slug": "house-dems-urge-jeffries-to-back-ai-select-committee-1797887515",
