@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-21T05:03:16.180543+00:00",
+  "generated_at": "2026-12-21T10:56:24.021220+00:00",
   "stats": {
-    "total_dispatches": 271,
-    "verified_sources_count": 1008,
+    "total_dispatches": 278,
+    "verified_sources_count": 1036,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,300 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-50584",
+      "slug": "four-states-sue-anthropic-openai-and-others-to-halt-high-ris-1797850584",
+      "title": "Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case",
+      "summary": "Kentucky, New Hampshire, New Mexico and Rhode Island say AI developers are building dangerous systems without independent checks. The companies dispute the claims.. Additional coverage confirmed by cbsnews.com.",
+      "implications": "Directly impacts Rhode Island regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "RI",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case",
+          "url": "https://www.forbes.com/sites/anishasircar/2026/12/19/four-states-sue-anthropic-openai-and-others-to-halt-high-risk-ai-heres-the-legal-case/",
+          "publisher": "forbes.com"
+        },
+        {
+          "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety",
+          "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+          "publisher": "cbsnews.com"
+        },
+        {
+          "title": "Sherrill proposes AI safety regulations as other states move to rein in tech companies",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV3I4aE5lNnBMbmtGT0J1ZlF5a1kwQmpndVl2MnZiWF8tRjMyaFdiRmoyVFU3MzRCZFhSMi0tek90MndsR1VjcXdGNVk2SVBCaTVSYnRrWXAzUFB2a3pNaVZmMzhKb0dEdkIxcUdKSzh0QlJpajZpVUtuNm9aWmhueUhtU3g5QlJwQXNtbDZlTWVHd2pVNEdGR1JfVWRQVWw3WjdhV2xndnFNUXRxcElkbUpGQlZvY29Na3NEUFIwWHJraE4wT2c?oc=5",
+          "publisher": "The Jersey Vindicator"
+        },
+        {
+          "title": "Google, Anthropic, OpenAI sued by Republican, Democrat AGs",
+          "url": "https://thehill.com/opinion/lindseys-lens/6288581-attorneys-general-ai-safety-lawsuit/",
+          "publisher": "thehill.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Rhode Island",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T10:56:24.020914+00:00"
+    },
+    {
+      "id": "disp-2026-12-50582",
+      "slug": "us-at-risk-of-crippling-ai-attacks-congressional-panel-told-1797850582",
+      "title": "US at risk of crippling AI attacks, congressional panel told",
+      "summary": "US at risk of crippling AI attacks, congressional panel told Oregon Capital Chronicle. Additional coverage confirmed by yahoo.com.",
+      "implications": "Directly impacts Oregon regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "OR",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "US at risk of crippling AI attacks, congressional panel told",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaF9DVklaSkJZSFNWbjc4aEdOd2M1cnloUlY0bEZ3b3VQQVppME1xSUF2R3FrQVVzNXJDTGRlVmptd1pGYlk0T2lGX3Rsa0xhR2FCWEtZU1FfRHlMdHJWdndEQnNaWDgyYmJTdklkSXZkdDkwQzhwREtQQXlMVnlnYW5PRmwtQUNlbE5TOHY4elRfRmZtanBpcGhrU2lNSGtQbnJoVVNsQzRTQQ?oc=5",
+          "publisher": "Oregon Capital Chronicle"
+        },
+        {
+          "title": "Portland City Council passes temporary moratorium on new AI tools within city government",
+          "url": "https://www.yahoo.com/news/politics/articles/portland-city-council-passes-temporary-024443116.html",
+          "publisher": "yahoo.com"
+        },
+        {
+          "title": "31 States Regulate Election AI, 19 Don’t: What’s Next",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmROdlhaYzBJa1kyQ3F5RlhQd1dWS2lsaVpIQkUyT2FUazlmbjNxOGJoM3c5anlrWndTSVBQcFZ2ekZaTkg2eEs5bHVlQ280NEUwNGFsX01rcWJnckNWMS1tbzZUN2hYaURIMUlSdUhnMGpYdEZwTlFUSHNkTXRQZXZ6ZFhFM0NOZmd4VEhB?oc=5",
+          "publisher": "shattered.io"
+        },
+        {
+          "title": "Western Lawmakers to Advance Data Center Regs",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaThoVTlZMDFJdFZyMnVCUENoS0luSjNsVnh3Y20yb0NGSFNWMmhUS1JhWWxXbmRLakVMZ180TVFFZDcxTTlXNUhBQ0Ffa0pfUGppNkE1YnoyUGFXM2kxaFprcGhocGVFV0tlazVZMURGLWlHUmRmTF9vSFp5Q0NIUVdxeVpaTVE?oc=5",
+          "publisher": "RTO Insider"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Oregon",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T10:56:22.288253+00:00"
+    },
+    {
+      "id": "disp-2026-12-50580",
+      "slug": "chips-export-controls-get-senate-nod-1797850580",
+      "title": "Chips export controls get Senate nod",
+      "summary": "Chips export controls get Senate nod The Economic Times. Additional coverage confirmed by Quiver Quantitative.",
+      "implications": "Directly impacts Oklahoma regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "OK",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Chips export controls get Senate nod",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTUlQeEE2RlBLTE9rUXJWSkpMVDFnOUpMU3l0RldQTWhfQjR0S280Y2hmZlZZRDVhOVJyNXhyTE1lR245UjFtYm04MktkQjRDTW9rSElhZGNxaFVNbDZEVGZFSzVic3ZBMWNaY3FlR1hKV0djei10RWJobTB5LVdYb2VaVTBTSkVPc01DX0QxYVYybXhoMHhtVnp2Yk85QS1pRzJFSTZoeWhMSWZWaE50cE1HNERCZDZVT3pwNGZ1ejJ5Z9IBwgFBVV95cUxPTUlQeEE2RlBLTE9rUXJWSkpMVDFnOUpMU3l0RldQTWhfQjR0S280Y2hmZlZZRDVhOVJyNXhyTE1lR245UjFtYm04MktkQjRDTW9rSElhZGNxaFVNbDZEVGZFSzVic3ZBMWNaY3FlR1hKV0djei10RWJobTB5LVdYb2VaVTBTSkVPc01DX0QxYVYybXhoMHhtVnp2Yk85QS1pRzJFSTZoeWhMSWZWaE50cE1HNERCZDZVT3pwNGZ1ejJ5Zw?oc=5",
+          "publisher": "The Economic Times"
+        },
+        {
+          "title": "Press Release: Josh Brecheen Co-Chairs House Homeland Security Hearing on AI and Cybersecurity",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanVSem1KQ3dFbXZyVTUxcXdubUFJeE5GbXhDRXhvanUtV1haUVp1QldKLWpjYWlScnlzSmJwX1BEQWthOFM1SUZRU1NjZXhOUlpYU3gtUjRueWtaREpLX3FHS1p4cDhTNzBWb1NuYlA4X01lal9TckNTeHpIZWI2QVJtQi1HaFIyakdveGVXNklhT0RERm1VVkwzWVE3ckE3dHRKRW9kOTFWLVFYZkxzMWVfWDF4OWE1U1dZUEdDeXNGSXpmX3AzQw?oc=5",
+          "publisher": "Quiver Quantitative"
+        },
+        {
+          "title": "31 States Regulate Election AI, 19 Don’t: What’s Next",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmROdlhaYzBJa1kyQ3F5RlhQd1dWS2lsaVpIQkUyT2FUazlmbjNxOGJoM3c5anlrWndTSVBQcFZ2ekZaTkg2eEs5bHVlQ280NEUwNGFsX01rcWJnckNWMS1tbzZUN2hYaURIMUlSdUhnMGpYdEZwTlFUSHNkTXRQZXZ6ZFhFM0NOZmd4VEhB?oc=5",
+          "publisher": "shattered.io"
+        },
+        {
+          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdERpOVFzSUJONGZ5amE4cTRmZWsxeWRqTkEzVS1CVW95MTNuR0dxSGxmbElzU3Qwa2JiM0xGenR3cVF4cjVhclN4ZlUxakMtLU53dndHN3RtTDBFYTBsSWhSTVMtdFB4bjhLWW0tbUVHQWV6c2J2WS1IcXh2ZXV0RnJpRDRFWGZCcnE3X016bXBWNkRxbm4xMW56UGhmdTlKUWkyb3lqbVJnd3Q5QVk4WDNzSllzZFpVSVHSAb8BQVVfeXFMTWNYX1NlUzNSNENGb2l4VWxCNWRtbktEbjRwS3IyNkh1U3NXVXRCMDdoZlpPSEI3bzJ6TVgxOVBHODZ5Vmk4S1hxMU16aFd3dHNhaUtlMTVPUHZ6SEl2bVI1T2RfS0ZsemRGa1NoYm9YeWxHU2VzenNaZW1FOXZWY1ZWcGJVU1R4RGlXV3JvUnB5OVZMMEN1SjlYcHRFeWQ0V0lNRmxZQWZMVTFPM2hFY1RjT1IxdHpoSm42RGRyeDg?oc=5",
+          "publisher": "KFOR"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Oklahoma",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T10:56:20.609247+00:00"
+    },
+    {
+      "id": "disp-2026-12-50578",
+      "slug": "americans-see-ai-as-personal-gain-but-societal-risk-1797850578",
+      "title": "Americans See AI as Personal Gain but Societal Risk",
+      "summary": "Americans See AI as Personal Gain but Societal Risk 조선일보. Additional coverage confirmed by Colorado Politics.",
+      "implications": "Directly impacts New Mexico regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NM",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Americans See AI as Personal Gain but Societal Risk",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUkloVnozdjIwNWw0ZWZQNnBDQk0wWkJtM1NLWGdybUE1OURFT0dLNHVoTDJWcmZUeEVPcFhIYmFTNm5ab05Ob1VhckJ4NFk0ZFhLZXVEd1o3b2pmUTIySXBIaHBuLTJPdGxXa2xWZkx1ZlF6aWtrNGZDMXV6b3VENE9FdW50UXM0?oc=5",
+          "publisher": "조선일보"
+        },
+        {
+          "title": "Years in the making, Colorado's landmark AI law to take effect Jan. 1",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGVNUmw5NEwwaEhSYW1RYVdCTUNZWEtGLVhFVEh6NEVYLVVydG1BTU53NHBWc1R3M0ZabmJHY0hUTUNCNzktWE1ibkx4VGVBVGRLYTBxOTh3R0dobXJZRnFJTlVicFZhb0pUbFhZZFV2MHY1amtWZVZFV1RqeTlEQkl1RG9SUkMwVmF2ejA2OEU4dkhFZVJYaUZteG1fekVWTUZ5ZjhnU3hhWGZrMV81YQ?oc=5",
+          "publisher": "Colorado Politics"
+        },
+        {
+          "title": "Sherrill proposes AI safety regulations as other states move to rein in tech companies",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV3I4aE5lNnBMbmtGT0J1ZlF5a1kwQmpndVl2MnZiWF8tRjMyaFdiRmoyVFU3MzRCZFhSMi0tek90MndsR1VjcXdGNVk2SVBCaTVSYnRrWXAzUFB2a3pNaVZmMzhKb0dEdkIxcUdKSzh0QlJpajZpVUtuNm9aWmhueUhtU3g5QlJwQXNtbDZlTWVHd2pVNEdGR1JfVWRQVWw3WjdhV2xndnFNUXRxcElkbUpGQlZvY29Na3NEUFIwWHJraE4wT2c?oc=5",
+          "publisher": "The Jersey Vindicator"
+        },
+        {
+          "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPVEVwTkEzWTJKczhmZjFQU19odkdoYlR4S0h0aTNMZXFaR2x0OHZMZW10NV9Ed2t6LTIwYnFzb1pmdUVIRmhBb083c1plYXJnVXNJeUh2SkxEN2pzMXBTamNMQ1Zsay1jM0hkRjU2ckdVUnlHM3JMaVA3d05UZ1B4TnVvcE9YWV9Gd3dZMTRWRDBYa0ZMLWl5RV90Y21xVzRzUlpWZWRSemNNa2w4Ylh5WXV1azRhd3hjNXFxMW1RYlNlVVJvR3pUb2Yxc05SWkhaNGkyTGlGQXpxbzl5akhfaHdlSHIyU1ZDRDA0N2J0MDBOZmVRZDE3YUVfVlNLU1pqS3JtcllTZ1AwZm55akw2cUlBZlR1dE1q?oc=5",
+          "publisher": "Santa Fe New Mexican"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New Mexico",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T10:56:18.959123+00:00"
+    },
+    {
+      "id": "disp-2026-12-50577",
+      "slug": "in-the-news-today-frankie-valli-dead-at-92-cyber-warnings-ai-1797850577",
+      "title": "In the news today: Frankie Valli dead at 92, cyber warnings, AI phone scams",
+      "summary": "In the news today: Frankie Valli dead at 92, cyber warnings, AI phone scams CFJC Today Kamloops. Additional coverage confirmed by delawareonline.com.",
+      "implications": "Directly impacts New Jersey regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NJ",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "In the news today: Frankie Valli dead at 92, cyber warnings, AI phone scams",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVDl6ZVJZUkpPYWJUS29kdlZLajRGUHZtWFhGWWdER1JMUkV6eUwxT0tYOFBoXy1RM2oxMUdzVTEyeFhHcEZXd2s1R2w2ZUFNa3dYTUxoUDFMV2twblphTmJ6ZzZGdGRReWNKZk11VXZFNS0xU01laExaVXo2aFNoX3JSdndFYTRWajZDWkx2ZFVvQ2lBdkZQUk1mS0xNWHNnVmx3LXE5WXYzQQ?oc=5",
+          "publisher": "CFJC Today Kamloops"
+        },
+        {
+          "title": "Voting rights, death penalty among Delaware's first bills for 2027",
+          "url": "https://www.delawareonline.com/story/news/politics/2026/12/21/delaware-house-prefiles-bills-on-ai-chatbots-voting-and-equal-rights/93282839007/",
+          "publisher": "delawareonline.com"
+        },
+        {
+          "title": "US Senate passes AI chip export controls amid Nvidia scrutiny, heads to House",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONS0xaTFPbEJ4eVZudFpmVUZyMHRlZ0lhazRTYk96X25leWo0dTlTcDRCNmFuY2p2RVVyZFJhRk5SOGVJcUNVc1JSMlNtUkdaajYtMXBSQV91R2xxYlVmU3FMYUloYVRiWGtiZnVFbmVYN1JCSmI0QXI3cEpTRDlsbjBDcHNOVkFSazFhS0xlSkpnNmdHZjFKRUtlUHdTVDFZeHVwQk1SSkYxUy1DbEp3WnVPMzNrU2FPUnfSAbYBQVVfeXFMTXVSUkF1aERZdnZ0V0o1cFlMWkh2SWNIQkVSOW1sRHQ3d3RaeE1GdHNzSW14T0x6ZWVoZTJ4QVRLVmsxOVByQ29fYWlBTlBzZlBYM1VLUkQ2S0VhV0ZTSlFEZzVpNUZ6a29ybjdraV9yX3FrWkVJaWoyMzZ2TFJQcjlDS3ZBdlF6VFBFbWR4aGNlcEhUalRxVk5EdkpLSk1GTVZ2TUtRZHZ5S1BablhtTk91UW9IS0E?oc=5",
+          "publisher": "The News International"
+        },
+        {
+          "title": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUZHVk5nUktVUWZ0QWpyWV82cFphUEJZbldKM3lXUTVjakl4RFJKSnhiRHBVaHRvZ1llQVhZTzVPelhGWTlPSGRqbkdGTXdFRjdvdFJ3ZU92NHlFcWNETy1pcnZvd05LSGh3NVc0azUwSFB6QkxDVnpKek5QVTI0dEhGZlRJbjRz?oc=5",
+          "publisher": "Newsweek"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New Jersey",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T10:56:17.328847+00:00"
+    },
+    {
+      "id": "disp-2026-12-50575",
+      "slug": "many-americans-balk-at-ai-in-a-new-poll-timothe-chalamet-is--1797850575",
+      "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+      "summary": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them KPCW. Additional coverage confirmed by The Jersey Vindicator.",
+      "implications": "Directly impacts New Hampshire regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NH",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTUZWTHE4RXY3aE50UTlnTm85VGRmX1owVkM5UEZXNzBNanhlYWc3YzBieThqRmNIOTNzd3d0RmNFcWNfQ05MUVFUY2NqeHJTbHJDQWlJM21GVU9iNVdzUkRNb2RfMzhDSW50RC1KcXpoV1ZRcGJXZEFZNHRCbExQNGNtU1NHZmpib1lLdTJyY09EZjRkWUNxX0M5WEZnY0dWZjVxcmIyYXEwUldXVFlsQzFlTlkzRlR4UFk4TUxrdDA?oc=5",
+          "publisher": "KPCW"
+        },
+        {
+          "title": "Sherrill proposes AI safety regulations as other states move to rein in tech companies",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV3I4aE5lNnBMbmtGT0J1ZlF5a1kwQmpndVl2MnZiWF8tRjMyaFdiRmoyVFU3MzRCZFhSMi0tek90MndsR1VjcXdGNVk2SVBCaTVSYnRrWXAzUFB2a3pNaVZmMzhKb0dEdkIxcUdKSzh0QlJpajZpVUtuNm9aWmhueUhtU3g5QlJwQXNtbDZlTWVHd2pVNEdGR1JfVWRQVWw3WjdhV2xndnFNUXRxcElkbUpGQlZvY29Na3NEUFIwWHJraE4wT2c?oc=5",
+          "publisher": "The Jersey Vindicator"
+        },
+        {
+          "title": "New Mexico leads lawsuit against major AI companies for developing ‘high-risk’ models",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS1dpbG5PMGNJTVRvNWlxc2s0Rml2WG5PRWJTX3pRMHg0bFo5WDZ0eW9VaFl4U1RVYkdXVzhaMG0wc2Q0eFdkT0g1dWpTQjBwSm5RNzlEa241SGZkaWdXZUg5djZCU3VJUGU3el9FS2JTRUNFc3g5Y2EzOHF4REU0QkpVRTJXUkpZWDltTDFZMEk2cTVmb0RVYzJsT0VvYndhU1AxN2JNaW1FcW5tdzFUYzl6WXkzeDlBZ2hhVVh3?oc=5",
+          "publisher": "News From The States"
+        },
+        {
+          "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeGNXQkRRYlpuV0hXYlhqdEN5c0JfS2JyZTFLaVdTWWp5MGlTSkYxYzE1RFFiVk9zMTRFbUd1SWNtYWt2b0FJdVpBVEhsM1FTN1luaXRqNkhtTlRxcGxWWlRIWkltMXNTV0JfakJJWUNBOGhuOUpKZHhlUUxJS08ydVBjT0dXTGNhN3dycHpXSFBDRGtwV3V0SDZ3bHdrZTBmampxZ3o2WnNSUnJlWmh0S2hnZWhmbVNhQUN2bkgxaXRCNC14RGRhZVBQREUtSDFn0gHkAUFVX3lxTE5Wbm1LeHpmREdybW9IWkc4OElBQXFVNm5USnlxRG1UVnowUHBKQzlNNjdTdEtNUW1Fb1IydnNON0FkMWZGTjM1ZkUzYkVZV080OXNfY2Q1X1pyaHg2VVMtb2E0enJEb1dhWnN3Tk1JTFEydlVlaGRUS0VUekt0SEY0NHFjUmdqNFBqYThZWDVlV0YyTjI3RVRQR3JGZ3FJTng2OEVJUjVqYXVTQVFvUEk5SmROY0N2YkwxVjF0VGlBclBKYmhFbWVwTGZzR2oyS2pCOWFKMWlWQkpiSkZ1b0xwR2JqNg?oc=5",
+          "publisher": "Alaska's News Source"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New Hampshire",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T10:56:15.620040+00:00"
+    },
+    {
+      "id": "disp-2026-12-50572",
+      "slug": "millions-bet-on-south-dakota-election-contests-in-2026-throu-1797850572",
+      "title": "Millions bet on South Dakota election contests in 2026 through prediction markets",
+      "summary": "Millions bet on South Dakota election contests in 2026 through prediction markets NewsBreak: Local News & Alerts. Additional coverage confirmed by South Dakota Searchlight.",
+      "implications": "Directly impacts North Dakota regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "ND",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Millions bet on South Dakota election contests in 2026 through prediction markets",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeHFpVVdoMmlvOHVGN1Z3TlFsYmR4UVpoTFhPTnFYSjZLU3ZWMVNHbVg2bW1PTVNTcVNQaDJrQlhZbUZPQjQ5MlNpVTlMVHc1S0xNbldWSHhnalVONnhqODg1a1lfYkRZTmpOVEJ4V053ZG9KRGh1THkweEVxYjJZejQ3V0IwU285ZkNzQnJWTG9Cd1dZc2U3WVZtejFZaVViUUtDeE5mZFdHd3NHd3FoVmFQVlloazJiUEFYaEQzV2Uxbjg3QWdGekRPbHgzTVM0LWZYRGhXeXRPUjhPUVYwWW9oRFA5WWF4bmc?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "AI, license-plate readers, open meetings among topics for state attorney general’s 2027 legislation",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRERfTnVzMWFzNVVmZHZPWEUyWE45bzl5RGpjdTl0b3VpdTZIaEU0Qm5tclFHR3RQZEc3SGNCZXJiZlpLOG5xMDI0ZThMd0RWVS1yWllUampxTjNXQkhJMDhZT2lrd3Eta3JHLXppTlNrN3BzaFlZanRhREN5ckRDTFo5WDRlYW5odmlHVmNrZjFRQXZkWG1YbjRRN3JuVFpILVVJcTgyQ1pSQWxFMkpaVEQ5czZsNk1GcnV0eGRRcW1KcU95Q1YyWnZlQ21aOG0xTnduX1RKQkJyMXc?oc=5",
+          "publisher": "South Dakota Searchlight"
+        },
+        {
+          "title": "Data center tax breaks face repeal as lawmakers cite voter anger",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOanJWaU5xeGwwcy10Ulh6T3k0U0l5WUVEc1NFYy16a21QVVlkS2hxNjlWYTdvbXE5Uk01N0RqN3V1c3RrQ2x0dXgwZm8yTE94Y1QyclRlRDJPLVZkQUZKYUNJS21YamNkRE04dDd0RTFtWXFQVUJZV05VNFdvQm9KWGFqc1FiempRa0t6UkNPVW5PM0l0QkxNSFVwcDRISGthcl9LT3dkLVBwS2kzSVE?oc=5",
+          "publisher": "Florida Politics"
+        },
+        {
+          "title": "Congressional votes Dec. 11-17, 2026",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWEZsLU9sbzZIU0RaWHFQaUNHQ3FrZHlMdTVzSURiNTBNclU2SHEzcDI0dlhMV1gzclROZE42Zzk1UGJXdEtOaEhZUDMyR2VWMEg2b3NXNHI1UFFVNEw4ZmxZc0tMZDhrNkV6WjJpNmlKbE9MTU9JRnVPTWE3bGdLaGhhQkE?oc=5",
+          "publisher": "seMissourian"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "North Dakota",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-21T10:56:12.398525+00:00"
+    },
     {
       "id": "disp-2026-12-29396",
       "slug": "business-demands-answers-on-cheap-chinese-ai-models-1797829396",
