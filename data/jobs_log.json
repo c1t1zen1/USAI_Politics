@@ -2,6 +2,86 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-22T02:46:25.036242+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Data Center Developers Bet Texas Democrats Won’t Derail Them",
+      "details": {
+        "slug": "data-center-developers-bet-texas-democrats-wont-derail-them-1797907585",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T02:46:23.273115+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns",
+      "details": {
+        "slug": "thousands-of-kaiser-nurses-across-california-begin-48-hour-s-1797907583",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T02:46:21.454400+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: UH Mānoa wins $4.7M NSF grant to create AI disaster tool",
+      "details": {
+        "slug": "uh-mnoa-wins-47m-nsf-grant-to-create-ai-disaster-tool-1797907581",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T02:46:14.534368+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: CBIA Adds Technology Policy Advocate",
+      "details": {
+        "slug": "cbia-adds-technology-policy-advocate-1797907574",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T02:46:12.836555+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Fairbanks school district begins work on AI policy with community conversation",
+      "details": {
+        "slug": "fairbanks-school-district-begins-work-on-ai-policy-with-comm-1797907572",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T02:46:10.942605+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Bernie Sanders Questions Big Tech’s Role In Regulating Advanced Artificial Intelligence",
+      "details": {
+        "slug": "bernie-sanders-questions-big-techs-role-in-regulating-advanc-1797907570",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T02:46:09.238252+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Trump Suggests Building Data Centers in Few Remaining Red States",
+      "details": {
+        "slug": "trump-suggests-building-data-centers-in-few-remaining-red-st-1797907569",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T02:46:07.489068+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AP News in Brief at 9:04 p.m. EST",
+      "details": {
+        "slug": "ap-news-in-brief-at-904-pm-est-1797907567",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-21T21:37:05.590276+00:00",
       "status": "SUCCESS",
       "topic_id": "global_nato_defense_ai_doctrine",
@@ -1892,84 +1972,6 @@
       "message": "Published dispatch: Massachusetts Teachers Union Calls for Temporary AI Ban",
       "details": {
         "slug": "massachusetts-teachers-union-calls-for-temporary-ai-ban-1796835294",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-09T16:54:52.690904+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Slotkin Forces Democratic Caucus Vote on Joint AI Safety Committee Proposal",
-      "details": {
-        "slug": "slotkin-forces-democratic-caucus-vote-on-joint-ai-safety-com-1796835292",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-09T16:54:50.862391+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Poll shows undecided voters hold key in KY Democratic governor primary",
-      "details": {
-        "slug": "poll-shows-undecided-voters-hold-key-in-ky-democratic-govern-1796835290",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-09T16:54:49.194079+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Oura Receives $2 Million From ARPA-H to Build AI Tool That Detects Worsening Heart Failure",
-      "details": {
-        "slug": "oura-receives-2-million-from-arpa-h-to-build-ai-tool-that-de-1796835289",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-09T16:54:47.539592+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: California lawmakers propose sweeping new safeguards for advanced AI systems",
-      "details": {
-        "slug": "california-lawmakers-propose-sweeping-new-safeguards-for-adv-1796835287",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-09T16:54:45.794552+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: ID sources not AI-politics related",
-      "details": {
-        "state": "ID"
-      }
-    },
-    {
-      "timestamp": "2026-12-09T16:54:44.061790+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: CA lawmakers unveil more than a dozen AI bills on first day of legislative session",
-      "details": {
-        "slug": "ca-lawmakers-unveil-more-than-a-dozen-ai-bills-on-first-day--1796835284",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-09T16:54:42.409658+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: AL sources not AI-politics related",
-      "details": {
-        "state": "AL"
-      }
-    },
-    {
-      "timestamp": "2026-12-09T11:09:05.602165+00:00",
-      "status": "SUCCESS",
-      "topic_id": "super_pacs_tech_lobbying",
-      "message": "Published dispatch: The AI Industry Is Using AIPAC’s Playbook To Court Democrats",
-      "details": {
-        "slug": "the-ai-industry-is-using-aipacs-playbook-to-court-democrats-1796814545",
         "model": "Deterministic Multi-Source Engine"
       }
     }
