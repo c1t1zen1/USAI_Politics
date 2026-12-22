@@ -2,6 +2,86 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-22T10:32:40.705237+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: LETTER: Congress can’t let Big Tech police itself",
+      "details": {
+        "slug": "letter-congress-cant-let-big-tech-police-itself-1797935560",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T10:32:39.004125+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+      "details": {
+        "slug": "house-passes-bill-to-tighten-ai-export-controls-in-aftermath-1797935558",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T10:32:37.301527+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
+      "details": {
+        "slug": "watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of--1797935557",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T10:32:35.596429+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: House Democrats release principles for regulating AI",
+      "details": {
+        "slug": "house-democrats-release-principles-for-regulating-ai-1797935555",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T10:32:33.874853+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Kansas declares disaster in response to AI-powered cyberattack",
+      "details": {
+        "slug": "kansas-declares-disaster-in-response-to-ai-powered-cyberatta-1797935553",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T10:32:32.198172+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Senate Passes College Sports Overhaul and Surveillance Extension, Fails to Advance Defense Bill",
+      "details": {
+        "slug": "senate-passes-college-sports-overhaul-and-surveillance-exten-1797935552",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T10:32:30.490443+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "details": {
+        "slug": "us-congress-passes-ai-chip-export-restrictions-in-wake-of-nv-1797935550",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T10:32:28.862043+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability",
+      "details": {
+        "slug": "new-jersey-governor-unveils-ai-safety-framework-with-focus-o-1797935548",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-22T03:12:33.785998+00:00",
       "status": "SUCCESS",
       "topic_id": "washington_ai_politics",
@@ -1893,85 +1973,6 @@
       "message": "Published dispatch: Commentary: The new SD Legislature may feel more kindly toward large data centers. That should co...",
       "details": {
         "slug": "commentary-the-new-sd-legislature-may-feel-more-kindly-towar-1796888499",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-10T07:41:36.061371+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Italy urges firms to map encryption systems as AI, quantum threats grow",
-      "details": {
-        "slug": "italy-urges-firms-to-map-encryption-systems-as-ai-quantum-th-1796888496",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-10T07:41:31.486419+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: GOP’s pro-AI stance may have cost it up to 12 House seats: Report",
-      "details": {
-        "slug": "gops-pro-ai-stance-may-have-cost-it-up-to-12-house-seats-rep-1796888491",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-10T07:41:29.793267+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Hawley Data Center Moratorium Bill: 5 Conditions",
-      "details": {
-        "slug": "hawley-data-center-moratorium-bill-5-conditions-1796888489",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-10T07:41:28.158973+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Charlie James Discusses White House Fencing, Minnesota Funeral and AI Warnings on Radio",
-      "details": {
-        "slug": "charlie-james-discusses-white-house-fencing-minnesota-funera-1796888488",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-10T07:41:26.559732+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Winthrop council updates town’s AI use policy",
-      "details": {
-        "slug": "winthrop-council-updates-towns-ai-use-policy-1796888486",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-10T07:41:24.933582+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: ID sources not AI-politics related",
-      "details": {
-        "state": "ID"
-      }
-    },
-    {
-      "timestamp": "2026-12-10T07:41:23.365378+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Hawley bill would pause new AI data centers for one year pending guardrails",
-      "details": {
-        "slug": "hawley-bill-would-pause-new-ai-data-centers-for-one-year-pen-1796888483",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-10T02:55:46.543683+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_policy_wi",
-      "message": "Published dispatch: Assembly Democrats Kill GOAT Committee, Add Climate and AI Committees",
-      "details": {
-        "slug": "assembly-democrats-kill-goat-committee-add-climate-and-ai-co-1796871346",
         "model": "Deterministic Multi-Source Engine"
       }
     }
