@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-22T11:16:04.758773+00:00",
+  "generated_at": "2026-12-22T19:03:32.733245+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1120,
@@ -63,6 +63,90 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-66212",
+      "slug": "brazil-delays-artificial-intelligence-bill-until-february-as-1797966212",
+      "title": "Brazil delays artificial intelligence bill until February as copyright and oversight talks reopen",
+      "summary": "Brazil delays artificial intelligence bill until February as copyright and oversight talks reopen www.razonysaber.com. Additional coverage confirmed by The Financial Express.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_copyright_culture",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Brazil delays artificial intelligence bill until February as copyright and oversight talks reopen",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdzE1Zm9ES3k1TkhxM2QwUUdVREVUSHZSZWxWNmZ0ek9JY251d0NHVlZ0QUNjQkFfTDFOc3hLSmFHLWdpcG5welY0TWM5YTVwTVdJeEdKSU4xa1ZDYXJaU0dnWW9OMHJVb2tDcXY5dGdrZnFRcmdadGt2QW40WDdyajRKWC00dzVtcXc1T20za2szTHhVV2pKUjJvOGszR0UtMmRWcWZRNFdSZDA?oc=5",
+          "publisher": "www.razonysaber.com"
+        },
+        {
+          "title": "Trump gets power to pick the US Copyright Office chief: what it means for AI",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTS10REdLTy1UU3RMMDByRkRTNGl3X2FEamhWcDNaRkJyRnRtckdCYTdzLS13MDd0MHEyeUw1eW10UWJGejJpYklRVFIxV01OUTRRQ2Qzd3hKTHpZTVVyTWNudWt5ZkFHa25mcUxaOHFsQXNsWUJxcG9ncWtLU1JOUVlkNlhQUTA4aHVFRDNlYjBMSFVxZ2ZqYXhvRW9yNVptRnZmRzBLS3dRS05MTzZKSE45TW9ZS1h0c3oxN2JTTTU4QWxINWltcjk4RVNsX3FFS2fSAdgBQVVfeXFMTjViVDFBZkFGZGszdVdlM1ZFZFdnTVNIWm11TkhXRzZObmV6QlR6aTFKTnRQazB4TmNXbEdodTM3ak1ieTMxZ1FObHJWU2ViVG4zMWpnU19tZm5WX2RVUHJxTC1FQWpleEZKSll4b2lqYnN1Q0FLWmRidGNFWU82U3lfLXBHZ0FvenZUc3Uzb1ZmandKOEs2RFJuWmtXcm5oc0pENHltRDk0SklPMjBPcnNvV283Q25iRVo1WnpGZzhFT2x1R0tFVU1uQ01PZnlCVVFnZGRBOFhK?oc=5",
+          "publisher": "The Financial Express"
+        },
+        {
+          "title": "Congress Hands Trump Power Over Copyright Office, Igniting AI Fight",
+          "url": "https://hoodline.com/2026/12/congress-hands-trump-power-over-copyright-office-igniting-ai-fight/",
+          "publisher": "hoodline.com"
+        },
+        {
+          "title": "New York Times Strikes AI Licensing Deal With Google as Copyright Battle With OpenAI Continues",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMEhaYWN5eWtpRlEwOV9ORGUtekczLVVhYkdhTjluTUIwSWsyNjFDT3BfWVR0OGk1ZHhleW1wYk9PZFhiNGZCWEl1U05XYWI3eDh1T0NjUUd1eVliM254Q0VPT0dDaXRrVWwtOGp5Vm8yYkhYdUpoQmFlZUg0RXdvM0gxb3FyZnNrdmJjaUozazZac3BtRHRuWGdCWEQ3b0dmSDhIU0dR?oc=5",
+          "publisher": "Law Commentary"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Copyright, Music & Cu"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T19:03:32.732904+00:00"
+    },
+    {
+      "id": "disp-2026-12-66211",
+      "slug": "new-2027-illinois-laws-address-e-bike-regulation-fair-ticket-1797966211",
+      "title": "New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, ...",
+      "summary": "New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, AI safety, healthcare, insurance ABC7 Chicago. Additional coverage confirmed by Cureus.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_healthcare_biopolitics",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, AI safety, healthcare, insurance",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVDN2aFZfRVVVNGFubzFuM0tjbW56aEFxRFc2UnZYWkx4OFJLZWc1NFhPRDM1bVdnRjNUSW12NHJYRHUtbkxxdTZkNi1ISkRBdGJRTlhITGl3RmVJZ0RYUlcyZVMwTVdVYmZmQi0xdG44dllDY3daUnRQUDRQZWhBdU96V2g2b3dZamlpSm1NWVF3UEU3TUxvZklwWk5wYjNlcWUxT1RVenloMFQ1bjB6RUlySHZ3S0ZaQm5vc2N5M1p3ZngzWThFWEIxUk1sZkdpaWZ6ZXNZcVh1N2pJR2xCZHBYSE1kQUJTU1pIa2h6Q2IteTTSAfgBQVVfeXFMTjBwSGdPZ0N0M1AtS2VzbVI5MHhmQVdKR2Q1UG94Y1lpMU1KYVJQTmVrbjJlWXRNSTRxZGpXTE9YOXA2enJqMFZHaFh1TF8zSHVEVTJRY3ZjYWV0SnlJNmpDR3A4VXQtUHVIS0FGdmQ1S2pzUEtqTy1WRUozOXlMbWxGX3ZzRzA5VFcyMTdROWI1SmZzLTNIMFRPWUNZRlpWZTVXZktfSTVxb0Y5d2d0ZHN2M01IWHhOSmJCYm1rMm1ibjdZRDdoNUZXUGFQdzB4QURfRVE2NnotSmJuclozSmJVcUh0VDJ0YW1wWERPT2VzU250bWRqWW0?oc=5",
+          "publisher": "ABC7 Chicago"
+        },
+        {
+          "title": "Reimagining Omnichannel Medical Affairs: Artificial Intelligence, Governance, and Selected US and EU Regulatory Perspectives",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTGx3Qk1UUVB3US1rcXdjZGNQS1V6QTNTVVUzYmpPVmtOVEoxdU5mQVc2ZlkzLUtoQ2VFMnhzS2pyVmFHaktxdi1kdHFfWkU5YzY5US11X1UwcEdaMWtncVZzY1Z5Q29CYklEMUxXajE4UEFyXzM4RzNsekRYZnRfeDdHTl9YY1ZtU0JiaEFGWG05bUoyalEwV2lkcUViaGpQZktBQ2FmclJpY0tlLTZwUTd5T0lXTnVmZ2pET1ZKSFVkTElSdy11d2xfbkpyaXhWN3piSnNtakg5eG5XX05JeWcwWTRRVE5Ia0tZeE5oVjZaR09Fa2dROUU5Q0NaVndCQkhwc1BUdVY2dHc?oc=5",
+          "publisher": "Cureus"
+        },
+        {
+          "title": "Legal eagles forecast 5 ‘likely’ developments in healthcare AI regulation, legislation in 2027",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWJuN05GNVhCWjh4TmNPMWZaQnJqTnZseS14UlBTdFNyN1ktbU5hdDlUNGstU1lvSnlMdDVoRHlHYmludXhmUU1FRVBjVjc1cHkzd3RVaGp1YW1ScWs2SE50a1lMWmZoT1c5SmtnTUh3c1MtUmJsSm0yVURlQlY5c3Naa3JvS3J4ZzRGX3RaVFA0ZDJoWlRkaEViSXdaaW9hakxleHFUODY?oc=5",
+          "publisher": "HealthExec"
+        },
+        {
+          "title": "Rethinking Device Regulation for the AI Era: Key Takeaways from the FDA–MDIC Regulatory Science Public Meeting",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTEYyN2pMdkRaVVpqVlVqZklRdDVjT19RM1NMaERLLXdyeHRvTC1NNjRsVXcyTmlzQ3VlcnNLdktjSThDLUxLeFpRbXkxVERvSXBRREhuRENoVl9EMjlkR2RWS05vb0lmSU1JTVQyT2sxc0JlbWN4akVHeE1keGxoV3lsNHVqR3oyTVVfNzFFcTk3Z2EzVEhxdlo3Um94MUtkcHkzaFo5cTdYeEdBYTdGY0F0QjQwalhtTURaMU5vQmZPREZBTlA2UUZGOU42S2h3S3hRcUtB?oc=5",
+          "publisher": "Food and Drug Law Institute (FDLI)"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Healthcare Policy & B"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T19:03:31.225655+00:00"
+    },
     {
       "id": "disp-2026-12-38164",
       "slug": "factbox-ai-giants-seek-to-shape-us-rules-ahead-of-democratic-1797938164",
@@ -12178,90 +12262,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-04T23:00:04.649885+00:00"
-    },
-    {
-      "id": "disp-2026-12-21603",
-      "slug": "federal-judge-suspends-part-of-michigan-money-out-of-politic-1796421603",
-      "title": "Federal judge suspends part of Michigan ‘money out of politics’ law",
-      "summary": "Federal judge suspends part of Michigan ‘money out of politics’ law News-Times. Additional coverage confirmed by Yahoo.",
-      "implications": "Directly impacts Michigan regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "MI",
-      "topic_family": "state_policy_mi",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Federal judge suspends part of Michigan ‘money out of politics’ law",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbzRyUElRZ0JoalNiY2ZNbEZONmFoZmJKT0FEZ1lfN1lfUXFxUEZKLWFQcXhzOElETGoxSF9fTElvc1ZhQndwV3BrTHRwXzRGMlc4T01WSnhuLWpPYUJxZ3VUR0htTXZLVXdacEpsMDBOV1ZzSzB1bm5vMFhqWWRYbXUtdndKSk5CSGJ1dTdZb3RsU20yUWRRaTRyaXVlUQ?oc=5",
-          "publisher": "News-Times"
-        },
-        {
-          "title": "Federal judge temporarily blocks part of Michigan Proposal 2 after Mackinac Center lawsuit",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPenAtc1JScFZrbFFaSlVCejBqb0VuTDB4Z01pV0VoWE0wcFdocFJmOTJhT0VqNTZJX1pNTmNHeTU0SERzRVVkUGdTQXI4S0lsNmlONUk2UFZ5MHNTS0tNS21HZHYxOU5xa3pDaW5mTGdrN3RjeWhRc0ktNF9DZnkwbU9NYnpHd2MzaVZLSTVfR0RCWE13N0xtQndfbVp0UQ?oc=5",
-          "publisher": "Yahoo"
-        },
-        {
-          "title": "Judge temporarily blocks Proposal 2 enforcement against Mackinac Center",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPci15b0trRG1uOEFVbVNZQWJ5cjkwWl83SDhNbS1xNmdRcU9RVk5kdzdfdHlaUHQ4UWRCLXhQRm5IYm82bnY3dUllV21JODRmMWZOY0F6dThieUlxYlJNNnhwR21fUUdhbVA3OUpWU3BHcmNEZ2dwclBqYmlvUC1HLUdHN2ZBbVoyb0NPcEkzVFBzbnNsTjJEcmRMT1RGTkF0QnR2MHIybWM1MXE3bjR1UnVhTkRXQWlxSS1mNkJwOHU2TVBybVlsamNLa3hHbGtfdmM4bTVWYlQ1SFVXRDg1R0Zn?oc=5",
-          "publisher": "WJRT ABC12"
-        },
-        {
-          "title": "Federal judge temporarily blocks part of Michigan Prop 2 campaign finance law",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc2NwU0lmNHU2UGpfU09wZ0YycmRMQm9vQjRCWC1MRjJXSjVpdHkwdzNSV0RwTncyaHlKM0V5ajNyMTBubkN4TjczTWE4YjNvMXVtQ2pKbWM1d0tObUhhZWpjSDkxWWJyRF9MaG1nelQ0VXN4Y0dNa0JqQTJIMGd6eHZ2VWdWcWRzUy1kbUVad0w4QjM1S3o3bGRnaFgtdEI5MUo1Z19XNEJyZ2xkbzFTS3RIb05rUDhGLWNyb1MyNHdScHFQeGNTMzRKWQ?oc=5",
-          "publisher": "ClickOnDetroit | WDIV Local 4"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Michigan",
-        "State Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-04T22:00:03.773443+00:00"
-    },
-    {
-      "id": "disp-2026-12-18002",
-      "slug": "the-hidden-environmental-cost-of-ai-data-centers-1796418002",
-      "title": "The hidden environmental cost of AI data centers",
-      "summary": "The hidden environmental cost of AI data centers DW.com. Additional coverage confirmed by Wisevoter.",
-      "implications": "Directly impacts Virginia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "VA",
-      "topic_family": "data_center_energy_politics",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "The hidden environmental cost of AI data centers",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUpYbjhCemF4MnFWUVZVY1BoSlIzZGhaMFhoaW5lX01rek9Oc0otYWZhcW0zenZHRWpISjNVUTlONncxSVNRR0pfUE5aZmZpcl9NRjJsRW5TMmZWOTJ5RDEtREdhZndkdWliVU1BN3VuNlhHWjdXS01QX2ZTMWhiS0txaExpclNJ0gGIAUFVX3lxTE14UGg0b2FyUW5pVW1PNF9LYnlkVVhIVElxeHE2bzVwazQ0ZVZGUkRFRHcwcFlZVGx5OWVMTnRwdGlVMThpRkRzd2FzMGZQajNid09wVmxITUwtRjNrVVppaFc5Z2ZuVXk4TnN3aVZIckN5aUFXN3RyV1Z5NHBZWU5YcWVwdURoUGE?oc=5",
-          "publisher": "DW.com"
-        },
-        {
-          "title": "Voters Approve Limits on Local Data Centers",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFZ2ZXp6b3lWQ3E5ZmJUZ1JKc3lfZnZ1S0J5YjV4eXgzV1hqY08yYVM2WHlsMTdZRE5rLWEwXzREc3RJVXd0azBEZ09TYm1ZdFo4ZW8tSS10amhtNmF5OWNuRVN5MkdDRXAyWjI5Y1ZMSEgycGJhSGFQRFFEbjBZMy1RTHZyYjk2?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "U.Va.’s Data Center Opinion Monitor examines widespread opposition to data center development",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcThRekxTUnNtTjM2VU5WczhzMjJuYkNha0FDcmFieUJEWU1LZVIzRm1qbS1jcm5VWTQyVVJzN3NCVllSamdIQ01kMzFVcEVuQTJSY2Zrb09JcFFJM3NORnlmeWhEY2pZamJuUVBLblNiVVFPQ29MVkpoSDhDaU8teUNSOWZNLXkwRVVYaDJUOHh4Z2FRRVVYb0w3YmlLQjY4MUptb0puTGZGSXVjTngtZHBxLTVBVjBycHdxU0IxYmYyZnJLLUxZa3NneGs1M2psSlE?oc=5",
-          "publisher": "The Cavalier Daily"
-        },
-        {
-          "title": "American Voters Redrew The Data Center Map. Where Does $5T Go Now?",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTklfRHlaemZrTGMxemVBM05UWEhSU2ZUVEV4eDd0ZUo3cGZFYzJtTUZXOG50WGR4Z01MS3dWam9GOVVydUNSSVdaN2JxWU1aOFUtUXJmVGNjQ29CN0M3cVhFZjY1MjBKTU5PZUx6ZmNha3UyVF9YYVZocVFkOGJGMnViZGFGWFhqcXpXVVh3MXY1c2xpbnpmajhuY1I3UWNfX3VMbkJsTmZWVzFDOTNnZHJ6WW9iRGJBRnlveHY0ejN1eDdoYlV2RHFiOW4wTi1pYUJLcUFLR2I?oc=5",
-          "publisher": "Bisnow"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Virginia",
-        "Data Center Politics"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-04T21:00:02.600336+00:00"
     }
   ]
 }

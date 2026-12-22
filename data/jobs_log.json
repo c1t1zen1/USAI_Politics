@@ -2,6 +2,33 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-22T19:03:33.065101+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_copyright_culture",
+      "message": "Published dispatch: Brazil delays artificial intelligence bill until February as copyright and oversight talks reopen",
+      "details": {
+        "slug": "brazil-delays-artificial-intelligence-bill-until-february-as-1797966212",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T19:03:32.066638+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "ai_antitrust_market_power",
+      "message": "Sources not AI-politics related",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-22T19:03:31.241163+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_healthcare_biopolitics",
+      "message": "Published dispatch: New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, ...",
+      "details": {
+        "slug": "new-2027-illinois-laws-address-e-bike-regulation-fair-ticket-1797966211",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-22T11:16:04.781783+00:00",
       "status": "SUCCESS",
       "topic_id": "tennessee_ai_politics",
@@ -1944,35 +1971,6 @@
       "message": "Published dispatch: After first ‘true AI election,’ a critical 2027 lies ahead for the tech",
       "details": {
         "slug": "after-first-true-ai-election-a-critical-2027-lies-ahead-for--1796956964",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T02:42:42.806639+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: NE sources not AI-politics related",
-      "details": {
-        "state": "NE"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T02:42:41.163877+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: At least 17 state unemployment systems hit by AI cyberattacks",
-      "details": {
-        "slug": "at-least-17-state-unemployment-systems-hit-by-ai-cyberattack-1796956961",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-10T17:59:24.579759+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_ags_antitrust_ai",
-      "message": "Published dispatch: Implications of Multistate Opposition to Character.AI’s Sale of User Chat Data in Bankruptcy",
-      "details": {
-        "slug": "implications-of-multistate-opposition-to-characterais-sale-o-1796925564",
         "model": "Deterministic Multi-Source Engine"
       }
     }
