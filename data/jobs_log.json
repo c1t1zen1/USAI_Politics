@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-22T11:16:04.781783+00:00",
+      "status": "SUCCESS",
+      "topic_id": "tennessee_ai_politics",
+      "message": "Published dispatch: Factbox-AI Giants Seek to Shape US Rules Ahead of Democratic Takeover of Congress",
+      "details": {
+        "slug": "factbox-ai-giants-seek-to-shape-us-rules-ahead-of-democratic-1797938164",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T11:16:03.164609+00:00",
+      "status": "SUCCESS",
+      "topic_id": "utah_ai_policy",
+      "message": "Published dispatch: Rep. Blake Moore wants Congress to ban AI chatbots from children's toys",
+      "details": {
+        "slug": "rep-blake-moore-wants-congress-to-ban-ai-chatbots-from-child-1797938163",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T11:16:02.656745+00:00",
+      "status": "SUCCESS",
+      "topic_id": "maryland_ai_politics",
+      "message": "Published dispatch: AI giants seek to shape US rules ahead of Democratic takeover of Congress",
+      "details": {
+        "slug": "ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeove-1797938162",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-22T10:32:40.705237+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1943,36 +1973,6 @@
       "message": "Published dispatch: Implications of Multistate Opposition to Character.AI’s Sale of User Chat Data in Bankruptcy",
       "details": {
         "slug": "implications-of-multistate-opposition-to-characterais-sale-o-1796925564",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-10T17:59:24.033911+00:00",
-      "status": "SUCCESS",
-      "topic_id": "defense_pentagon_ai",
-      "message": "Published dispatch: Hegseth Says Pentagon Is Applying Lessons From Ukraine’s Battlefield Experience to Accelerate Aut...",
-      "details": {
-        "slug": "hegseth-says-pentagon-is-applying-lessons-from-ukraines-batt-1796925564",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-10T17:59:23.395152+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_policy_az",
-      "message": "Published dispatch: NGA urges governors to plan now for AI job disruption",
-      "details": {
-        "slug": "nga-urges-governors-to-plan-now-for-ai-job-disruption-1796925563",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-10T07:41:39.073977+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Commentary: The new SD Legislature may feel more kindly toward large data centers. That should co...",
-      "details": {
-        "slug": "commentary-the-new-sd-legislature-may-feel-more-kindly-towar-1796888499",
         "model": "Deterministic Multi-Source Engine"
       }
     }

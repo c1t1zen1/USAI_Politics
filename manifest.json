@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-22T10:32:40.697590+00:00",
+  "generated_at": "2026-12-22T11:16:04.758773+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1120,
@@ -63,6 +63,122 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-38164",
+      "slug": "factbox-ai-giants-seek-to-shape-us-rules-ahead-of-democratic-1797938164",
+      "title": "Factbox-AI Giants Seek to Shape US Rules Ahead of Democratic Takeover of Congress",
+      "summary": "Factbox-AI Giants Seek to Shape US Rules Ahead of Democratic Takeover of Congress U.S. News & World Report. Additional coverage confirmed by NBC News.",
+      "implications": "Directly impacts Tennessee regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "TN",
+      "topic_family": "tennessee_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Factbox-AI Giants Seek to Shape US Rules Ahead of Democratic Takeover of Congress",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTHlDU0hOdUx2dm42M0hkMDJMdHdDeGpuWE4xRnROMTBPd3EwOHVTdmhVUmxEdmJxSW5iWFJTOFJzV2tYNm5VRldwRnNJbzJ1elZEN0FWbW1IdkE4M2dmRWJ0cjR4NmE0TXN4cUZMV2xGd25VSF9KUkgwbWgxdkR5RjVNX1ZjMjhfdXlZemMybUtsSkJDVkxDTVh5bF9SVmpuUlg4a1dOQm9ia0p4dTYtZS1VNGxrSFVOeUl0WFlWQ0QtX1dwQmkxdXZfNEpyZFZFblM3bQ?oc=5",
+          "publisher": "U.S. News & World Report"
+        },
+        {
+          "title": "Voters outline their hopes and fears about AI in new focus groups",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeTJoVEwydjdnY21hZlBTaU1LSEd3aFc1VTZ0NXpSX3Q1Sm9hNmJkc1VEWlFqaExIQ3UxenQtakxGNXJBbzkzMVprRzM0a1FwbEhqQktvcHhZM09LUGpzbTREZnRMSGREUXE2Zm1iOVBCMDJsb042QkRQTmVDYkJGQzFJTEUtV3Q1a2tiQlpvcUNoUnNHLTczdE1iemhUdTN0YWZwMVhXQQ?oc=5",
+          "publisher": "NBC News"
+        },
+        {
+          "title": "Nvidia’s Political Problems Complicate a Drive to Make AI a Commodity",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYjBqSTMyOUVuVHdyNGtWaWdvLV8tSV9lMk41NjIzcURwU2FXOVNWTkFrT2hSVlRZRVZoOHhpQTcwUWxZTkdSTHZ3N3pqbVhCbk0ydVhkcVpQTXNGdzNUVHV0MjNKVnVqN2xkcG5zU0RGX0tCZWI4dlVfSmVYRWg5aHFwTkpWTC1TLWFMY1BLRk9hLWU2QVp0Z0x2Vkd5TGQ1Y3h1TlhJcEFnOXJuejNDTEdzRnlQNy12M2t3TjJKR19LTHpRM2FpcmNVMzdTQXc?oc=5",
+          "publisher": "GV Wire"
+        },
+        {
+          "title": "AI is making people unsure if politics posts are real or not",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNGFSS25saWpjT29aYmZkVEp0Sko4Wm15Wjk4YjNlZU9lWmhpaDl2YVhqYVZhNTFrMnczb1NRZlVXVU81cDh2eGNKenBhU1phbHlqUHlMWWk4SGhEZlBZRG00NFo1d2VtNWZadEM3M0VLT2dXQkNmWUlfbEVJTnJKVUhKQmtnVVFuZFBKTUxuZklRMDF5cTJZ?oc=5",
+          "publisher": "Yahoo"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Tennessee",
+        "Tennessee ELVIS Act & Me"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T11:16:04.758424+00:00"
+    },
+    {
+      "id": "disp-2026-12-38163",
+      "slug": "rep-blake-moore-wants-congress-to-ban-ai-chatbots-from-child-1797938163",
+      "title": "Rep. Blake Moore wants Congress to ban AI chatbots from children's toys",
+      "summary": "Rep. Blake Moore wants Congress to ban AI chatbots from children's toys KSL News. Additional coverage confirmed by Inside Privacy.",
+      "implications": "Directly impacts Utah regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "UT",
+      "topic_family": "utah_ai_policy",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Rep. Blake Moore wants Congress to ban AI chatbots from children's toys",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTHJUajdqV0dSMFZYS21hMU54OWd2NVp3M2QtbHVNRDNpcjhXUDFCdkh6QTU5OEJqQnNSSHBYQ1FzekJaNnRaUkxqUlFtU2VWUUlUNGppc3N3T2F2MTQxVDFDSFJqVXpNS2tmWEpYSWhkeXEyLXVaVlRhM2ZqZjFlTzc2bU1EdFhIcG1UOFFZMkFQeUV1a2xYdG9MMkFYazhFNS0zX0p0akZMQQ?oc=5",
+          "publisher": "KSL News"
+        },
+        {
+          "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb1RlSF9fQkRsUEQ3eXJfLTRPSXhCWEZXQ2RxRDdubFlFYlF2ZGY2a29keEdIUkQwYmswVzRoRFhGSlhWdEtRLTdsNGtiQWVVc3ljczdiNGtNN0dPUE9qRGRGMkNlWlFvb0E2SWF4UmRodmV1a2MyMklSRkVXRnJrNlFuTnpBQVNSN2FrZEFUVTBNUmZKOThXa21ZRkxYSXlGOUlnbzdtbUpvaXpnQ09NbTVDN1AyNjVvWUc5Q01yRHNEczg?oc=5",
+          "publisher": "Inside Privacy"
+        },
+        {
+          "title": "AGs Demand XAI Do More To Stop Grok Deepfakes",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUE5T0xBOWpPdWhvYWFVTmVqMWRzWUFlZlptSVNvRjBXb1lZYkNRV1VXNmt5cjl5VDczYy03ZG5hb1RIQkZNT3dKellTZjFURmNBalFMVlJpUWRnR2NuMWIzMzlndk8xSi03OEpSZWNJeW9ybmhlVEk3ZDNvYXBOb3M0SWl2emZyMzBURVk3MW5NTzlxVmhoblVZTGpQaUpydXJ6dDBzVVRaanZZ?oc=5",
+          "publisher": "Legal 500"
+        },
+        {
+          "title": "From Pilot to Practice: 2026 State and Federal Health AI Policy Year in Review",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSnFwV1BCUTliVnBab0Y1MXNiU3d3MW5lc01JaUxmU0FuWWN0TUZJWXNfcVRTdTJ6Z0RqbGEtY3YydmpQTG1WaW04REIycmhYdDgzVTA4cmpmaUF2YWdiWjlWYTVtNjVQdGc4Sjl0YVVpTUtNcUhwR25CTFNmMnIzYXRFeUx0bFdjSU1sLWRYN3BWQkNMR1RLMjB1QnoydU01UHhtLUx2RjFCaXlvYk9aa0Y4OXdPc2RUeUFrUk5ZdHh0NmpvS2c?oc=5",
+          "publisher": "Manatt, Phelps & Phillips, LLP"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Utah",
+        "Utah AI Policy Act & Gov"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T11:16:03.140996+00:00"
+    },
+    {
+      "id": "disp-2026-12-38162",
+      "slug": "ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeove-1797938162",
+      "title": "AI giants seek to shape US rules ahead of Democratic takeover of Congress",
+      "summary": "WASHINGTON - Microsoft (MSFT.O), opens new tab, Anthropic (ANT.O), opens new tab, OpenAI, Meta (META.O), opens new tab and Google (GOOGL.O), opens new tab are proposing several ways to regulate AI in .... Additional coverage confirmed by baltimoresun.com.",
+      "implications": "Directly impacts Maryland regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MD",
+      "topic_family": "maryland_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI giants seek to shape US rules ahead of Democratic takeover of Congress",
+          "url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
+          "publisher": "reuters.com"
+        },
+        {
+          "title": "Can Democrats, Trump find common ground on artificial intelligence regulation?",
+          "url": "https://www.baltimoresun.com/2026/12/18/can-democrats-trump-find-common-ground-on-artificial-intelligence-regulation/",
+          "publisher": "baltimoresun.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Maryland",
+        "Maryland AI Policy & Cyb"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T11:16:02.631216+00:00"
+    },
     {
       "id": "disp-2026-12-35560",
       "slug": "letter-congress-cant-let-big-tech-police-itself-1797935560",
@@ -12146,122 +12262,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-04T21:00:02.600336+00:00"
-    },
-    {
-      "id": "disp-2026-12-14408",
-      "slug": "the-tiktok-watchdogs-giving-candidates-a-report-card-on-thei-1796414408",
-      "title": "The TikTok Watchdogs Giving Candidates a Report Card on Their Corporate Ties",
-      "summary": "The TikTok Watchdogs Giving Candidates a Report Card on Their Corporate Ties The New York Times. Additional coverage confirmed by OpenSecrets.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "super_pacs_tech_lobbying",
-      "category": "campaigns",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "The TikTok Watchdogs Giving Candidates a Report Card on Their Corporate Ties",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVUVIeU1HYU15emdDT25Qdnd0T1hEU2dmenMwczFsbHU0Z0M3TzNfNHdqclRrRGtWbm9wN3BWZ0VrM2R1RElCYU4wb3RlUkIwdXRYQkFJQk9PbTlJeFFBb3ZaVUlvWm5RdkMxOFpMZk1Wd3JzbFpPTV9JaDdyMW0wXzQ1QWdhNm9xVXVyZHc1eHFiM1U?oc=5",
-          "publisher": "The New York Times"
-        },
-        {
-          "title": "AI defense startups, chasing Pentagon deals, surge lobbying 60%",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejZfYVF5TzlmcFFxekZaalVwcHJ0aFpkbG5kc0hIbk52QXM3SG1PLXcxakd6dVF6UmhMcS1jUUczcHl4SV9NTFowRzdkTXY3OHpTYXZ6STRtYjBhMmRWMVJ0czlvb01FVVIwbmd2S285Zm1rWkhLNlIzV3hGUkFncnFrc3BXSl8wQkVYdXQwQXBwc0NrdENlYklRZ21jZ2RRVXJMajA2T0lZVDRJYWNXSnFOS24?oc=5",
-          "publisher": "OpenSecrets"
-        },
-        {
-          "title": "US-Israel Military Integration: 2027 NDAA and AIPAC",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhRjhZRm04bzdJSnhtVS1tenFqSnpjUkVCc0VXZ0dGWjg4Smp1RnFwZFdCdHhSNW1qSi1VY05veDUyWHdkUWl0MXkzay00TTBXZk5BZElzanJVUkpYaDBVZHBQUmwxUUk?oc=5",
-          "publisher": "Sherafy.com"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "Tech Super PACs & AI"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-04T20:00:08.460096+00:00"
-    },
-    {
-      "id": "disp-2026-12-10802",
-      "slug": "why-ohios-political-deepfake-bill-would-go-beyond-existing-c-1796410802",
-      "title": "Why Ohio’s political deepfake bill would go beyond existing campaign advertising rules",
-      "summary": "Why Ohio’s political deepfake bill would go beyond existing campaign advertising rules Cleveland.com. Additional coverage confirmed by Wisevoter.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "fec_political_ads",
-      "category": "campaigns",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Why Ohio’s political deepfake bill would go beyond existing campaign advertising rules",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbnhfWnZJbnI3dTAwTUhmM3dKOXZya09ndGh5TFZ1bUR3aVRLSkpQZVVCWmJTc0ozcVZySERIdnUwMDhjb1RHcGQydVNLZUlQWjBzZDZ6VW5feHg3MC1DdzcxLUM0WnB6djd3RWlkeTB2UVRfLW9qNkRNQjNGeFVwUm1FVVFfejBqcERZMmJGSXpuUm1MLU1YN0ROQTZSTm82R0FVWnVxT2RWSjhfUU9SMjkzYjJBbnBiZFc5QkxCLUx4VV9lUEVSeF9B?oc=5",
-          "publisher": "Cleveland.com"
-        },
-        {
-          "title": "Ethics Commission to Weigh AI Ad Labels Thursday",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTDdtVXZ1TjlUZmhLNjJmUXhKellTck1JYnI5X2FiRlJaV0hxUm5xcjBjelktemp1ZjMtRW9WNGl3M1RFUHRGMUc4Mzl6dHU1TGtrcVNDSGRnTXE4SmwwTzRNWlZfaFkwSUkzWG9IRk04VlVMR1VTZzd0MW4tQlo2ZzJNLXdTenc1U0dFNTRCLVpKdEZ2cW9BT3czVQ?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "Policy Backgrounder: 2027 Outlook: Democracy, Trust, and Free Enterprise",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa3FuckdrWjdCOF83X1lDXzZNRGlzclRfS3RGdzBvZGRkcHlhU3lDUXg5NTRBVm1YeVc3djdmZzFFLWNPdjgyMTJpbnhZT0dGTG5wb1V0aGhwZHFfV1E1WlZncVVaTllvSmVKakpxZGxFal83YmJxU1VZV1JmZG5jSWdsc1Z1S2V5REhYaFpOeGVZenlUWl9tR3RhSnpsYVl1YmZGWmpvV0MxOVJTcnRoag?oc=5",
-          "publisher": "The Conference Board"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "FEC & Campaign Finan"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-04T19:00:02.627242+00:00"
-    },
-    {
-      "id": "disp-2026-12-07203",
-      "slug": "beyond-nvidia-democrats-set-their-sights-on-preventing-ais-w-1796407203",
-      "title": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms",
-      "summary": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms The Oakland Press. Additional coverage confirmed by WRAL.",
-      "implications": "Directly impacts Texas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "TX",
-      "topic_family": "texas_ai_politics",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZG9vNEZyaDYwSXlBc0x1eFp2cEtPSEdTUmE2U1hSMWF5bzdPZHpDbjdqc0FYTG5hWVFaOWUzX3ptRk4xOHZwWFUyLWtSZHdaLU14R1c2dWhFbk4xZkhJNFUxQjF5aEktUWtIUG5PUzhNS1dGSC14Y0g0QUNxMHprZmp1SmZsYnlCY2YtVg?oc=5",
-          "publisher": "The Oakland Press"
-        },
-        {
-          "title": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQekt1Vnd5eGFXc3k0VXVpQUV2Yi12cVZ3V0VXby1IaXJfWVlWYzdxUXZZQUFFOEVoWTM4dzRwSTMxZUF6dW45a0Z3V0dnUHhiVnJmWEtHbmZBUjZ3ZmdWY0x1TS1YX1lyaG8wcUtJb2ItY0FiaFczckpXSHhNUjExZktkUmtjZ2lVWTBUeU01UWt6Q1AxVlUwLXhPeFF1a003ME4zT2FySWVkc2c?oc=5",
-          "publisher": "WRAL"
-        },
-        {
-          "title": "Nvidia faces only more scrutiny after CEO Jensen Huang's bruising week in Washington",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMW53MjlHcm1ucWdHNEVxUjdQVFdFZjhQSWZ5YWltU2xCY0RzUEt4X21FWGZ1aG5OMzhDZkNDWVpMcmdTRkdWTVpVdzFSaTl3TldYNG4yX2NxWGl3UHlvQWNCaVFlLTVzRUpOdlV6S2xTeUYyaDNBSkg2M3N0SG9jUHBkUHM4c0ZYV2tBSGVHUWF5cWVOZTUyOWE5MVhuMklMeGlCT3Q1S3BxZVNKNDFrM2ZkWE1ud0dZQ2xvbU5Dc041RHNiYlhN?oc=5",
-          "publisher": "The Washington Post"
-        },
-        {
-          "title": "King Charles III and tech leaders unveil principles to head off 'existential risks' of AI",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOG1HaU03ZmVTa1g5OUNYVDM2NmJiZ0pHcFVldW5MbXFWeHdBTW8wQVk1clE5RG1weFRKSVhYZDJkNWVYLVZ6aWRZd3Y4bWttc2szQzY3OHVLZHU5VHVobTdmRnB2M1BBNjBvMXBqODRFZXc1c3ZjVVU3ZzFUUllDZ2JnSGwxelRQVktaU3RvYWwxSEE?oc=5",
-          "publisher": "Yahoo"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Texas",
-        "Texas AI Legislation"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-04T18:00:03.508426+00:00"
     }
   ]
 }
