@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-22T19:29:20.351208+00:00",
+  "generated_at": "2026-12-22T23:46:15.786266+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1118,
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-83175",
+      "slug": "artificial-intelligence-and-the-restructuring-of-news-jr-in--1797983175",
+      "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
+      "summary": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua The Journalist's Resource. Additional coverage confirmed by Florida Politics.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_culture_entertainment",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDMxa1BVVF9jdnZTa3NfejRzZUNPNHRqQVk4UVVkay1HNGFHaEVOY0NzQUxVZTBHeDdYYzhsYkF2OEVBaDZlcTRxUHpydUNiMU1EUWpjWmNTRTRpQmZmVlBUV0J2cTZLLU5jVUpZQ1pDdEJMR2dNcGx0UktUX0thYmM4SG1xVjVoQUxKTUg4NTJIVTBRY0pudkhEamVVLXpzLXo4Vg?oc=5",
+          "publisher": "The Journalist's Resource"
+        },
+        {
+          "title": "artificial intelligence glasses AI glasses",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNnJSWTNkVk9hVFRSZlVUX3JyYk1tOTZ6NTlGS19PbHVFTXhpZ3JBSU1FYjNBeDZUdGczVERHem9SWFZDWHFEdzV1NUpxNklzd00zdmE3V1B0T3pURzFsZFpjM2Vkck5wR1hZQW9TZTM2NjJhRFViaG1WbXk4Q0VhNDkzdUpIQUxSLWp2dFdYT29lX2dWa2U0OTBrZVRISGd6RXVUUVVZalhqUUxrV3ZvcDlaNGhfTGxSdWdXZ1ZsZ1Iyb2lsZWp0aDFvTFF1eHBteXctdkRBUHByOG1KUDNfcUo2TS1KWmdLT2RkZ3JLSU13ckN0YWlaWTNpRnU5TWlld3B2QUhPV25kR0V5eWZRME0zOV8?oc=5",
+          "publisher": "Florida Politics"
+        },
+        {
+          "title": "Government probes risks of AI-powered toys after reports of sexual, harmful responses",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3Q1NFlIVmFMTGNsTGVtR2Y4TERsRUxCRTRqdU5CRkZLY2p3c3FBSDlqbzhnTlh5ZVlGRlJiZHJUVzFVMnM4R2RmMk5IYzU3OHlUdjNsY1JpMy1HY29sb3pNS1dMdmk4a1Y5QjRyWnlMZUV0UFNBcHNVTFBQcGx1MDZINl93S1d2SnVvVEN3bFYzeEJsWWE2cHN3c0dGUmtPLXhuYg?oc=5",
+          "publisher": "NL Times"
+        },
+        {
+          "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IRzRsUDNZQlNXTXM4R3ZDR2lZMm0yQW9UVnd5RU9SVXkwdEZpdFJhT1BOSFk4MjlPNjhobmFiaVVqcWxKRzNtdDh2NU4tRzF0bDJMRW9DQm9tMTQ1NERqZjZYblhFNHFYMjRsZ1EtWGtkaXhOXzk1bQ?oc=5",
+          "publisher": "Daily Herald"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Culture"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T23:46:15.785939+00:00"
+    },
+    {
+      "id": "disp-2026-12-83174",
+      "slug": "artificial-intelligence-glasses-ai-glasses-1797983174",
+      "title": "artificial intelligence glasses AI glasses",
+      "summary": "artificial intelligence glasses AI glasses Florida Politics. Additional coverage confirmed by The Journalist's Resource.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "social_media_algorithm_politics",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "artificial intelligence glasses AI glasses",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNnJSWTNkVk9hVFRSZlVUX3JyYk1tOTZ6NTlGS19PbHVFTXhpZ3JBSU1FYjNBeDZUdGczVERHem9SWFZDWHFEdzV1NUpxNklzd00zdmE3V1B0T3pURzFsZFpjM2Vkck5wR1hZQW9TZTM2NjJhRFViaG1WbXk4Q0VhNDkzdUpIQUxSLWp2dFdYT29lX2dWa2U0OTBrZVRISGd6RXVUUVVZalhqUUxrV3ZvcDlaNGhfTGxSdWdXZ1ZsZ1Iyb2lsZWp0aDFvTFF1eHBteXctdkRBUHByOG1KUDNfcUo2TS1KWmdLT2RkZ3JLSU13ckN0YWlaWTNpRnU5TWlld3B2QUhPV25kR0V5eWZRME0zOV8?oc=5",
+          "publisher": "Florida Politics"
+        },
+        {
+          "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDMxa1BVVF9jdnZTa3NfejRzZUNPNHRqQVk4UVVkay1HNGFHaEVOY0NzQUxVZTBHeDdYYzhsYkF2OEVBaDZlcTRxUHpydUNiMU1EUWpjWmNTRTRpQmZmVlBUV0J2cTZLLU5jVUpZQ1pDdEJMR2dNcGx0UktUX0thYmM4SG1xVjVoQUxKTUg4NTJIVTBRY0pudkhEamVVLXpzLXo4Vg?oc=5",
+          "publisher": "The Journalist's Resource"
+        },
+        {
+          "title": "Government probes risks of AI-powered toys after reports of sexual, harmful responses",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3Q1NFlIVmFMTGNsTGVtR2Y4TERsRUxCRTRqdU5CRkZLY2p3c3FBSDlqbzhnTlh5ZVlGRlJiZHJUVzFVMnM4R2RmMk5IYzU3OHlUdjNsY1JpMy1HY29sb3pNS1dMdmk4a1Y5QjRyWnlMZUV0UFNBcHNVTFBQcGx1MDZINl93S1d2SnVvVEN3bFYzeEJsWWE2cHN3c0dGUmtPLXhuYg?oc=5",
+          "publisher": "NL Times"
+        },
+        {
+          "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IRzRsUDNZQlNXTXM4R3ZDR2lZMm0yQW9UVnd5RU9SVXkwdEZpdFJhT1BOSFk4MjlPNjhobmFiaVVqcWxKRzNtdDh2NU4tRzF0bDJMRW9DQm9tMTQ1NERqZjZYblhFNHFYMjRsZ1EtWGtkaXhOXzk1bQ?oc=5",
+          "publisher": "Daily Herald"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Algorithmic Feeds & Sect"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T23:46:14.576227+00:00"
+    },
+    {
+      "id": "disp-2026-12-83172",
+      "slug": "the-nuclear-option-growing-commercial-insurance-activity-in--1797983172",
+      "title": "The Nuclear Option: Growing Commercial Insurance Activity in an AI-Adjacent Field",
+      "summary": "The Nuclear Option: Growing Commercial Insurance Activity in an AI-Adjacent Field Hunton Andrews Kurth LLP. Additional coverage confirmed by Politico.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_energy_grid_politics",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "The Nuclear Option: Growing Commercial Insurance Activity in an AI-Adjacent Field",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd1V4a3dsVzFadHZHa0hfNUhPT0xSYjN4dEgwSUxsd2hUR3M0dlhnUDE0V3dCR25ydkRHWTluRld3WlBLYUttV0l0VzdpWG1valFERkJ4Mk9jVU5uNk55QkRiTFhGUjVNdlExR0JuOTlGOEN1YmxuSEhFZ2ZIcTRtN3VONjg1a0VKdDhza3dUaDJsMjc3aWRwcE9BNEd1XzNPTHVwWVV6ay01SlZ2Qmc2WQ?oc=5",
+          "publisher": "Hunton Andrews Kurth LLP"
+        },
+        {
+          "title": "How AI could save CCS",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1dCdG9RTjJ2TFJoVkMzRTlNR01YSWx3TC1zb0lsOGpodlpwMGFMZ2FFM2Z3WnZJZEt0YTdycERheDVwUnVQNXdsSGw4SHZGYmNsZE9oTGo5cldjZzBuZHNKZk9FRnV2Y1AtcGEwTmk0NHFhSnhHb3c0T1Jia1V2S29VckhjZE14T184TngyVFhPSVU1a1dzdg?oc=5",
+          "publisher": "Politico"
+        },
+        {
+          "title": "New Data Center Load Saving All Customers' Rates? CenterPoint Energy Sees $5B Possible in South Texas",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHJsWWg1SUx3X0Ftbm43UllQb2JGRjl1NjFSdHQ4dGxYMGRfR1EtVldWSFdyTmVpR29kSGFtQmh1Z0Z5aFNScGl2NW4wRmg2aUREaUUzcVd0RTRqY3p5eHh3MndXanJCcVJDR09JM1BBU0x1ZVNvUW5hTkhQb2JoLTduWlFVdzY3VDN5Q2lWR1BUUkZjdUhIbTZpUEZuRXIzcEpDREJkNVFRdENOU2NEQVVqc0NxMlRaajU3UExyZ2taZw?oc=5",
+          "publisher": "POWER Magazine"
+        },
+        {
+          "title": "How much power and water does AI use: New York lawmaker wants mandatory reporting",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcHZ0QWs3LTNPWEVfMDlFOVluUWNpdjcwS3c1OFIzVWRRVUY0ZGpxNkVXN1BFSXZmS0F1V1poSmpvVndZbDNpbkRZaV9mTFFiSDcxNjJHVHhVTGdHMWg2ZWhBUnhIVmNESEZJMHVIMlF4LW1TLThCQkFvTVRnQ2dDZEQzQTBoREsxNi1OODR2SkIyTmUwUVhvdmY2WjM4WWRieWRrOVRINDhqYndLQWVOay0wWGRzVWM?oc=5",
+          "publisher": "Fingerlakes1.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Energy Demand & Natio"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T23:46:12.774571+00:00"
+    },
     {
       "id": "disp-2026-12-67760",
       "slug": "5-state-ai-laws-to-watch-in-2027-1797967760",
@@ -12126,132 +12252,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-05T09:00:06.851183+00:00"
-    },
-    {
-      "id": "disp-2026-12-57614",
-      "slug": "the-first-ai-generated-movie-hits-theaters-1796457614",
-      "title": "The first AI-generated movie hits theaters",
-      "summary": "The first AI-generated movie hits theaters voz.us. Additional coverage confirmed by Los Angeles Times.",
-      "implications": "Directly impacts Colorado regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "CO",
-      "topic_family": "colorado_ai_act",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "The first AI-generated movie hits theaters",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ1FnMkF5TlQ1YXUyblc5MlFLTmlDa2l4U3B0c2ZMX0dNQTd4UTNMdzgxbnZYRVZ3cG9QMHFxZndzUmdjY3B2YXB0TkN2ME1kaE45MGFNYXh3OERvVFN3S1JVLUFZYzVWUHlHdVM3Mjl2S3ZiaXduLUhnVi0wY2MtWF94ZTBCZ19FQWZvRjQ4V2V2SnBuWkh0TlI5NXgzNlE2OW1LRVd6YlVsdGVUNU92NWQwS0V3VWl5Z0xWNmNDUDNpUTZfMTNGMjlmWFNWWDk0WDlF?oc=5",
-          "publisher": "voz.us"
-        },
-        {
-          "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in House interview",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ2NWemZXT3I3bEdJTEJJeGxtWm5GU0dPSTBMNHhqUmtTQlRnTzlKUXRGUFEyX3hKNTRxUmVYMWtUUzFsczdfNFZEVVlhSUI1dEVpdFloZm1Da0hTYS1IbzVwcjZET2l0R2hIY214dC12Y1dzeVNhMEk3alhnNGY0Nkt0WGpzYVl1ZHpfMENYRzRpYzZPamdQSkxDcUQ5SVZ4aGtzSVdVQXpsSVR5R0NXXzdPMTFaVDFmYmp0S1pNWVBYX3RFWG5QM2RyWWdJTkJQQ2dma1I1aUNKUjVOWHpn?oc=5",
-          "publisher": "Los Angeles Times"
-        },
-        {
-          "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZ0NHcnBWTFFqbHdOMG1DY1VTakM1YUhZamEyQ044YVNsQkpfZmVfVnRldkx0NkNxY1c3Ml80TFB3Y1hnR1JfTEgtdXVRWDY4cHdRVWhkSlZUZXZkMFhGblNDTUx4T2lKVVppRFljWlRkMWUzS2RRZlNha0dpRWxCb09nVFhlbHh5ZXlEMFN5NGtkWVF5cXdySDNfdlJvQTJGWklRWHZCMzExWjJmc3h3bVBmUmFaTzg2aFFvZXFYWnZjTXZOU1A5Z09WblZoRW55VUpIR3NFQm9zVF9mUkhCSTZTNnQ?oc=5",
-          "publisher": "ClickOnDetroit | WDIV Local 4"
-        },
-        {
-          "title": "Book Talk | Silicon Empires: The US–China Struggle Over the Future of Artificial Intelligence",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlY4dDhoR0JOZzB2c0dFMUNyUjR4UkRiU1JBZTdVSUgzSFpKdWpLUVdBUU0yVjlYSGRSLThuNGRiUl9kaWU4UlUtRGRaS05OcmU5b3B2QVRyMWVuSzVTaUZWd3RRTjhsLWFjQUsyZ1oyYmEtZGw4dkhoRExQZ2VaRUxlcjFkMElxM0FsbDJiSVV1VmdCM3RtelN3Qm53MG94MmlBRTJDMUNVZWFGTzJSU0NGT0NWcVhjZFdHSVJR?oc=5",
-          "publisher": "Quincy Institute for Responsible Statecraft"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Colorado",
-        "Colorado Landmark Co"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-05T08:00:14.311136+00:00"
-    },
-    {
-      "id": "disp-2026-12-54004",
-      "slug": "the-first-ai-generated-movie-hits-theaters-1796454004",
-      "title": "The first AI-generated movie hits theaters",
-      "summary": "The first AI-generated movie hits theaters voz.us. Additional coverage confirmed by Los Angeles Times.",
-      "implications": "Directly impacts Florida regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "FL",
-      "topic_family": "florida_ai_legislation",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "The first AI-generated movie hits theaters",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ1FnMkF5TlQ1YXUyblc5MlFLTmlDa2l4U3B0c2ZMX0dNQTd4UTNMdzgxbnZYRVZ3cG9QMHFxZndzUmdjY3B2YXB0TkN2ME1kaE45MGFNYXh3OERvVFN3S1JVLUFZYzVWUHlHdVM3Mjl2S3ZiaXduLUhnVi0wY2MtWF94ZTBCZ19FQWZvRjQ4V2V2SnBuWkh0TlI5NXgzNlE2OW1LRVd6YlVsdGVUNU92NWQwS0V3VWl5Z0xWNmNDUDNpUTZfMTNGMjlmWFNWWDk0WDlF?oc=5",
-          "publisher": "voz.us"
-        },
-        {
-          "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in House interview",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ2NWemZXT3I3bEdJTEJJeGxtWm5GU0dPSTBMNHhqUmtTQlRnTzlKUXRGUFEyX3hKNTRxUmVYMWtUUzFsczdfNFZEVVlhSUI1dEVpdFloZm1Da0hTYS1IbzVwcjZET2l0R2hIY214dC12Y1dzeVNhMEk3alhnNGY0Nkt0WGpzYVl1ZHpfMENYRzRpYzZPamdQSkxDcUQ5SVZ4aGtzSVdVQXpsSVR5R0NXXzdPMTFaVDFmYmp0S1pNWVBYX3RFWG5QM2RyWWdJTkJQQ2dma1I1aUNKUjVOWHpn?oc=5",
-          "publisher": "Los Angeles Times"
-        },
-        {
-          "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZ0NHcnBWTFFqbHdOMG1DY1VTakM1YUhZamEyQ044YVNsQkpfZmVfVnRldkx0NkNxY1c3Ml80TFB3Y1hnR1JfTEgtdXVRWDY4cHdRVWhkSlZUZXZkMFhGblNDTUx4T2lKVVppRFljWlRkMWUzS2RRZlNha0dpRWxCb09nVFhlbHh5ZXlEMFN5NGtkWVF5cXdySDNfdlJvQTJGWklRWHZCMzExWjJmc3h3bVBmUmFaTzg2aFFvZXFYWnZjTXZOU1A5Z09WblZoRW55VUpIR3NFQm9zVF9mUkhCSTZTNnQ?oc=5",
-          "publisher": "ClickOnDetroit | WDIV Local 4"
-        },
-        {
-          "title": "Book Talk | Silicon Empires: The US–China Struggle Over the Future of Artificial Intelligence",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlY4dDhoR0JOZzB2c0dFMUNyUjR4UkRiU1JBZTdVSUgzSFpKdWpLUVdBUU0yVjlYSGRSLThuNGRiUl9kaWU4UlUtRGRaS05OcmU5b3B2QVRyMWVuSzVTaUZWd3RRTjhsLWFjQUsyZ1oyYmEtZGw4dkhoRExQZ2VaRUxlcjFkMElxM0FsbDJiSVV1VmdCM3RtelN3Qm53MG94MmlBRTJDMUNVZWFGTzJSU0NGT0NWcVhjZFdHSVJR?oc=5",
-          "publisher": "Quincy Institute for Responsible Statecraft"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Florida",
-        "Florida AI Laws & Ca"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-05T07:00:04.620524+00:00"
-    },
-    {
-      "id": "disp-2026-12-50407",
-      "slug": "the-first-ai-generated-movie-hits-theaters-1796450407",
-      "title": "The first AI-generated movie hits theaters",
-      "summary": "The first AI-generated movie hits theaters voz.us. Additional coverage confirmed by ClickOnDetroit | WDIV Local 4.",
-      "implications": "Directly impacts New York regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "NY",
-      "topic_family": "new_york_state_ai",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "The first AI-generated movie hits theaters",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ1FnMkF5TlQ1YXUyblc5MlFLTmlDa2l4U3B0c2ZMX0dNQTd4UTNMdzgxbnZYRVZ3cG9QMHFxZndzUmdjY3B2YXB0TkN2ME1kaE45MGFNYXh3OERvVFN3S1JVLUFZYzVWUHlHdVM3Mjl2S3ZiaXduLUhnVi0wY2MtWF94ZTBCZ19FQWZvRjQ4V2V2SnBuWkh0TlI5NXgzNlE2OW1LRVd6YlVsdGVUNU92NWQwS0V3VWl5Z0xWNmNDUDNpUTZfMTNGMjlmWFNWWDk0WDlF?oc=5",
-          "publisher": "voz.us"
-        },
-        {
-          "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZ0NHcnBWTFFqbHdOMG1DY1VTakM1YUhZamEyQ044YVNsQkpfZmVfVnRldkx0NkNxY1c3Ml80TFB3Y1hnR1JfTEgtdXVRWDY4cHdRVWhkSlZUZXZkMFhGblNDTUx4T2lKVVppRFljWlRkMWUzS2RRZlNha0dpRWxCb09nVFhlbHh5ZXlEMFN5NGtkWVF5cXdySDNfdlJvQTJGWklRWHZCMzExWjJmc3h3bVBmUmFaTzg2aFFvZXFYWnZjTXZOU1A5Z09WblZoRW55VUpIR3NFQm9zVF9mUkhCSTZTNnQ?oc=5",
-          "publisher": "ClickOnDetroit | WDIV Local 4"
-        },
-        {
-          "title": "Book Talk | Silicon Empires: The US–China Struggle Over the Future of Artificial Intelligence",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlY4dDhoR0JOZzB2c0dFMUNyUjR4UkRiU1JBZTdVSUgzSFpKdWpLUVdBUU0yVjlYSGRSLThuNGRiUl9kaWU4UlUtRGRaS05OcmU5b3B2QVRyMWVuSzVTaUZWd3RRTjhsLWFjQUsyZ1oyYmEtZGw4dkhoRExQZ2VaRUxlcjFkMElxM0FsbDJiSVV1VmdCM3RtelN3Qm53MG94MmlBRTJDMUNVZWFGTzJSU0NGT0NWcVhjZFdHSVJR?oc=5",
-          "publisher": "Quincy Institute for Responsible Statecraft"
-        },
-        {
-          "title": "After Huang’s Hill grilling, Trump touts AI at Phoenix chip plant",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVYtSHdOUnoxakx1dmRVVDl4YS0zWC1icjFyZUFLOEVXWWExUjhwRDJ0MTZEZnlCeHJ3MWJqc1cweEh1dzVDRkJPMTFqQVc4blVMRjBrQTZPbVdSejUtckEzVW5Ea3ExdkptdDZiQU80bkdCSFdqTE1UeFVodENjczBPU2Jna1FObFZIb2lPS2J6UG9pYkZrc0J2cEJ1NEk?oc=5",
-          "publisher": "Roll Call"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "New York",
-        "New York State AI Po"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-05T06:00:07.092469+00:00"
     }
   ]
 }
