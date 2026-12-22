@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-21T21:37:05.567396+00:00",
+  "generated_at": "2026-12-22T02:46:25.025704+00:00",
   "stats": {
-    "total_dispatches": 290,
-    "verified_sources_count": 1080,
+    "total_dispatches": 298,
+    "verified_sources_count": 1111,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,337 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-07585",
+      "slug": "data-center-developers-bet-texas-democrats-wont-derail-them-1797907585",
+      "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
+      "summary": "Data Center Developers Bet Texas Democrats Won’t Derail Them The New York Times. Additional coverage confirmed by Organiser.",
+      "implications": "Directly impacts Texas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "TX",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcDF1Q2loS2xicW1pdURQUzZRc29zNk5lYzUxNmUxQkVBVVRxQ0VhcmtxVm5IN0h6XzdpU0QycnZObXoxMGo2MjRaOEx0dTFFQlpqVkJqQUREMW9tbWJfbTdLd0hURGRJYkRHcnBzajNTdjR6SkR0TDlMSmVjYk41S2Q1bmhWUlpvbzVrSkR6TkRWVk5NbFg2aUpUMGhlRzNXaXc?oc=5",
+          "publisher": "The New York Times"
+        },
+        {
+          "title": "US Senate unanimously passes bill restricting advanced AI chip exports to China, tightening controls on diversion rules",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNV3pjN3MtbWJjQ2pORVBCRENBTm10SGJGcHZkaTNWMVZVaEVLSkh1bml0aXdxWW1rUXh3bXQwVFc1dGJDRDJVRXZXOEppS0ptRm1hT0tGQnZ5Z0QxX1dkNDZNbGRZZENrTFd4REc5Njg4SUFLYXJKaG9XaFM5SFBGaHc4UkdqTmx2elNuaG9pOHc5cWM5MkY2Ymg2LWNuMHQ1d1pMR3RrREpTZ3pzQjAtcGpEYWNmM2dja1RHSEdhYXlpZlczQUtXWEhYMGVqcngwS2RCeEpua2F5aGltUUtIbmdCTW5EaUozdDhhc25HcldjdG83bWNTX9IB_gFBVV95cUxOSWt3RHowdDVvQjdzS1hxX2RoYVhNMm1HYV85Y1V2NlZCS2ppUW9sbWNKbVlfa0o1RTBBUDVTeTlQUG42Yl9RTVhEc0FwVWdkQ05TQVZJWThnbXlLRXFldlNpdE9SS0tlUF9NclQtbXlQZW9aMkxVR0x6U3dQaTZHeExfQVpTWG9Fd0haZ0syd183YTVhN0Y3Qk1sMHYzNnZxNkcwX1c3VXZVd2wtSFhmdl9VdFBZRTIyQURScWJBVFFjUFNGdkhpM0N4QWg2YzFzS3NDT1dmSWc2ZVJ5SHowQ2xiRVNGUFBaNGVhaXkwWjdfLThucnpNMUh0c3dOZw?oc=5",
+          "publisher": "Organiser"
+        },
+        {
+          "title": "Senate Passes Bill to Tighten Restrictions on AI Chip Sales to China",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcHF1NDBhVGFqREZjcEpZaWg4STk0SjJWWFdpNHRPakJCeTdlU1pmX0hURzFMczc4TVVEaGEtaFZYQl92YlR1aFQ3aWxYVy1JVTdYRWhKVjk1d1lobWtpUk5XdVdGLWhnY0o2SFdFSXlzbjdGR2xsVWZoNWI3aDg4LU56T0RhWjlXRkItNmpUM0NzX2tTc1RGeEF2YWFoRHJHVFAw?oc=5",
+          "publisher": "NTD News"
+        },
+        {
+          "title": "Senators grill Howard Lutnick over Nvidia AI chips reaching China",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMEU0dWRzTUlsNXREZHhON1Q4ZkR1M3Z5RUFMRkEyeEdXRFRnNG9aamw3cE1nV0tiWWd2RW1qVW9GMDdLNFVpcnIwNzVWY09TNk5QUC1nS2p1Mmd6UjNpWjgxVGZIZF9QWlB2ZktNZHpjUGhpdUt6OURLdllQcHFIUElhQkg1dmMxTzlTSTNhX293bUN1enlITWRHU3h0TTI2N2J2Xw?oc=5",
+          "publisher": "CBS News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Texas",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T02:46:25.025412+00:00"
+    },
+    {
+      "id": "disp-2026-12-07583",
+      "slug": "thousands-of-kaiser-nurses-across-california-begin-48-hour-s-1797907583",
+      "title": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns",
+      "summary": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns 104.5 WOKV. Additional coverage confirmed by NBC Palm Springs.",
+      "implications": "Directly impacts California regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "CA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQVFSQTc5eDVSUi1PTUdqSlg5UWU0VHFhbm16QTByamZlQ0dYRlBwREdKNS1EX05wcmczRk1vc3BwU2JjY1FaUGM0TVpEM09jSTJDYUpqR0JoMDVvbXlVM3haSGcwS2xNRDc2VVJzVFBjY2ZlbHVLUVZqOHNZRVhGSm00SGk2UdIBmgFBVV95cUxPUGtsUW9XeXpwSFJUVEdzWXZrblN4M0I2Y0Y5MG1QRU5tQTU3ZExsdTdDRzFqVTRkMmVOZW55Q3diajc1bkpZamNXRFMtRVhGTWh3dzRZckU1SFpDTG93ZkJvYjI0NzhrblZLcW1yWWlxaVJXemxmaDc2UFBKc2xjcE9LLUZxMHNjMDI1QXlaUHlNVEtNTXBkcnNB?oc=5",
+          "publisher": "104.5 WOKV"
+        },
+        {
+          "title": "Senate Passes College Sports Overhaul and Surveillance Extension, Fails to Advance Defense Bill",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUnVVSzUzQ0ZwNzRVejNLSGNqMy1uMVdRck05MjBvLVdFZjVaMFdYbndWN2dQNGFtLTM4T2M5Z29zN3JCdXhLY2JIQmJrelotSXZrN3lMeWJSNGxoblNhYXNkZl9selprdlRNU1dfN3JBd2lFRkhhTEY1bF8wckYxWHdHRmRwMWFRbzJGS1NhNTFuVTNoRUZ6RWJnU1B2NVVaQTNBQy1OMEwtQ2dKVWNHeTEweERQT0pUNXhKTFZicUlMVEJqOWR4SEVseXBBSDR2QzdrNXJUMGpicnBnQ3lGRXVvM0tsRDA?oc=5",
+          "publisher": "NBC Palm Springs"
+        },
+        {
+          "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81YnpXejVUc3pXTnJaNUo1WFlFd0h2NGJCXzdrdER4eWJYQzZ2RGNwcVFhRGlxTWhCVWtYQjNfbl8wUkRlVG1iUzJHMDI5WXRYemp1WURMMU9ncW4zQnJCaVN6TVVxcHpQVWZuUVN6R3Ffc3c?oc=5",
+          "publisher": "Daily Freeman"
+        },
+        {
+          "title": "California Voice: The workforce can get ahead of AI’s impact",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPejR2ckhmWjdYVnNVZEFiV001TkZqVHExZ2U0OFlfaURpR0NIX0hGZExxRVUwY21EcHl0R2lydEpuRkgzRmlSQXM0Z0hfd3p0Y3NwWXFJYkZEQTlWU1VxektIUlZDb2FmSEZENE1pYjM4TW1IZ1Vra1pHNUFqcmZ5X2ZuamFsb3RDVmkxODlUWjdjOFZuaG1LcEhnSkpxSFlaNjFmaWpZMkk4THM?oc=5",
+          "publisher": "Marin Independent Journal"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "California",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T02:46:23.262219+00:00"
+    },
+    {
+      "id": "disp-2026-12-07581",
+      "slug": "uh-mnoa-wins-47m-nsf-grant-to-create-ai-disaster-tool-1797907581",
+      "title": "UH Mānoa wins $4.7M NSF grant to create AI disaster tool",
+      "summary": "UH Mānoa wins $4.7M NSF grant to create AI disaster tool KHON2. Additional coverage confirmed by CONAN Daily.",
+      "implications": "Directly impacts Hawaii regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "HI",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "UH Mānoa wins $4.7M NSF grant to create AI disaster tool",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUUhUeFF0T0JDMVZfOER0MFpFVWVicFNud3JnYWZVM0FocjEyWU9PWXZEN2dXUTBhbG9SWDdBWUtOUmdyVTYzRWRVSWdoRHVIbmFNSXpydUJJcmE4a0J2M1Yta3drR3lFZURWSEFsMWtObWFESkZaLVZtQjBPLVlZSjE1eml6QVZ5NXdpcDJFcGJ3Z9IBlwFBVV95cUxOOEdNWmQ1MVNJYkJpYk8zQnB5WkVhSlhJYUJvMF9FN2RVeU0teFZQYUxSQWtScDVnejR2VGh6MVE5NHdzc3AxRG1OYmVCTlV0TldqQlVqOFJxdTdMM21lSVYtT0ZtVzlUM09iNENiOHFDUEgzb1I5T1JZRlY2OEVRU2NUWEdDQS1Qd1VTTjdoSXFfNERPM3Jz?oc=5",
+          "publisher": "KHON2"
+        },
+        {
+          "title": "AI concerns spark 2-day strike by 25,000 California Kaiser Permanente nurses",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZzMyUUJPbFR6VmVLTlhrT1NsVkVWR3RPY3VXbGs1SDFzUHJhSEZNSTNZVEtObzJRcDgtUEVobk5XQ1Z0Sll6eFdZZ0JYNldzT01YbW5GRWtaUVlkX0VLdVNfRUE2UGswTjBfcDllMmh6TXNhamJiWkdKTHJuU1g4bGZLT2dXcGgyV0kyaW5BRUprZVZXQWxxWjlxTDVIcXQwZmhWOEUtOS1vTUg3UTJZ?oc=5",
+          "publisher": "CONAN Daily"
+        },
+        {
+          "title": "UH Mānoa leads $4.7M project to develop AI technology for disaster response",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZlBaZTgxZ2p0UGpnRVV1MnY1WnhhTXM3bWllWE5FdXJDVklkRXpIaGpWdFVmSmU1d2RYTlZ2SHlDZk9wOE8xeG5wR2JSOEhJYVhLd2lSVUJjOXlaSnhCNl81WGVSMzdFR1dleGFiN2xWZ0x5bDRvMVpCM3NKUFgtcEtZQ2o4M2tsWnlFRkNmSHVXWTk5cHhoSXNOUUFvallreXgzSGg5WHpxN1FRRDhMVkVycllETWdyNE1LUktPV2prT2dZdXF0MTNmek1FMjd3SnprMUl2aElLT3dJUlB6LWtYYWdCcE01M290Sw?oc=5",
+          "publisher": "KITV"
+        },
+        {
+          "title": "AI leaders say the ‘singularity’ may have already begun",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVNybnlfRzdKb1p5ZVhZZVJGUlFPcjYybldBaF9QdVI1UVFuN0xOX19SbjRINVFPODlPUEl3WEF5aFMwSlRPZ012ZS14Yy03dWlrSjJhTzhyR0paczdxTHVJZzkzNXpLQlVBaWtVZ05PSVBiT0VPU2ZGM1hzVl9GZ0NXUTdvamJYMVlPdm01dnJCc2J6T2tFeXI2TFZJYk56VUlvWkFuTENzcDBocE1j?oc=5",
+          "publisher": "Honolulu Star-Advertiser"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Hawaii",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T02:46:21.443548+00:00"
+    },
+    {
+      "id": "disp-2026-12-07574",
+      "slug": "cbia-adds-technology-policy-advocate-1797907574",
+      "title": "CBIA Adds Technology Policy Advocate",
+      "summary": "CBIA Adds Technology Policy Advocate CBIA. Additional coverage confirmed by The Hill.",
+      "implications": "Directly impacts Connecticut regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "CT",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "CBIA Adds Technology Policy Advocate",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjljSl9hR1VQQkpfVTBkbnhQUVBPbFdYU0U4bWNaSkNWRzdmaUhEa19HRk13TjMybjdzcU5paU0tbTdUVXJ0ajB0S2xjNjV3VGp1cDA1ODZaNzdZTjFOZmgyYzBhWXJJOE1ZaTZrYXFTTlRIYVRkOXc2c1pLMVFWYQ?oc=5",
+          "publisher": "CBIA"
+        },
+        {
+          "title": "Lawmakers must urgently protect healthcare data in the AI sandbox",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVFRieHdxQ0xRZGItYTdVaW1YU2F5T195TjNFVDFmbzdMQnBsTzB2VHctNG5kMzF6dk1Rc1VtcTdvRC00QUlHbzdfNXQ1SmF4N0VQREpEOVIwUzhLeGdULXNGVkN4b083dVNlc2otZVFFMWE0a3ZtSkF2M05SMnpNM0FpdTVYT3oxYlhV?oc=5",
+          "publisher": "The Hill"
+        },
+        {
+          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSGFxaVN5ZFZkU3gxbkFZWnIxYUpWRndJN0txNFd0dnI1QjRPVVpaQ2Q5RDhpRWhFYTV0ZmVyeFlHUTY2OW5UOGVXTnV6TDhEbEhMai1xOVo3NHk0N1RtS3R2bFQyenphOFNOV2Fqa3NZLXRJVkFHNGNHa2FYZ0pYZE1rZ2hKbVdDVTZGQzhxMjVTSFBZYkVUcE5ZSG9CVmhFTEREbUt1M3ZCVGt5eWxEQVBReXl2TC0y?oc=5",
+          "publisher": "Stamford Advocate"
+        },
+        {
+          "title": "New laws going into effect for Connecticut on Jan. 1, 2027",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZUtHOUpnNkttaHhaUWt5RTlLN3ZqMks3Mjg0dG43SWZteVZRNXFkbldkWTZZMDVSamJReWwwam84ckVKNjFHZ3lSYWdPU3N1cGVoZGZueDFOQmV2bWw3V2lLaEFNbkh0UThxZFVBb1ViZ0JMalNBdWZtVDN1bUViS2NTZEFYbUtUeWZN0gGTAUFVX3lxTE1fYzY5cnl3V2t5ellINDgyWmdrM2tXQlYybWRyZXdnSi15RHhJLThCMV9yejN3Y3NkbmVJMk5kRHBRZl94aGVxYjBZU0Y5Y05FYU9Gd2taUUlRVUxwSEhEaFVnTDB0UWpwX0dGRDVkbFZhSHdPS3I3SmJGWkdUZ1RqWXBYRU1ZV3BJYnhqNWVFNlVoUQ?oc=5",
+          "publisher": "NBC Connecticut"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Connecticut",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T02:46:14.523610+00:00"
+    },
+    {
+      "id": "disp-2026-12-07572",
+      "slug": "fairbanks-school-district-begins-work-on-ai-policy-with-comm-1797907572",
+      "title": "Fairbanks school district begins work on AI policy with community conversation",
+      "summary": "Fairbanks school district begins work on AI policy with community conversation Alaska's News Source. Additional coverage confirmed by Britannica.",
+      "implications": "Directly impacts Alaska regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "AK",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Fairbanks school district begins work on AI policy with community conversation",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeFZjdGhyanZKT3pRT0E1TFVjRURiSjR0VnFqWXc3V0Vld2dXS01VT3psT0VTelpiUVJjRkt6c0lDVXBVTFVIS0JDN1B6U1Q5SHpWV1h6aDRrTEJOaG9sem1Cb3lyWDRETnRRajZFdjdHWjJ4TFFqTVhlYk5hN2l0UTdwOGk4SkhPeDcxMXB4TkFkaEthaWloZXZFdXlNT2NHajd2UlFudkxSUHVsdV84RV9EWE0yUFhVWHZoN3VB0gHSAUFVX3lxTE1odDUtNEZEeGdMNUotLUhIdTNvekdGell4cVVCSmtiTkc2VVJ4Sl9aSVZqTlhLZkxtRnhxN2F4Q2YwaWdLTzdwNmFzVWk4c2R4c3Y3bFVSQ0NIMDYybFhDWkhpZVFtLTZYMEJ2dTlrcFg0dDExRk5oejhMZzlsMXo3VGNrdlRrYWdoRnhrRFI1elZ6M3N2UkZqQlR5dl9KaVo0c0RTbkpHLXJZRWc4eEl1eWxvR3FMX1VXdTdXTWpoTTV0eDRQUHJCMjVOaHJ2TjE2dw?oc=5",
+          "publisher": "Alaska's News Source"
+        },
+        {
+          "title": "2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlpIaENOUE9XLVVMYnZDQ0taQVkyREdmUXV5ZzYzZkQxTGhzbkdMMGhCU0JSeDFWWFUtdnc3M3FoS1QtMkdrbHpCZVFtdGdrb3JGLWFsV2t2blZIa0JLMk9TLWtUTE5tUEE?oc=5",
+          "publisher": "Britannica"
+        },
+        {
+          "title": "Alaska officials close investigation into US Senate race, find no criminal laws broken",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQVI0M3Z4elZmeVp4ZHl4eXk4NlQ2ek5EblpPVVNUSVo4d21oaXBsQ0VSNEI2eWZ0TktnSUxqaXFCZ0tUaE1Rc0M5ODdhbk5kdlFMYUlmXzEtb0Fla0luMnN3Wmh4TTEwam43SUFqM3JYMWI1YngyX1o1OGpiZmQyTjRhZktHNjAwVV9JU05RTm5FeVI2WjJad0gzWkNrdWFwV3A1NzhqWURKY2JCRk1WenJqM3Y4UGh1SDNpeFdkWUlxNDhvOG5yMWpMRQ?oc=5",
+          "publisher": "KSAT"
+        },
+        {
+          "title": "New Alaska House leaders look to list of vetoed bills for their 2027 playbook",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONWlNcHlYUWNYOVlqYUJPdGh1R21SYnF6V25RaDJMUEhISVdlM3A4OGZqZDVFTW5zQWZUWHJqM01aTkpsRzFUV2FfSkZuR3MxaFNMc3VpQU81Sk92Sk9zcGRrVFZTU01wYk45WTBwU1VxYU1Ccy1KZkgzM3oxR3RzdGNzU1c4azNoc21md0h6VnpGVjRBYS12S0NVS21va05SZzRpYUVGNXdzRUQtcTNEdjN0eHhZY1ZhQ3V6bHQxZS0?oc=5",
+          "publisher": "Chilkat Valley News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Alaska",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T02:46:12.825642+00:00"
+    },
+    {
+      "id": "disp-2026-12-07570",
+      "slug": "bernie-sanders-questions-big-techs-role-in-regulating-advanc-1797907570",
+      "title": "Bernie Sanders Questions Big Tech’s Role In Regulating Advanced Artificial Intelligence",
+      "summary": "Bernie Sanders Questions Big Tech’s Role In Regulating Advanced Artificial Intelligence indica News. Additional coverage confirmed by CNBC.",
+      "implications": "Directly impacts Vermont regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "VT",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Bernie Sanders Questions Big Tech’s Role In Regulating Advanced Artificial Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeGZ5VlFyWGxFTHVSdnhlZzhrMS1CNXVzMW4xVy1GMzlYcTU1M3ZhRklNTXliR1VEZHZyS3haaEFURWFpWWQ3OW11aVpqbzlUWkZIU1lFc0JoS1NmMWRnOHNWTGhCQmNPVG9ZRHpUenIxSURPYnp2NF9sTTZsejZkZzZFNDItcnBjTG9GbVcyQjF6dEx1WWNuQ1J0WnYydlpGNlF0X1plUUFsX01jVHRz?oc=5",
+          "publisher": "indica News"
+        },
+        {
+          "title": "AI oversight bill proposes an FDA-like regulatory agency for industry",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYNlBmem5UR1F5UjFNbDRxVVJJV214aEoyOHJCUjRnNGM2SUNfeExmRjlxNTVaeG1ldEVSOFZOZDk0aVk3ckVlT2FUVUo4Y2RiaWdmTkhteGEycFJjSE5FamNJUzVoMmdQZUtxUHJKNlpTZ9IBd0FVX3lxTFBndHRzdkRkX3hFZkNCUzg3VjQ4eGJfVnd3SUF2cVVWelNWd0w0eE8yRmxfTEZVV1FBM3dyZ1BfLWdEaTVNWjJENzVwbDIwVkRyTFVHUEpib1FMZHZnUmwwTE5CWE5PSHBmdFlQUVRveFZxYmVfWHBv?oc=5",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Senate Dems Outline Plans For Majority — But Are Light On Specifics",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb21Pa2g4akJZUUhSMHBMS0FjSENpZm9ZRUhNMDB2eHJVeldoZHZNMmY4MnB3NmhkeXlhcWt1SFNxT3l2MW10NzBYd2tUekF3dGlYN2M0NHI3cWoydkdlZlE3YUF3TTIxcEtrbkI2TEpCbVV5eUkzUkhTSFBTVy10ZEdORFBteEkwa2xoMFJ6YXE2VklaSGxBTEowTTFnRnJwMTZ3T1lR?oc=5",
+          "publisher": "The Maine Wire"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Vermont",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T02:46:10.931823+00:00"
+    },
+    {
+      "id": "disp-2026-12-07569",
+      "slug": "trump-suggests-building-data-centers-in-few-remaining-red-st-1797907569",
+      "title": "Trump Suggests Building Data Centers in Few Remaining Red States",
+      "summary": "Trump Suggests Building Data Centers in Few Remaining Red States The New Republic. Additional coverage confirmed by WHAS11.",
+      "implications": "Directly impacts Georgia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "GA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Trump Suggests Building Data Centers in Few Remaining Red States",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xSkpzYkpQeC1iNDJjbDNpdlRfYTh0SjFBdjVabWNwSElpWEdkMWpGVGVZQ1BiRXBHaHI5NXFYR0tRdTRYRFRNRVVWZkRQelRXTDZ6NUo3QXl2UW04UkV3?oc=5",
+          "publisher": "The New Republic"
+        },
+        {
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb1lBdVIyLXFVZlF4X0tBX2tZN2hxRUxCal9WV3FmY0M3Rzdnbkp1OWJxVDlLQU1wTi1qODE0UXNaVUdLZEhlZHBFNTVhSEZlRjNUeUZwb3o5MXotVVI2dUJOUmxCWjBzTHNuZXpnejZuX19lX09lYWo3UGw4ZjE4OVg0MTFVQnR6SEt4OTNSYmpHdEswQURaV0E5b0MzYTlTRnlXZGhOdnNTQ09QTkNKd1JzSmU5a19DWGFucWpJS2F6NEZPUnNmYkFjaUlMS0VHWF9PWG5BR1RlZHdneG5pcEN4SQ?oc=5",
+          "publisher": "WHAS11"
+        },
+        {
+          "title": "North Georgia lawmaker fined after blaming AI tool for errors on campaign finance filings",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSXppd3g2djJvXzVRSlAwT1F0enFHNE1xOEZpazBnakg3LWJYWDQ4RXM2aWpyb01EQkxEdGVQV3VFZ2c2MEZ4bXlvVEU0NW5zQ0pDUTZ3d2FmQ1pRS0xMR2huT2pHZFRCS05ON0xLTGlzY2JRcFVKNEJZel8xZGtkanNsTnBER2d0aUVtWndXdWtqZHRyVjNQQllEaWhLTmNSN0pSWWVsR1R4RElwb2IzX2tjWS1mWUsxZ05NY1FUT2RNRjRp?oc=5",
+          "publisher": "The Current"
+        },
+        {
+          "title": "North Georgia lawmaker is fined after blaming AI tool for errors on campaign finance filings",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMEJwQzQ3Um5PeWdsc21YT1NHNTlucGhaMk93cVFBY2xRLXpLM1ZkZzhndUtwSXpEVEdPVzdFX3gzN2Z1NHp0dHk4OUVfeHlMVXRncWlhRTlEendhNmdxRG5fWTI1S2Q5WF9NbmlINVc3bnh2czNEdHNEcWljOWNScFRHVVluanJaNG44WXBleXhONXlpMm83QUhyTHBrV2JkSVNWM1pIV0pzd0JSdmlMMjdWRGY1dldsY25ON3lUVU1MWFJlZEtfYkFGZnc?oc=5",
+          "publisher": "Georgia Recorder"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Georgia",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T02:46:09.227211+00:00"
+    },
+    {
+      "id": "disp-2026-12-07567",
+      "slug": "ap-news-in-brief-at-904-pm-est-1797907567",
+      "title": "AP News in Brief at 9:04 p.m. EST",
+      "summary": "AP News in Brief at 9:04 p.m. EST Idaho State Journal. Additional coverage confirmed by NJBIZ.",
+      "implications": "Directly impacts Idaho regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "ID",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AP News in Brief at 9:04 p.m. EST",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdGtGWnRqTU10dmE2U2JuYlc1OHFBZjVkWDJySlhzTGhJTkpKZnkzbWY5SlVXbm1CTW50b3pvcUQyUG1GOGtObjV3VzV0YXl4LWVjbzNuZUZvd3J1ZGN2ZFdtaDVEVndRM1JCaFloY3FWTmY3ZG9fcnViXy1ScmtPOV9hUVkzVkhlTjFjV3dTZ19sSjNlTzZMMFItT0E5LUxPd1JsaG1HTVgtaG9HUVYzQVFDSE9zX2VOX2dCcVFBRlJ2YXNIZXZrYQ?oc=5",
+          "publisher": "Idaho State Journal"
+        },
+        {
+          "title": "New Jersey Assembly passes AI bills on chatbot liability, data privacy",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZTXJjSEMzclpPQnVMRm5JeUV3WUJONUphUXYwaFI1bG9BRlZ6OXFlUVVfb3BiV1ZqYjRRZmxCRDFtQ2tyVXVjOUJNQVFXVkZpMmFGTXFURG9kZ1dCVl9KdDUweGhPdGVxNkFFR1hQcjF6d19DdUhQQ3h3?oc=5",
+          "publisher": "NJBIZ"
+        },
+        {
+          "title": "Senate passes export-control legislation amid Nvidia concerns",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV3dxRHZNUkRDd3JORmtBWGQxSXI5a0ItMzVtN04yX2pJS2VGSjBueWJNUnc1MUo5YjFXT1RYWUlCMm5zZWFYUEYwMm5SUkdsTUtyNXJ0UnVRclBrc1Zzd1QzUnd2VXQwRE1wNER4Slc1dnNOa3JWRDlWSklla3JrRGJFa0VoQQ?oc=5",
+          "publisher": "Idaho Statesman"
+        },
+        {
+          "title": "Last Week In Congress: How Cascadia’s U.S. lawmakers voted (December 14th-18th)",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaEhnNXRkYjQ5eXk3bk14QVJBTzJxaEw1cnRxa3NEMzR0SnEwVHhRSnJra3VIUjBIdF9UZm9VNUFVOVEzUnEtaThIZ1JWVDBzNFZSbjBRZi1FOW5hdWJ6Ul93eGhSb2k3cXRMdFhqdEJPOF9YbXZ4YXZHYndwVDlhUEUzTUJ6M0tQdG9VTGkwb3lNdHlRdWhOXzRYLW1sM096YW5Qb0Z0RzdrMzdreHFLaGFVSV9CTWFWN1d5aE9TUEo0dw?oc=5",
+          "publisher": "Northwest Progressive Institute"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Idaho",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T02:46:07.478495+00:00"
+    },
     {
       "id": "disp-2026-12-89025",
       "slug": "what-canadians-fear-trump-remains-the-greatest-perceived-thr-1797889025",
