@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-22T02:46:25.025704+00:00",
+  "generated_at": "2026-12-22T03:12:33.744579+00:00",
   "stats": {
-    "total_dispatches": 298,
-    "verified_sources_count": 1111,
+    "total_dispatches": 300,
+    "verified_sources_count": 1119,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-09153",
+      "slug": "how-the-ai-race-is-shifting-foreign-policy-power-to-states-a-1797909153",
+      "title": "How the AI Race Is Shifting Foreign Policy Power to States and Cities",
+      "summary": "How the AI Race Is Shifting Foreign Policy Power to States and Cities The National Interest. Additional coverage confirmed by The New Republic.",
+      "implications": "Directly impacts Washington regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WA",
+      "topic_family": "washington_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "How the AI Race Is Shifting Foreign Policy Power to States and Cities",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS0drTm5TNk5yQmZrQzh5NzFDYmxWWmVjb2xpeENsSWUxRVRHQjBFMFhlanY4N0dJNzcwVFZLMmpBU1E0eGdvZU03SWJWVVM5bC1KdjdRbHloaExLU2wzSHZmRmJZMWtVeDZ0SDFXdFc5N216RmtnQVJ0bWVVb2F4RHE0WjZmSXdfeHpvaEozTF91aXlUS3MzTFhaeDQzUlcyZDVQTWhSTjJPQjJlYnEzRHln?oc=5",
+          "publisher": "The National Interest"
+        },
+        {
+          "title": "Trump Suggests Building Data Centers in Few Remaining Red States",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xSkpzYkpQeC1iNDJjbDNpdlRfYTh0SjFBdjVabWNwSElpWEdkMWpGVGVZQ1BiRXBHaHI5NXFYR0tRdTRYRFRNRVVWZkRQelRXTDZ6NUo3QXl2UW04UkV3?oc=5",
+          "publisher": "The New Republic"
+        },
+        {
+          "title": "House Democrats want AI agents to say up front whose side they're on",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEZaS3BRLUYtRkU4WUFsRzQxZWxwcXNmTU5pZ0NVenMycVJBd21QX29OQVZBTnV0Z3FaQm1VS0YwVEhha21admNULU1PRGYyOG9kUXVYS05wRHppY2tWMUViOWR5djNKVDNwd2RmMUVWVjRIVDBmQ2tvR1NlTl9JWElFeEN3SUs1VTQyRUJB?oc=5",
+          "publisher": "PPC Land"
+        },
+        {
+          "title": "Anthropic is starting to look like the bad guy",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGg4V1pyRElvb2RhUkdjRE14WEdXYng1bnRpUkc0cm1RbHhFM1FTaHMzOFJFYTV4UFFVbUthTHB6SG0tTldkZ0pRZkRfenNOXzVGU1hlRGJBaV9rQTFSNHhBZ3djd2ZhaEo3RWZrV2taRk83ei1rNU0tdlBkNldkbk12WjBuVnhWZzMtNjcwYUZMRzdkRmFB?oc=5",
+          "publisher": "Transformer | Substack"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Washington",
+        "Washington State AI Task"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T03:12:33.744354+00:00"
+    },
+    {
+      "id": "disp-2026-12-09153",
+      "slug": "illinois-will-require-ai-safety-reports-and-outside-audits-s-1797909153",
+      "title": "Illinois will require AI safety reports and outside audits starting January 1",
+      "summary": "Illinois will require AI safety reports and outside audits starting January 1 Superpower Daily. Additional coverage confirmed by ABC7 Chicago.",
+      "implications": "Directly impacts Illinois regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "IL",
+      "topic_family": "illinois_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Illinois will require AI safety reports and outside audits starting January 1",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVlDcFdHcmlERGVlZkFKQ2FDM0VnX2hQRlpUWnNENWpTZWtINzdZdXV4cmQ4RnhxUlhhSTVVSVhjUEVQbnBUSW8yMW93bEQ5YlZZenRBYW5JTFlYaUtvQWRnSUVEdkgxTnRlT1JpdEFFZW9pa1Mzb281c0hUb05RRGJLdlZ1S0ZTTTFlbVNPUWRpcTBNc3NFd1UyVGxQSUQ4OTA5ajVzaEcxdkszeU5XVA?oc=5",
+          "publisher": "Superpower Daily"
+        },
+        {
+          "title": "New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, AI safety, healthcare, insurance",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVDN2aFZfRVVVNGFubzFuM0tjbW56aEFxRFc2UnZYWkx4OFJLZWc1NFhPRDM1bVdnRjNUSW12NHJYRHUtbkxxdTZkNi1ISkRBdGJRTlhITGl3RmVJZ0RYUlcyZVMwTVdVYmZmQi0xdG44dllDY3daUnRQUDRQZWhBdU96V2g2b3dZamlpSm1NWVF3UEU3TUxvZklwWk5wYjNlcWUxT1RVenloMFQ1bjB6RUlySHZ3S0ZaQm5vc2N5M1p3ZngzWThFWEIxUk1sZkdpaWZ6ZXNZcVh1N2pJR2xCZHBYSE1kQUJTU1pIa2h6Q2IteTTSAfgBQVVfeXFMTjBwSGdPZ0N0M1AtS2VzbVI5MHhmQVdKR2Q1UG94Y1lpMU1KYVJQTmVrbjJlWXRNSTRxZGpXTE9YOXA2enJqMFZHaFh1TF8zSHVEVTJRY3ZjYWV0SnlJNmpDR3A4VXQtUHVIS0FGdmQ1S2pzUEtqTy1WRUozOXlMbWxGX3ZzRzA5VFcyMTdROWI1SmZzLTNIMFRPWUNZRlpWZTVXZktfSTVxb0Y5d2d0ZHN2M01IWHhOSmJCYm1rMm1ibjdZRDdoNUZXUGFQdzB4QURfRVE2NnotSmJuclozSmJVcUh0VDJ0YW1wWERPT2VzU250bWRqWW0?oc=5",
+          "publisher": "ABC7 Chicago"
+        },
+        {
+          "title": "AI regulations, consumer measures among new 2027 laws",
+          "url": "https://www.msn.com/en-us/news/other/ai-regulations-consumer-measures-among-new-2027-laws/ar-AA2k4al3",
+          "publisher": "msn.com"
+        },
+        {
+          "title": "AI regulations, consumer measures among new 2027 laws",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjhuREJLYXpHMEZGUXRFcWJyWDVBTVlQbG8tR3hGV1lzblNNMmZWZ3Nycm54TVRxQUh3Um9CY29jdXlCUldsTXJOMWpJS09OV2I1UHI4VGM3ZTFLbDl5UTVSUWFHTkU2LWIzXzVmaGJRTlB6ZEp4cFF3Tm1xd1hEbElpSXY1eGRuc2kyQzlYdFMxOVBo?oc=5",
+          "publisher": "Capitol News Illinois"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Illinois",
+        "Illinois AI Law & Chicag"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T03:12:33.119295+00:00"
+    },
+    {
+      "id": "disp-2026-12-09152",
+      "slug": "agentic-ai-market-trends-share-analysis-industry-2035-1797909152",
+      "title": "Agentic AI Market Trends, Share, Analysis | Industry 2035",
+      "summary": "Agentic AI Market Trends, Share, Analysis | Industry 2035 Market Research Future. Additional coverage confirmed by Legal 500.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "federal_procurement_gov",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Agentic AI Market Trends, Share, Analysis | Industry 2035",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uOWFfOWZVZDJwMUdxSVFFRnE3anJpTGpMcFdsYUM1QnhkZ1JZZEJhTkV6OFJTU25JNk93UGdxZnU1aTh6MW1iTElMc1J3RVBRRW1BS2hFZW00UDRfa3dkaXc2aXhpbHkwVHU1bjVqSnNTRHh4RUFz?oc=5",
+          "publisher": "Market Research Future"
+        },
+        {
+          "title": "White House Finalizes AI Risk Management Standards For Federal Agencies, Hinting At Future Guidelines For Private Sector",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQcTBuZld3ek5QR19vMGJaRUdJM0ZJb0hubjVsX2ZpZEtzamFjc3BpaXpVN20wQllkZ0hYbjVOSU5nM0doR0lEbkFGbW56OUhuTWJVM2xjck10NTVqY0FUcTZ2MW9FODhTMF85N0VXdlJDMmhZbkxFTTY4YTktaFk2UzI2UGRzbjV0Z3RqVlN1WHFYLVQ0WWhhRi1hUHdiY0NGS1lIbWU0V3R6MDNfbFJQWXZ3QjB5c3NZT1F4Uk5sWE9JY1k2VHZfMGhNNnNIZXNuelgyNTR5V1dVQ0szUHVUM09XYUs4OV9IdU9VaDZ4VzlYTlByUTdHQm1PeEtRYWZKNFdGTWhKdWdpVEdlNi02NzI5OWYyel83?oc=5",
+          "publisher": "Legal 500"
+        },
+        {
+          "title": "DCAT-US 3.0 after the deadline: what federal agencies do next",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejNKZHpTaUh0X1hiOGpwdFRkSm1YREZVazVMV0pQdzBiUFJ1TTZ6RjVwZXRmdUdkZDlnUEZUY3NEN0JBQ2RZYk1uSmtTN045TFk1dUxTRHBzWC1LZnR0ZUNUVVd4Y01UUmZBTkRBNUstYXhidjBpVXdtQzdyZ1BVQjBvMXlKRkNWTEs0elhKZEkzZnNEdjdIRm14QlB0YWRjM2NRX0RLb3VIbGJMTTkybG5B?oc=5",
+          "publisher": "Precisely"
+        },
+        {
+          "title": "Accelerating Mission Readiness Under NSPM-19 with Prisma Access",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSTJyanBxVmRtVzNTVG8yMFhJWWxma3hwTGxRQTNkM1FfVm90ZFQ4d2tSLWlzSDBuYnphM20tNlVNMjdRVmZIZ3BGb3dGYUhmTTNaSlhxOE5YYnBkWXduMW0yai1MRTRDNkxkX2VDbnhXNGxkSG1jT2JJaGk1ak5IVjIxUlNaRldscjRzX01WaDZqTFdmdzJKblI1U3VkelJFSlpUQkhPcUY4dXc?oc=5",
+          "publisher": "Palo Alto Networks"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Federal AI Procurement &"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-22T03:12:32.447048+00:00"
+    },
     {
       "id": "disp-2026-12-07585",
       "slug": "data-center-developers-bet-texas-democrats-wont-derail-them-1797907585",
@@ -12131,48 +12257,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-04T10:00:02.763133+00:00"
-    },
-    {
-      "id": "disp-2026-12-74802",
-      "slug": "un-frameworks-vital-for-equal-voice-on-military-ai-rules-say-1796374802",
-      "title": "UN frameworks vital for equal voice on military AI rules, says UNRCPD Dir. Deepayan Basu Ray; pra...",
-      "summary": "UN frameworks vital for equal voice on military AI rules, says UNRCPD Dir. Deepayan Basu Ray; praises India's bias-disclosure rule India's News.Net. Additional coverage confirmed by The Economic Times.",
-      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "global",
-      "state_code": "GLOBAL",
-      "topic_family": "global_un_oecd_governance",
-      "category": "global",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "UN frameworks vital for equal voice on military AI rules, says UNRCPD Dir. Deepayan Basu Ray; praises India's bias-disclosure rule",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQd1R4eWZGWjNmYTIxUUpSZUh1anZLNjlPOVVPa19jMjZ3UVhDRVlfVnNLTlg4RFoxYVZCTnVZZTlZdVZ5NF9GVi1Sb1hxdmNBVWtOOEVCSnVoelBxWTZLd3QxcUJOQzFZVmZXcFJBRlVQbUh6cXNFZlFka2czR0RNYVVwc3hnRTNXZUwzbDFqTGZUY3NwR1ltLTdBQjJjVjZhUFpUbDlkaHRxejh4MjhuSHVSWWs4RmI3M2Y3NGxkZzRxQmdmSnN1TGV3bWVNNTh4aWpaenFkaENTODVpTWxCdGZTeDFhNlRKdlZSamVpYlFzNVVjdGM1NTE5MA?oc=5",
-          "publisher": "India's News.Net"
-        },
-        {
-          "title": "At UNSC, India says paid 'heavy price' as 20 seafarers killed; calls for halt to shipping attacks",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVGZBWlpzWHl3bTBvWHNNMC1hbDNNVzlyeHk2WW1TNWlLc3drLVE1Zk9CMkZNMUJfYllMRVZHa29uaG5CQjNSYVBDeXRsZm1BczFEcTAzY2xfNUpHVVIwRUFya3RlS1YzVGJNZGNQUmt3T1B6bWpybFgyTTJqc2p6WjYxLXRmV3d6b1ZzNklPd29yR2loVWE3YXlONkhFZG5lNTE1ODlGYzctTnVCZmRiUTRKcktwdHJZeGF3aXB2NVQ3bi1zZjZnVjlfMWhiSm85UzJEQkVTXzd2M2VHT0NkUzRGMjJkSXFXaEFFd2dIVkk1MWtn0gH0AUFVX3lxTE1UZkFaWnNYeXdtMG9Yc00wLWFsM01XOXJ4eTZZbVM1aUtzd2stUTVmT0IyRk0xQl9iWUxFVkdrb25obkJCM1JhUEN5dGxmbUFzMURxMDNjbF81SkdVUjBFQXJrdGVLVjNUYk1kY1BSa3dPUHptanJsWDJNMmpzanpaNjEtdGZXd3pvVnM2SU93b3JHaWhVYTdheU42SEVkbmU1MTU4OUZjNy1OdUJmZGJRNEpyS3B0cll4YXdpcHY1VDduLXNmNmdWOV8xaGJKbzlTMkRCRVNfN3YzZUdPQ2RTNEYyMmRJcVdoQUV3Z0hWSTUxa2c?oc=5",
-          "publisher": "The Economic Times"
-        },
-        {
-          "title": "France Drafts UN Resolution on Lebanon Security Deal",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWktbjFJdDAwam0xOHA3T3E1TkdxV1YtdnRSRVExTUstS2xxZUJzOHhncnQ0OFd3dnl4Y2RGVEdwc3ZHVWJnR3pIVHlITl9icTh1bzQxazVXQ3VmVnNSVzQ3djlFdVFaN0FBYW14bmMzT2tSX1NRZF9DZE05anB3UEdCR0ZoaU10NjE4bWpKcUJVY2Vy?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "African parliamentarians call for \"continental strategy\" on UN reform",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaTlUTjhXYlBvd0Nwa1ZPOF9qbl9iUFJEVW93NHVKWVZrNWtTdlZFN3ZsVjk5cmY5Wk9uX0tGenhSNy1FMEY4X3VWUGxXVHhBY0dsM3hoNzdSU2p0LXd5dFVxWExVVEpIZjNPZm9jSTV1ZWpXSTAzT0dSaWZKeWMtUlJVMUZVTmlVcWNRVVZXZW5sckJyeWY4MDA4c1luUmlJSHduNlJPY0psTnVEdFExMlNjWkw?oc=5",
-          "publisher": "Democracy Without Borders"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Global",
-        "UN & OECD Global AI"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-04T09:00:02.794392+00:00"
     }
   ]
 }
