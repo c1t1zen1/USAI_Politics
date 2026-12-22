@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-22T23:46:15.809166+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_culture_entertainment",
+      "message": "Published dispatch: Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
+      "details": {
+        "slug": "artificial-intelligence-and-the-restructuring-of-news-jr-in--1797983175",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T23:46:14.599711+00:00",
+      "status": "SUCCESS",
+      "topic_id": "social_media_algorithm_politics",
+      "message": "Published dispatch: artificial intelligence glasses AI glasses",
+      "details": {
+        "slug": "artificial-intelligence-glasses-ai-glasses-1797983174",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T23:46:12.798090+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_energy_grid_politics",
+      "message": "Published dispatch: The Nuclear Option: Growing Commercial Insurance Activity in an AI-Adjacent Field",
+      "details": {
+        "slug": "the-nuclear-option-growing-commercial-insurance-activity-in--1797983172",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-22T19:29:20.363598+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1940,36 +1970,6 @@
       "message": "Published dispatch: Spanberger seeks power to restrict dangerous AI models in emergencies",
       "details": {
         "slug": "spanberger-seeks-power-to-restrict-dangerous-ai-models-in-em-1797018244",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T19:44:02.609798+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Attempts at state data center rules renewed as fights ramp up across SC counties",
-      "details": {
-        "slug": "attempts-at-state-data-center-rules-renewed-as-fights-ramp-u-1797018242",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T19:44:00.917371+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Banks confront growing risks as AI reshapes cybersecurity threats",
-      "details": {
-        "slug": "banks-confront-growing-risks-as-ai-reshapes-cybersecurity-th-1797018240",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T09:09:49.320592+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_policy_nc",
-      "message": "Published dispatch: Healey says AI development has gone far enough",
-      "details": {
-        "slug": "healey-says-ai-development-has-gone-far-enough-1796980189",
         "model": "Deterministic Multi-Source Engine"
       }
     }
