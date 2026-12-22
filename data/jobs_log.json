@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-22T03:12:33.785998+00:00",
+      "status": "SUCCESS",
+      "topic_id": "washington_ai_politics",
+      "message": "Published dispatch: How the AI Race Is Shifting Foreign Policy Power to States and Cities",
+      "details": {
+        "slug": "how-the-ai-race-is-shifting-foreign-policy-power-to-states-a-1797909153",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T03:12:33.137301+00:00",
+      "status": "SUCCESS",
+      "topic_id": "illinois_ai_politics",
+      "message": "Published dispatch: Illinois will require AI safety reports and outside audits starting January 1",
+      "details": {
+        "slug": "illinois-will-require-ai-safety-reports-and-outside-audits-s-1797909153",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T03:12:32.465306+00:00",
+      "status": "SUCCESS",
+      "topic_id": "federal_procurement_gov",
+      "message": "Published dispatch: Agentic AI Market Trends, Share, Analysis | Industry 2035",
+      "details": {
+        "slug": "agentic-ai-market-trends-share-analysis-industry-2035-1797909152",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-22T02:46:25.036242+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1942,36 +1972,6 @@
       "message": "Published dispatch: Assembly Democrats Kill GOAT Committee, Add Climate and AI Committees",
       "details": {
         "slug": "assembly-democrats-kill-goat-committee-add-climate-and-ai-co-1796871346",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-10T02:55:45.928975+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_policy_mi",
-      "message": "Published dispatch: Slotkin calls for nationwide pause on data centers and advanced AI development",
-      "details": {
-        "slug": "slotkin-calls-for-nationwide-pause-on-data-centers-and-advan-1796871345",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-10T02:55:45.298315+00:00",
-      "status": "SUCCESS",
-      "topic_id": "data_center_energy_politics",
-      "message": "Published dispatch: AI can't wait for the grid. So data centers are building their own power plants",
-      "details": {
-        "slug": "ai-cant-wait-for-the-grid-so-data-centers-are-building-their-1796871345",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-09T16:54:54.427371+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Massachusetts Teachers Union Calls for Temporary AI Ban",
-      "details": {
-        "slug": "massachusetts-teachers-union-calls-for-temporary-ai-ban-1796835294",
         "model": "Deterministic Multi-Source Engine"
       }
     }
