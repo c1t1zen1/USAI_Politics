@@ -2,6 +2,85 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-22T19:29:20.363598+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: 5 state AI laws to watch in 2027",
+      "details": {
+        "slug": "5-state-ai-laws-to-watch-in-2027-1797967760",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T19:29:18.606771+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "details": {
+        "slug": "congress-just-made-it-harder-to-sell-nvidia-chips-to-china-h-1797967758",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T19:29:16.961649+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: House to Vote on Chip Export Curbs in Likely Final Session",
+      "details": {
+        "slug": "house-to-vote-on-chip-export-curbs-in-likely-final-session-1797967756",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T19:29:15.257441+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: With new leadership role, Moore looks to build a more self-sufficient Alabama",
+      "details": {
+        "slug": "with-new-leadership-role-moore-looks-to-build-a-more-self-su-1797967755",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T19:29:13.630598+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: NV sources not AI-politics related",
+      "details": {
+        "state": "NV"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T19:29:11.782571+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: As Jay data center project restarts, Maine advisory council recommends new regulations",
+      "details": {
+        "slug": "as-jay-data-center-project-restarts-maine-advisory-council-r-1797967751",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T19:29:10.037501+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Democrats pledge broad trifecta agenda. 'We are not going to waste it'",
+      "details": {
+        "slug": "democrats-pledge-broad-trifecta-agenda-we-are-not-going-to-w-1797967750",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-22T19:29:05.601673+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Maine could ban AI surveillance cameras",
+      "details": {
+        "slug": "maine-could-ban-ai-surveillance-cameras-1797967745",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-22T19:03:33.065101+00:00",
       "status": "SUCCESS",
       "topic_id": "ai_copyright_culture",
@@ -1891,86 +1970,6 @@
       "message": "Published dispatch: Healey says AI development has gone far enough",
       "details": {
         "slug": "healey-says-ai-development-has-gone-far-enough-1796980189",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T09:09:48.702259+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_policy_nv",
-      "message": "Published dispatch: California legislator looks to pause runaway AI development",
-      "details": {
-        "slug": "california-legislator-looks-to-pause-runaway-ai-development-1796980188",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T09:09:48.092741+00:00",
-      "status": "SUCCESS",
-      "topic_id": "voter_targeting_llms",
-      "message": "Published dispatch: ‘Dweebs’: Barnaby Joyce unloads on ‘asleep at the wheel’ Albanese government over AI threat",
-      "details": {
-        "slug": "dweebs-barnaby-joyce-unloads-on-asleep-at-the-wheel-albanese-1796980188",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T02:42:59.333999+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Chapman University Economic Forecast Projects Stronger U.S. Growth in 2027, Fueled by AI Investme...",
-      "details": {
-        "slug": "chapman-university-economic-forecast-projects-stronger-us-gr-1796956979",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T02:42:52.240868+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: AI campaign ads test new laws in Washington, Oregon",
-      "details": {
-        "slug": "ai-campaign-ads-test-new-laws-in-washington-oregon-1796956972",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T02:42:50.318237+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Jericho Energy Ventures Proposes 400-Acre AI Data Center Campus in Pawnee, Oklahoma",
-      "details": {
-        "slug": "jericho-energy-ventures-proposes-400-acre-ai-data-center-cam-1796956970",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T02:42:48.195919+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: State Rep. Linda Serrato Outlines Paid Family Leave and AI Legislation Priorities",
-      "details": {
-        "slug": "state-rep-linda-serrato-outlines-paid-family-leave-and-ai-le-1796956968",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T02:42:46.465770+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Board advances policy requiring inclusion of AI in South Dakota university degree programs",
-      "details": {
-        "slug": "board-advances-policy-requiring-inclusion-of-ai-in-south-dak-1796956966",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T02:42:44.485669+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: After first ‘true AI election,’ a critical 2027 lies ahead for the tech",
-      "details": {
-        "slug": "after-first-true-ai-election-a-critical-2027-lies-ahead-for--1796956964",
         "model": "Deterministic Multi-Source Engine"
       }
     }
