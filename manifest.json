@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-22T23:46:15.786266+00:00",
+  "generated_at": "2026-12-23T01:30:07.522009+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1118,
@@ -63,6 +63,290 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-89407",
+      "slug": "trump-leaves-open-whether-hell-sign-ai-chip-export-control-b-1797989407",
+      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "summary": "Trump leaves open whether he’ll sign AI chip export control bill CNBC. Additional coverage confirmed by Floridian Press.",
+      "implications": "Directly impacts Florida regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "FL",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURTZjVOZkdjZEJuclg3N3hlYzg3VlBrMVAzdEx6X3UzRi14VDlOUVVncThLZ0xYakl4eXpDbE1nWTF3U1dFUWN6d3ZicHNFZ09mSG9jVEJHa2k2TzdxcEY3S3RDdXJwUnlNVmhCUkxwMVlwNi1aUzBZeWczNFhaQjlrWVF5UXRwZWdmRdIBkgFBVV95cUxQalBOWUV1M09jWXc2cTR0VzZzb0liYVFQVE9iN1JJMC1hV0VUZVZRUHA0ZUZlVjRwcldfQ0REcWUyQ2pFX3JlUHFoc0JKZXVucGYyazd5QTh5TzcxdEpwanRuYWpqTDU3YjAxWmxHU3BGQk1sM0VPczEtYU43VmNFVVFmZzc4VVZlWW9ILUgtenZzdw?oc=5",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Congress Unanimously Passes Export Control Package for Semiconductors",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQWxPWUpZaFBhVUNEVWxDalJkYWtMa1BoUTRyX3hmUUNza29hN1RvdUpXVWczVmM1SDZESGw0cVdJd2hNUHA1Z2VTSjQ1OGN2SVJlRWxlOU5nVWdiOURJX1RGZVZhaXVOMmdybmJVYzB3RDNyVDNoQW9WN0VNTFBUNU1iRC1LZnh5eW0wM0U4dWQtelBUclNUUTJ4TDh5RHlVWll0dW5nb0w?oc=5",
+          "publisher": "Floridian Press"
+        },
+        {
+          "title": "Florida residents seek a vote on data centers, but county attorney says state law bars it",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSk5WNFBaZS00cnlFWGdHWWZ2dTdtaVJxMFVXamU3T05QTHR5NmJLZlFOQUtERVFYLW00aXZ6bDlEZDhrejM4NElTVEdZYkpadTNBUmNtZks1ZUtaUmVSUzlMYUsyQzVXT3dPbVB2NktOTmtNYV9rWVA0LXBKWEZEdk9XSnFITXlUcDlfZTVXZ0VGS05MeGpR?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Democrats Retake Congress, US AI Regulation Shifts: The End of Big Tech's Self-Regulation Era",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84M2FyaHVrMlJ1aC1SLUpONl96TVp3eVM0Q2gxNTU4dGhpS21IVWhhUDZjbUpGS1pPbXBEQlBZcDB4Q1RCUkZBTGdRa0E3eHJfODhOU3JfM3hjN1ZtT19xSDNBTzItb2Q3bHpERGhpTjhMWUlROGc?oc=5",
+          "publisher": "BigGo Finance"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Florida",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-23T01:30:07.521735+00:00"
+    },
+    {
+      "id": "disp-2026-12-89405",
+      "slug": "four-priorities-for-a-people-first-ai-agenda-1797989405",
+      "title": "Four Priorities for a People-First AI Agenda",
+      "summary": "Four Priorities for a People-First AI Agenda Tech Policy Press. Additional coverage confirmed by msn.com.",
+      "implications": "Directly impacts New York regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NY",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Four Priorities for a People-First AI Agenda",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qbEpyTW0yUkUxS3M5cW5wOExhWGdvRjRrYW9jS2wxdjJZd19JRGQtTkpJVk9wYnBCRFVvcmxNdkY3bEV4ejFlRjkyUjdsbnNQYURiTDE2S3JtUU9ERmJlQUxUa0RwUjFxdjc1ckxqdDlXcWZoREtneWQtcHN1UQ?oc=5",
+          "publisher": "Tech Policy Press"
+        },
+        {
+          "title": "As Jay data center project restarts, Maine advisory council recommends new regulations",
+          "url": "https://www.msn.com/en-us/news/other/as-jay-data-center-project-restarts-maine-advisory-council-recommends-new-regulations/ar-AA2k9yig",
+          "publisher": "msn.com"
+        },
+        {
+          "title": "5 state AI laws to watch in 2027",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObmo5NDZCeGF4UU9lbWpUcmdzNlBrbVV0QUlfNFA3d1UzaDN1QXV6c29GalJubklnRHV1djFnaHhCOERSODY2TVlldWNFelZRWTlzSjFEVkFHYnA2TzdLR3QwUVoxZzllaC1uV3BLbUVvcV9wWDZod0xDemNHZ2Uzd0lvRnFwU2xoR1ViR0dnRXEzNHYyTEE?oc=5",
+          "publisher": "CFO Dive"
+        },
+        {
+          "title": "California’s AI Power Grab",
+          "url": "https://www.city-journal.org/article/artificial-intelligence-regulation-california",
+          "publisher": "city-journal.org"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New York",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-23T01:30:05.722678+00:00"
+    },
+    {
+      "id": "disp-2026-12-89403",
+      "slug": "congress-approves-legislation-tightening-ai-export-controls--1797989403",
+      "title": "Congress approves legislation tightening AI export controls in wake of Nvidia scandal",
+      "summary": "A trio of bills had wide bipartisan support and passed without objection early Sunday during an overnight session as senators wrapped up their work for the year.. Additional coverage confirmed by nbcnews.com.",
+      "implications": "Directly impacts North Carolina regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NC",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Congress approves legislation tightening AI export controls in wake of Nvidia scandal",
+          "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+          "publisher": "cbsnews.com"
+        },
+        {
+          "title": "Voters outline their hopes and fears about AI in new focus groups",
+          "url": "https://www.nbcnews.com/politics/politics-news/voters-outline-hopes-fears-ai-new-focus-groups-rcna615431",
+          "publisher": "nbcnews.com"
+        },
+        {
+          "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcHlJNHNBalhNcURBd28wTDEzYzVWNGhFcEUwa2RvM0xJSThpRGZzbVh5THA0VDZaNVRsSXZfZWdvWjVVaFFSeWR2aS1LZVB6RzdBVTJ5VG9nT3JySDloZGdfR3hrbkV1SWI5cHh3akZkTFFEa2dNRXF4QVQ1dlZqRS01TThZN3VxdkkyeVNVY1Uxdm1LMVZmTGhRY0V1MUxlZVp3b0tn0gG6AUFVX3lxTE5DQm9rTTNLNHhuXzhSSWpMV0dzN3ZTNmhja3BmaERtM3N3T2pBempEc2V1UHREMWZNdmVlYWhuekFvWHZrTFpmUG1VMFlqUHgwc3hfUWl2Z2sxTE5ydDRrR1ZwSGJZbXg0aHgxU2tJVmxxaGp0ZldvQ0hDeGMxVzZQRVYyaG1pc2dXN19NV2M0bU1oVVhCdGZ4X1hPMHZWZzNyYjVlNGN4WlpyZFM1YWZnb2NLMFJsbHk1Zw?oc=5",
+          "publisher": "WBTV"
+        },
+        {
+          "title": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbUVJc3FPTTFWR0xBdExxQmQ2RHpxMl9VYUhrN3lvVWwydVNmaGk4RVZRUGhZaWdfSURJMG5yUUREN2QwRHo0VENGR3N2OGFaTVliNm1LRnNyUVpUeW5yRmdVSE05UV9xNkhLWC1IaEgzYUFEc3Y5U09idEVZUFhwZU85Vy01bVMzR0NMODJkX2pRN0F4XzdiSy1yU01lV2J6SnpSQURNQ3ZWSnBzRXJHUU5LQkR6cWxP0gG-AUFVX3lxTE9hYmZwU1h3ZlJTMHJxeVFTRU1VaDJnX1A1bm5TTmw2cVU1a2JKcnc1QUpJSVRlOUV2MmVubFFxelBydWRFNUpOUkh0UXZ4ekF3SUhfWUp1RXhBaE1FeTZSZExhcTVzeFhqVUJJajBNcFlmWjNXUlY0WDZHeVk2bTZCRV9SRUlDZVBqM1BHd2FXTjVYU1hoVDVEN3FlNldNVzRaYlR0RUVKQmVGdnN3NlAtTU5va1FxS2gzcUQwOFE?oc=5",
+          "publisher": "Fox News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "North Carolina",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-23T01:30:03.915918+00:00"
+    },
+    {
+      "id": "disp-2026-12-89402",
+      "slug": "ai-driven-cyber-threats-intensify-as-data-leaks-hit-three-is-1797989402",
+      "title": "AI-driven cyber threats intensify as data leaks hit three Israeli digital service providers",
+      "summary": "AI-driven cyber threats intensify as data leaks hit three Israeli digital service providers The Jerusalem Post. Additional coverage confirmed by NBC Montana.",
+      "implications": "Directly impacts Montana regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MT",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI-driven cyber threats intensify as data leaks hit three Israeli digital service providers",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zSFh4THBmUzVCeC1nSUgxT2pZNDFjTDJacXl0eEc0RWpCSUZ2QmtvQTlxYXRNYVVrc1JNMTBlZzd6X1N2ZVcwcFQ1bEZ1al9IbE11bDZlSnE2RUh5?oc=5",
+          "publisher": "The Jerusalem Post"
+        },
+        {
+          "title": "Cyberattacks on supermarket freezers spoil food, raising alarms for U.S. grocers",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY3FVMVM4ckhIRkU1V2xNREtLSXpWR0QxOFNyaHV5U3ZkeDgzbm5kY19aa29XTDd4dGVKZTBhLTV4bWd2VFZ2OVFaMmtFTlEzaERDdWp4X19LUjRSSnJ4VkZCQTB0S1R1Zm1MUkRFdFgyRTRvVC1ocmFaeDhKZzk4OXFVUlN6bEh5dW5ZMTZscDVUZ3RBcXdMWlRuRzJCZVVZampVWlI0UVd4VXJTMkFQcHNGWGdKSFo3bVE?oc=5",
+          "publisher": "NBC Montana"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Montana",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-23T01:30:02.148373+00:00"
+    },
+    {
+      "id": "disp-2026-12-89397",
+      "slug": "ai-politics-comes-to-the-ballot-box-1797989397",
+      "title": "AI Politics Comes to the Ballot Box",
+      "summary": "AI Politics Comes to the Ballot Box The American Mind. Additional coverage confirmed by Newsweek.",
+      "implications": "Directly impacts Mississippi regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MS",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI Politics Comes to the Ballot Box",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xN3JSeVVQVnNJWE1uZ3VWTXUydTlqeTd6Wm5zNjhVUkxHNWtxeGxVcTFUZUY1UkpKT2pYU3FJUEdPaTBhTEg3UDZ3eFp5RGVFVlpuT3ktNGkxNDN3dFFfSlRSdGtOdmQ2Qmsxb2Nady1IRDdFb1E?oc=5",
+          "publisher": "The American Mind"
+        },
+        {
+          "title": "Senate's marathon final session brings major wins and setbacks for Trump",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZzZrRXZOeFdBYnlfUEJYcnQ3UktRWHZGcENIR2dqVDMya3VIbDBxQms4RE4tbWU2dVgwZ2xpQnVPQkNnT2twVEItTHNWTms5c1ZiUVQ3TnhZc3g3Q04wU1htSWNHeENsckdBQWhzLV9ROHp5eGJhUXRTNE8xSGk1TGJrZG9Rb1hkdUxodA?oc=5",
+          "publisher": "Newsweek"
+        },
+        {
+          "title": "Senate unanimously passes chip bills amid Nvidia fallout",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYU5uQTlRYjRJQTJxSFFTQzd6NEcwV2RiZnNERnh4MkIwVW9HQkh6LWszaU84bmdFakJ6LXZuMEFHdlViQ01nUHhESEJ5RzNsZWtRVWdvMTF5MUJuZDB6Z3pQV1lXQS1la3RhWVJlTjdldW52aWlmMnhyVXVwM1FYc0lBRUxneFNKVkRYaA?oc=5",
+          "publisher": "The Hill"
+        },
+        {
+          "title": "Defense bill fails to advance in Susan Collins’ final Senate vote",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVnNac3RyUFFscDBqc2hnc1kydE5vcVc4YzRVTWJCYnRqR2tlMGhFUkFuSnIyNFVxSWpRdUhTLWVrTjFyWFFaUk9tRDM1OEs0SmJVUmRLRlRjRld0OHpJRU9Bc3BJbTAxQnJaYU15OEpIQkZJZVlHVUt3UmZ4OGhxNktobkREQmduSmozQ25mTzdRaWZOQ01tZ1Bja1hTeUlNQnZ5SjhERXpmaGdkblB6U3lMQ082Mkt4Q3owWTV3YUZOZEhFeVhHM2ln?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Mississippi",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-23T01:29:57.234122+00:00"
+    },
+    {
+      "id": "disp-2026-12-89395",
+      "slug": "brian-moynihans-message-to-big-tech-1797989395",
+      "title": "Brian Moynihan’s message to Big Tech",
+      "summary": "Brian Moynihan’s message to Big Tech Politico. Additional coverage confirmed by PPC Land.",
+      "implications": "Directly impacts Missouri regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MO",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Brian Moynihan’s message to Big Tech",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRGJUd3MybkRORzVxZ0RrVlRaUTkyZ19wd0k1a2ZhQ2x1RVZJeEl2TVZRZFJhV29jVnVlNml3bkVtci1HVGJtbkFpUVZQRHZzdVVoZTBDdjJsY3VONzNPLWJPWTE2bnMzMEtXVzFDYWxCMUt1S0xmOHZxLUJHbTJkVTdEZEEtUGp2TUEyRDJWZHdwT1JvYUVuNTZneHVyb2xrbXVFMTVRY2xMWUhXZkFlSnBB?oc=5",
+          "publisher": "Politico"
+        },
+        {
+          "title": "Brazil's Congress approves a 22-member committee for AI and data protection",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkE5Z19Uc3BDR1FENUkyVVVSNHMxZkIxZmxZZkR1eVVaX2FSRjZTd0E5aFhWRGNJQ3RlbHlkY2VFamJJTVg5Y1BaVF81bldNOWUwZzhQdEM2TXJjNVBOTnRkU1ZxV3lIanduV0N0bkplWUpSUFhWVS05OWRoYlluY081Z3duWU1DTC1sYjFiOUZ2OURqVUsw?oc=5",
+          "publisher": "PPC Land"
+        },
+        {
+          "title": "Senate's marathon final session brings major wins and setbacks for Trump",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZzZrRXZOeFdBYnlfUEJYcnQ3UktRWHZGcENIR2dqVDMya3VIbDBxQms4RE4tbWU2dVgwZ2xpQnVPQkNnT2twVEItTHNWTms5c1ZiUVQ3TnhZc3g3Q04wU1htSWNHeENsckdBQWhzLV9ROHp5eGJhUXRTNE8xSGk1TGJrZG9Rb1hkdUxodA?oc=5",
+          "publisher": "Newsweek"
+        },
+        {
+          "title": "Senate unanimously passes chip bills amid Nvidia fallout",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYU5uQTlRYjRJQTJxSFFTQzd6NEcwV2RiZnNERnh4MkIwVW9HQkh6LWszaU84bmdFakJ6LXZuMEFHdlViQ01nUHhESEJ5RzNsZWtRVWdvMTF5MUJuZDB6Z3pQV1lXQS1la3RhWVJlTjdldW52aWlmMnhyVXVwM1FYc0lBRUxneFNKVkRYaA?oc=5",
+          "publisher": "The Hill"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Missouri",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-23T01:29:55.407153+00:00"
+    },
+    {
+      "id": "disp-2026-12-89393",
+      "slug": "is-kristi-noems-alleged-lover-still-pretending-to-be-a-feder-1797989393",
+      "title": "Is Kristi Noem’s Alleged Lover Still Pretending to Be a Federal Agent?",
+      "summary": "Is Kristi Noem’s Alleged Lover Still Pretending to Be a Federal Agent? The New Republic. Additional coverage confirmed by StateScoop.",
+      "implications": "Directly impacts Minnesota regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MN",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Is Kristi Noem’s Alleged Lover Still Pretending to Be a Federal Agent?",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xSkpzYkpQeC1iNDJjbDNpdlRfYTh0SjFBdjVabWNwSElpWEdkMWpGVGVZQ1BiRXBHaHI5NXFYR0tRdTRYRFRNRVVWZkRQelRXTDZ6NUo3QXl2UW04UkV3?oc=5",
+          "publisher": "The New Republic"
+        },
+        {
+          "title": "Minnesota tech council urges next administration to build on cybersecurity, AI and digital services progress",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnR4ZlgxdnhJLXV0VkExZ0VjY0lBNkFlTEZYeUkzUjBObU56VUIzdkF5T3lKd2xqNVZHTlZuQzBLcF9xQnVYbWFPQ1BDeU9ZRVhVa2ozMUNvQlBmWXZoX0RyaElqME9LS2ZDcFdOY3ljV0RoMVBrNlVYbWRKeXg2cXhFM0hDa2lsM3NGWEx0T2NGVDBkNTdkbTgyZTV0Y0cwc2t2dUJoZENoR1puLUhNVjBYOHR0ejZyVUlvVUFrQkJQV1VmTVJkRjk3UQ?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "Klobuchar taps Kelly Morrison for Senate seat, setting off race for Minnesota's 3rd Congressional District",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQXVBcXNDeUYzUFBmN1NJQ2I2NWwzX21GUjV5SUZsbHgyMWZuMl9peGtTMndjU1NEaWowbDRhTjFxQXRKMG51NjNpQ1lNZUcyOXp4S19ZdGN5TFpSekEyUjE3eUFIN1VFSS1QcHBDUndQem5jaVhWcUVLU3FEVUNDVXNQSHhmcnNuNUtqY2lzMnFQSXliV0lHZW1Nc08zeFZJWHlSTWpBeVkxb3ZXVFp5MkVvOFFaQ0phc1hUbDlYeFJkWFVNbFJYcmI2ZmdTa3BqVlFQRTBGd0RfdVBF?oc=5",
+          "publisher": "Heartland Signal"
+        },
+        {
+          "title": "AP News in Brief at 9:04 p.m. EST",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTmlTSi1xQnNQSkhtNTFZbG9lZm1SRkhOOG52ZjJ2WEdDamN6cHJFUnBDZU1TdHYxY1MwWWxGbC1vNGdVZVZiYm94cUE2MjJOVk9NemhrMG5Ld2VmTjNrNXBsNWVQdXk0aWJXMVpzTVV5TDZ3bTNNa3VHMnNqQ1lVSl80RzA2eFZQMWlxSG9HaU5ZSlBKS3l2SkZ0anVnNERfZTROOXZZU0o0U1hfbFBieHBBVUtEUTlWQ2FHOGktRmVoSHhzVHBVbmpR?oc=5",
+          "publisher": "Idaho State Journal"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Minnesota",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-23T01:29:53.734496+00:00"
+    },
     {
       "id": "disp-2026-12-83175",
       "slug": "artificial-intelligence-and-the-restructuring-of-news-jr-in--1797983175",
@@ -11968,290 +12252,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-05T16:00:03.423007+00:00"
-    },
-    {
-      "id": "disp-2026-12-82807",
-      "slug": "sd-gop-leadership-shake-up-imminent-1796482807",
-      "title": "SD GOP leadership shake-up imminent",
-      "summary": "SD GOP leadership shake-up imminent Dakota News Now. Additional coverage confirmed by Audacy.",
-      "implications": "Directly impacts South Dakota regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "SD",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "SD GOP leadership shake-up imminent",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTmIzRGFWbTkxRi1vQ2lTWmxoMFl3ZDRTd2FjNlV5YVJXWjA2cHNqYV9DZTg3T3A4czVDaVlKQm9ZazhSMkJMSEUzZURQY2ZlOW96S1dNT1QzbVVhWGNIOXJOVVdIUVF6cnlpa1M0cG9yZFp2cmdfREpKRWROS2JKSHlTSdIBlwFBVV95cUxOV0NxQU1EOEROUFNqb3JyLVptZWlwRjRPZTVoS1F3V0xoQWZLWlB6MnNnSE5SVk91bklobHRyWmh2cHh1NUdZN2N1NXlNYWYxcWI2ZkF1aW9iX05pLVV2RUMzWDJVeEtweTdhN3VoQmZFSnZrdTZsQmU3OXVib1ZlRXpMMlNZckZjanZTaUNTdHhhQ2YycDhv?oc=5",
-          "publisher": "Dakota News Now"
-        },
-        {
-          "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOW5oUVBxTXMzbjJDTGt4UlJZYmxFQ2VpdzY5LVYzY3k2YlBfVWh6QktaYlJfQ055OTdTdEpqalZiWFlBai1RUldzOGhIUmhjMXF3eURQQnhZV0lsQnVIbjVmc3h1OEVzb2JzQlBiNEprcDBwQUxRREVCZGdxbDZvaUJSODJKcHEwLW9NYUJYdVVISkpPeElmZDY2TDVrWHBLc1pKNERSeGNncGs?oc=5",
-          "publisher": "Audacy"
-        },
-        {
-          "title": "In an election where Democrats made big gains, the South Dakota Senate was the exception",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRGNQOHJaY29wdDlDWGJhQTczQ2R0TV83cUFjdnlxYUhtRWJjV2xXQWFHUmpKQzZOUDREYkJOMEhiSTk5QjBOMjlCRlRuNjM2bkJidGJPNVRjVEZnS0xqNExjWXF4VHo5eVVIeURRSmJjdDJTV2hoV1RGWVQxOGpBajNDOVcwaEExdVNYWGhyLVVyWDlUQ01hajB1a0pXN24xcjVta1czY1hJZDgtLVYtNE5NUlpVNXc1b2plbkxqUUpURG5IdFFUVjE2M3M5ZWI0THBHNg?oc=5",
-          "publisher": "News4JAX"
-        },
-        {
-          "title": "Two South Dakota lawmakers named to national bipartisan policy fellowship",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVXZJbFZub3RWMGU5WG5fbVRKbGstQWNJVUJ1X0JQOG5Yekx0SWJiUmJ0VzlxM2hLZzNqc0hkQmNkbWFSTThYSnVNN0trclY1SHVNaFRLWHZJMUx0Yy1rRjVrS01xVTQ2VUkyT1RDU1EzZ1JZamxtY3JhTVdnTjVOTDR2UzVjd1AyQ19UN0F0UXQxMWhhekZ4M3pHR2RjdDJrbzVpNXlBakzSAbwBQVVfeXFMUEN0MVZxbExDY2ZQR0dJYTdNN2NHeGphMVI3eHdEaTVFLXBvSVhrUlZ0YlBCVnBldXdWWVE1SnZ4am1landOYllteGhPMnlMX0doVHhudnh1NHl6LW8zZmJBSU05OU9RdnY2STZTcDMtNFo0T053d1VXVUNwVmJHSTNJdFpCOWJKVVlPRWVxQTAyUjFBS19LZ3NFYTBkcS1Bd2F2Unh4amhvMG80OVo5VUpuX2JJMHR5c05iU00?oc=5",
-          "publisher": "KOTA Territory News"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "South Dakota",
-        "State Capitol Watch:"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-05T15:00:07.037071+00:00"
-    },
-    {
-      "id": "disp-2026-12-79203",
-      "slug": "i-made-the-first-move-jensen-huang-says-of-chinese-spy-1796479203",
-      "title": "'I made the first move' Jensen Huang says of Chinese spy",
-      "summary": "'I made the first move' Jensen Huang says of Chinese spy USA Today. Additional coverage confirmed by The New Republic.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "federal_procurement_gov",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "'I made the first move' Jensen Huang says of Chinese spy",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLW94U1NMQmdLNGFtX0lGV3ZFaHQtQTVBYS1CcDUzWFZ1V3laYTdURFItaWkxY2lVcEZaWDRaNnJZeWF6aVhXb1pveFBEQkZFaGFaZUZvazEzeTctQ1pwTmdUTWdvOWZPbEhwdGRTUU1DMFM4UFRUTVptVXpqZUJFZmQ4SU9TVlVRRlVvTVlUdk1nRUZRd29aaDVZYjNwa05DUmhrSndOT3kyaEszaEVBQkVGdTk0Zk1sWC1KbzBmczFMTjJLU19tZlhYLVFpY1l3VjdB?oc=5",
-          "publisher": "USA Today"
-        },
-        {
-          "title": "The Right’s “Liberal Bias” Con Is Alive and Well",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iMTdUUzRfT1JlbkJvUjNCR0xyeWQ0THo1RFE0STdseWo5LWlRWnVCZjNXUlk5VUhJcXdkQk5Hc0UxUmNwNnBRaUxLbGZzSF9EWFVkN09Hd25BMzNheXVKWGRpWlpocnJxZEVoM2dpRGFvcVU?oc=5",
-          "publisher": "The New Republic"
-        },
-        {
-          "title": "What Happened When a Professor Asked ChatGPT to Evaluate the 2028 Democratic Field",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeXZkdnhJa29Kb1pqUkVoNVMxc01HVG12ME5RN0ZIS2ZfMW8xaXhwSGhaUWtrYmpkUHVSWmpRNF9xTjM0QVluY3ZPTjlycGRIdHlaaFBvb3A5UGVtT3JnZjk5QkMxcjk1eFNLMFk5NC1sNndZVlJWZU5rYzd1b1JZSDdfaTVob3N1NGc5M3ViZU91YXpVeG9SUXpqaHQ?oc=5",
-          "publisher": "The Fulcrum"
-        },
-        {
-          "title": "The first AI-generated movie hits theaters",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ1FnMkF5TlQ1YXUyblc5MlFLTmlDa2l4U3B0c2ZMX0dNQTd4UTNMdzgxbnZYRVZ3cG9QMHFxZndzUmdjY3B2YXB0TkN2ME1kaE45MGFNYXh3OERvVFN3S1JVLUFZYzVWUHlHdVM3Mjl2S3ZiaXduLUhnVi0wY2MtWF94ZTBCZ19FQWZvRjQ4V2V2SnBuWkh0TlI5NXgzNlE2OW1LRVd6YlVsdGVUNU92NWQwS0V3VWl5Z0xWNmNDUDNpUTZfMTNGMjlmWFNWWDk0WDlF?oc=5",
-          "publisher": "voz.us"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "Federal AI Procureme"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-05T14:00:03.690142+00:00"
-    },
-    {
-      "id": "disp-2026-12-75604",
-      "slug": "the-rights-liberal-bias-con-is-alive-and-well-1796475604",
-      "title": "The Right’s “Liberal Bias” Con Is Alive and Well",
-      "summary": "The Right’s “Liberal Bias” Con Is Alive and Well The New Republic. Additional coverage confirmed by The Fulcrum.",
-      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "global",
-      "state_code": "GLOBAL",
-      "topic_family": "global_nato_defense_ai_doctrine",
-      "category": "global",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "The Right’s “Liberal Bias” Con Is Alive and Well",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iMTdUUzRfT1JlbkJvUjNCR0xyeWQ0THo1RFE0STdseWo5LWlRWnVCZjNXUlk5VUhJcXdkQk5Hc0UxUmNwNnBRaUxLbGZzSF9EWFVkN09Hd25BMzNheXVKWGRpWlpocnJxZEVoM2dpRGFvcVU?oc=5",
-          "publisher": "The New Republic"
-        },
-        {
-          "title": "What Happened When a Professor Asked ChatGPT to Evaluate the 2028 Democratic Field",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeXZkdnhJa29Kb1pqUkVoNVMxc01HVG12ME5RN0ZIS2ZfMW8xaXhwSGhaUWtrYmpkUHVSWmpRNF9xTjM0QVluY3ZPTjlycGRIdHlaaFBvb3A5UGVtT3JnZjk5QkMxcjk1eFNLMFk5NC1sNndZVlJWZU5rYzd1b1JZSDdfaTVob3N1NGc5M3ViZU91YXpVeG9SUXpqaHQ?oc=5",
-          "publisher": "The Fulcrum"
-        },
-        {
-          "title": "The first AI-generated movie hits theaters",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ1FnMkF5TlQ1YXUyblc5MlFLTmlDa2l4U3B0c2ZMX0dNQTd4UTNMdzgxbnZYRVZ3cG9QMHFxZndzUmdjY3B2YXB0TkN2ME1kaE45MGFNYXh3OERvVFN3S1JVLUFZYzVWUHlHdVM3Mjl2S3ZiaXduLUhnVi0wY2MtWF94ZTBCZ19FQWZvRjQ4V2V2SnBuWkh0TlI5NXgzNlE2OW1LRVd6YlVsdGVUNU92NWQwS0V3VWl5Z0xWNmNDUDNpUTZfMTNGMjlmWFNWWDk0WDlF?oc=5",
-          "publisher": "voz.us"
-        },
-        {
-          "title": "US Appeals Court Reopens News Outlets’ Copyright Suit Against OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ0JobmhLQWowdHRFOHQxbUFrNGowbGdmd3l0VVJDcVl3cFZ2R3dRUXlaUnNrX19US2p2aERPY2Nvdm9Bb0FwdzdGeTlNdi1fZnJIWU16d21XUkIxWGthTGpIdjhRRTlGUEtPMkZ2OUg5QUhsbnhWYm9fUFFaa2ZXVjJ4OThmdE1YZVR3R2ZFampvck9aVVNzY0FmTXg5Um9EUTM5MVVmY0xLbkpUS3M0SQ?oc=5",
-          "publisher": "TheWrap"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Global",
-        "NATO & Global Autono"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-05T13:00:04.005619+00:00"
-    },
-    {
-      "id": "disp-2026-12-72005",
-      "slug": "ai-and-the-global-capital-markets-industrial-power-financial-1796472005",
-      "title": "AI and the Global Capital Markets: Industrial Power - Financial Concentration and Systemic Risk",
-      "summary": "AI and the Global Capital Markets: Industrial Power - Financial Concentration and Systemic Risk https://debuglies.com. Additional coverage confirmed by The Dark Side Of The Boom.",
-      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "global",
-      "state_code": "GLOBAL",
-      "topic_family": "global_us_china_ai_competition",
-      "category": "global",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "AI and the Global Capital Markets: Industrial Power - Financial Concentration and Systemic Risk",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQal9CcnkzSHozM1BlMXQ1VnRYWkI2LURNblQ1TDNGOUI3YnBISG16TzVISk1xMGNmcUo0TTRLVTRkeVA5SGtmV2t2dV9yLXdZUlV3b0dZNnk1X0hsVVdsLWlSclhTb2gzbE9jTW5IVkJLRm41cElTbEJsTWhYU3BKcU5xZ21jTlJvWDdJUEVGSmdwWlA0U3QzRDVEeW5ZZUZldm5sOHVIQk1CNWxVNEt4Y2N6cF9OaGtnNDlOWEZzYjhnTUJn?oc=5",
-          "publisher": "https://debuglies.com"
-        },
-        {
-          "title": "The Chip War Moves Beyond Silicon: Washington Targets China’s AI Lifeline",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMEJ1VTlqLVJZSGltaWtfR1hxTXh3UzRJTk53NEJaNE9wUXBxUXdlaThQQ3NGMWJoRkx1bThHUG9hX1VFOFRPY2VrczJnY3k4VEJSV2gwMHdpQkpaam9zUEtQNDY0YmhJbkloVldsZTE0eGZWWmxHUl9Qbk9vWTExQjRWUQ?oc=5",
-          "publisher": "The Dark Side Of The Boom"
-        },
-        {
-          "title": "The Era of Economic Security Is Over｜News from the Institute of Geoeconomics(IOG)",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BSkx5NUMzNmlFZW5sZ2pycjlsQUppc1RCdmFuSHJ0dGYwa0RWYVhicHdnT3Z3b0drdUhfZG83ZE5vcVFoQkpuUzVhSXJfTjFWMzhiNThoVnZON180Qk14ZzY2aGFFRE5XeVM0?oc=5",
-          "publisher": "地経学研究所"
-        },
-        {
-          "title": "Who Should Control AI? How Safety Regulations Could Concentrate Technological Power",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoSmg2SGRlaHplc0FIaTY3SkY5bGRNN2h6eG1fbFZBcFhWUk9FMjdkSGYwblVRd3UxMndGbHpRRkF3bEQzN0wtRHdCaTdVcXlxTTg3Zg?oc=5",
-          "publisher": "Sherafy.com"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Global",
-        "US-China Geopolitics"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-05T12:00:05.039587+00:00"
-    },
-    {
-      "id": "disp-2026-12-68407",
-      "slug": "brussels-spending-ambitions-are-no-excuse-to-tax-american-in-1796468407",
-      "title": "Brussels’ Spending Ambitions Are No Excuse to Tax American Innovation",
-      "summary": "Brussels’ Spending Ambitions Are No Excuse to Tax American Innovation Townhall. Additional coverage confirmed by KarloBag.eu.",
-      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "global",
-      "state_code": "GLOBAL",
-      "topic_family": "global_eu_ai_act_transatlantic",
-      "category": "global",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Brussels’ Spending Ambitions Are No Excuse to Tax American Innovation",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOWtRMDlOMV8yRnduMXNoeEZxYmpRcEZyR2dpRDlRRHpBOEhfMmo1Zmt1cm0wcHozMmNTR0NPNUd0MXd5LUxjR0VqcElVM09SN1BIVXhDV2h4MGtJUmltOVcwandkQ2Ftb0FhSEZmRnZIZ0JmbnNnNmRweUIwQy1vOWRBSUlha3M3enZ6NkpmN1BYbkVXQWJRWndTNFhWWFloa3lTbEMtVXdJLTVXWVktUC13azF4QnQyclVOMllmMDN1UFdsNXBKVUZUWVAzczgtanc?oc=5",
-          "publisher": "Townhall"
-        },
-        {
-          "title": "MATCH Act: EU challenges US plans for chip equipment exports",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZXU0NUVLSFpmZ0ZxaVBCbVVGYUhNTXdJUkNoZWZjNjRBWDdUXzlUeG44bEpwc1FVdVFyYWJOVXloeDh0WmVRSTZ5ZmhlQ3VyOWpCTFBVLUk5VW1lVFd5TTdleUtnWjZYUWl2Z04yZkNNUGFJRjVUWnVKQ0VZWHNOblQ0QWF6X3NpWDZHQVNKQkNYOFdRWlVKTFRyS195T19mVG0yX1R2T0VmMVJrbjlvQ3dwUHZYbkRpeGg1S0ZB?oc=5",
-          "publisher": "KarloBag.eu"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Global",
-        "EU-US Transatlantic"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-05T11:00:07.077021+00:00"
-    },
-    {
-      "id": "disp-2026-12-64803",
-      "slug": "what-happened-when-a-professor-asked-chatgpt-to-evaluate-the-1796464803",
-      "title": "What Happened When a Professor Asked ChatGPT to Evaluate the 2028 Democratic Field",
-      "summary": "What Happened When a Professor Asked ChatGPT to Evaluate the 2028 Democratic Field The Fulcrum. Additional coverage confirmed by voz.us.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "foreign_influence_disinfo",
-      "category": "campaigns",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "What Happened When a Professor Asked ChatGPT to Evaluate the 2028 Democratic Field",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeXZkdnhJa29Kb1pqUkVoNVMxc01HVG12ME5RN0ZIS2ZfMW8xaXhwSGhaUWtrYmpkUHVSWmpRNF9xTjM0QVluY3ZPTjlycGRIdHlaaFBvb3A5UGVtT3JnZjk5QkMxcjk1eFNLMFk5NC1sNndZVlJWZU5rYzd1b1JZSDdfaTVob3N1NGc5M3ViZU91YXpVeG9SUXpqaHQ?oc=5",
-          "publisher": "The Fulcrum"
-        },
-        {
-          "title": "The first AI-generated movie hits theaters",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ1FnMkF5TlQ1YXUyblc5MlFLTmlDa2l4U3B0c2ZMX0dNQTd4UTNMdzgxbnZYRVZ3cG9QMHFxZndzUmdjY3B2YXB0TkN2ME1kaE45MGFNYXh3OERvVFN3S1JVLUFZYzVWUHlHdVM3Mjl2S3ZiaXduLUhnVi0wY2MtWF94ZTBCZ19FQWZvRjQ4V2V2SnBuWkh0TlI5NXgzNlE2OW1LRVd6YlVsdGVUNU92NWQwS0V3VWl5Z0xWNmNDUDNpUTZfMTNGMjlmWFNWWDk0WDlF?oc=5",
-          "publisher": "voz.us"
-        },
-        {
-          "title": "US Appeals Court Reopens News Outlets’ Copyright Suit Against OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ0JobmhLQWowdHRFOHQxbUFrNGowbGdmd3l0VVJDcVl3cFZ2R3dRUXlaUnNrX19US2p2aERPY2Nvdm9Bb0FwdzdGeTlNdi1fZnJIWU16d21XUkIxWGthTGpIdjhRRTlGUEtPMkZ2OUg5QUhsbnhWYm9fUFFaa2ZXVjJ4OThmdE1YZVR3R2ZFampvck9aVVNzY0FmTXg5Um9EUTM5MVVmY0xLbkpUS3M0SQ?oc=5",
-          "publisher": "TheWrap"
-        },
-        {
-          "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZ0NHcnBWTFFqbHdOMG1DY1VTakM1YUhZamEyQ044YVNsQkpfZmVfVnRldkx0NkNxY1c3Ml80TFB3Y1hnR1JfTEgtdXVRWDY4cHdRVWhkSlZUZXZkMFhGblNDTUx4T2lKVVppRFljWlRkMWUzS2RRZlNha0dpRWxCb09nVFhlbHh5ZXlEMFN5NGtkWVF5cXdySDNfdlJvQTJGWklRWHZCMzExWjJmc3h3bVBmUmFaTzg2aFFvZXFYWnZjTXZOU1A5Z09WblZoRW55VUpIR3NFQm9zVF9mUkhCSTZTNnQ?oc=5",
-          "publisher": "ClickOnDetroit | WDIV Local 4"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "Foreign AI Influence"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-05T10:00:03.791491+00:00"
-    },
-    {
-      "id": "disp-2026-12-61206",
-      "slug": "why-politicians-love-anti-deepfake-laws-1796461206",
-      "title": "Why Politicians Love Anti-Deepfake Laws",
-      "summary": "Why Politicians Love Anti-Deepfake Laws Reason Magazine. Additional coverage confirmed by Cleveland.com.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "court_challenges_precedents",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Why Politicians Love Anti-Deepfake Laws",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oUEtMOU5hamlTUktxelpkV3hFd01GWE8tVHhOV2RfMW9PS256ZFQwLTA1Z3U4dDAxQ2x1dmF5OTVPWXJ6Z2t1ZTJ6ZWtxNHA3SHZpcEJXMFZ5ZG5CLUtiYnpUMVhPNGhuWFR3U19qaUtNTi05RGFKM1dB?oc=5",
-          "publisher": "Reason Magazine"
-        },
-        {
-          "title": "Why Ohio’s political deepfake bill would go beyond existing campaign advertising rules",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbnhfWnZJbnI3dTAwTUhmM3dKOXZya09ndGh5TFZ1bUR3aVRLSkpQZVVCWmJTc0ozcVZySERIdnUwMDhjb1RHcGQydVNLZUlQWjBzZDZ6VW5feHg3MC1DdzcxLUM0WnB6djd3RWlkeTB2UVRfLW9qNkRNQjNGeFVwUm1FVVFfejBqcERZMmJGSXpuUm1MLU1YN0ROQTZSTm82R0FVWnVxT2RWSjhfUU9SMjkzYjJBbnBiZFc5QkxCLUx4VV9lUEVSeF9B?oc=5",
-          "publisher": "Cleveland.com"
-        },
-        {
-          "title": "Oklahoma Ethics Panel Eyes AI Deepfake Labels, Crackdown on Candidate Self-Loans",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdHNQTjZ4Vl93NUdmTDFxM2tQMGNEU1RRVFpWM3VvUWlSOE1yTTVpSGV6eFlDMUpOZVhlblVoRWNKUnR6eThwYlFzQk1qRlRUMEJGZUpqSngyakZBZlh1eEZCcFVWYnhhcDl3RWlETTQxdzZCTE5tY05TbEp4OVdMdTRQTlZtUkJfeHRIYWc1RDFERDFlMTJnMTJrOEg5STU4NWY2OWJURkdjRlNRUkE?oc=5",
-          "publisher": "Hoodline"
-        },
-        {
-          "title": "ICE Could Be Tracking Your Public Posts in Real Time, Including Negative Comments About the Agency",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcDJZUnpmbW95cHgwMnJVMy1rZm5UTnZpOHppV0prZlVCaTdKYjZZSzN2RVNBQ18wdGNqNFBGU3dpVVlZWmhkbTBaZzkxY05jNnpKb19PekQtOV9ZVndRM21IdUFURm9IWXJ6ZmdMV1AzbTFQcjF5MGJIZ3h6bTduNlNFY3g1UVNoems3STBlSVYyUQ?oc=5",
-          "publisher": "www.techtimes.co.uk"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "Courts & Judicial AI"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-05T09:00:06.851183+00:00"
     }
   ]
 }
