@@ -2,6 +2,85 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-23T01:30:07.530655+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Trump leaves open whether he’ll sign AI chip export control bill",
+      "details": {
+        "slug": "trump-leaves-open-whether-hell-sign-ai-chip-export-control-b-1797989407",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T01:30:05.730976+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Four Priorities for a People-First AI Agenda",
+      "details": {
+        "slug": "four-priorities-for-a-people-first-ai-agenda-1797989405",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T01:30:03.924091+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Congress approves legislation tightening AI export controls in wake of Nvidia scandal",
+      "details": {
+        "slug": "congress-approves-legislation-tightening-ai-export-controls--1797989403",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T01:30:02.157052+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI-driven cyber threats intensify as data leaks hit three Israeli digital service providers",
+      "details": {
+        "slug": "ai-driven-cyber-threats-intensify-as-data-leaks-hit-three-is-1797989402",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T01:29:57.242503+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI Politics Comes to the Ballot Box",
+      "details": {
+        "slug": "ai-politics-comes-to-the-ballot-box-1797989397",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T01:29:55.525321+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Brian Moynihan’s message to Big Tech",
+      "details": {
+        "slug": "brian-moynihans-message-to-big-tech-1797989395",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T01:29:53.748859+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Is Kristi Noem’s Alleged Lover Still Pretending to Be a Federal Agent?",
+      "details": {
+        "slug": "is-kristi-noems-alleged-lover-still-pretending-to-be-a-feder-1797989393",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T01:29:52.048436+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: NV sources not AI-politics related",
+      "details": {
+        "state": "NV"
+      }
+    },
+    {
       "timestamp": "2026-12-22T23:46:15.809166+00:00",
       "status": "SUCCESS",
       "topic_id": "ai_culture_entertainment",
@@ -1890,86 +1969,6 @@
       "message": "Published dispatch: AI Credit Decisions in 2027: What Lenders Still Have to Explain After the Reg B Rollback",
       "details": {
         "slug": "ai-credit-decisions-in-2027-what-lenders-still-have-to-expla-1797045482",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-12T03:18:01.929244+00:00",
-      "status": "SUCCESS",
-      "topic_id": "florida_ai_legislation",
-      "message": "Published dispatch: AI Hackers Breach 80 US Government Websites in Hours",
-      "details": {
-        "slug": "ai-hackers-breach-80-us-government-websites-in-hours-1797045481",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-12T03:18:00.248225+00:00",
-      "status": "SUCCESS",
-      "topic_id": "new_york_state_ai",
-      "message": "Published dispatch: Residents and Experts Tell Gov. Hochul: New Yorkers Need More Protections Against AI Data Centers",
-      "details": {
-        "slug": "residents-and-experts-tell-gov-hochul-new-yorkers-need-more--1797045480",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T19:44:17.604238+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Senate Democrats vote to create a Joint Select Committee on AI",
-      "details": {
-        "slug": "senate-democrats-vote-to-create-a-joint-select-committee-on--1797018257",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T19:44:15.969386+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Florida Supreme Court requests 24 new judges over AI caseload surge",
-      "details": {
-        "slug": "florida-supreme-court-requests-24-new-judges-over-ai-caseloa-1797018255",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T19:44:14.142015+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians",
-      "details": {
-        "slug": "ai-giant-anthropic-gives-600000-in-campaign-money-this-year--1797018254",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T19:44:12.407825+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Former Google Engineer Jeff Klingner Resigns After 14 Years Over Company's AI Weapons Work",
-      "details": {
-        "slug": "former-google-engineer-jeff-klingner-resigns-after-14-years--1797018252",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T19:44:10.746247+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: A $66 Billion AI Data Center Is Planned for the Wyoming Desert. Who’s Behind It?",
-      "details": {
-        "slug": "a-66-billion-ai-data-center-is-planned-for-the-wyoming-deser-1797018250",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-11T19:44:04.367277+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Spanberger seeks power to restrict dangerous AI models in emergencies",
-      "details": {
-        "slug": "spanberger-seeks-power-to-restrict-dangerous-ai-models-in-em-1797018244",
         "model": "Deterministic Multi-Source Engine"
       }
     }
