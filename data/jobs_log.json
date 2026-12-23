@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-23T05:41:43.373888+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_education_curriculum_politics",
+      "message": "Published dispatch: Caught between a ban and an embrace: Schools try to figure out AI",
+      "details": {
+        "slug": "caught-between-a-ban-and-an-embrace-schools-try-to-figure-ou-1798004502",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T05:41:42.236033+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_labor_automation_politics",
+      "message": "Published dispatch: China warns of countermeasures to US chip export controls",
+      "details": {
+        "slug": "china-warns-of-countermeasures-to-us-chip-export-controls-1798004501",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T05:41:40.098207+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_journalism_media_trust",
+      "message": "Published dispatch: Human Resistance to AI in Journalism Is Not Ignorance. It Is a a Warning.",
+      "details": {
+        "slug": "human-resistance-to-ai-in-journalism-is-not-ignorance-it-is--1798004500",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-23T01:30:07.530655+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1939,36 +1969,6 @@
       "message": "Published dispatch: Anthropic and employees gave over $600,000 to Illinois campaigns as state adopted AI rules",
       "details": {
         "slug": "anthropic-and-employees-gave-over-600000-to-illinois-campaig-1797073966",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-12T11:12:45.311894+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: A draft bill Ohio lawmakers are discussing would put rules on taxes paid by data centers",
-      "details": {
-        "slug": "a-draft-bill-ohio-lawmakers-are-discussing-would-put-rules-o-1797073965",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-12T11:12:43.673460+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Data center concerns prompt local petitions",
-      "details": {
-        "slug": "data-center-concerns-prompt-local-petitions-1797073963",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-12T03:18:02.881004+00:00",
-      "status": "SUCCESS",
-      "topic_id": "colorado_ai_act",
-      "message": "Published dispatch: AI Credit Decisions in 2027: What Lenders Still Have to Explain After the Reg B Rollback",
-      "details": {
-        "slug": "ai-credit-decisions-in-2027-what-lenders-still-have-to-expla-1797045482",
         "model": "Deterministic Multi-Source Engine"
       }
     }

@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-23T01:30:07.522009+00:00",
+  "generated_at": "2026-12-23T05:41:42.989888+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1118,
+    "verified_sources_count": 1117,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,122 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-04502",
+      "slug": "caught-between-a-ban-and-an-embrace-schools-try-to-figure-ou-1798004502",
+      "title": "Caught between a ban and an embrace: Schools try to figure out AI",
+      "summary": "Caught between a ban and an embrace: Schools try to figure out AI The Atlanta Journal-Constitution. Additional coverage confirmed by ABC7 Chicago.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_education_curriculum_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Caught between a ban and an embrace: Schools try to figure out AI",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN212aXh3djZVRmFJcFUwR2pQeno4cFAzQ2JEM2JtNk1QU1RobDRUWnUxZ0Q0TnplMS1GWGd0LXZCV0lqWmJkd095eXczcUNnMTNKR21meEYtYkU4UVJtNnhuVmVuTVFwOWF4dk1Qc2lYWXJqYXl4eWRxZHVOcnhSb3czbjVRZw?oc=5",
+          "publisher": "The Atlanta Journal-Constitution"
+        },
+        {
+          "title": "New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, AI safety, healthcare, insurance",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVDN2aFZfRVVVNGFubzFuM0tjbW56aEFxRFc2UnZYWkx4OFJLZWc1NFhPRDM1bVdnRjNUSW12NHJYRHUtbkxxdTZkNi1ISkRBdGJRTlhITGl3RmVJZ0RYUlcyZVMwTVdVYmZmQi0xdG44dllDY3daUnRQUDRQZWhBdU96V2g2b3dZamlpSm1NWVF3UEU3TUxvZklwWk5wYjNlcWUxT1RVenloMFQ1bjB6RUlySHZ3S0ZaQm5vc2N5M1p3ZngzWThFWEIxUk1sZkdpaWZ6ZXNZcVh1N2pJR2xCZHBYSE1kQUJTU1pIa2h6Q2IteTTSAfgBQVVfeXFMTjBwSGdPZ0N0M1AtS2VzbVI5MHhmQVdKR2Q1UG94Y1lpMU1KYVJQTmVrbjJlWXRNSTRxZGpXTE9YOXA2enJqMFZHaFh1TF8zSHVEVTJRY3ZjYWV0SnlJNmpDR3A4VXQtUHVIS0FGdmQ1S2pzUEtqTy1WRUozOXlMbWxGX3ZzRzA5VFcyMTdROWI1SmZzLTNIMFRPWUNZRlpWZTVXZktfSTVxb0Y5d2d0ZHN2M01IWHhOSmJCYm1rMm1ibjdZRDdoNUZXUGFQdzB4QURfRVE2NnotSmJuclozSmJVcUh0VDJ0YW1wWERPT2VzU250bWRqWW0?oc=5",
+          "publisher": "ABC7 Chicago"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI in Schools & Curricul"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-23T05:41:42.989617+00:00"
+    },
+    {
+      "id": "disp-2026-12-04501",
+      "slug": "china-warns-of-countermeasures-to-us-chip-export-controls-1798004501",
+      "title": "China warns of countermeasures to US chip export controls",
+      "summary": "China warns of countermeasures to US chip export controls 朝日新聞. Additional coverage confirmed by The Star.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_labor_automation_politics",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "China warns of countermeasures to US chip export controls",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jc2JMVUF3R0lEVWZZV2dubVBqWHhsaVMwaUhyeG40aHZvczJqb29meDAwand4dVhvb0sydkpnNldhZ1BocmZNWmpwX2FvcVV4SktwM1Z3?oc=5",
+          "publisher": "朝日新聞"
+        },
+        {
+          "title": "AI is making people unsure if politics posts are real or not",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd08wYUloN2ZvLThBc3FpVjhWMjQwX2E5THctakhYdzlDdmxRWm5DVEtRZXl0UDZZVU9YM1h1MHl4akRjU21RZ2FwaXVkYzdpWWlkYjVwbkhaOTZSYXZCMG9nQWVmMHRtTmdJYl9ENVdHdE1TNUo1TU4yT0lISGNUc1Zsc2V6Y05Tcy02dDhiX00tVk9LaWlLYVNIMWUtQXNINkdBM3FJWlltby1rNk1EQ3Jn?oc=5",
+          "publisher": "The Star"
+        },
+        {
+          "title": "Trump’s chip export dilemma pits allies against Congress",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeVZrbzQ1dEVMbUJTcVNmT1F4ZERlZVVOU0FtU2xtNXZIRkEybTd0bHY5Qm90VWdnT3FxU0tpbFpSRFg2T0hCMlh3Y2d4WE9tUDU4aWc1eUlRWkVoWmg2ZUJETWN4TC13d1pqTDZScHdKcGtpOTc5dHpENjFGYjJ3ZkhaSFBHMDRGbnU1UjVUR0FvRDBkZ2JxdlZad1gzdW5wYzBxSmtfNUs?oc=5",
+          "publisher": "Los Angeles Times"
+        },
+        {
+          "title": "AI regulations, consumer measures among new 2027 laws",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ2ZHajlIVms4VjhDZ2tNNFl5MUJ4c0llV0Rsbm9PZUZiUGFyLTdhcVByWWg5Z2VTT0VPNjN5Tms0QVVMZ3FmMkJ6by1KOGdwUjlrN2d3MVN4ZUdYN2RiXzltWkpiOXdjbjNHS2hlelJLMGEwWnFYcm1yN3dMVUZiODJGTDNXREdKY1VWZnVTVjk2QQ?oc=5",
+          "publisher": "Illinois Times"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Labor & Automation Po"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-23T05:41:41.987285+00:00"
+    },
+    {
+      "id": "disp-2026-12-04500",
+      "slug": "human-resistance-to-ai-in-journalism-is-not-ignorance-it-is--1798004500",
+      "title": "Human Resistance to AI in Journalism Is Not Ignorance. It Is a a Warning.",
+      "summary": "Human Resistance to AI in Journalism Is Not Ignorance. It Is a a Warning. Modern Ghana. Additional coverage confirmed by The Journalist's Resource.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_journalism_media_trust",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Human Resistance to AI in Journalism Is Not Ignorance. It Is a a Warning.",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbzlsM3B5T0JMQkpmUmxnT0lPd25SZVl2VG0yVWMzTFcxMmdCdHAtVi1yVVFjckJZaXlhTnRjRU80WWhKNHo5dHFYNGJZbktQLTk4dk8tekJfbFJSUGxrOWt2OTA5cDI0bUt0Y0d5ZTNNMDlPa1Y4X2RoU09FN0tYS3BFQkFBMHRxWEo3cGtCX2dVSHRvR1FteDVxNjjSAZsBQVVfeXFMTVgwdEtoVHV0ZlJJZGY5cVczZWZQc09sMGxZWU9IeW5ZWU5QUVNHMXpGN0ZNRnRkaVR6cGl1eEw4NFVNcnlLRTZILVNvWEFQTDQ4WGwzU3h1bDdUblVlQ3dYb2VOczNXekFhOEdobVBnTVl2QzNfaURNWlNwYlB5czRzOFRBR0RlaC12RG1pVFdNNWFiRzNmeWJ1SEU?oc=5",
+          "publisher": "Modern Ghana"
+        },
+        {
+          "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDMxa1BVVF9jdnZTa3NfejRzZUNPNHRqQVk4UVVkay1HNGFHaEVOY0NzQUxVZTBHeDdYYzhsYkF2OEVBaDZlcTRxUHpydUNiMU1EUWpjWmNTRTRpQmZmVlBUV0J2cTZLLU5jVUpZQ1pDdEJMR2dNcGx0UktUX0thYmM4SG1xVjVoQUxKTUg4NTJIVTBRY0pudkhEamVVLXpzLXo4Vg?oc=5",
+          "publisher": "The Journalist's Resource"
+        },
+        {
+          "title": "Deepfake",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42ajMtRUtMRndKbE5UQlFzcHdUT0g1cTUwb3VmR09IQ01lT0c1cDBLV004aHo1SWcxQTZjVVFFYkVoSGxzQzZvdVJsLUZ1MkdKSEVOV1d5N1BhUQ?oc=5",
+          "publisher": "Britannica"
+        },
+        {
+          "title": "As voters turn to AI chatbots for election advice, can they trust the answers?",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWGRyM1VyNnF3YWpPZHFVd0dxMnAxTzRIbGpURURZZDBEbzhOaWlfNzllT01RZTNUMk1ZV0ZqSXpRZlNyOTNqNXdDS0JmSkZwQkR2Tnd5WW9QUGRlTElsM0RLVWhoRnJOeXRsSUhkRjBSeUQ0TzNUX2FHOUZVeklwRThsVThCVjgtMV8zUTJzZUN6MVRsc2VmMXl4MzNMdkdVenVrWEQ3bU5SUjFmNlNxOA?oc=5",
+          "publisher": "Digital Information World"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI, Journalism & Media T"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-23T05:41:40.079249+00:00"
+    },
     {
       "id": "disp-2026-12-89407",
       "slug": "trump-leaves-open-whether-hell-sign-ai-chip-export-control-b-1797989407",
@@ -12131,127 +12247,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-05T19:00:03.166083+00:00"
-    },
-    {
-      "id": "disp-2026-12-93603",
-      "slug": "why-are-washington-tax-breaks-so-hard-to-find-1796493603",
-      "title": "Why are Washington tax breaks so hard to find?",
-      "summary": "Why are Washington tax breaks so hard to find? Seattle Red. Additional coverage confirmed by Avi-Go.",
-      "implications": "Directly impacts Washington regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "WA",
-      "topic_family": "washington_ai_politics",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Why are Washington tax breaks so hard to find?",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSUgtMEs1N0dKVGxpcnhYblUxYTZHX3VLdXI3OHpZajZHR0ZaUkhkUG5rdjhUb2lzOXY2U2JWNVVRcjc2M0RnZ3RreTZXM3A4Z3YzOWdZOVliYnhYeTFod2pROXNlU2VCa01ETmNaXzc5elduZ0lWbndlMG5pRjRoeVlCRUxKMUNsTUlzTll3TFZBRzQ?oc=5",
-          "publisher": "Seattle Red"
-        },
-        {
-          "title": "Runway SAFE-T Act on Airport Driver Training Placed on Senate Legislative Calendar",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oUXd1UnNNdkdGVE5nUHlCY0JOdVZoRndOVllOR2VrUE90cjdlLXFzX3AtOHdHdmpZRkR1UUg2cG90Y3V2LUpZdzV5X0xlNHNxR2dzOTk5TUZIMk9BTXMxejlNU0FpcFduUE4zR1Rjbl8xQVk?oc=5",
-          "publisher": "Avi-Go"
-        },
-        {
-          "title": "At Politico event, state pols herald moves to corral AI, while Tan, Larsen at odds on risk approaches",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUm56NjhibU1FME40cEtERy1xdlEtb2J4MnBGMTRlOW5vOU12LUF6WFU3RDB3blRxTVdSakhqZzkxcUszeDVJU3NrUEN4VGdtajRSNmwwWW1vRGdCMzRjT2VaYlZTSTdrU096aEVwakpneE5saldpczRhV3BwNC1haDAtTXJyckF6ZlFNU0hsT25lUW9tVVNhSnNhaHRkQjVuc0J4Q1RtMDBhOXpEcjMwcTlBdG1NTXpncGgyeXlNbw?oc=5",
-          "publisher": "The Voice of San Francisco"
-        },
-        {
-          "title": "Ferguson appoints Gloria Ochoa to Spokane County court",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZklJZUVsMXlVWXBwa1JGam9aczRwM3lEamdfOFphYzY3cmh3bjJ3Z3JacG1TZU5TOXNnTGpTdFNqQmhCbEpEZjJGM1BXVlBrM1VONFNYUTlIeTB1MVlybDFuaE93M2thM2FjdlF5dkwwNWhqWG9Fek9WM3dGcllacEQ4a2hLWW8?oc=5",
-          "publisher": "Longview Daily News"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Washington",
-        "Washington State AI"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-05T18:00:03.454621+00:00"
-    },
-    {
-      "id": "disp-2026-12-90002",
-      "slug": "california-lawmakers-to-introduce-ai-safety-bill-1796490002",
-      "title": "California Lawmakers to Introduce AI Safety Bill",
-      "summary": "California Lawmakers to Introduce AI Safety Bill Wisevoter. Additional coverage confirmed by The Guardian.",
-      "implications": "Directly impacts Illinois regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "IL",
-      "topic_family": "illinois_ai_politics",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "California Lawmakers to Introduce AI Safety Bill",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcmNyTlg0OTZDVUE3WjlQRDR5b1UxMHRLTTJPeGFBejVMM0VYUjF0S29BeG1UbGF0X1lrMDdhdW93U0dIS01DNmRkd2I4V0J4NUNrdlBmcVZncE0xTUV2MmlLMG55QVZ6RUxuRTF1MEtNNkRNaWJRTXRkRlVNaWFidEFuMG9yb2hQWmItVHlUcUZPWWktNVE?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXVCc1VUZEw2eWJabDhxaXMySmRhckExVTBvYm5SZ0MyR2FMcl9wdHJTeWRySVI5LTFOOUp4R3BlSExhdnNFbWxmem02bHJUUlpxWG1FUF9TVGlMOHpBd04wTU1YNTdGSGc5YkxwaXJOWHhyMkR1cnpjMFdGMGFQWE9vX2ZLV1E2eThHTFpkb1NxYVF0cDVuTzZlMmxHel84RmM2TGRzMA?oc=5",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "Data center regulations stall in Springfield as Chicago Bears stadium talks continue",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0l2YmRoU3BvNGR3RzduN0cwZExMV3hRWXlTNkNMRnVsV2w5b1M0ZmE3UlhTNmZTMFFxX2ZnNm1nU215eW5FblhsSlFiRy00eWI2N040VGU0QnF4WmRwYnV2ZUdtVkYwR01WYXlEamVKRkZZakhxWWRBWnJ5SWdXMXoweDhKRGZIQTZ3eDhRX2FtYk1QRkszNFdmSkZTQXdlLUY0?oc=5",
-          "publisher": "Yahoo"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Illinois",
-        "Illinois AI Law & Ch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-05T17:00:02.504952+00:00"
-    },
-    {
-      "id": "disp-2026-12-86403",
-      "slug": "unified-across-the-political-spectrum-protesters-march-in-lo-1796486403",
-      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-      "summary": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation The Guardian. Additional coverage confirmed by London School of Business and Research (LSBR).",
-      "implications": "Directly impacts Ohio regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "OH",
-      "topic_family": "ohio_ai_politics",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "Walters: Artificial intelligence fears and profits play y...",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTWZpWlZtSmhjb1VPWmV5TVo1T1Mybm9rdXV2SmQ0b3R3alFQZkNyTG82WjQzWFZEVTNtdHhPd0Q3SHVsV2JJWG1SUkxzZXRNeGQ0cFBIVzQ3NzBud041S0JWVnVjUE84YXhsWGlYVVd1MThUamV1M0xpdzJ3T3JqZHcyWktPV2luQnQ3cmdsTHBfWE1iMzQ3cV9OWjZpdkdJR0ttUjgzbFlYTnR4eUl2ZFh4Y01ZMDEwWUNLMDBR?oc=5",
-          "publisher": "London School of Business and Research (LSBR)"
-        },
-        {
-          "title": "'I made the first move' Jensen Huang says of Chinese spy",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLW94U1NMQmdLNGFtX0lGV3ZFaHQtQTVBYS1CcDUzWFZ1V3laYTdURFItaWkxY2lVcEZaWDRaNnJZeWF6aVhXb1pveFBEQkZFaGFaZUZvazEzeTctQ1pwTmdUTWdvOWZPbEhwdGRTUU1DMFM4UFRUTVptVXpqZUJFZmQ4SU9TVlVRRlVvTVlUdk1nRUZRd29aaDVZYjNwa05DUmhrSndOT3kyaEszaEVBQkVGdTk0Zk1sWC1KbzBmczFMTjJLU19tZlhYLVFpY1l3VjdB?oc=5",
-          "publisher": "USA Today"
-        },
-        {
-          "title": "The Right’s “Liberal Bias” Con Is Alive and Well",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iMTdUUzRfT1JlbkJvUjNCR0xyeWQ0THo1RFE0STdseWo5LWlRWnVCZjNXUlk5VUhJcXdkQk5Hc0UxUmNwNnBRaUxLbGZzSF9EWFVkN09Hd25BMzNheXVKWGRpWlpocnJxZEVoM2dpRGFvcVU?oc=5",
-          "publisher": "The New Republic"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Ohio",
-        "Ohio AI Legislation"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-05T16:00:03.423007+00:00"
     }
   ]
 }
