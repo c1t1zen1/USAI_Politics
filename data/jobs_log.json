@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-23T19:52:15.219139+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_uk_ai_policy",
+      "message": "Published dispatch: Burnham Leaves UK AI Skeptics Waiting for a Political Champion",
+      "details": {
+        "slug": "burnham-leaves-uk-ai-skeptics-waiting-for-a-political-champi-1798055535",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T19:52:14.497066+00:00",
+      "status": "SUCCESS",
+      "topic_id": "campaign_deepfakes_audio",
+      "message": "Published dispatch: Hillary Clinton Calls Trump’s Lack of AI Regulation ‘Maddening,’ Says US Should Work With China",
+      "details": {
+        "slug": "hillary-clinton-calls-trumps-lack-of-ai-regulation-maddening-1798055534",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T19:52:12.956840+00:00",
+      "status": "SUCCESS",
+      "topic_id": "white_house_exec_orders",
+      "message": "Published dispatch: White House tells agencies to enforce existing laws on AI",
+      "details": {
+        "slug": "white-house-tells-agencies-to-enforce-existing-laws-on-ai-1798055532",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-23T19:11:29.015728+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1949,34 +1979,6 @@
       "message": "Published dispatch: AI power bomb hits Texas",
       "details": {
         "slug": "ai-power-bomb-hits-texas-1797198540",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-13T21:48:58.857510+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: DC sources not AI-politics related",
-      "details": {
-        "state": "DC"
-      }
-    },
-    {
-      "timestamp": "2026-12-13T21:48:57.231425+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: AR sources not AI-politics related",
-      "details": {
-        "state": "AR"
-      }
-    },
-    {
-      "timestamp": "2026-12-13T08:32:14.927734+00:00",
-      "status": "SUCCESS",
-      "topic_id": "federal_procurement_gov",
-      "message": "Published dispatch: From AI to “SI”: What NIST’s Draft Risk Management Framework 2.0 Means for Your AI Governance Pro...",
-      "details": {
-        "slug": "from-ai-to-si-what-nists-draft-risk-management-framework-20--1797150734",
         "model": "Deterministic Multi-Source Engine"
       }
     }
