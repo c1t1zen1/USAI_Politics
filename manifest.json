@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-23T10:31:44.002072+00:00",
+  "generated_at": "2026-12-23T13:30:20.548893+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1121,
+    "verified_sources_count": 1122,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,127 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-32620",
+      "slug": "as-ai-aids-scammers-nj-governments-struggle-to-keep-pace-1798032620",
+      "title": "As AI aids scammers, NJ governments struggle to keep pace",
+      "summary": "As AI aids scammers, NJ governments struggle to keep pace New Jersey Monitor. Additional coverage confirmed by Deseret News.",
+      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "topic_family": "global_authoritarian_ai_surveillance",
+      "category": "global",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "As AI aids scammers, NJ governments struggle to keep pace",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5neHJQa1V6STN6cGJCRGMtS1gzOVZkMFNzZ2h0OXdqRkUwQmZBY0EtdnJ6MVBXZl9hLUQ1VXZjRFFpYkh6bWJfYUJWTTlfbThIZlphU2NnQVJiSnl2OUdoaEd5QTNmM3dPTkFmUzRhbmg4Z3dIeXc?oc=5",
+          "publisher": "New Jersey Monitor"
+        },
+        {
+          "title": "Jordan Peterson breaks his silence to warn of AI chatbot ‘totalitarian propaganda’",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVGxlSFlULUZKX2R0bllBMWcwdTZmZDZ5ZzAxUmVzX0hwVkF0TEVfZ0lQb3V0UzRrb25FVFlHTWl0eDBzVWM2cDBoOUdWd1VuU2lwOWpfNy1nczk1TGVuX0NaYWpVbkhMbXd0OFRYeFljZ3JqTjJ6ZnVMV1dYN2UtU3BmQjVOQU1jY1praWlkbjB6c3dMVW1yeW5oOVcwR1hLbnRzZEdOLXM0QnpHaDFEVlFzcEJjZTdvYnhUbFh4YTV3TVJh?oc=5",
+          "publisher": "Deseret News"
+        },
+        {
+          "title": "Fears of out-of-control AI mount as lawmakers head home for holidays without acting",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1cySUtjTlRpTjhRSS1KVUhyNkhqbDZFem8wa2pVc1ptNUN6WlZjT0VXSzdBZ1k5bTl6YWVrV3dHbzdqeDFXdldLYXhjSWpBVDF1U3B1ZlNqalFvVGZCOVlDc3BMLXNDOUUwM0oyQnhfUHJ0SmlxOTlMRUFXYXRzQXZ2UkNpdFA4Z0VfdjNzcFN4d0tOcW5QTWxLbGRwZ2RGd2IxemxiZ3ppc1h1T3ZIYjMtMS1qcHZMM2k4RA?oc=5",
+          "publisher": "Los Angeles Times"
+        },
+        {
+          "title": "Burnham Leaves UK AI Skeptics Waiting for a Political Champion",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY21sS0o2RTY5ck5zY3hwcGp1eWZ0Q3F5WHBuX2tfbnhtRHVXa2YwOFlURDAwTHpOMzdhTFZ0bXh0TlRNNXV2OUZXNGpMZEFoZk1ZNnI3X1JzbXRlYmUyaldLeUJvYmc4X0xJbUd2S05oVEE2cTJiZmpQdDhrQ3Bqd1JGV0haeWtYdHVwbUVnUmViZkp5SjRSakdtWkkyN0dRWnRlUmVpM1dLV2JCc1F5ckg4UQ?oc=5",
+          "publisher": "Bloomberg.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Global",
+        "Authoritarian AI & Surve"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-23T13:30:20.548565+00:00"
+    },
+    {
+      "id": "disp-2026-12-32618",
+      "slug": "election-information-and-safeguards-in-2026-1798032618",
+      "title": "Election information and safeguards in 2026",
+      "summary": "Election information and safeguards in 2026 OpenAI. Additional coverage confirmed by JournalArta.",
+      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "topic_family": "global_elections_ai_democracy",
+      "category": "global",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Election information and safeguards in 2026",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OS2lTM0c4QWdEX1JXVXkwU0QzNUt3allKSkZ1cndxc3lzaUxYdmdKeUZEQkIzZUZIUWsyd1l3eFBmVkZIRGVoNU5IQlhLWjlfeDM0YUp0RHNfcmg2SWtmZ1dOckFzX3M?oc=5",
+          "publisher": "OpenAI"
+        },
+        {
+          "title": "Nigeria’s INEC Warns Fake News, Misinformation Threaten 2027 Vote",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdGtUMlJJVnJpMVd4MjVTaDJKa0xJekluV3RHUmc3a0VIQ0w5VkUxcHloWDhPS0R3aTQ5YVd3d1ZQaEhuanJRaXo5b1lRNUt5NzFxSkxRMXFCVVM3ZzNMUDBRNVM3d3hNNHprekdOX3VjWjZ6LXFaY29QT0dJZFQ4Tm5sbWp3VjF5NUEwMWtDc1FKYVBlLTNUVndoOXBzdw?oc=5",
+          "publisher": "JournalArta"
+        },
+        {
+          "title": "2027: INEC approves downloadable PVCs for voters who transferred registration",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2lsc3U1UFhTbWFja3ExeVBydXJPZUp0aHVkaVYyVlJCdEd4X24tYnRKUFB1R3RPZUhnUk1YVXZZOUthOXh6UHRCVkJObWM2MkhQejZWSFhEdzdiMGVBR3EzSDdUcUdnSTNFUUx5bVFMd3NEYmxybDFMVmRFUk91OFY1QmRkZGpuVzAyZ09Gbmh2WXJGaTBtVnV5Z18tUQ?oc=5",
+          "publisher": "Punch Newspapers"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Global",
+        "Global Elections & AI De"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-23T13:30:18.840157+00:00"
+    },
+    {
+      "id": "disp-2026-12-32617",
+      "slug": "un-general-assembly-adopts-resolution-on-ai-governance-1798032617",
+      "title": "UN General Assembly adopts resolution on AI governance",
+      "summary": "UN General Assembly adopts resolution on AI governance Digital Watch Observatory. Additional coverage confirmed by Ahram Online.",
+      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "topic_family": "global_un_oecd_governance",
+      "category": "global",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "UN General Assembly adopts resolution on AI governance",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43UjJmUWpYUVpOam1iVUVPa2hzb2Z2TXRXN0ZBS0JfZjFLT0o2OFVvZkNMYzhUZkdMWFRyQnppZ1VQSExudC0xaVlMUmFhbjV6ZUdpcVB5TFZOcEtBMmh1UUh3Q2xNSUtBVERwXzdLZEFjQ0tMS3BsRE13?oc=5",
+          "publisher": "Digital Watch Observatory"
+        },
+        {
+          "title": "Egyptian justice proposes international framework to humanize Artificial Intelligence at UN Forum in Nairobi",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RMnhIR1BrSWw1R3QtSnNMSF8yUjdFVmVGVm1lZ2RsdFR3OVlPZk9VZkEtS0J6V3FWa2pfVnpVVk1JQzlqdWJjOTFVVEQ0dXdWRHFlUUxGUXI?oc=5",
+          "publisher": "Ahram Online"
+        },
+        {
+          "title": "Nairobi internet forum ends with calls for AI cooperation",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LUGxEbXZHUjZuZkx5WGhwOWVBY0poVHJmZjlkUWNBUUNHdVZkbG9UVFNZb1JxX2RjNVk4RGNzaVV2MlMxNzNCRTA4c2Joam9aYW5XRGh0S2FIcktQTGwzek14V3JVTVZTaGlmMTRlM0U4elFtRTNn?oc=5",
+          "publisher": "5050 Markets"
+        },
+        {
+          "title": "Jin Liqun Weighs Shanghai’s Next Opening in Finance and AI",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aU2ZqU19hem04R0VWTTJtdGFtMVlkRXJMVFRFZy00UjBtd1R6SUp2M2RxcEh0WlBaY1VtRTd4VDVjOWRNa0FpX1RwZ0ZIclA0dXo3Tzd2UTRXSmd6enhBRjlkQ1QtakZoaU9JV1J0S3p6c1lZNzhPS2x3?oc=5",
+          "publisher": "Pekingnology"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Global",
+        "UN & OECD Global AI Gove"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-23T13:30:17.750750+00:00"
+    },
     {
       "id": "disp-2026-12-21904",
       "slug": "rhode-island-ag-joins-3-other-ags-to-sue-high-risk-ai-compan-1798021904",
@@ -12151,122 +12272,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-06T06:00:03.483969+00:00"
-    },
-    {
-      "id": "disp-2026-12-33204",
-      "slug": "how-ai-poses-nightmare-to-iebc-politicians-ahead-of-2027-pol-1796533204",
-      "title": "How AI poses nightmare to IEBC, politicians ahead of 2027 polls",
-      "summary": "How AI poses nightmare to IEBC, politicians ahead of 2027 polls Daily Nation. Additional coverage confirmed by IDNFinancials.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "ai_labor_automation_politics",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "How AI poses nightmare to IEBC, politicians ahead of 2027 polls",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTHU3UTZHd29wSTZaQi1mQk5acVYwOGh3Rmo4WlZOMXFWSUNZbFdqQVlVWkpGWlBNUEdEdnh1QjBxQU55VHpTSUJ4TDBYYTlfR3BER0p0cTRPVDVzWThOWmdPaklfR29aUWpGUlM2c202SkI2aTBQT1pwYm10LUFsQ0xHM25pNDlWTjczOVJvcDMtcFlNZzgzWi1QZmppSERxWW1IbWQtYzRSLXF6cjZabUU4NA?oc=5",
-          "publisher": "Daily Nation"
-        },
-        {
-          "title": "Reuters NEXT explores AI challenges in business and politics",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDRPZFQxeW5xaVFndUlvTHh3ajdEVVZuZnNydDFnZUVZbXUxMVNpN1BwYTY1MzVTM0dKY0pJWFFvYmdUb1BHVmRHcUdzZWpvM0d2OEpBaEhMQVZqYVdfbndERW1iTldSbWt5OHhlY2s1eWNGVFhrSVZFRVpEXzZNa2hDTG8yZVJndWZyei1pTzVERFNGdUp4OGRUdVR4bklBWHNn?oc=5",
-          "publisher": "IDNFinancials"
-        },
-        {
-          "title": "Sentenced by the Hidden COMPAS",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IdFZwdHAta2QzOEJBdE9MeU9LLUF1enZmRVNHeU1ta2RYcmUwOHhHclJjMUM1Vk9Ic1BsZEtORVZObkhjWlZHSFdXMVRYSHFBbVJpVnoxZnhmZGxYZnNhLVBCRUMycDkzVTlzYjdLVTg1M3pUeUFBUjhDVQ?oc=5",
-          "publisher": "Columbia Political Review"
-        },
-        {
-          "title": "Climate Brief:’Unified across the political spectrum’: Protesters march in London to demand AI regulation",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVUpGVHZyY29kejc1Y00wWTBzRWd2ZENRbmdaLW1LZms3RzVlYU1QT3FTdlFkenJGLWtOTHBHbng1d3dFV291alFIQ3ZYaUkxc3pTOGdoakxfNTlYVHAteEoxS0ZqRFVPNDh1SkZ2RnZteFA4ZkdyY0txU0x6S0dqcUlHWjNXZ1J0QVNjY1ItVU5jVHNnSmppT0hEdjZOcko5Z2NMdkwxVlp5cEM3TjlaenByeXlLX2VxYll6Qzc1MFh5RzFtTHBlYllaSkRLMzBucmY3cVRzREcySjBGUURhaHFYanN5MTRaeWc?oc=5",
-          "publisher": "Daily Kos"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "AI Labor & Automatio"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-06T05:00:04.679155+00:00"
-    },
-    {
-      "id": "disp-2026-12-29603",
-      "slug": "e4mxplains-who-pays-for-journalism-when-nobody-clicks-1796529603",
-      "title": "#e4mXplains: Who pays for journalism when nobody clicks?",
-      "summary": "#e4mXplains: Who pays for journalism when nobody clicks? Exchange4Media. Additional coverage confirmed by citybiz.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "ai_journalism_media_trust",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "#e4mXplains: Who pays for journalism when nobody clicks?",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWG5rTzhNUWtIeTgtdmplRUNCREFZeURGbmgxRzFIRGliUjR2UHFwdnZyS1BWUG1haDhWTjJEN1lmM3VIZ0R3Ul9OcVpoVmZBMGVvRGFBZl9QbXBtR3NyWHdNRzMwakpRS2RuOWlkcnZDbWJrcXpwUGQ3aGZMUEdpSFBCY0V3dl9HY2hmOHVmWGxLSVNhaUdBb1R4S1NtRTdFUHRoclFrTXU4eHhiSlE?oc=5",
-          "publisher": "Exchange4Media"
-        },
-        {
-          "title": "14 Predictions for Journalism in 2027: AI, Authenticity and the Reinvention of the News Business",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQa2V5MS1Ra3lId3VkRDluS082U0hCZ1d5LUdFQmZuNm1UYzRpR0lrNnc5eUxvZkRoQmFHOG5mLUdMSXcxNE02eGdBeDRkRjlESGNkY2h0cUZ5b252MnZSTUE1OG0wTzFYNVVnYkR0b1BkREc0YlUxeUVZMi1aaGppNEdidnA0cE1QSklJRDQxWWxvaTZLRW5QSTlONjFXNDRiWjFWWGl6V2tNSXVhNmx6SXBJXzUxMXJCbGlERkR4VWtROWM0RzE0SEcyR0JmZw?oc=5",
-          "publisher": "citybiz"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "AI, Journalism & Med"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-06T04:00:03.334207+00:00"
-    },
-    {
-      "id": "disp-2026-12-26004",
-      "slug": "reuters-next-explores-ai-challenges-in-business-and-politics-1796526004",
-      "title": "Reuters NEXT explores AI challenges in business and politics",
-      "summary": "Reuters NEXT explores AI challenges in business and politics IDNFinancials. Additional coverage confirmed by ITN.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "ai_culture_entertainment",
-      "category": "campaigns",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Reuters NEXT explores AI challenges in business and politics",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNDRPZFQxeW5xaVFndUlvTHh3ajdEVVZuZnNydDFnZUVZbXUxMVNpN1BwYTY1MzVTM0dKY0pJWFFvYmdUb1BHVmRHcUdzZWpvM0d2OEpBaEhMQVZqYVdfbndERW1iTldSbWt5OHhlY2s1eWNGVFhrSVZFRVpEXzZNa2hDTG8yZVJndWZyei1pTzVERFNGdUp4OGRUdVR4bklBWHNn?oc=5",
-          "publisher": "IDNFinancials"
-        },
-        {
-          "title": "Protesters march against AI in central London",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxLWJuUkFkdktfcEJ2UXRLSjZSOGk4Vm42enZqMjdJTFRPRHd1YXpOcXc4emxKRHVtbUhqa28wRzJnc0ZtZkVnd2xmbUNRQnpvT2w0aWZUSFllc1FwbUdmMHM3eFp5SmFwUHNjNHJfaVdPYWtwWlpvd0MtQQ?oc=5",
-          "publisher": "ITN"
-        },
-        {
-          "title": "Government To Hold Public Consultation On AI",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TNWhuYnJmSi1MaFFDU0hFd0xMT3JPNThMSmhhaWVRQ3VGRnZCcnRRVjM1VTFDdFM0SUEzVjdZVjlaeUtmRHdibGtLN19VX3YtdTJaSy1zc3VSWk1pYXBSaWFXRm5yeEtpaFNkbE9weUtVVXc?oc=5",
-          "publisher": "Bernews"
-        },
-        {
-          "title": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWlFGSEpjYmVZWFNGN1l3QTYtLVFkMU5YRjhMdC1MMWVGSHBpY3pTcFpaYVpPZkpfam14a182eGFFSzNPSlZ2N0NkV2wyVlhOYVBaZGJocnlHWGZTRVphY014Wko2SGdNaWt5Y2lRaHNPc0NyOUV5aThLakJhenY4UWROX2JCRGZoelJ2clB1bTAwTFIxT2VMNEZ3WXZLUWhubHIxZ1FXcm1Qc3NDRGlKWVo2elJhZw?oc=5",
-          "publisher": "Florida Politics"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "AI Culture: Hollywoo"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-06T03:00:04.127530+00:00"
     }
   ]
 }

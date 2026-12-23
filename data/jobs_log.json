@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-23T13:30:20.564794+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_authoritarian_ai_surveillance",
+      "message": "Published dispatch: As AI aids scammers, NJ governments struggle to keep pace",
+      "details": {
+        "slug": "as-ai-aids-scammers-nj-governments-struggle-to-keep-pace-1798032620",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T13:30:18.856606+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_elections_ai_democracy",
+      "message": "Published dispatch: Election information and safeguards in 2026",
+      "details": {
+        "slug": "election-information-and-safeguards-in-2026-1798032618",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T13:30:17.768407+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_un_oecd_governance",
+      "message": "Published dispatch: UN General Assembly adopts resolution on AI governance",
+      "details": {
+        "slug": "un-general-assembly-adopts-resolution-on-ai-governance-1798032617",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-23T10:31:44.009713+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1948,32 +1978,6 @@
       "details": {
         "state": "DC"
       }
-    },
-    {
-      "timestamp": "2026-12-13T04:35:15.224564+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: LeTourneau President Steven Mason Joins Christian Colleges at Anthropic AI Ethics Meeting",
-      "details": {
-        "slug": "letourneau-president-steven-mason-joins-christian-colleges-a-1797136515",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-13T04:35:13.523223+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: AR sources not AI-politics related",
-      "details": {
-        "state": "AR"
-      }
-    },
-    {
-      "timestamp": "2026-12-12T19:32:04.544192+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "global_eu_ai_act_transatlantic",
-      "message": "Sources not AI-politics related",
-      "details": {}
     }
   ]
 }
