@@ -2,6 +2,86 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-23T10:31:44.009713+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Rhode Island AG joins 3 other AGs to sue ‘high-risk’ AI companies seeking safeguards",
+      "details": {
+        "slug": "rhode-island-ag-joins-3-other-ags-to-sue-high-risk-ai-compan-1798021904",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T10:31:42.375880+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Defense bill fails to advance in Susan Collins’ final Senate vote",
+      "details": {
+        "slug": "defense-bill-fails-to-advance-in-susan-collins-final-senate--1798021902",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T10:31:40.758793+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: China warns of countermeasures if U.S. enacts Congress' AI export controls",
+      "details": {
+        "slug": "china-warns-of-countermeasures-if-us-enacts-congress-ai-expo-1798021900",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T10:31:39.001291+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Oregon Leaders Differ on Need for Statewide Data Center Ban",
+      "details": {
+        "slug": "oregon-leaders-differ-on-need-for-statewide-data-center-ban-1798021898",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T10:31:37.325756+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: NJDEP reaches nearly $2M settlement with Vineland data center",
+      "details": {
+        "slug": "njdep-reaches-nearly-2m-settlement-with-vineland-data-center-1798021897",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T10:31:35.547973+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Four states sue AI companies to require safety measures before release of 'high-risk' models",
+      "details": {
+        "slug": "four-states-sue-ai-companies-to-require-safety-measures-befo-1798021895",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T10:31:33.846696+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: District 4 and District 5 Legislators Preview State Budget, Lake Area Tech Funding and Session Pr...",
+      "details": {
+        "slug": "district-4-and-district-5-legislators-preview-state-budget-l-1798021893",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-23T10:31:32.203982+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Chastened by the US midterms, data center industry tries to win over wary Americans",
+      "details": {
+        "slug": "chastened-by-the-us-midterms-data-center-industry-tries-to-w-1798021892",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-23T05:41:43.373888+00:00",
       "status": "SUCCESS",
       "topic_id": "ai_education_curriculum_politics",
@@ -1894,83 +1974,6 @@
       "topic_id": "global_eu_ai_act_transatlantic",
       "message": "Sources not AI-politics related",
       "details": {}
-    },
-    {
-      "timestamp": "2026-12-12T19:32:03.894763+00:00",
-      "status": "SUCCESS",
-      "topic_id": "foreign_influence_disinfo",
-      "message": "Published dispatch: How the People’s Republic of China Threatens U.S. Artificial Intelligence Infrastructure Expansion",
-      "details": {
-        "slug": "how-the-peoples-republic-of-china-threatens-us-artificial-in-1797103923",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-12T19:32:02.778425+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "court_challenges_precedents",
-      "message": "Sources not AI-politics related",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-12T11:12:55.533873+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Mike Bailey Praises Will Ospreay, Criticizes MJF",
-      "details": {
-        "slug": "mike-bailey-praises-will-ospreay-criticizes-mjf-1797073975",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-12T11:12:53.826741+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Fried bologna sandwich named grand marshal of Tennessee town's holiday parade",
-      "details": {
-        "slug": "fried-bologna-sandwich-named-grand-marshal-of-tennessee-town-1797073973",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-12T11:12:52.171128+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Spanberger announces her AI legislative package in Alexandria",
-      "details": {
-        "slug": "spanberger-announces-her-ai-legislative-package-in-alexandri-1797073972",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-12T11:12:50.354674+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Virginia Gov. Abigail Spanberger, Democrats unveil legislative agenda to regulate AI",
-      "details": {
-        "slug": "virginia-gov-abigail-spanberger-democrats-unveil-legislative-1797073970",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-12T11:12:48.713816+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Newsom pushes tougher AI rules and cybersecurity protections before leaving office",
-      "details": {
-        "slug": "newsom-pushes-tougher-ai-rules-and-cybersecurity-protections-1797073968",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-12T11:12:47.003242+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Anthropic and employees gave over $600,000 to Illinois campaigns as state adopted AI rules",
-      "details": {
-        "slug": "anthropic-and-employees-gave-over-600000-to-illinois-campaig-1797073966",
-        "model": "Deterministic Multi-Source Engine"
-      }
     }
   ]
 }
