@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-23T19:11:29.006486+00:00",
+  "generated_at": "2026-12-23T19:52:15.072429+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1122,
+    "verified_sources_count": 1124,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-55535",
+      "slug": "burnham-leaves-uk-ai-skeptics-waiting-for-a-political-champi-1798055535",
+      "title": "Burnham Leaves UK AI Skeptics Waiting for a Political Champion",
+      "summary": "Burnham Leaves UK AI Skeptics Waiting for a Political Champion Bloomberg.com. Additional coverage confirmed by The Guardian.",
+      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "topic_family": "global_uk_ai_policy",
+      "category": "global",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Burnham Leaves UK AI Skeptics Waiting for a Political Champion",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY21sS0o2RTY5ck5zY3hwcGp1eWZ0Q3F5WHBuX2tfbnhtRHVXa2YwOFlURDAwTHpOMzdhTFZ0bXh0TlRNNXV2OUZXNGpMZEFoZk1ZNnI3X1JzbXRlYmUyaldLeUJvYmc4X0xJbUd2S05oVEE2cTJiZmpQdDhrQ3Bqd1JGV0haeWtYdHVwbUVnUmViZkp5SjRSakdtWkkyN0dRWnRlUmVpM1dLV2JCc1F5ckg4UQ?oc=5",
+          "publisher": "Bloomberg.com"
+        },
+        {
+          "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVFZzZXN6SURXSHp2a1B6MklEdktMdHVOZlY0RGdQdXZiNUpTZ3QzSW91c0o3QURrcU9OTW80NG1OSy1KZGhhWk01S2pYVHR3amFLWWxVSVJhLVRiekRSMmhHOGF2a2VrSTM4a21lQm1vVWVqODUySWh2UjV3TzJ2VlhKR3RzejRyNGEw?oc=5",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Why Anthropic wants binding AI safety rules — and what India should consider",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONGVKRGVEd2FTb1duNU9aSkJBUXFONkY4aDlVZjhsaTJEQXBhcHI4Y2FRaDVBZU92X2lmZEgwc3U5cTZLOER6MVFJbFp1XzFGXzdSWGtaMXZ2NFl5UW9jZ25NV1Q1emVSc0hGb0NUZHJ2d2EyTDFsQmxfQVB5TG1sV3dkcTd0S0VrSlRhT2VoZ3dZQTQxV09KM3AzMGJVTzFlUmtnMHpMbHd0MjB0NEIybE5IM01vRlpaSWw0ZtIBwwFBVV95cUxPQW93Z1NVYXBPUVhhYnRZclBuUjVJQk1iY1pGM3F5NmcwMlVyUTRGNTZSTlZHRFpub2JFQm1RU29fNGdRU1RMaE5aeTJyN3l6TVliOFFHUTN1RkVvczNQeEdDb3dQcFVDSGlkZ09SdDA1dmtwZVpzZG9KazdjeDFySkdjY1RDMmlIdGgtYWFPYzhCUVZUQXhhUFlXaW1pUDlmVkMxZWg2R0Zqa0ItVlBROTBWWW12NDh6Z09NMGhxRWw1RTA?oc=5",
+          "publisher": "The Indian Express"
+        },
+        {
+          "title": "China and EU criticise US move to restrict AI chip exports",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5",
+          "publisher": "BBC"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Global",
+        "UK AI Safety Policy & US"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-23T19:52:15.072101+00:00"
+    },
+    {
+      "id": "disp-2026-12-55534",
+      "slug": "hillary-clinton-calls-trumps-lack-of-ai-regulation-maddening-1798055534",
+      "title": "Hillary Clinton Calls Trump’s Lack of AI Regulation ‘Maddening,’ Says US Should Work With China",
+      "summary": "Hillary Clinton Calls Trump’s Lack of AI Regulation ‘Maddening,’ Says US Should Work With China Yahoo. Additional coverage confirmed by The Irish Sun.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "campaign_deepfakes_audio",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Hillary Clinton Calls Trump’s Lack of AI Regulation ‘Maddening,’ Says US Should Work With China",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeVBWYy1YajFGX2xMQ2xLQWcybUo5SElYRy1ld3ZCS0pLc25EYmRNaHRDSEpHc0ROYlhMYUNodGxPQWNZSjAzbmt4dU9vLUpEZVVoVVRjTVE1ZkdEN3JzTnYxUU1YYThfRFkxekIxX1dvOU5oNHc2WWc1QXpiZnJVbmpnMTJsU3VyYnZOek5CYzNSd2FjQ3JV?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Mass job losses to AI added to Govt’s list of top risks as all threats revealed",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZEJqZTk1R3hDbUZCNkVjT0RDbVAzb250Q3JtR1V5cUpVRVpCUGdtc3ZXMFFOVExSclp1TkM2OEJtUHlwT1BvWDRIMVhPWTlxd3RJRDluOHRpN05LQUdEM1ZCeHhCajEzcEJ5QnBYNTBYQm1KWGtWY1pwbGlJNUZxemVUczdud2YtQmczbw?oc=5",
+          "publisher": "The Irish Sun"
+        },
+        {
+          "title": "Trump Leaves Open the Possibility of Vetoing Export Restrictions on Artificial Intelligence Chips",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNzJFVndqYXBmNjJsMTI3Mi1TWkE1VzdVZjF3UUNhdG9RWHpyaGh4ZXlFQUxtTHR3MTNSRjloYVBpYmc3dnAzX2lVWGYzTEVKS1dCdzMwTUtPRGZ5SHNvdUIwOW94c25lVUc4MHBOZG5FNzgwb25PZXQ5SDExWkRrSWRzVFhhVlpITFU4bkJhUzd3VFpNb01lNWhMbTN5RFkzOWNVNF82ZC1Rbzl0TGFUZTVDdllILXg5SWVqZ2tnbmhWanhoemZJa283YlRsb3RjOW40?oc=5",
+          "publisher": "voz.us"
+        },
+        {
+          "title": "Russia’s Globalized Market for Foreign Fighters Gets an AI Upgrade",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOGxxMnVGTi1PVnc4TEJxaWhKQW1uMWtvMjNJVGttZjZJaEZmYUR2Yk56dDlhTjY4X0pTTGJjMDdfYlotcjJIWU9rejdNN1JPaWlvSEpHTEc5RjB0TkwzczhtTzlwZ184WXhRamIyYno3cEhCR0NPMml0d2lXMENZZy1hVVlNMHVNUEt4dXliZWw2LTByRG14Xw?oc=5",
+          "publisher": "World Politics Review"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Campaign Deepfakes & Syn"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-23T19:52:14.456249+00:00"
+    },
+    {
+      "id": "disp-2026-12-55532",
+      "slug": "white-house-tells-agencies-to-enforce-existing-laws-on-ai-1798055532",
+      "title": "White House tells agencies to enforce existing laws on AI",
+      "summary": "White House tells agencies to enforce existing laws on AI Nextgov/FCW. Additional coverage confirmed by Legal 500.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "white_house_exec_orders",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "White House tells agencies to enforce existing laws on AI",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ2VfR0dMZkhMM0NiZllIS2pPRXB5V2RVSkVSX083RXlDU3lqYUliOGZQdnBvaktyODc1UHJEMjVlZS1LZ1R6dW9jSHd0Z3VjaGJ0VTVEVTg4UzJjMmpQcDdUbjhXenhlcENGeVlfVzlodHgyQ01FWFBzM0lELWo1ck4wYmNDbTR4SkxNeXB0OFE1ZGVBVEc1SG1YbXlfekhMbTZrMFJyM3haQ2tzZGRvenNQX0ZxQQ?oc=5",
+          "publisher": "Nextgov/FCW"
+        },
+        {
+          "title": "White House Issues Executive Order On AI And Cybersecurity",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRVI5QzJ2TElNMmNGdkRWTERZdndiR2lTU2lRZEtQUUhqN0ZtNVZfYmNqZHB1S21JNHhLMGJkUnVNQVdld1lmcjRRYTU4RE9pc0h0Q3F3LUIzckxWb044T3Vqdmo5cmVMT2daYkVRTFJ2RnlMSHhLeEJvLS00Q3Fld1JGNTNaNHZ0MndLS2R1c3U4Rl9tY3R3c1RrSDNNdmxOX04zeUptYWxuczhyWGxLYXM4UUdWRTBURTE0LVNB?oc=5",
+          "publisher": "Legal 500"
+        },
+        {
+          "title": "White House AI task force says existing federal laws already cover AI harms",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTzJuYUtiUmwxUmhoLXh6UjBhUFZiaThId0xBdmZILWYtZGxwXzk0Y1JOTW5IX2VmWEZ1cnBRVTEyNWNDUVBJNWJYX0tITDdwQ1FFNlRyUGpLdEgzWUZnS1I2WUxlUDBNbTgwTnN6ekp3b2d6U1V4Q2E2NDBWdi1GWjlwaFVXSjI5R0h2NVVLU1hJbVFpbnVtdno1OEpPZ1hWa0l3YjZubS1FT3pXb2oxTFgyUkU?oc=5",
+          "publisher": "Business Upturn"
+        },
+        {
+          "title": "Hardening the Grid With American AI: Inside Trump's NSPM-19 'Super Intelligence' Cyber Directive",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMGtPeGRmcnNtd25uS1FIQ0FJRWFvS01JN09tRVB3ZmswbVZNSFRzTmFBZW1LdFdMLWhaaEV1VFlXZWRnOUotc0t4NmxmZ1JVd0F3TkpQSmlrWFRjV28zb2pRdWpfc3pUckhfejV1WERXWnBkd2JDS1JnTlNuVEdzS2Y0T20tanVCT3VBeTFVRkhDUkgtTkNWVVVuOWQ3S3lkUTE1WlptRElobEtJQk83T3FEUlV6Y0FYUld3?oc=5",
+          "publisher": "The National Telegraph"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "White House & Federal AI"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-23T19:52:12.937644+00:00"
+    },
     {
       "id": "disp-2026-12-53089",
       "slug": "pennsylvanias-ai-ad-disclosure-law-is-here-heres-what-busine-1798053089",
@@ -12156,122 +12282,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-06T17:00:05.137394+00:00"
-    },
-    {
-      "id": "disp-2026-12-72803",
-      "slug": "california-lawmakers-to-introduce-ai-safety-bill-1796572803",
-      "title": "California Lawmakers to Introduce AI Safety Bill",
-      "summary": "California Lawmakers to Introduce AI Safety Bill Wisevoter. Additional coverage confirmed by GovTech.",
-      "implications": "Directly impacts California regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "CA",
-      "topic_family": "california_state_ai_acts",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "California Lawmakers to Introduce AI Safety Bill",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcmNyTlg0OTZDVUE3WjlQRDR5b1UxMHRLTTJPeGFBejVMM0VYUjF0S29BeG1UbGF0X1lrMDdhdW93U0dIS01DNmRkd2I4V0J4NUNrdlBmcVZncE0xTUV2MmlLMG55QVZ6RUxuRTF1MEtNNkRNaWJRTXRkRlVNaWFidEFuMG9yb2hQWmItVHlUcUZPWWktNVE?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "Opinion: Would Special Session Speed Up California AI Guardrails?",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONFU0LWVRa09pYlNGeTg0RzhMZ2hBdVhkT0NqSk5CdHd4SFUySC05WE9yOXZZYVdzZXRZRU5KSnFTZ3lMX0lWZ2FUTFZpbjZ0RHVEMTZiQWJ1dVRwUl9jeHZURUVFOG56YzNORWFNQXd1c2pFT29jZFhGNk1INVdHNS1qeHh2ZDBCUmJfSkFfX1dNQ21GQWd0YmNRNA?oc=5",
-          "publisher": "GovTech"
-        },
-        {
-          "title": "AM Business Notebook",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CcnJMTjRRbWp4WVNhbExlVDVEQ0xEcllYSVNrazBZdkQwY2Y1TWtkWUdSWEdMYk5fc2x5eXdRZVc0aEF5MVJvNGFMeEJaUGJXREdzeW54V1Y4WEk?oc=5",
-          "publisher": "KBND"
-        },
-        {
-          "title": "16-year-olds in booster seats? Here’s what California’s new law actually says",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcnlpckkyMFhScE12cGEyYTB3Z2V6WWhFbm12Ym1LczJmS0tiTTUxYmFid09lY0RKUzR4ZDI4c183cE5Pcm1yS2NCbWpPV1hMMnFLRmNSaXRwXy1IX0FFb0c2eldsNWI4S2I2RGdHcHZaSHdfTkFReHFzbFo5YlpaandZVnRCbWI0MVM2dTZ3?oc=5",
-          "publisher": "San Francisco Chronicle"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "California",
-        "California AI Regula"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-06T16:00:03.839297+00:00"
-    },
-    {
-      "id": "disp-2026-12-69202",
-      "slug": "why-is-nebius-stock-falling-friday-1796569202",
-      "title": "Why is Nebius stock falling Friday?",
-      "summary": "Nebius Group N.V. (NASDAQ:NBIS) stock fell Friday as renewed concerns about OpenAI’s revenue growth and the sustainability of artificial intelligence infrastructure spending weighed on cloud computing .... Additional coverage confirmed by omaha.com.",
-      "implications": "Directly impacts Georgia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "GA",
-      "topic_family": "state_policy_ga",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Why is Nebius stock falling Friday?",
-          "url": "https://www.msn.com/en-us/money/top-stocks/why-is-nebius-stock-falling-friday/ar-AA2iSVwB",
-          "publisher": "msn.com"
-        },
-        {
-          "title": "Trump signs bill to boost energy projects, target data center concerns",
-          "url": "https://omaha.com/news/nation-world/government-politics/article_a51ad292-6176-5bd8-a218-0bd8829c4675.html",
-          "publisher": "omaha.com"
-        },
-        {
-          "title": "The Public Interrogation of Jensen Huang",
-          "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
-          "publisher": "nytimes.com"
-        },
-        {
-          "title": "New Agriculture Commissioner Draws Scrutiny in Failure to File Finance Reports on Time",
-          "url": "https://www.dailysignal.com/2026/12/02/georgia-agriculture-commissioner/",
-          "publisher": "dailysignal.com"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Georgia",
-        "State Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-06T15:00:02.939548+00:00"
-    },
-    {
-      "id": "disp-2026-12-65603",
-      "slug": "december-4-playbook-mccormick-grills-nvidias-huang-1796565603",
-      "title": "December 4 Playbook: McCormick Grills Nvidia’s Huang",
-      "summary": "December 4 Playbook: McCormick Grills Nvidia’s Huang PoliticsPA. Additional coverage confirmed by Inquirer.com.",
-      "implications": "Directly impacts Pennsylvania regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "PA",
-      "topic_family": "state_policy_pa",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "December 4 Playbook: McCormick Grills Nvidia’s Huang",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZEN3N1NZdDVTOVdOUjR0SjYyZmFnTzZwRGN0aUE3VEl6X05TbFZud0Q0SzhVRU5VbG5HTHJUYjF0cmZ1N1pCbEVQQnJuYkF6dlVJUktxTmg2Y1U4eE5EcGpFTHNPVzRfdllJaFZvTHJndWVteGcwM1BkaDBkNEJwZkFVM21GV3NL?oc=5",
-          "publisher": "PoliticsPA"
-        },
-        {
-          "title": "A new permitting bill could speed up energy projects. Here’s why Pa. Democrats were divided.",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTERiVEQ1b3BUaTQ3VVF5bmc1Um1CZ09adUJSZ1JWWVU1WXJHaEwzTS1XV0tqbVJleFRYaHNsSzdxZlR4d1pGek56NFNLd2hQNlV4TndGY0t6YnpqZTZKcTVzQlVDVjlVUHAzZ1ZqRlFwUFh4QTZKRzlMblFRclllSWpPdFY1YzJxQktKZU93UzJwNEhwaVFj?oc=5",
-          "publisher": "Inquirer.com"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Pennsylvania",
-        "State Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-06T14:00:03.107450+00:00"
     }
   ]
 }
