@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-24T15:36:20.293286+00:00",
+  "generated_at": "2026-12-24T19:00:04.033263+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1122,
@@ -63,6 +63,90 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-38804",
+      "slug": "utahs-political-reset-gop-losses-ai-backlash-and-the-race-to-1798138804",
+      "title": "Utah’s political reset: GOP losses, AI backlash and the race to 2028",
+      "summary": "Utah’s political reset: GOP losses, AI backlash and the race to 2028 Yahoo. Additional coverage confirmed by deseret.com.",
+      "implications": "Directly impacts Utah regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "UT",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Utah’s political reset: GOP losses, AI backlash and the race to 2028",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMVBmeTJyTGZBbjRTZzAtdnl3OGNBZXVMYUFMX1hXYldvaEZMODZxRXJvVjJTckc3QkxONlkwWXg0aUgyVXpUUUJvU2FpNXJIcVFiaVQ3Z2s3WGxJc01fdk5IbXNuWU1tSHZvX1dDcllOVlFxLVZBN0FnNDdBRDhWYWtWRFFVV3JPYlE1dnYxQ05meE91RGc?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Utah’s political reset: GOP losses, AI backlash and the race to 2028",
+          "url": "https://www.deseret.com/politics/2026/12/24/utah-politics-transformed-in-2026-because-of-redistricting-blue-wave-and-data-center-backlash/",
+          "publisher": "deseret.com"
+        },
+        {
+          "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYkZiQV85c1RpTC00UGZiZ0Nzd25uWDZqSldGaTE5M0RtTXl4TGFmTXhjWGhRSWNxc1ZnZVhMcDhCQUpPNzdMLVlDQkgwZkJzQ2ViS2VHZjVSdE9SUnFJVTB1S1Q3cDJTUXBQVEh0TXMwYXhZN0Z6WVdHdl9NakVXLVB3X0VEQVZVUXdBVl9sUHlzOTNDNW5LbndwamFQT1dkSHBTNzNFTVQ2RUg5enBZS2pn?oc=5",
+          "publisher": "Utah Public Radio"
+        },
+        {
+          "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTWJXZC0za1VpVGxMUTF0dTMyTnZuRXhNMHJwQlp3c29qSzRfdGw2eDJrdDFfVnhmVlNMZjJNQzJqRUR5bDlDWVpxTS1tTWhTY19va3F2dnJBX2VCVEdQZWtNaFZtaWRxWEVadjdpWDM1M1FTVGNDS05tZFhCTTFZSlIydjdZNWJSZzBuREtKMjdOdnJ4VUhJQlVtOXdZTnFoZ01FZmZGMmNFSmdwTVlCX1ZadVZOc3dXOXBvVVFNSmk4am5FNFEzSU130gHPAUFVX3lxTE94VTV5dXIxeGZKeGg3OTVaVVV1bmxIeTB2TVE4cTRTSnNYQWFWYmgwUUltSGN6RC1md3ZHSzBQdFdFWnRzdjMzVUttQ2RlYy02bERiaWtUcGJ4RVlubHRWWlhFbTRibzJBUFdiZ1ZJYVZBdTQtTV81eVhlcmxuVzI5eWMtdmxGWGhicWpYRVlfbjhfdGFUMFpzeG5VNHNuY0g2YlpwbXZFaEswZWZ2SjFObWtaZFFjQW1sVVdzbUg5cWdqSlhtVmtkSzlrMVZjZw?oc=5",
+          "publisher": "ABC4 Utah"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Utah",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-24T19:00:04.032854+00:00"
+    },
+    {
+      "id": "disp-2026-12-38798",
+      "slug": "trump-signals-growing-willingness-to-veto-ai-chip-export-con-1798138798",
+      "title": "Trump signals growing willingness to veto AI chip export controls to China",
+      "summary": "Trump signals growing willingness to veto AI chip export controls to China Los Angeles Times. Additional coverage confirmed by Demócrata.",
+      "implications": "Directly impacts Louisiana regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "LA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Trump signals growing willingness to veto AI chip export controls to China",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVEROdi0zTUhVR3NkbU5ySjJvSGRDV2UtWkxkUnRhMFFXdGxwT09ZRjJHQmx6MEE5NEtRU3lZakNTY3U3Z3Y1YmdqUEVEOHNWbUN6ejd2TUFfZjQzcGVKYWtyMGZNV3RLM092ejhSZDlDLUNMWGpYbUEyRlVfWTRvWWI0bGVoTmphZE5LbUln?oc=5",
+          "publisher": "Los Angeles Times"
+        },
+        {
+          "title": "Texas wants to prohibit artificial intelligence from marrying, owning properties, running companies, and filing lawsuits",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUDg4VHQydU9UZjVWRkFpWHNKVUstLVktLWVrWWJfeHhPNDB5T3BwVU5VMk55Tm83My1IS2NQb1haWEQ4VEpzc09oYlRZZE9kNHk0dFZPOWtUOFVFSkJmM3BEeFFKTzRuYTc5c2xmb3dNM2xjeG8tUG1SSHFaN2Z5dUVOSGtCS0w4NWlJa1JOcEttb200Zkhkb0lEdkJqNzY5LU5FTU9YWDVRY1lkdVJlWTVfNnB0ZWxHQjQ0MENqdF9uREp4bTdFazU5bUo5aU9pcFhfcFhENFgwSUJVcDBUa01kX1ZmZ1hzbGlnZDZ4aWtud9IB9wFBVV95cUxNQ0lnajhadHRPNm92OVNkUWo3bUpQdXZyVjBtMlg4RTNLeXd4YjE4dFFQdWIxZVlRcDZvbUtxbVF1OUJYN0VVcG02bkN6Y0VmeE5hVlBMaHNzQWM2MVU3Zkc0RmRkUWRVMnpwbUxtTF8zdUFXY3JxTWdqOUtCbktsMFRDUW5fRlhCZzRGVElCOHQwYk1GVXZMQkRjYldBV2lHVjdEVzdvNTlGVDJucGFNbFNZNHRCOTFzbHdScFRrZG5rQlFMeE0yd3E4TXRkdlJxWGxZYVFzckpxcG9QQTVENnQzOU1JN3BCT1dUd0ZFc01fQlh4RVpR?oc=5",
+          "publisher": "Demócrata"
+        },
+        {
+          "title": "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT3g5VXBnS3ItUW16WWRQN2ZaU0FabkJPWDhNWjJJVVc4ak50NmJCTHVvX1h6OThtV3p2ZDZwdlA3VmZhc1cwVWlIVV83U09oVzN2Vk5fUTZZWC1YalppdjAwanN6cmpkSnh1b2hEZUhJY2FvQ19qY0tsX2t1OVh1ZzZDNGZjZ0ZhVEdGRUc3NWNJSEVmVzhaejMtSGxBM2tmTUl6a1lGNlZ1V1NiVnE5b0hoeXI2a0pEYUlOWFVpM3J0WmRLa3F5aHoxcVNITXM?oc=5",
+          "publisher": "PBS"
+        },
+        {
+          "title": "House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQVVuMGVFamxjaU1QYVFZMEZLdDdKcU1iNVhGeE1CMWlkLWI0cFVhRUh6MTZ0Y3NfdWpaSlVnU1BzRDY0TzhDS192d1BZQ0kyRGxnNXNRTnpzWWp4bDRwenRrcUI1cGU3b1lWQXBWSVl3QWkta1k1ZGtmWmwtM2FsOG5FVTlUTDh4bnhoRHBBaVZLTHktNTJ0RFR6T3dqaUdKV0hQaGNMQk45aFhyNG5RMUZR?oc=5",
+          "publisher": "WSJ"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Louisiana",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-24T18:59:58.769439+00:00"
+    },
     {
       "id": "disp-2026-12-26580",
       "slug": "donald-trump-singles-out-three-states-for-data-center-develo-1798126580",
@@ -12188,90 +12272,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-07T15:00:03.518098+00:00"
-    },
-    {
-      "id": "disp-2026-12-52003",
-      "slug": "why-does-bernie-sanders-call-for-a-pause-on-ai-development-1796652003",
-      "title": "Why does Bernie Sanders call for a pause on AI development?",
-      "summary": "Why does Bernie Sanders call for a pause on AI development? The Mary Sue. Additional coverage confirmed by Vermont Daily Chronicle.",
-      "implications": "Directly impacts Vermont regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "VT",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Why does Bernie Sanders call for a pause on AI development?",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMTdIdjA0SEFhR2pseExZdFBPME10UFpCSm5udEFwUHE2Smo3c2xJcWdiWUNhQnZCWVBOdHhkOXlLTnF2NldYY0d6eW9mcEgwNUxHLVBhTGR1dFh0U1N1TjA0UmlpN1dSQnF0T2k1LXRjZkxfVkUtMjJSQldrempidGxnY2pKQk0xN0VqZUtKREpGLV9kMnMwUTVUbEF0Tm9PMkJBMEh2RUw5QVJGLVdpTi15U3JTTU1NTy1nb0syczFVc0thN0VodFRsYmx5UE43eUQzT3RTQ1FzSGo2Nlc0R1BrQXZKc2RLc0VBYkEzb3VEazJaVUxPdUt1Y3pNV0VG?oc=5",
-          "publisher": "The Mary Sue"
-        },
-        {
-          "title": "Sanders: AI could escape human control and threaten humanity",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KcWtRaVpLeTRSYnpqbU5kWHNuS3pzeWVxazJUTnJEbGhTelZ3NU1qNUpSOFFJNkFlLWpQN0lKS2NTOXJpYWNjRnVoSGViVjFRVUtnR1NVU3p0OVRQM194ZnZuMmU3OFIwOWFMWFBDNzQ0SGgtOXVlbtIBfkFVX3lxTFBIcHlHVDJRY0NFeUlrZml3aVZoWk11bEo4aHZSU25icy0yenJHZklKOHpxNFpRdUdRNHNRMWpvOGFncG1qX0tIU09UYWQ5LUtYekF4TFpFMUZUN2FzV1VoT2lSLUJzeWNoUlRnSTlleDRTM3lQTWdHakMzQVhkUQ?oc=5",
-          "publisher": "Vermont Daily Chronicle"
-        },
-        {
-          "title": "“AI is a national emergency”: Bernie Sanders calls for immediate action from Congress, proposes pausing advanced AI and banning superintelligence",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxON0hkNG5ZYng2emktWjNESWV1bV9wNE5KTUZ1VlNLamJNa0o3bS1XdEZuVXZtY0xXdGoxbllMcm5JWWIyME9fVGpFNGRoM1ZUbWpOejFRSE5wWUppN3dlSzljRjNpeVBqZEtrclZIWG1WLUJJdGtkdGF4Nk5KM0JPcVdvT1VEM3RqekllV3Z3VlBRanlzLUFBVV92cVE5Z0ZtaktrUERuR2g4b0JSRXdqU25VU09KSnQzRVl2cjgyWjJWazBfcHdXVFFfWWhvTVhTU2l4QjJGSW1EdWxaaDdlVkdGREVpSnVhbG5sd3FhWnYyT0FBSDR3QmcyYXYtYU1tZ0g4?oc=5",
-          "publisher": "primetimer.com"
-        },
-        {
-          "title": "Bernie Sanders Says AI Is a ‘National Emergency’",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSS1wM1RINDZhTzJha1RQSGRLdmg1QkY5SlNBVm1CTWlXc25Ic1Vzb19EalRySUt0b1QxT0V0ajBXX29sdFBhaTBLWk5ZNUkzRndZeWlfOG5oNHhZdDh2Zkl3eFgzckt5MDhYQmN0S3FseTZLTTBjcGUyQnRkTzYyWkhXYmVfVTFId0dNRTBnRzE?oc=5",
-          "publisher": "Gizmodo"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Vermont",
-        "State Capitol Watch:"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-07T14:00:03.226757+00:00"
-    },
-    {
-      "id": "disp-2026-12-48403",
-      "slug": "slotkin-calls-for-ai-pause-new-agency-to-regulate-industry-1796648403",
-      "title": "Slotkin calls for AI pause, new agency to regulate industry",
-      "summary": "Slotkin calls for AI pause, new agency to regulate industry Detroit Free Press. Additional coverage confirmed by PodcastingToday.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "federal_procurement_gov",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Slotkin calls for AI pause, new agency to regulate industry",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVRtd0k5NnFrd2JMNVN6NG1qZFRDOVdaMjYyWklCdDV4QnkxU2NrTGRjZnB3RktaOHlHaUE3c0puWVFPaXFpc2RfQ1VReGlBSWxsX0o1R1RKRzU4b01wMFpKMXg4NThHUHJTRzF3RXctZ1R2R3JUTUlFWVAyQW1TMVltX2FKcDBpMHpQWk53M0ZMNXN5bjRDTkJRbTh2SkQxRUd1TlZ1TkhMQmtaWGtIMmtFY1l1aElhUGZDX3VWM0ZWMkJUcUZYRWl6TVY?oc=5",
-          "publisher": "Detroit Free Press"
-        },
-        {
-          "title": "The Political Scrimmage podcast brings AI voices to US political debate",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd3duQlkzQ0xVOS01bTI5SF80ajFhbWhTN1RxSkV1d2VnTjdNbHl4c1AyMUV5QUZxM3VMNjdOa04xa3JYT0tUZmY5NDlKRUl5UERLdzdYbkFGNW14NTh6OEx4SFpKaVpNeWhVX04xMzlMclRocERpWmxtc2VERENRSFhkZHR0T25SUVZzYVgzR1VKeXFqc0JWY2RDX2JlaDdDbWhQYQ?oc=5",
-          "publisher": "PodcastingToday"
-        },
-        {
-          "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPclg1dHdGcXNTeU9EdExpLVJyQ2N3U1Z4bkFkQ2JpYUdLSXR1WV8xcXJOZVVFOXlOOHpjbjVWVmZxZk5uSngzZWJsWWpyS0F2Q1R2TEdLWmZhLTRwR0FoTmxHZHB5Yi01b0RpUTJKREJnYVVfcXVZdzNMM3Fid1Z5MGhpSnNnWGJVWEhERGlMYmxJY3hGU2Fpb0JOM2V2UEdrWkxTMUNIeFY0NG1xa21kRmJKUF9SR3lKUjJuMkJCa0JHYVBJU1AwWFR3?oc=5",
-          "publisher": "WSIU NEWS"
-        },
-        {
-          "title": "Trump says AI leaders signed a 'constitution' to police themselves - ABC News",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOanlhb3luTWNPUUpYbzhHV2tQdUF1dEVhN3d5VDJZdGwzRU1fT1Nsb2ZrNjRNeHNiem1HNTZaSzdQcU80MTVwSE44a0pvR1J3eTZIRG0yRjhnSWdVVjJuek1qTDVIOVAwTDZRRXlPR25xUU83NWkyd2swVWFsbE5ELVYyNzFCU1RETWY2S21pVlNBYVEw0gGaAUFVX3lxTE5qYlFleHFIUHFxbnkxTDVvZmx5RmI5SHRCY1Bnc0wxejY5emRkd2RsWDA4WUNndklFbG1qVzBBRkdreUtGZ0VLc3hlNWVHc3d1NHdiUzRKZkhNczhTZTBBSXdzZlZGM2ZTbndUaFlob0R4Q2pQT0t0aXlUTnhfYnJPQkRNWlVGOG80U240NHR1U3hnSVpCN0Y4QVE?oc=5",
-          "publisher": "ABC News - Breaking News, Latest News and Videos"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "Federal AI Procureme"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-07T13:00:03.206065+00:00"
     }
   ]
 }
