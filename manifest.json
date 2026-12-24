@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-23T19:52:15.072429+00:00",
+  "generated_at": "2026-12-24T00:07:22.143957+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1124,
+    "verified_sources_count": 1126,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-70842",
+      "slug": "from-school-funding-to-ai-what-pennsylvania-lawmakers-could--1798070842",
+      "title": "From school funding to AI: What Pennsylvania lawmakers could prioritize in 2027",
+      "summary": "From school funding to AI: What Pennsylvania lawmakers could prioritize in 2027 Chalkbeat. Additional coverage confirmed by WTTW News.",
+      "implications": "Directly impacts Pennsylvania regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "PA",
+      "topic_family": "state_policy_pa",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "From school funding to AI: What Pennsylvania lawmakers could prioritize in 2027",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRV90RW5IOFlPdVpoMEpCOHNNN1RmZ09DazFwWmRqeW5rSzF4LTlYMUkzR3N6T0p2V3J0SERDUS1xRXlZbWlVTmw4cFR3ZXpWSXhpWEZjN09rREhBcm41a3hGMGxyQlJpYnhnaDhwQm5qTzg0LTdzaVpnUWxsb2g4MmlrU1FnQU54aDl0LTlnNGpCeUplVVZSck8yTUl2RkpBcW0xSlVpYWs?oc=5",
+          "publisher": "Chalkbeat"
+        },
+        {
+          "title": "AI Guardrails, E-Bike Restrictions and ‘Junk Fee’ Bans Among Illinois’ New Laws for 2027",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmZTSTg4NTVyWTFiMjh3OE1pNmFCY2lyOUtkWnRZTkhHLWRZSmpFR1ViN0JvZUhjYV82RmhRUkRHcnVJaUE5c003MUhnNmktU2tRTGtXcGpyWTd2YzdPSW44X0U0YmtvTGExUlZMSGRjQ1JiWlNYd05hdUsxbHhjX1RBaEMwcTRrWjJJSFE5ZmlJVFQ3eS1kb015QWZpbVZrRGhnbGJ1bzlqeHVLQ0pCSFRKMA?oc=5",
+          "publisher": "WTTW News"
+        },
+        {
+          "title": "New PA Laws Impact School Bus Safety, Renters, AI Ads & More: Details Here",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNnVMLVhicVd5S0VubzVSLUFCT3pyVmhJdEVBRWc1TFd5T2dESDNTX2FMVGJpU2JGbUo1TUJETFlhRTFrbFE5X1ZMTG1RdUdUWFJqaG1ia2xkLTJMdG9pcV9WOHpER0JST2ZRenB4TkMtWXBzZnFiOU40VV9kZzVkcW1HdnBJb0RfZ0hmSnhjLUZKT095LV80a0dUZ1NDZG1RcEh3aUduQWllTnF4WjVLdNIBwgFBVV95cUxNcE1sdkNMbnFuZkdraGVrejY1MzI1VFN1WGltUmlXaUp0eENDVXluSkhzUFU1ZWRZbmVndU1ub2ZvOXNaQWt2NW04dnZVcHgwSTVlTE9JbXJiYzhtRTF2M2FRaF9lbWJkc2VMUVRzS0dPbHYwVGQxMVhuOUljWWpOX2ZrS0kxNnZOUkVjanczTDJwRUNiY0xpWFpfM0tfMERyaXhSVkhKWGZiRl9pSlpmQ3g2cE1TakN4emJyd3JxT0FGZw?oc=5",
+          "publisher": "Patch"
+        },
+        {
+          "title": "Pennsylvania AI Ad Law Takes Effect: Brands Can Be Liable for Unknown AI Use",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb1lMSnlrbWJPSGh4bEJLYmF1bjlLZlNnNUZKRVYxOXpNdUhhekM5YkdKMVNZczNQY0JzRUJQYWg1ajZkdkdHN3hUZkRDLVFEbnlURzBBZDFYRUlIZHhpRUk0MjY5UVJ4a3hJSnp3TE9haTExenIzUG5yUUpFd2tSUUhQUEN1T3Z0RWRQOXFkYWk4OW80Z3lUMDJoR0JfUUN1akVkcERuaXBRSnZUM2RoS0pCSXVib21RX2M2WVN5M2c?oc=5",
+          "publisher": "Tech Times"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Pennsylvania",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-24T00:07:22.143684+00:00"
+    },
+    {
+      "id": "disp-2026-12-70841",
+      "slug": "who-gets-to-download-ai-open-source-groups-prepare-to-challe-1798070841",
+      "title": "Who gets to download AI? Open-source groups prepare to challenge Washington’s next rules",
+      "summary": "Who gets to download AI? Open-source groups prepare to challenge Washington’s next rules Business Upturn. Additional coverage confirmed by CFO Dive.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "congressional_ai_bills",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Who gets to download AI? Open-source groups prepare to challenge Washington’s next rules",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc25mLUpjX20wOFpZUjQ1dVF5WDVQcHAtSTdtUENVaFJUTWUzdnlxWEZXeFpSZXdFamRDQ0h5eTV4XzFqVGRONEZmZkdjSGl1dTBhU1hBX2dFTE5WaHVELTBaWWktcnA2ZFBZc2MyOFRHcGdIQlUyMWRsUS1ETG9sUHA0VGtZd3JHQWNMVURBOVBNVVdyVWwyWF9MNjlJMEZqRzNmX0pOeXdFTHBBVTljNTlpS25PSTNBOF9KR05PeTQ?oc=5",
+          "publisher": "Business Upturn"
+        },
+        {
+          "title": "5 state AI laws to watch in 2027",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObmo5NDZCeGF4UU9lbWpUcmdzNlBrbVV0QUlfNFA3d1UzaDN1QXV6c29GalJubklnRHV1djFnaHhCOERSODY2TVlldWNFelZRWTlzSjFEVkFHYnA2TzdLR3QwUVoxZzllaC1uV3BLbUVvcV9wWDZod0xDemNHZ2Uzd0lvRnFwU2xoR1ViR0dnRXEzNHYyTEE?oc=5",
+          "publisher": "CFO Dive"
+        },
+        {
+          "title": "Congress Shouldn't Wait to Limit the Government's Power Over AI",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNndyZFBKY2prUjVDcUFzZGFYcUFmNGtINE9wUDhlS21lTWxqRnBVR3dOTkFNczI3ZEtXSXNZMS0zcVVqaERUSzQtZVpUUjdzelh0TWY0ZkZob29ZY1JkWGFFclR0MmpEdk5fZENGMzBBSlotenZlRjZqRWxPd1N2S0pncDk3T3ZXbEN0a3lMRExUdw?oc=5",
+          "publisher": "Just Security"
+        },
+        {
+          "title": "AI regulations, consumer measures among new 2027 laws",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU3FsbHc2b2FHSUZzRTJOcGRnWGd0SUdLV2dfTlFpd3BnNU9KUG9nVXFaUnhKbTBScExGdWo5LWlLa3hxdjZmOXdfbTB0RlQ3SmpYN2NJRWliMUZUa3NhaXd5RU83VW1kbS16QVlMM2xsTzR1UERZeXJLZjJmeUNEMnI0RQ?oc=5",
+          "publisher": "IPM Newsroom"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Capitol Hill AI Legislat"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-24T00:07:21.445393+00:00"
+    },
+    {
+      "id": "disp-2026-12-70840",
+      "slug": "ohio-democrats-cant-let-data-centers-disappear-thats-not-why-1798070840",
+      "title": "Ohio Democrats can't let data centers disappear. That's not why we voted for them | Opinion",
+      "summary": "Ohio Democrats can't let data centers disappear. That's not why we voted for them | Opinion The Columbus Dispatch. Additional coverage confirmed by Environment+Energy Leader.",
+      "implications": "Directly impacts Ohio regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "OH",
+      "topic_family": "ohio_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Ohio Democrats can't let data centers disappear. That's not why we voted for them | Opinion",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZnFOb19ZT0M2MkpEZ1VfVzl0Tl9yOEpsWGs4SDRsd1ZHWTVUZHRtdENIOWVkRHUyczZkdGtzY2I0Y0JvRlA3alI3MFVFREE4Sk1FZXBsUGM5c1B0QW9teUlEaGRUYzJPWk9NRlFQTE9mNWVLUVg5S25PWHpZOHd2bkpZZ2lpR19fR2F2czVWcTlhZUYxRU5Wa0UwZEViZHVMTFlMOHdBOA?oc=5",
+          "publisher": "The Columbus Dispatch"
+        },
+        {
+          "title": "Ohio Bill Would Make Big Data Centers Bring Their Own Power",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOME1ZRW0xMF9Ga0lXUkZLdWI2WDUtaDRyYzZUVTJldEJVdFlTNEkybG1jd1dJaHNYbkU5a3FweHVqRmwxYlZlS2NHUUphX201RDJDUFk0T1lPY05MR0dRWlZBN0hNX203RGZzV1kwQXlpWGZnRTh5X1l1eUNJR19lNkVNeXI0WkZhd2x3S0dPamtmVmM?oc=5",
+          "publisher": "Environment+Energy Leader"
+        },
+        {
+          "title": "AI is worse for the climate than previously known, studies find",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTUMyQmRtbnR5T3RkNHkzQ2hiZmRqenlsZXBKSTktXzh5dXV1V2pBUHVHMnJQUjY4MXNra0N2VDlKN0lmX045MUdmV1RPbXBYZzFULVJDNDluM3JPdmlvY2JJX2FSeENOWUNLSmNmN2prRm9wd1lQa0xGWU5hQWRReWNpWjI4TkEwZDhBVk9wREM2bmR4c2hnQkxHOA?oc=5",
+          "publisher": "Monthly Review"
+        },
+        {
+          "title": "Fights over building power lines to data centers could test the question of who benefits from AI",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQTM5bEpKTFg4XzVPQnJWR0hYbXlWVzZMbVpoMWZzYTFUS3E3cTZKWWpXRHdEUDVyRnd2RjRvLUpFd3psaFlKNC1zVTAtcVByamg5VUNRWm9iT0VKS3hQV3BqT0g1eW1CRDVzZUo0NHlSdHFjZnhZVGRUX05oVVJQS3paeGx4dC1lVnNJ0gGfAUFVX3lxTE9qQThBV0owUnhPUUpER2FyaEdqbDJvQ1p6Z09xZ2NIeEJfZkpfSldVZDJrQ2hYMUp2eGpDcHBkRThfRG1naGNaSUZBOUREVG9BSXpzekpIUFJia19HN2hERko3VmpIZ0RHZWJOMWhjLVZoMGctRDVFZmUtVjNGaG5rSmdvMGZQMXN0YXZzSFdJRGNuNWZ5SVNIRU9DdHMzMA?oc=5",
+          "publisher": "WHIO TV"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Ohio",
+        "Ohio AI Legislation & Gr"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-24T00:07:20.866426+00:00"
+    },
     {
       "id": "disp-2026-12-55535",
       "slug": "burnham-leaves-uk-ai-skeptics-waiting-for-a-political-champi-1798055535",
@@ -12166,122 +12292,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-06T20:00:03.925083+00:00"
-    },
-    {
-      "id": "disp-2026-12-83602",
-      "slug": "lobbying-coalition-behind-permitting-bill-stretches-far-beyo-1796583602",
-      "title": "Lobbying coalition behind permitting bill stretches far beyond the energy sector",
-      "summary": "Lobbying coalition behind permitting bill stretches far beyond the energy sector Arkansas Advocate. Additional coverage confirmed by The New York Times.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "super_pacs_tech_lobbying",
-      "category": "campaigns",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Lobbying coalition behind permitting bill stretches far beyond the energy sector",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWjhaSjZmdV90SzAwblN4OTdKaFhFVWxTaVNqamR2MXRUQ0VTaVVkZXB3S2tYSTlMVTY1M3RjTkd4ZThCV0FJZU50UFlrNWRRamY4QUlVbklsWG9FMEdxY0JOVzM4R0s2NHQ4WG5jMUlGWV8zeUVPZmdHZ1BqenJfQTBzVlFqSVVkZjNPWVVOSWd0akxQVnI0bFp3LW5wTFNPbWJPSlVPY1FjSllscEd5RDZnVG9vLTkzcEJzNHZ3?oc=5",
-          "publisher": "Arkansas Advocate"
-        },
-        {
-          "title": "TikTok’s Stocking the Capitol Rates Candidates on Super PAC and Corporate Cash Ties",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVUVIeU1HYU15emdDT25Qdnd0T1hEU2dmenMwczFsbHU0Z0M3TzNfNHdqclRrRGtWbm9wN3BWZ0VrM2R1RElCYU4wb3RlUkIwdXRYQkFJQk9PbTlJeFFBb3ZaVUlvWm5RdkMxOFpMZk1Wd3JzbFpPTV9JaDdyMW0wXzQ1QWdhNm9xVXVyZHc1eHFiM1U?oc=5",
-          "publisher": "The New York Times"
-        },
-        {
-          "title": "AI defense startups, chasing Pentagon deals, surge lobbying 60%",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejZfYVF5TzlmcFFxekZaalVwcHJ0aFpkbG5kc0hIbk52QXM3SG1PLXcxakd6dVF6UmhMcS1jUUczcHl4SV9NTFowRzdkTXY3OHpTYXZ6STRtYjBhMmRWMVJ0czlvb01FVVIwbmd2S285Zm1rWkhLNlIzV3hGUkFncnFrc3BXSl8wQkVYdXQwQXBwc0NrdENlYklRZ21jZ2RRVXJMajA2T0lZVDRJYWNXSnFOS24?oc=5",
-          "publisher": "OpenSecrets"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "Tech Super PACs & AI"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-06T19:00:02.755034+00:00"
-    },
-    {
-      "id": "disp-2026-12-80003",
-      "slug": "why-ohios-political-deepfake-bill-would-go-beyond-existing-c-1796580003",
-      "title": "Why Ohio’s political deepfake bill would go beyond existing campaign advertising rules",
-      "summary": "Why Ohio’s political deepfake bill would go beyond existing campaign advertising rules Cleveland.com. Additional coverage confirmed by Wisevoter.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "fec_political_ads",
-      "category": "campaigns",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Why Ohio’s political deepfake bill would go beyond existing campaign advertising rules",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbnhfWnZJbnI3dTAwTUhmM3dKOXZya09ndGh5TFZ1bUR3aVRLSkpQZVVCWmJTc0ozcVZySERIdnUwMDhjb1RHcGQydVNLZUlQWjBzZDZ6VW5feHg3MC1DdzcxLUM0WnB6djd3RWlkeTB2UVRfLW9qNkRNQjNGeFVwUm1FVVFfejBqcERZMmJGSXpuUm1MLU1YN0ROQTZSTm82R0FVWnVxT2RWSjhfUU9SMjkzYjJBbnBiZFc5QkxCLUx4VV9lUEVSeF9B?oc=5",
-          "publisher": "Cleveland.com"
-        },
-        {
-          "title": "Ethics Commission to Weigh AI Ad Labels Thursday",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTDdtVXZ1TjlUZmhLNjJmUXhKellTck1JYnI5X2FiRlJaV0hxUm5xcjBjelktemp1ZjMtRW9WNGl3M1RFUHRGMUc4Mzl6dHU1TGtrcVNDSGRnTXE4SmwwTzRNWlZfaFkwSUkzWG9IRk04VlVMR1VTZzd0MW4tQlo2ZzJNLXdTenc1U0dFNTRCLVpKdEZ2cW9BT3czVQ?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "Policy Backgrounder: 2027 Outlook: Democracy, Trust, and Free Enterprise",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa3FuckdrWjdCOF83X1lDXzZNRGlzclRfS3RGdzBvZGRkcHlhU3lDUXg5NTRBVm1YeVc3djdmZzFFLWNPdjgyMTJpbnhZT0dGTG5wb1V0aGhwZHFfV1E1WlZncVVaTllvSmVKakpxZGxFal83YmJxU1VZV1JmZG5jSWdsc1Z1S2V5REhYaFpOeGVZenlUWl9tR3RhSnpsYVl1YmZGWmpvV0MxOVJTcnRoag?oc=5",
-          "publisher": "The Conference Board"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "FEC & Campaign Finan"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-06T18:00:03.867095+00:00"
-    },
-    {
-      "id": "disp-2026-12-76405",
-      "slug": "kentucky-rep-thomas-massie-challenges-ai-restrictions-prompt-1796576405",
-      "title": "Kentucky Rep. Thomas Massie Challenges AI Restrictions, Prompting Supporters to Say ‘Run for Pres...",
-      "summary": "Kentucky Rep. Thomas Massie Challenges AI Restrictions, Prompting Supporters to Say ‘Run for President’ The Nerd Stash. Additional coverage confirmed by A News.",
-      "implications": "Directly impacts Texas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "TX",
-      "topic_family": "texas_ai_politics",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Kentucky Rep. Thomas Massie Challenges AI Restrictions, Prompting Supporters to Say ‘Run for President’",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZE1PTzJacE01dVo1Znlzcy1KOGRwZUQwVldZVG82Z1pvd3QxSnkzY2c1V2VmM1lid2ZYUm5yam5nZDczSU1xQUh3QWtmd2s0Y0NUdjF0SGJEZGpyRXAtSW80bFg3a09HRjJxa0lTMjBBZUVtNGlSYlZyd1llNk9zdFBUR3A0RlZLUnJlaGk4NlJRTDJJYVh0aW4yUzFZdi10aDVTbGJKOWNmOHhGLUlzR0lNb1ZwODhrSEpVb3hkVEkwZGM?oc=5",
-          "publisher": "The Nerd Stash"
-        },
-        {
-          "title": "Hundreds march in London demanding government regulation of artificial intelligence",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSGQ5U0xjdTNGZ2dId3FUYTJYNWV4bmh1bmxoT0JabkdnYm1yVVdBdDhCWFozZ1IybFJ4MFhmRTZxdEdIY2ZheGdobnV0d3VXMjYwTzhSZEpqUXNITGx3N1RmV1NVRTJyTlBVOHlTMDVpTjVpM25tUFVIVjkzQXZ1eV9UNDVtRlNFWjV4bXptdF9iVWM3SFFCSC1lOWVhZW1XS092UjR6Q3pOR2UtT3Nyek9YbkdkTmhvWncxNEN3YU00ams?oc=5",
-          "publisher": "A News"
-        },
-        {
-          "title": "Jonathan Reynolds suggests warnings AI could lead to human extinction are exaggerated",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRXFwMFJRcWtTeURoNUFzMFFnbEw4V2FOMUZJb3hFRTZ2NVd3dTQwZngtVENsSzM2bjBiNHR3TGlGWjhOM19tUXh3c0o3UWRLa0RJMDdIVl9KV1ZNZmlIU01jakgzNmtWN1pWY05uTTZVVHFKeENrOHIxUzUzVFQ1QVBvQVBVTXNfeC1ucXlIb1hxeDFQU3dN0gGcAUFVX3lxTE5IdkVIVzJ2U2VSRE44RFB5eXFPVlJ4QVo4TUw2ZXJLRGhadWZPYnlxVEZycV84LVZGME1mMXM4UmxGUGRsWEJGeTBFbmU1S0c2UF82dC1WRWlRWk1iNTZLaGExNkVQeGVrQlRfTmY1WHRXdGVCRVAtRXBvakMzNGtIR25PNXZCTTFhT3Rpa0V2NUVOaXVDLUN2Q1g4Tg?oc=5",
-          "publisher": "The Mirror"
-        },
-        {
-          "title": "Where Are The Political Dividing Lines Being Drawn On AI?",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObEJhNEhiaGhsZklmOHlnaGpQc1VDWEtXU1BTeXI1cEQ1XzBoZ3J3bkcwOXdtU1ZKVjMxcnNGc3l2MFphZGpoQ3VpejQtaGNrcjU4Rk4yenZ2S0xnWlc4NENBSnVtLXBfNHZ0WlF5aDRUUmdibzk0SXM2NEVSUFhvWg?oc=5",
-          "publisher": "Politics Home"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Texas",
-        "Texas AI Legislation"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-06T17:00:05.137394+00:00"
     }
   ]
 }

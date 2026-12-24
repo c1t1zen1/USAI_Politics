@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-24T00:07:22.157267+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_pa",
+      "message": "Published dispatch: From school funding to AI: What Pennsylvania lawmakers could prioritize in 2027",
+      "details": {
+        "slug": "from-school-funding-to-ai-what-pennsylvania-lawmakers-could--1798070842",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T00:07:21.459166+00:00",
+      "status": "SUCCESS",
+      "topic_id": "congressional_ai_bills",
+      "message": "Published dispatch: Who gets to download AI? Open-source groups prepare to challenge Washington’s next rules",
+      "details": {
+        "slug": "who-gets-to-download-ai-open-source-groups-prepare-to-challe-1798070841",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T00:07:20.880410+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ohio_ai_politics",
+      "message": "Published dispatch: Ohio Democrats can't let data centers disappear. That's not why we voted for them | Opinion",
+      "details": {
+        "slug": "ohio-democrats-cant-let-data-centers-disappear-thats-not-why-1798070840",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-23T19:52:15.219139+00:00",
       "status": "SUCCESS",
       "topic_id": "global_uk_ai_policy",
@@ -1949,36 +1979,6 @@
       "message": "Published dispatch: Who Pays for America’s AI Race?",
       "details": {
         "slug": "who-pays-for-americas-ai-race-1797198545",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-13T21:49:03.770249+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Indiana University Expands AI, Health and Defense Research Partnerships",
-      "details": {
-        "slug": "indiana-university-expands-ai-health-and-defense-research-pa-1797198543",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-13T21:49:02.036056+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack...",
-      "details": {
-        "slug": "ai-chip-export-controls-added-to-defense-bill-with-days-befo-1797198542",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-13T21:49:00.436011+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: AI power bomb hits Texas",
-      "details": {
-        "slug": "ai-power-bomb-hits-texas-1797198540",
         "model": "Deterministic Multi-Source Engine"
       }
     }
