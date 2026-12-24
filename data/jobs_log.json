@@ -2,6 +2,85 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-24T01:37:05.897704+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Texas wants to prohibit artificial intelligence from marrying, owning properties, running compani...",
+      "details": {
+        "slug": "texas-wants-to-prohibit-artificial-intelligence-from-marryin-1798076225",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T01:37:04.240791+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: New AI safety group launches holiday ads to pressure lawmakers on strengthening guardrails",
+      "details": {
+        "slug": "new-ai-safety-group-launches-holiday-ads-to-pressure-lawmake-1798076224",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T01:37:02.483536+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Hochul signs AI bill; vetoes surveillance pricing ban",
+      "details": {
+        "slug": "hochul-signs-ai-bill-vetoes-surveillance-pricing-ban-1798076222",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T01:37:00.975591+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI Regulatory Roundup: Recent Developments In Colorado, Connecticut, And California",
+      "details": {
+        "slug": "ai-regulatory-roundup-recent-developments-in-colorado-connec-1798076220",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T01:36:57.910944+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Trump judges refuse to wipe his DOJ's embarrassing election loss off the books",
+      "details": {
+        "slug": "trump-judges-refuse-to-wipe-his-dojs-embarrassing-election-l-1798076217",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T01:36:56.190231+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Vermont Voters Support Fairer Elections",
+      "details": {
+        "slug": "vermont-voters-support-fairer-elections-1798076216",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T01:36:54.625943+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: New Faces, Familiar Momentum: State Antitrust Enforcement Following The 2026 Midterm Elections",
+      "details": {
+        "slug": "new-faces-familiar-momentum-state-antitrust-enforcement-foll-1798076214",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T01:36:53.008203+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: ID sources not AI-politics related",
+      "details": {
+        "state": "ID"
+      }
+    },
+    {
       "timestamp": "2026-12-24T00:07:22.157267+00:00",
       "status": "SUCCESS",
       "topic_id": "state_policy_pa",
@@ -1902,84 +1981,6 @@
       "message": "Sweep: MA sources not AI-politics related",
       "details": {
         "state": "MA"
-      }
-    },
-    {
-      "timestamp": "2026-12-14T14:20:45.078689+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: DC sources not AI-politics related",
-      "details": {
-        "state": "DC"
-      }
-    },
-    {
-      "timestamp": "2026-12-14T14:20:43.425753+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: AR sources not AI-politics related",
-      "details": {
-        "state": "AR"
-      }
-    },
-    {
-      "timestamp": "2026-12-14T00:48:20.573143+00:00",
-      "status": "SUCCESS",
-      "topic_id": "maryland_ai_politics",
-      "message": "Published dispatch: Maryland declares state of emergency after AI-driven cyberattacks",
-      "details": {
-        "slug": "maryland-declares-state-of-emergency-after-ai-driven-cyberat-1797209300",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-14T00:48:19.558097+00:00",
-      "status": "SUCCESS",
-      "topic_id": "washington_ai_politics",
-      "message": "Published dispatch: The Coming Battle Over Taxing a Potential AI Bonanza",
-      "details": {
-        "slug": "the-coming-battle-over-taxing-a-potential-ai-bonanza-1797209299",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-14T00:48:18.943982+00:00",
-      "status": "SUCCESS",
-      "topic_id": "illinois_ai_politics",
-      "message": "Published dispatch: What counts as catastrophic risk? California revisits its ‘nation-leading’ AI law",
-      "details": {
-        "slug": "what-counts-as-catastrophic-risk-california-revisits-its-nat-1797209298",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-13T21:49:09.235298+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Is AI hacking it? Cybersecurity vulnerabilities are multiplying",
-      "details": {
-        "slug": "is-ai-hacking-it-cybersecurity-vulnerabilities-are-multiplyi-1797198549",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-13T21:49:07.446663+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Kentucky U.S. Senate Election 2026: Latest Polls",
-      "details": {
-        "slug": "kentucky-us-senate-election-2026-latest-polls-1797198547",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-13T21:49:05.607781+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Who Pays for America’s AI Race?",
-      "details": {
-        "slug": "who-pays-for-americas-ai-race-1797198545",
-        "model": "Deterministic Multi-Source Engine"
       }
     }
   ]

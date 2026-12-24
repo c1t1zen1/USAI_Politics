@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-24T00:07:22.143957+00:00",
+  "generated_at": "2026-12-24T01:37:05.888419+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1126,
+    "verified_sources_count": 1121,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,275 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-76225",
+      "slug": "texas-wants-to-prohibit-artificial-intelligence-from-marryin-1798076225",
+      "title": "Texas wants to prohibit artificial intelligence from marrying, owning properties, running compani...",
+      "summary": "Texas wants to prohibit artificial intelligence from marrying, owning properties, running companies, and filing lawsuits Demócrata. Additional coverage confirmed by India Today.",
+      "implications": "Directly impacts Texas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "TX",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Texas wants to prohibit artificial intelligence from marrying, owning properties, running companies, and filing lawsuits",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUDg4VHQydU9UZjVWRkFpWHNKVUstLVktLWVrWWJfeHhPNDB5T3BwVU5VMk55Tm83My1IS2NQb1haWEQ4VEpzc09oYlRZZE9kNHk0dFZPOWtUOFVFSkJmM3BEeFFKTzRuYTc5c2xmb3dNM2xjeG8tUG1SSHFaN2Z5dUVOSGtCS0w4NWlJa1JOcEttb200Zkhkb0lEdkJqNzY5LU5FTU9YWDVRY1lkdVJlWTVfNnB0ZWxHQjQ0MENqdF9uREp4bTdFazU5bUo5aU9pcFhfcFhENFgwSUJVcDBUa01kX1ZmZ1hzbGlnZDZ4aWtud9IB9wFBVV95cUxNQ0lnajhadHRPNm92OVNkUWo3bUpQdXZyVjBtMlg4RTNLeXd4YjE4dFFQdWIxZVlRcDZvbUtxbVF1OUJYN0VVcG02bkN6Y0VmeE5hVlBMaHNzQWM2MVU3Zkc0RmRkUWRVMnpwbUxtTF8zdUFXY3JxTWdqOUtCbktsMFRDUW5fRlhCZzRGVElCOHQwYk1GVXZMQkRjYldBV2lHVjdEVzdvNTlGVDJucGFNbFNZNHRCOTFzbHdScFRrZG5rQlFMeE0yd3E4TXRkdlJxWGxZYVFzckpxcG9QQTVENnQzOU1JN3BCT1dUd0ZFc01fQlh4RVpR?oc=5",
+          "publisher": "Demócrata"
+        },
+        {
+          "title": "No wedding bells for AI: Texas bill bans chatbots from marriage and property rights",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNakltaEtodkl2SkFoeGNYU2ZoVTBBdUxZU2Y4c3pGQ2lxcktTVDE4d1dnX2xTckpMWmVLSUJzOHdNNWlzcXlKVE5qVDItWEk1UURKamx2aWRFSnViaDBzX3M3SV9zNXdFdkJTVEI3dmFlTzFCVHZSd2k0SDd3MDY0eVdtM0pZWWQ4dXEwNHdtcXh2WUg5UENLZnJyTkNtaUtvTm9XRVRaN2tGQWQ5c0d2M21odmJ4bmQwOHA0R0JGb3FLNzdxak9waUE2bmFVQzQ1MmFxODdId3BXWTEweUVxcHozbw?oc=5",
+          "publisher": "India Today"
+        },
+        {
+          "title": "AI is not human: Texas bill seeks to deny chatbots legal rights and personhood",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZkdzVzZhYnFJT01RNU1yTlJiSWkzVG5mSTVlbHM1S2xHdTR1OXFvTV9ibUtWay1OYXZFTDllcEhZUVdGR0Z4NnZXR2ZPeHhqb0d5eFV4SUNMNlRyUE9iSkw2cEtHTktkVUFVS1dJa3FfM2dKSW9LckpvS1pvNmVmUGdidnR1Q3lEMUY0THFLZDljRlZoQlNtVnRFNUszUTFud05UU1Z6RzFlNHdjdlNVU0tkblZ6M09SaHpmcVZkY9IBxAFBVV95cUxQRkpNTWdPSlB1UlRiMW9YNzd6OXc0V0lFSGdKSXBKcFo2RXBhdFRwMlF6Mzk3ZWRGOVdnUFFhYzZfNFNVbEhZUkJMLWk2TS11YUZXSlF4TzFyR0d0Mlp1ZWYwbFE2ZGo0cjZ5OGFZaEtuSTJnajNwSTVvZ2RtTER1MzlhdVZPazVMSXVxTXp2enZIa3hfN0lVdHo0TDYtXzk5YkQzNHl3Mk1LRWg4OFlWOE9XLVNjR2dhakJqTG01dGlEeDIw?oc=5",
+          "publisher": "Firstpost"
+        },
+        {
+          "title": "Texas bill would bar AI from marriage, property ownership and legal personhood",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFRHeEJIR25tZ0hTSkhvV1VBZnl3cUJUZDNqT3I1YnVPbzZCWktFNTd2N0pPTllJb0FNejdoRTNPV3pEMUUySEZUZ3hkNTQzZU9FdDJfOEd5dXM2aHp2QlhvRFpId2VObThobmMyQkpuN1V3OVZUUFpqVjRsZU95bWlHbkR5d20ybUxieTlGSDRPR0ZCaVd6SGlpcmt0VDNkaTRfb1h6UWrSAa4BQVVfeXFMTkRnYXU0NmFRdThUUGQ4R0lNWnhiNU1DUW9lMzdGSTJKN3B2NjZtLVhoeHNrTnZPTUQwVUVzLWlTWUtLQV8xOXkzaFB5VmxxeFBnTWJnZXZhQ19qeWZEZ09vVXAwTFVVZ01mUXhBTFJ6ZnZWTlNrYTItejNEYWJSSTZJbUhlZlV3bmtKSXlwQlNNQUJ5THZDdmRZZmV2bkliSEtOYU9pRnVSTlVtczJn?oc=5",
+          "publisher": "FOX 7 Austin"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Texas",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-24T01:37:05.888127+00:00"
+    },
+    {
+      "id": "disp-2026-12-76224",
+      "slug": "new-ai-safety-group-launches-holiday-ads-to-pressure-lawmake-1798076224",
+      "title": "New AI safety group launches holiday ads to pressure lawmakers on strengthening guardrails",
+      "summary": "A new artificial intelligence safety organization is urging the California Legislature to adopt new laws regulating AI. It’s spending at least $1 million on ads.. Additional coverage confirmed by sfgate.com.",
+      "implications": "Directly impacts California regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "CA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "New AI safety group launches holiday ads to pressure lawmakers on strengthening guardrails",
+          "url": "https://www.kpbs.org/news/science-technology/2026/12/21/new-ai-safety-group-launches-holiday-ads-to-pressure-lawmakers-on-strengthening-guardrails",
+          "publisher": "kpbs.org"
+        },
+        {
+          "title": "Calmatters: New Ai Safety Group Launches Holiday Ads To Pressure Lawmakers On Strengthening Guardrails",
+          "url": "https://www.sfgate.com/news/bayarea/article/calmatters-new-ai-safety-group-launches-holiday-22592991.php",
+          "publisher": "sfgate.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "California",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-24T01:37:04.231278+00:00"
+    },
+    {
+      "id": "disp-2026-12-76222",
+      "slug": "hochul-signs-ai-bill-vetoes-surveillance-pricing-ban-1798076222",
+      "title": "Hochul signs AI bill; vetoes surveillance pricing ban",
+      "summary": "Hochul signs AI bill; vetoes surveillance pricing ban The Center Square. Additional coverage confirmed by shattered.io.",
+      "implications": "Directly impacts Hawaii regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "HI",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Hochul signs AI bill; vetoes surveillance pricing ban",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQXdaRmFBVWdIRlpaeXkyMjFsUDFsWHpwZG54bWVDM0kwQzR4Umc2MHVCQlQ3RmNOQm9VQ3JubmNadVJrRHBKSDJlVExsSHR5WG1zdkJWUDd0bzBSTjR3ajRKSnEtSnJkTEw5RXFaTnhKcW5qYVRXMnpkemxHdnM1ZHREX2lVLWxPYjBVX2RXb2c2V1cy0gGaAUFVX3lxTE4tcDZnY3JjWjJ0MUtLRzFXbENPT3FjSHlheUNLOFZZZ3hBX19WaUdpa3NOdnZnYXN0WjZvTmFsam5vNU9Md09hNjRFTDBQWDlkaF9VNVdqUVJNNjRyX3VaUkJvdmIzZFB2eWRVaGNRSlc5ZnBrZkhUczFxMGNpVzh4RFVoVTZsSC1EN1lXeDVmdlNKeDE3OWVUaXc?oc=5",
+          "publisher": "The Center Square"
+        },
+        {
+          "title": "31 States Regulate Election AI, 19 Don’t: What’s Next",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmROdlhaYzBJa1kyQ3F5RlhQd1dWS2lsaVpIQkUyT2FUazlmbjNxOGJoM3c5anlrWndTSVBQcFZ2ekZaTkg2eEs5bHVlQ280NEUwNGFsX01rcWJnckNWMS1tbzZUN2hYaURIMUlSdUhnMGpYdEZwTlFUSHNkTXRQZXZ6ZFhFM0NOZmd4VEhB?oc=5",
+          "publisher": "shattered.io"
+        },
+        {
+          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWDJLcm5jTlRUbVNXcWdPZHpLZU9Sems2bklpY0RfSmFUdnFsQ1hVS3NKbVF2NmNWc2U1Q0lYZnRBYVBfYmExazFSS3ZqeW1tVGthb2M0QzJ0TENEUDYxS3VuaGZQMGVhWG91MXFtZzhNQTh6SXJITTJvOThialAwcEJBNmxTdlJXN3o4T3Zwc3RZQ3FfbW5hbTZVSms5VVRCVjdNVDBuQkswZFEzTnl1MGVLeFdXR3N6QThSRnZaNzFUOWVLMXfSAcYBQVVfeXFMUFgyS3JuY05UVG1TV3FnT2R6S2VPUnprNm5JaWNEX0phVHZxbENYVUtzSm1RdjZjVnNlNUNJWGZ0QWFQX2JhMWsxUkt2anltbVRrYW9jNEMydExDRFA2MUt1bmhmUDBlYVhvdTFxbWc4TUE4eklySE0ybzk4YmpQMHBCQTZsU3ZSVzd6OE92cHN0WUNxX21uYW02VUprOVVUQlY3TVQwbkJLMGRRM055dTBlS3hXV0dzekE4UkZ2WjcxVDllSzF3?oc=5",
+          "publisher": "Hawaii News Now"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Hawaii",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-24T01:37:02.474103+00:00"
+    },
+    {
+      "id": "disp-2026-12-76220",
+      "slug": "ai-regulatory-roundup-recent-developments-in-colorado-connec-1798076220",
+      "title": "AI Regulatory Roundup: Recent Developments In Colorado, Connecticut, And California",
+      "summary": "AI Regulatory Roundup: Recent Developments In Colorado, Connecticut, And California Legal 500. Additional coverage confirmed by Norwalk Hour.",
+      "implications": "Directly impacts Connecticut regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "CT",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI Regulatory Roundup: Recent Developments In Colorado, Connecticut, And California",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcF9OYnJ1dldHaFZpZnc4dlN6dnY3MDhhTVVLX2pEOVVqNGpoYzJFeEs3bmp0QVFPRHFxMzdEbWhYaHZ0QlhDRXUyZlJkaTZqVmUyc05fbDU3QVQ0aWY5QWdOMUNhNEtlcU0xU3dVWkNjS2lVVDctaDEtLWdKVTNKYkpVcXNGOGx3eEtrLWJHM19adzFhbGpuN1JOUzdySzBTQ1gzeGgtb2pSaEJSNWotTmZjUzVIckFoWWEwX014eFpvQy11eXZMSV9OTFNycjFTSlpNdkdvNVpVSlIydG0zcFlZc2pBUFRFejk2eVMxNnM2SW8xUnhJ?oc=5",
+          "publisher": "Legal 500"
+        },
+        {
+          "title": "Connecticut lawmakers plan new committees focused on technology, farmland",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3FMalZPdTdIb3NTdzM2S1dGRjlNNWdQYmtxZVZCcUNvTVJmZ2FhOXVoY09RNnlOYTZ6TWczOHRvSzVMNU5YaVYwT2p3Mk9tT00xOS0tV1JyYjRZcXRLQ3NoVmxIQVo5ZzY4YmFQMW9XZmE1eEJPczBvZlhyT2o5aXJxZmtOaVFsWUU5c2FiSG9XSDNsU2VYeFd3?oc=5",
+          "publisher": "Norwalk Hour"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Connecticut",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-24T01:37:00.965704+00:00"
+    },
+    {
+      "id": "disp-2026-12-76217",
+      "slug": "trump-judges-refuse-to-wipe-his-dojs-embarrassing-election-l-1798076217",
+      "title": "Trump judges refuse to wipe his DOJ's embarrassing election loss off the books",
+      "summary": "Trump judges refuse to wipe his DOJ's embarrassing election loss off the books Raw Story. Additional coverage confirmed by Alaska's News Source.",
+      "implications": "Directly impacts Alaska regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "AK",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Trump judges refuse to wipe his DOJ's embarrassing election loss off the books",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaVljWGpFQVRxWnMzdXI0VDdBZk9yMXQ0VUtlUFdiZ1o2RThTNy1qT0dLQkZUb2F1Z1RCUUlNd0h6amtpcGJCSHNhRUNUeEtGcTJkcmpjSklVUWfSAW5BVV95cUxQYkVaUDRxRVN3V3EybXFWenluUVIzUWpNcHlYUzJ4am5uYkx1NUF2WDR4UmpiT3Z6VzNIUFg0ZVcwa05RZG9IS0VtVHdnVDR5VGdNWGFUa183S0tsaWlxOWlXN3NZaWZCaHRLQkthQQ?oc=5",
+          "publisher": "Raw Story"
+        },
+        {
+          "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNHdwNlc3QW0waGFoVkFLam4yMmY2aXhhbFNQN255ajVRSnZNZlNfSlVFN3dXelg3QXdEYWVDdjROOGg4WVA5Zkd6M1dZdWJVVEo3YkdQcmREMDl4anhyNmFlc3NjOXJBZ3g3dDg5a2dRdDRYeF90ZjlhQnlEWks3ZnVHRklTRVdYWEJvWnQ1bW51eW5QeUg1WFY0eWkzYkNEUGxtUnl6Skc4THJXd01uTThja08tUVHSAcsBQVVfeXFMT0tKMGEySG1MR1dRZldsWmlMOVRvclpuUVplY29sZUo5NG85T0NOUnZ0XzZrQkttVl9nc1F6TzhJcUNaM2Y4S25QWnlRNTdvVzN4Tk1SVkxHUUhUWnFIUldZMUlqRDYzb1FfcGJTU3lxM2dCV0hWMHFIejFOcFB2UVhMVDZoUFZDVXdHdThwajZ5OUhyaE16NjMxRzlESVVOVmRKUllwMHpLZmstZVBMNUFsdlRjR2huNGsyTm9wcF9nT2hNa2d4YUJkRUk?oc=5",
+          "publisher": "Alaska's News Source"
+        },
+        {
+          "title": "Court refuses to vacate ruling against DOJ in Alaska election case",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdC1yeEhfN3QxcUw2VVBPTmh3eXVoWExHUi1lcHJUUHQtdy14Zk9PdUdERTZrVkNBYTJsc0d0a3NpZEUxZEhYdlZNWTliZm5TQVMxZmJvMTNXampOTk9wNGlORGR5ZTJzVGJpUWRMTWladzh2eXFsVmYxTDRKQmo3UVhvRl8tNVZQUHF2NHhxVXJDODVMUDhyaEdLWHB1VGVDTGIxM2c3TTRxZElaZUpFOC1aaXM2RzVCb0VmLWxyRQ?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "Federal appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaGpDS2l3SXpRc1dpNjRQZDdTejVLVjBhdEF6cTF1amZlWWlhSDl6SHY4RGE1ZTV5cXNiSWNvYkRNaUVNanFIdFpOTnROdWljUFpMQXR1elRjVHVHdmllZTd4d1l1c3dPZXAtS2VtdHFSUUlzT2pGQWduMFJfLUR2VVQ5ck9CdWxqS3lROE5GeVNDUW5pS0F0ZWhwdkhvYXF5VTVaNFIzc0o2cTRjdTBlNWxUOGU3M2h4TTE5R0p1TEVXcVkwSUxR?oc=5",
+          "publisher": "NBC News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Alaska",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-24T01:36:57.901292+00:00"
+    },
+    {
+      "id": "disp-2026-12-76216",
+      "slug": "vermont-voters-support-fairer-elections-1798076216",
+      "title": "Vermont Voters Support Fairer Elections",
+      "summary": "Vermont Voters Support Fairer Elections Data For Progress. Additional coverage confirmed by Legis1.",
+      "implications": "Directly impacts Vermont regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "VT",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Vermont Voters Support Fairer Elections",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc09GR3hxUWptSlpDdVVWVG5zYnFiZ0htS21FZlJ3amN0YXk2TXZPYzFOSkdXWE9MSnltZzlRZm96cWE0UW81UzlWZTl1S3FlNnhCVFFvamNVTkc2dzJrUkNORHNhZjMxQnN3NlI0YzRaRjBBVVlZMWVQOFBsdWFwMUxWVm81OWlXU0RKT1NsYjE?oc=5",
+          "publisher": "Data For Progress"
+        },
+        {
+          "title": "CoreFactory AI Hires Ballard Partners to Lobby on Data Centers",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44UkZhYnozdDdTR0FKNUdsZkJRRlFfbVpURXdzSS1GUmlJejhzbklUWXpIVmZNbEQ4SUlubndwTEhSX3ZPWVRESUE0THlKTUEtaVdsbzRScXJ5el9BY0Nfc2lNeVNiRkRJcGRDMGt3RVRhcnJPaDlYUUk2Umhzdw?oc=5",
+          "publisher": "Legis1"
+        },
+        {
+          "title": "Bernie Sanders Questions Big Tech’s Role In Regulating Advanced Artificial Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeGZ5VlFyWGxFTHVSdnhlZzhrMS1CNXVzMW4xVy1GMzlYcTU1M3ZhRklNTXliR1VEZHZyS3haaEFURWFpWWQ3OW11aVpqbzlUWkZIU1lFc0JoS1NmMWRnOHNWTGhCQmNPVG9ZRHpUenIxSURPYnp2NF9sTTZsejZkZzZFNDItcnBjTG9GbVcyQjF6dEx1WWNuQ1J0WnYydlpGNlF0X1plUUFsX01jVHRz?oc=5",
+          "publisher": "indica News"
+        },
+        {
+          "title": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVXNKNy1RRWtReldZczdXRHJUZkxSU2dCdmwyN3dtSWtkOEhFWXBaRlhWa1VMN3kwa2pzdkQwc3VuSk4zNTdTTlFWUERQTUlhUU9hcHYtcnREWS03YmUzMzBFQmNNY1E3Z28zT3VoSlVMOWNvM3E2eVlsSGttZThDU0tSN1RJaGZ5QnlETFVGM1FFd3JfeEZIcFYwdGFjb21ZMkhmUjQtaGEzWDRGT1QwdjJTYjloTnJCbU9fVg?oc=5",
+          "publisher": "StateScoop"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Vermont",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-24T01:36:56.180608+00:00"
+    },
+    {
+      "id": "disp-2026-12-76214",
+      "slug": "new-faces-familiar-momentum-state-antitrust-enforcement-foll-1798076214",
+      "title": "New Faces, Familiar Momentum: State Antitrust Enforcement Following The 2026 Midterm Elections",
+      "summary": "New Faces, Familiar Momentum: State Antitrust Enforcement Following The 2026 Midterm Elections Legal 500. Additional coverage confirmed by Now Georgia.",
+      "implications": "Directly impacts Georgia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "GA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "New Faces, Familiar Momentum: State Antitrust Enforcement Following The 2026 Midterm Elections",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdGNCMjhYWVNmZnZ0LVFaTjlsN3FCNUtTY1NUUkVaTW9IbExKQTFZQW55aHh2b09fRkV2cnJQbnlzTVdlTVE0dzg2WUZWZFV5RHFIazd0aHFhVC0tXzZNRFdHdHRmOUhKRDVEWHZRVzRRcGJ0emkwb19ZYUpnMWk4SjVsUHZzS1B6SEF4dWZVVUhGQ3dpRFR2dGs3VVhvdFFWRlA3WHJ2c1Q1MzNlUFNlUXc4bDI1Z3MxR2VRbndxeWFOUmY3U0dBLUliREVzanoybllEeGFsN1N4MUdhN1FXUUo4MDI0R2lDUF96MndjZ0VMME5BQ2JscWRkeWg1YU0?oc=5",
+          "publisher": "Legal 500"
+        },
+        {
+          "title": "New Georgia laws in 2027 target ambulance bills, HOA oversight and artificial intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1scTJjMElDeDhXcVdpUXFDRlBlTHlJMlNZYVJlcHpMMDVvRlBxWEtmVjFObGJ6MmZWWDBvUHRkclF4a05pN1REcXduZGF0OUllUGJJekt4V1g3X2xY?oc=5",
+          "publisher": "Now Georgia"
+        },
+        {
+          "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbE1UZ2hmbGhrclRNVHdYaHRlM1RLZEE3LVBCbEh3UzJwR0U5NXNBZmlpS0hFdmdfZ3lxZDl4dEtISGRLdFBMeHB2MG1XZnhoMmw2MS1WY1U5TkFrMlNCUW53YVNyTjBGcFllcEl4N3lfMWV4S1REUmFkdkI2dUo1VXYzLXJCUXR6aFNtR0hmMWNaRWd5TUhZUHNldw?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "WATCH: House passes bill to limit AI chip exports in wake of Nvidia hearings, following the Senate",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT3g5VXBnS3ItUW16WWRQN2ZaU0FabkJPWDhNWjJJVVc4ak50NmJCTHVvX1h6OThtV3p2ZDZwdlA3VmZhc1cwVWlIVV83U09oVzN2Vk5fUTZZWC1YalppdjAwanN6cmpkSnh1b2hEZUhJY2FvQ19qY0tsX2t1OVh1ZzZDNGZjZ0ZhVEdGRUc3NWNJSEVmVzhaejMtSGxBM2tmTUl6a1lGNlZ1V1NiVnE5b0hoeXI2a0pEYUlOWFVpM3J0WmRLa3F5aHoxcVNITXM?oc=5",
+          "publisher": "PBS"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Georgia",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-24T01:36:54.616429+00:00"
+    },
     {
       "id": "disp-2026-12-70842",
       "slug": "from-school-funding-to-ai-what-pennsylvania-lawmakers-could--1798070842",
@@ -11998,300 +12267,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-07T03:00:03.541827+00:00"
-    },
-    {
-      "id": "disp-2026-12-08803",
-      "slug": "openais-altman-says-us-government-to-oversee-cryptography-1796608803",
-      "title": "OpenAI's Altman says US government to oversee cryptography",
-      "summary": "OpenAI's Altman says US government to oversee cryptography Yahoo. Additional coverage confirmed by News12 | Westchester.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "voter_targeting_llms",
-      "category": "campaigns",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "OpenAI's Altman says US government to oversee cryptography",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdDN3NnZjMFJ4YzBzMDVmUGNCS1JQc0p1MFljMnotWlk3MDgxelJtYXYxOFUwcXg1TjRKTlkxWlR3bXN4aERlaDYwYngwckkzT282RkFlSDFaVkhKVVJ0RmoyMlROeTNrRC1rUzkzbkdLZ1hXWUxPb2lSc2lUQ0lFNVZaZ2xwUVp4eVVaMHJTS2E5M0kyRGNfOQ?oc=5",
-          "publisher": "Yahoo"
-        },
-        {
-          "title": "Power & Politics: A look back at the life of Andrea Stewart-Cousins and the impact of AI in schools",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPN3JUNDVsTHNSeDZMZTFRQVVLQ0tuOXZ3MFFsMy1PYlZidUpGSmdQM3Bkd0Rkbmg1Z2hPNVVmd3lBeUN1Q1RCeVRvbElfcnZRX3lYc3JRaXVHLUpXLXBteml0TjJLemcwaUF6YzR1eE9FUGhFUzU0SmRjcVcxS3h6a2N2NDg3aXBqWkVIODN5UTBESXFTMERySk15ZjVPYXE2TktCWGpZU002QkkwcUFLdWx0V05ZLWlIWkZsam80Rk8tY0d0X2ZWeXlCU2cwcjVmUXNGRi1aUS1fazRhVVpqbTdFSTd6MUJYWjVBYjZNRkVNVEk?oc=5",
-          "publisher": "News12 | Westchester"
-        },
-        {
-          "title": "Streeting: Britain must take urgent action to tackle AI threat from Russia",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX0t1SFhXSTRKS2s4a1VyRjBOS05XYkNsVkw0aE1vRTBtQ0NUbE4xZDB3THprRkt5cTRDWnBoeVZWTmRJWTA5bktyU2dERUZRQWdPdG5EUE91alJmU1lFUnpoZk1XcUQ3NHg4aHIzc01BcmdhZUJQSGtjclFIN050dGln?oc=5",
-          "publisher": "The i Paper"
-        },
-        {
-          "title": "IG warns against political manipulation of intelligence",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUjlwQUdtNUltbE54SVc3OGNwc01jQmdvZ1pYWnVXTkNZN2JxY2VCWlJWVm5ncVozbXpZSlJRLVVpZ0laaWZCLWp0TUhHejhHaXZUMzEzbU1UX09yODdMYzE0QlVZbG53TklNeUJWMzZVSGVnWlhnWm1YWFRhVTdzU3pn?oc=5",
-          "publisher": "Punch Newspapers"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "LLM Voter Microtarge"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-07T02:00:03.145405+00:00"
-    },
-    {
-      "id": "disp-2026-12-05203",
-      "slug": "amazon-removes-doormats-with-images-of-quran-from-sale-1796605203",
-      "title": "Amazon removes doormats with images of Quran from sale",
-      "summary": "Amazon removes doormats with images of Quran from sale Yeni Şafak English. Additional coverage confirmed by Novara Media.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "state_ags_antitrust_ai",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Amazon removes doormats with images of Quran from sale",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcFRFZ1NhaVJMMGdwWUxaeVZMN1prRkptelN3R1hIM0hBNWh6WFdXdGU0eWx4WWdLb1pySlAySmp0U1VVWVNsbVFRM3ZDSnJtUmNLQ1hLcEdFVHZXWnhyZ0hRTzE5QTJDV2U0QUpaYnZVWEFVRFBiM2txcXAwOGdVbWJDLWpQTW5DczVsb0Q3cTVCMHgzZWI4b0daeVhhQjg?oc=5",
-          "publisher": "Yeni Şafak English"
-        },
-        {
-          "title": "Chatbot Firm Linked to Teen Suicide Wants to Sell Private Chats for $32m",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2NKbVRrRDNCYkZMallVRDRDNjVvbk5wLTNwLXJtM3RCNUpMZWdVUnl2U3d5LUJGZ0RaTkVVYUVvQjFPZDNIenVDbmVWWUJGZjFYd2NPUGg3aldmbUlZX0tKYnNRNi1rQmhFazRxaU1UVFhfV0taTFppTHcyZm53SXBuT2xkd1hkd0ZXNEVUcjBwbThlandRSi13b2tjSU1uNXJsdmR0aFRsSWs?oc=5",
-          "publisher": "Novara Media"
-        },
-        {
-          "title": "New Mexico sues Musk and xAI over Grok child abuse images",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XS0xwbTFRbE9JUXBSRkV4WWM0Q2NLcGVvTlJNRHNBVnZ5N2pjV0FxVEI1YWJiSE8zS3EwTXZkLWtzc0RCbXVieUVwZVpBT0RrT3BldWRPUVZJVC1ZTjg1Tk96QWpSLXJ4WUlNclNMUWNNWXc2VDFpU3hESVk?oc=5",
-          "publisher": "Digital Watch Observatory"
-        },
-        {
-          "title": "Former DOJ Antitrust Attorneys Slam Live Nation Settlement as Remedies Fight Intensifies",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObmthdUszRGs5YTAwelZ2STVVbUhnSFdweWxWcG10UHpTUjUxRDB1WjR6ZjRWN2RWenJtTU1wLXhYSDBjN2VEX19mVGlaWEY3TlNvVVhrdV9KQmNvcHl3ZXJ4WWJ4bzJuTjNJaDhLRmpWNTB3SVZ4X2RlUlZiRWNVMHZUZWRnQ1BNYXdNbzFhYzFhdG1yb3pJa2lvSkpYQU9KMzViU1hIa1VFQ0tTYmlOQ1ZMUWMzNDJBQVNHaUJmMEFmdw?oc=5",
-          "publisher": "TicketNews"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "State AGs & Tech Ant"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-07T01:00:03.300993+00:00"
-    },
-    {
-      "id": "disp-2026-12-01602",
-      "slug": "pentagon-acquisition-reforms-risk-missing-goals-gao-says-1796601602",
-      "title": "Pentagon Acquisition Reforms Risk Missing Goals, GAO Says",
-      "summary": "Pentagon Acquisition Reforms Risk Missing Goals, GAO Says The Defense Post. Additional coverage confirmed by Envanter Medya.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "defense_pentagon_ai",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Pentagon Acquisition Reforms Risk Missing Goals, GAO Says",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcXp3MHdPWGFNTGFGcVdYQy11OGNiYlU5bnpoWnhCUWhZa3EwVXotb2p4WHpOWGxqemtvNzdHclUybEpiYWRPQkI0UUFRUWtKc09hNjgzeDRtczhOcXRObkRsWEtqZ245cnEtb3FNN1VNa1RISExXTEQzU29GLVZES9IBgAFBVV95cUxPcXp3MHdPWGFNTGFGcVdYQy11OGNiYlU5bnpoWnhCUWhZa3EwVXotb2p4WHpOWGxqemtvNzdHclUybEpiYWRPQkI0UUFRUWtKc09hNjgzeDRtczhOcXRObkRsWEtqZ245cnEtb3FNN1VNa1RISExXTEQzU29GLVZESw?oc=5",
-          "publisher": "The Defense Post"
-        },
-        {
-          "title": "AI Defense Stocks: Palantir, Anduril and AeroVironment Explained",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbURSTXJnVUFtaVF2TDRBOXVIN3N1aERJcDFsZXR0X2E5UVFKbndIQno1LXN6ZHVZamdWQWRHUlN2RVJlR2FPakE3WjV0STloQ2Naek5HZVJNbHVvZ09SVFlYWEZmY1pMVkV4aFhWOExPaEV4dnpQMmZHNE1OUk1iaEZuTkI?oc=5",
-          "publisher": "Envanter Medya"
-        },
-        {
-          "title": "Harmattan Launches Lobbying Effort Focused on Autonomous Defense",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpeUduQWYxeDh6NUJQekVOMktIVFpONFQ1YkZSSHFaYzFsVVgwWlJKN1RPUmFVZldGSElFSXl2UTcxbUZENUlVblBDb0x1WlJ4OWt6X3RSdlQ3X1d6SENZa2pjNTRUTU9qazdBTzlCNElFS0x3NF8xVlZKbFJ3UQ?oc=5",
-          "publisher": "Legis1"
-        },
-        {
-          "title": "AI defense startups, chasing Pentagon deals, surge lobbying 60%",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejZfYVF5TzlmcFFxekZaalVwcHJ0aFpkbG5kc0hIbk52QXM3SG1PLXcxakd6dVF6UmhMcS1jUUczcHl4SV9NTFowRzdkTXY3OHpTYXZ6STRtYjBhMmRWMVJ0czlvb01FVVIwbmd2S285Zm1rWkhLNlIzV3hGUkFncnFrc3BXSl8wQkVYdXQwQXBwc0NrdENlYklRZ21jZ2RRVXJMajA2T0lZVDRJYWNXSnFOS24?oc=5",
-          "publisher": "OpenSecrets"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "Pentagon & National"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-07T00:00:02.416323+00:00"
-    },
-    {
-      "id": "disp-2026-12-98011",
-      "slug": "2027-city-boy-movement-deploys-technology-to-mobilise-suppor-1796598011",
-      "title": "2027: City Boy Movement deploys technology to mobilise supporters, track participation",
-      "summary": "2027: City Boy Movement deploys technology to mobilise supporters, track participation The Nation Newspaper. Additional coverage confirmed by News12 | Long Island.",
-      "implications": "Directly impacts Arizona regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "AZ",
-      "topic_family": "state_policy_az",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "2027: City Boy Movement deploys technology to mobilise supporters, track participation",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVEpQUUpHdGdBQW9sUVZlY2FwbjAyc29BczJkcXRzMjNIUVRDQWs1cDVVV1ZQTWQ0bGh3cWsxYTRldlBzcHhIZGZnVXg3bHkwb0dyQ0M3OHhHRGtlN0dzSFk3bERtVXVtcUpGcnVBQ1ROQUk0VmRVTHJmSHd2OWQzdUdxTjJwUmFTcENwenpBWHNfallIOHNvZ0szS2lNUjVIMEdPdElfaDh3aWJMVEtHUjVpMWpXZ9IBuwFBVV95cUxPcEZ3TWdYdWoweFRRZDZObldkaDJ4VFQ3d3UtZENBZWFuc00xSndnbWdqOVoyUGVHOXhONjYydnZvdXdQLUppYlNqdHJCeW1HdXU4a01XQVlqb3JQdS1IYmpqN0VMRjRHY1ViN25GbkpuVUdIRlM5RG1oTUlhODhmMkFCSUdpS01GS0hmTmJSaHpESUpWWjRLR1R6amlFVkp6QUZobGhnbDQwZUJBVm5sYVV3VVZsODY5am5R?oc=5",
-          "publisher": "The Nation Newspaper"
-        },
-        {
-          "title": "Power & Politics: A look back at the life of Andrea Stewart-Cousins and the impact of AI in schools",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY1RBQWI4ZzgwSjkyYjB5YzYwczVybVhtbU5XZjAxSWhaeEp0NWNPM1FydnB1YURQU1RkUGVOWm0tUUZXODFoU2ctZnp0eVREbzRjM1RrZ2ppbkRfeE5VU1BVamFwMkRyYTB1VUExWHM4WldtVENEcWpNY2FQd19KbHJ2X2dNcFVuVkhCQmd2X0RCVTBnX2xaMmF6VmRzQV8zMFdjWG1sc29BZjBQRkx4cHpTck9GNHZIS2JYWGhvS2IzbTNs?oc=5",
-          "publisher": "News12 | Long Island"
-        },
-        {
-          "title": "Streeting: Britain must take urgent action to tackle AI threat from Russia",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX0t1SFhXSTRKS2s4a1VyRjBOS05XYkNsVkw0aE1vRTBtQ0NUbE4xZDB3THprRkt5cTRDWnBoeVZWTmRJWTA5bktyU2dERUZRQWdPdG5EUE91alJmU1lFUnpoZk1XcUQ3NHg4aHIzc01BcmdhZUJQSGtjclFIN050dGln?oc=5",
-          "publisher": "The i Paper"
-        },
-        {
-          "title": "IG warns against political manipulation of intelligence",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUjlwQUdtNUltbE54SVc3OGNwc01jQmdvZ1pYWnVXTkNZN2JxY2VCWlJWVm5ncVozbXpZSlJRLVVpZ0laaWZCLWp0TUhHejhHaXZUMzEzbU1UX09yODdMYzE0QlVZbG53TklNeUJWMzZVSGVnWlhnWm1YWFRhVTdzU3pn?oc=5",
-          "publisher": "Punch Newspapers"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Arizona",
-        "State Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-06T23:00:11.044513+00:00"
-    },
-    {
-      "id": "disp-2026-12-94404",
-      "slug": "2027-city-boy-movement-deploys-technology-to-mobilise-suppor-1796594404",
-      "title": "2027: City Boy Movement deploys technology to mobilise supporters, track participation",
-      "summary": "2027: City Boy Movement deploys technology to mobilise supporters, track participation The Nation Newspaper. Additional coverage confirmed by News12 | Long Island.",
-      "implications": "Directly impacts Wisconsin regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "WI",
-      "topic_family": "state_policy_wi",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "2027: City Boy Movement deploys technology to mobilise supporters, track participation",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVEpQUUpHdGdBQW9sUVZlY2FwbjAyc29BczJkcXRzMjNIUVRDQWs1cDVVV1ZQTWQ0bGh3cWsxYTRldlBzcHhIZGZnVXg3bHkwb0dyQ0M3OHhHRGtlN0dzSFk3bERtVXVtcUpGcnVBQ1ROQUk0VmRVTHJmSHd2OWQzdUdxTjJwUmFTcENwenpBWHNfallIOHNvZ0szS2lNUjVIMEdPdElfaDh3aWJMVEtHUjVpMWpXZ9IBuwFBVV95cUxPcEZ3TWdYdWoweFRRZDZObldkaDJ4VFQ3d3UtZENBZWFuc00xSndnbWdqOVoyUGVHOXhONjYydnZvdXdQLUppYlNqdHJCeW1HdXU4a01XQVlqb3JQdS1IYmpqN0VMRjRHY1ViN25GbkpuVUdIRlM5RG1oTUlhODhmMkFCSUdpS01GS0hmTmJSaHpESUpWWjRLR1R6amlFVkp6QUZobGhnbDQwZUJBVm5sYVV3VVZsODY5am5R?oc=5",
-          "publisher": "The Nation Newspaper"
-        },
-        {
-          "title": "Power & Politics: A look back at the life of Andrea Stewart-Cousins and the impact of AI in schools",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY1RBQWI4ZzgwSjkyYjB5YzYwczVybVhtbU5XZjAxSWhaeEp0NWNPM1FydnB1YURQU1RkUGVOWm0tUUZXODFoU2ctZnp0eVREbzRjM1RrZ2ppbkRfeE5VU1BVamFwMkRyYTB1VUExWHM4WldtVENEcWpNY2FQd19KbHJ2X2dNcFVuVkhCQmd2X0RCVTBnX2xaMmF6VmRzQV8zMFdjWG1sc29BZjBQRkx4cHpTck9GNHZIS2JYWGhvS2IzbTNs?oc=5",
-          "publisher": "News12 | Long Island"
-        },
-        {
-          "title": "Streeting: Britain must take urgent action to tackle AI threat from Russia",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX0t1SFhXSTRKS2s4a1VyRjBOS05XYkNsVkw0aE1vRTBtQ0NUbE4xZDB3THprRkt5cTRDWnBoeVZWTmRJWTA5bktyU2dERUZRQWdPdG5EUE91alJmU1lFUnpoZk1XcUQ3NHg4aHIzc01BcmdhZUJQSGtjclFIN050dGln?oc=5",
-          "publisher": "The i Paper"
-        },
-        {
-          "title": "IG warns against political manipulation of intelligence",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUjlwQUdtNUltbE54SVc3OGNwc01jQmdvZ1pYWnVXTkNZN2JxY2VCWlJWVm5ncVozbXpZSlJRLVVpZ0laaWZCLWp0TUhHejhHaXZUMzEzbU1UX09yODdMYzE0QlVZbG53TklNeUJWMzZVSGVnWlhnWm1YWFRhVTdzU3pn?oc=5",
-          "publisher": "Punch Newspapers"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Wisconsin",
-        "State Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-06T22:00:04.455887+00:00"
-    },
-    {
-      "id": "disp-2026-12-90803",
-      "slug": "nessel-urges-court-to-dismiss-utilities-lawsuit-over-proposa-1796590803",
-      "title": "Nessel Urges Court to Dismiss Utilities Lawsuit Over Proposal 2",
-      "summary": "Nessel Urges Court to Dismiss Utilities Lawsuit Over Proposal 2 Demokratis.co.id. Additional coverage confirmed by The New Republic.",
-      "implications": "Directly impacts Michigan regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "MI",
-      "topic_family": "state_policy_mi",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Nessel Urges Court to Dismiss Utilities Lawsuit Over Proposal 2",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xQ3E4YURpNTFiRU5zQjB0MnZWZEcwV1lScmt5U204SFZKLWxkOG5LRE1Rbm9KcW44ZlBOc2dma015U2Y5SWFLRzc2UXlzaUhVUFFhSWRva1REcTNDWWQ1QzFzM0hoNFVtQWNjZTNzYnVIR3R3MDBUVQ?oc=5",
-          "publisher": "Demokratis.co.id"
-        },
-        {
-          "title": "Elizabeth Holmes’s Husband Will Host Gala at Trump Golf Club",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeW9rVElEX2hYVG5IMEY2U1FyQjJ2RzdrMDJ1NnlacXhJNm1tT1o2UUctMHZoSTNXamVFdWphVlhET2VNSjRrWWJIb0NQejBxSFpLTDJKdFhTb2tQaG1xdFdScHVaYWNrWl9qbjlGdWpReVJZbGNJWFFaZnlqekVXVHAtZGhLeFNfbU53NHRvcTlXajNzMU1RWDM0aVMtY1k?oc=5",
-          "publisher": "The New Republic"
-        },
-        {
-          "title": "Federal judge suspends part of Michigan ‘money out of politics’ law",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONWkzTEFiQW9PS05MaWIyem1KRWRzYzlwdnhrS00xclJZemQzQlpnLS00dkRhWE1YT0FPdmY2d1JKLVdObUs1NGk4THcyVGNRMlJIRlpSeTVDbGU1T1RzbjN0dWRZeFhqM2Q1bFdoajV5TlkyQ3BST1JFNHZOOWFLbnlWUmZtaUxwMmxnRmY1UEt6WURiaWFCWWExNWMyU3lGSVpXaEVfbWllLWZDZG5yOWdURWthSHVmZ25jOWxBcWhKaGNaX2VGRnlERm1aa2l0WTBld19VejRub1FVZU84bFB6RXJ4OGVRTDl3Slpn?oc=5",
-          "publisher": "The Batesville Daily Guard"
-        },
-        {
-          "title": "Federal judge suspends part of Michigan 'money out of politics' law",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd1o3NGdfZnpjeC1ieHJYZUVPbVZRMmg0X1B5UkxpY2ctSjMybXh5VGhLODNrZG9zcG1JUFVFQkZ0MkFwQzNNS1NvRkFwWjdNZ1hoMEtlVDc0UEY4NF9Ra3kyZ25XNUZ0dWlNMlJWcTQwbXhzcXNJUG1kemdHNkNUa3R1cE9MUQ?oc=5",
-          "publisher": "Newsday"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Michigan",
-        "State Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-06T21:00:03.608517+00:00"
-    },
-    {
-      "id": "disp-2026-12-87203",
-      "slug": "all-the-latest-updates-on-ai-data-centers-1796587203",
-      "title": "All the latest updates on AI data centers",
-      "summary": "All the latest updates on AI data centers The Verge. Additional coverage confirmed by Wisevoter.",
-      "implications": "Directly impacts Virginia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "VA",
-      "topic_family": "data_center_energy_politics",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "All the latest updates on AI data centers",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb0UxRGMyQ3VLZ1hCY2U3dVVzZnYyX1FZSGJ6OElGOFZ3amc1NnY2Z3Fhb2NIcUp4UFNQNTBQZ3RPa2RiaGEtYWROcHpadFpCV244Nng2VDZuOTBMZDNwdHR3ajl4RXhSSEFjSUZQMVlFd25GSXNZWHZxaVpJYXN0VFJSYUtwcWpOc1huZENJSTRjTlJtTUN3RXh4WFgxRkhOZnBLNVFwSHc?oc=5",
-          "publisher": "The Verge"
-        },
-        {
-          "title": "Voters Approve Limits on Local Data Centers",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFZ2ZXp6b3lWQ3E5ZmJUZ1JKc3lfZnZ1S0J5YjV4eXgzV1hqY08yYVM2WHlsMTdZRE5rLWEwXzREc3RJVXd0azBEZ09TYm1ZdFo4ZW8tSS10amhtNmF5OWNuRVN5MkdDRXAyWjI5Y1ZMSEgycGJhSGFQRFFEbjBZMy1RTHZyYjk2?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "U.Va.’s Data Center Opinion Monitor examines widespread opposition to data center development",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcThRekxTUnNtTjM2VU5WczhzMjJuYkNha0FDcmFieUJEWU1LZVIzRm1qbS1jcm5VWTQyVVJzN3NCVllSamdIQ01kMzFVcEVuQTJSY2Zrb09JcFFJM3NORnlmeWhEY2pZamJuUVBLblNiVVFPQ29MVkpoSDhDaU8teUNSOWZNLXkwRVVYaDJUOHh4Z2FRRVVYb0w3YmlLQjY4MUptb0puTGZGSXVjTngtZHBxLTVBVjBycHdxU0IxYmYyZnJLLUxZa3NneGs1M2psSlE?oc=5",
-          "publisher": "The Cavalier Daily"
-        },
-        {
-          "title": "American Voters Redrew The Data Center Map. Where Does $5T Go Now?",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTklfRHlaemZrTGMxemVBM05UWEhSU2ZUVEV4eDd0ZUo3cGZFYzJtTUZXOG50WGR4Z01MS3dWam9GOVVydUNSSVdaN2JxWU1aOFUtUXJmVGNjQ29CN0M3cVhFZjY1MjBKTU5PZUx6ZmNha3UyVF9YYVZocVFkOGJGMnViZGFGWFhqcXpXVVh3MXY1c2xpbnpmajhuY1I3UWNfX3VMbkJsTmZWVzFDOTNnZHJ6WW9iRGJBRnlveHY0ejN1eDdoYlV2RHFiOW4wTi1pYUJLcUFLR2I?oc=5",
-          "publisher": "Bisnow"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Virginia",
-        "Data Center Politics"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-06T20:00:03.925083+00:00"
     }
   ]
 }
