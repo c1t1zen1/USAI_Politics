@@ -2,6 +2,35 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-24T15:36:20.376370+00:00",
+      "status": "SUCCESS",
+      "topic_id": "data_center_energy_politics",
+      "message": "Published dispatch: Donald Trump Singles Out Three States for Data Center Development",
+      "details": {
+        "slug": "donald-trump-singles-out-three-states-for-data-center-develo-1798126580",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T15:36:19.765369+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "super_pacs_tech_lobbying",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "US"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T15:36:18.614355+00:00",
+      "status": "SUCCESS",
+      "topic_id": "fec_political_ads",
+      "message": "Published dispatch: ‘This is an urgent moment for AI’: Sam Altman warns ‘smarter than people in some important ways’ ...",
+      "details": {
+        "slug": "this-is-an-urgent-moment-for-ai-sam-altman-warns-smarter-tha-1798126578",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-24T10:43:50.532187+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1949,36 +1978,6 @@
       "message": "Published dispatch: The Great AI Divide",
       "details": {
         "slug": "the-great-ai-divide-1797672480",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T09:27:58.733995+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
-      "details": {
-        "slug": "schumer-says-putting-guardrails-on-ai-will-top-democrats-age-1797672478",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T09:27:57.107456+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Arkansas survey reveals widespread gaps in AI policies as government employees adopt new technology",
-      "details": {
-        "slug": "arkansas-survey-reveals-widespread-gaps-in-ai-policies-as-go-1797672477",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T06:02:14.938948+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_energy_grid_politics",
-      "message": "Published dispatch: Alberta tightened its AI data centre rules. Your power bill could still take a hit",
-      "details": {
-        "slug": "alberta-tightened-its-ai-data-centre-rules-your-power-bill-c-1797660134",
         "model": "Deterministic Multi-Source Engine"
       }
     }
