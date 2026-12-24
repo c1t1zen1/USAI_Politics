@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-24T21:13:05.969243+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_az",
+      "message": "Published dispatch: More US lawmakers seek new AI rules after Anthropic researchers warn of human extinction",
+      "details": {
+        "slug": "more-us-lawmakers-seek-new-ai-rules-after-anthropic-research-1798146785",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T21:13:05.198854+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_wi",
+      "message": "Published dispatch: Wisconsin Democrats say they’ll act on school meals, AI restrictions during first days in office",
+      "details": {
+        "slug": "wisconsin-democrats-say-theyll-act-on-school-meals-ai-restri-1798146785",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T21:13:04.602406+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_mi",
+      "message": "Published dispatch: ‘Should be a bipartisan slam dunk’: Michigan AFL-CIO seeks AI rules ahead of new legislative session",
+      "details": {
+        "slug": "should-be-a-bipartisan-slam-dunk-michigan-afl-cio-seeks-ai-r-1798146784",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-24T19:00:05.722908+00:00",
       "status": "ABORTED_OFF_TOPIC",
       "topic_id": "state_capitol_watch",
@@ -1942,36 +1972,6 @@
       "message": "Published dispatch: Jin Liqun Weighs Shanghai’s Next Opening in Finance and AI",
       "details": {
         "slug": "jin-liqun-weighs-shanghais-next-opening-in-finance-and-ai-1797699126",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T16:52:05.366838+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_education_curriculum_politics",
-      "message": "Published dispatch: Armenia Expands AI Education and University Research through New Investment Programs",
-      "details": {
-        "slug": "armenia-expands-ai-education-and-university-research-through-1797699125",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T16:52:04.815446+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_labor_automation_politics",
-      "message": "Published dispatch: Anthropic Bids to Buy Government",
-      "details": {
-        "slug": "anthropic-bids-to-buy-government-1797699124",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T11:47:24.959321+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_journalism_media_trust",
-      "message": "Published dispatch: As voters turn to AI chatbots for election advice, can they trust the answers?",
-      "details": {
-        "slug": "as-voters-turn-to-ai-chatbots-for-election-advice-can-they-t-1797680844",
         "model": "Deterministic Multi-Source Engine"
       }
     }

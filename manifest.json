@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-24T19:00:04.033263+00:00",
+  "generated_at": "2026-12-24T21:13:05.831471+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1122,
@@ -63,6 +63,127 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-46785",
+      "slug": "more-us-lawmakers-seek-new-ai-rules-after-anthropic-research-1798146785",
+      "title": "More US lawmakers seek new AI rules after Anthropic researchers warn of human extinction",
+      "summary": "More US lawmakers seek new AI rules after Anthropic researchers warn of human extinction DD News. Additional coverage confirmed by NewsBreak: Local News & Alerts.",
+      "implications": "Directly impacts Arizona regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "AZ",
+      "topic_family": "state_policy_az",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "More US lawmakers seek new AI rules after Anthropic researchers warn of human extinction",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdVY5clpiUGlkUERiMzlqd2N6YXB0cXo5bV9EcnhpQV80LTVNcFNXUTdmVkdxVGs1UW5GbmRhY0FXZkxOUG5sVVFzU0VUVmt0eTF2UnRKMmppMm5CS1lUVzVQRXhQYW1Pa2ljQWVPZVcySWFEbGJYR2h1ZmxZOGd4VGZVODJMdmE5WVRWa1U5Y1RucUVoTE5ZME1KSW5oT1Z5SzhHZVM4dk1lMUo3SnZiQXNPbmQ?oc=5",
+          "publisher": "DD News"
+        },
+        {
+          "title": "JB Pritzker Signs 'Strongest' AI Safety Legislation in US, Targets Big Tech With Independent Audits — Here’s What OpenAI, Google and Anthropic Could Face",
+          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPbU96ZXdoOU9TM0tEVkpkYUFxdjh0QVd4bTI1TkpkUko5RTZ0YkxaNTRlbVhhZ1M1NXFRNXNfbm9ua1NPVFBFOC1XQ3dKTDRhWGE4UUt4NE9pTi0yblF6bnAyRlN5SUFndnhrRTZya2VuREpIRUJ2cGpFNGpISU5hb05qaGJ1N1NYNUs4elR6T04tMllwbmNiVUZFSGxrbVpvZ0NYMGJyT3pmTEJ1NTBRZUVDQTBFaXVSU1FldGZfOGFNUFpHYjhSNFpWYjI2UHJSQ2E5Q1c1cU9uRm5pSnZXQ0lFMmlBd1c5cmhWRWJnNDNXRXZtSFZDQ0xRUVVwbFh4M0ZpMmxBb0xLMXd2SmJRdVBPeWF1WFRmdy1oa1BpUm5aTlpkelBLXy12MA?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "Democrats who campaigned on affordability lay out 2027 plans on wages, childcare and housing - ABC News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb3pOY2JjTmZTa1dpUWY3aExiLTYwLXJoVmZiOXpJeUEwb1BFTk1MVnBOZFZ2cllYM04xZHlBWkRwQ0FWLV83cTVKcWk3RDIwV1h3UmItMWdjeFM4b3ZCcFdmTktURDRZWi1NWFQ4ZlFWMGtmdmliZXJSRjd4X2RNb1J2bUt5SERDSk5VS0YtWGJkVzZJSXhnM1BhOEJNSWlTaDU1cTcxVldyWmVidGx1TDFzOU_SAboBQVVfeXFMTjJ4UmtJMlh3ZVJDUm10SmU2R3VUWjVQOEFONnZKTjQ4b0pIVmlXZm1pSnZPNnVxSE96TGNvSS1uRmVoVmIxcFE1M3JGNjJBWDRTRDNwaURGNGJHYzVvTW9GaThWTDhjTmRDYWNhNU4zcG93ZHRSNWpUcHN6UkVfT1hkUTg2SGJ0enFrMWUtRnFSNFROS0dPbEZZSW9iUy1nQ3k5OXltcG5wMktaWTd5QkVMU0QtNVczMDFR?oc=5",
+          "publisher": "ABC News - Breaking News, Latest News and Videos"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Arizona",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-24T21:13:05.831108+00:00"
+    },
+    {
+      "id": "disp-2026-12-46785",
+      "slug": "wisconsin-democrats-say-theyll-act-on-school-meals-ai-restri-1798146785",
+      "title": "Wisconsin Democrats say they’ll act on school meals, AI restrictions during first days in office",
+      "summary": "Wisconsin Democrats say they’ll act on school meals, AI restrictions during first days in office WPR. Additional coverage confirmed by New York Post.",
+      "implications": "Directly impacts Wisconsin regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WI",
+      "topic_family": "state_policy_wi",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Wisconsin Democrats say they’ll act on school meals, AI restrictions during first days in office",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZnYwYllWbk9yOF8tUkZnamIwZzdSVTJwTXVVTFVCWUNxclVIMy14dmtuTDBkU1ZKZWpkR2Y2Vm5lTUFuSVU2TXR1bURFX2k3azQtaDFJNXlTQ0RQdkxsUXNZdnpyZXBuM2tLNWNRRFZjc29MYU1wY0JzRi0zU3h4ZWV0QnBQWFhvX1Q1RUFsY2xGdk1Lejh0X2FrdWttUGpLdHJYckVvS1hNUVlR?oc=5",
+          "publisher": "WPR"
+        },
+        {
+          "title": "Hochul signs AI restrictions into law, forcing firms to use deepfake disclaimers",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDhvUnFqQmxiN2l5MzF1Q2JGQWpfbHVfSldXTjV3bHpabnJuczk0UEZlTU5zS2szVlFrQzg4bWNOalhBQ0hkdWxVdnNrWlg5ZXlWVjhxNl8zZjJtLXExS3Z5c1A3R0MtZ09IVkFreDdXY1RsbHdaY0RqQ3N0X2E4blNnM0tSVTFzZWF3VklEZ1hueFpGaUxKNHlXRUlPTVpBMk1pcnotVXRqampoTXZoWU1SQTVta1BmdkE?oc=5",
+          "publisher": "New York Post"
+        },
+        {
+          "title": "New Democratic leadership eyes Wisconsin data center regulations",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNnJReXIxakNFYW9CZ1ZOTUE3X2R6QVBKSEFJWnoyUlAyZkUtYmtPTVhOVnY1bkpzejlhaHZWXzg1YzIwZ3ZXRXFjT2xOYVdpclRBYXU1RjNaNEhjUV9sYWpqc3NidThFX2E5RE9XSE94Ni02dHhiMFNhNUhUV19adFpYMmlNd3o4WXUwWXNsLWN0b1lJSHpn?oc=5",
+          "publisher": "VernonReporter"
+        },
+        {
+          "title": "Wisconsin Gov.-elect Crowley says regulating AI will be a top priority",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRElKOEJFMExrVDJSdENxTlJDbzk1UXQ1Nm9pY2c1SlN6My10dGlmZzdOX09YUlJxRTY4Qi02eUROdUhyUEViQi1uaTZqMEUwTXdoWXVWSzRlU0hYSGdlNnN0aEF6Tl9temRlY1Q5cENTWkxJN1BxeG81WVQwbFo0TEpQWVFySFVzanBiVWtwRQ?oc=5",
+          "publisher": "Up North News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Wisconsin",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-24T21:13:05.156077+00:00"
+    },
+    {
+      "id": "disp-2026-12-46784",
+      "slug": "should-be-a-bipartisan-slam-dunk-michigan-afl-cio-seeks-ai-r-1798146784",
+      "title": "‘Should be a bipartisan slam dunk’: Michigan AFL-CIO seeks AI rules ahead of new legislative session",
+      "summary": "‘Should be a bipartisan slam dunk’: Michigan AFL-CIO seeks AI rules ahead of new legislative session WILX. Additional coverage confirmed by ClickOnDetroit | WDIV Local 4.",
+      "implications": "Directly impacts Michigan regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MI",
+      "topic_family": "state_policy_mi",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "‘Should be a bipartisan slam dunk’: Michigan AFL-CIO seeks AI rules ahead of new legislative session",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVnUySmU1Ym5fMV9uT1JqcHFWb2RVSXJLTG16Zk1MbjNfSnpOUGQ1MXJyY3RPMmpxM0JwT2VjTWVxVE5EMG85SWVXMFBCMy05bkI3bUNoSW1qeXBqSDNrS1MydkQ3V0dkYjZHd0ZfV29rUTBvWEI3TUtWdnZ3SlBobWhPVEcwTFBKN1N1aGZBeHQwWGVqYlEyWFU2VnBEVlZ6S29BWXFEZVZpZnpXSlBIajVtOERpTF95aERNOWpzOTR3SmvSAdcBQVVfeXFMTVhIbHFmNzhvelRqNnZYaVE0bGYzZ01qZk1oNlBBSFB3OWhucDYyUG9taVVYNS05R3lmLUxPYW5pSVhheklZZTFIWFpDeUFsZlVVeW1LYWd6YmlpZndEeTB4Z1JLVjdHRFVndThGOENqdGNQMnY3QWF1RE85ZUYtbHFRX3owOGxCbHlSYjZEWTZPOW9FTlBBalJOdjN4SEJNTnlqaEp5ZGtyenZJbWp2VENkWWQyNno3bzhSU3A5NF83N0ZNVERtZndmRWxtUU1wQkxkd0Z6WEE?oc=5",
+          "publisher": "WILX"
+        },
+        {
+          "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQ2lhS1Fjejc2RFoxRnpJRHVmaU5fcFZFTnZjNkI5dV9QWGl6STY4NEVHaWh5T2ZZN1BQaWJfcV9ZYkNkazhMbjEwRVNhWWVmSjV2UWRFX3FEZ1Vlc3JjYUh4c1JrN0R2MHd6aVZaUnlHbE9scFhwNG03UDRXaHBfTUUwTXVRSzFFZEpZYXhheE5hSU1DRDVOeXRnaWZveEV6eUt1UjR3LTR0dVFpUVlZVUR5NHFxbFIzN0dYQVJSbkE4UjlmQzBZckltZFF1LVVreU54RjRQOXdpUnp1QmFGbWpSRzFtQTli?oc=5",
+          "publisher": "ClickOnDetroit | WDIV Local 4"
+        },
+        {
+          "title": "Congress passes AI chips export control bill in wake of Nvidia scandal",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTG9nZjhQTmpybFE1U0lzbUpHZGlseENEbzBlRnpwV0J1WjJmNmVwaWI4bVBoU0RmbkxFdEQ3SkVtR18wRlNiQjMzd1dGMF9lb2gxam5yVGZXM2xBQ25iV081WHhTSUg5NllpcEdjUkRMb1BVVDlVR3pGOEhtMGVCYndVd3c0Ylh5OWZOVG1zbkkzcnFEUm9NM1IyNW92UHh6a1N4WDZ6aXlFbHBETTg4SVNTSjFwOURYaEFFZ09zTnNjNnQ5ZXloa2IyRF9LOUtCdFFZMVhTam9jQQ?oc=5",
+          "publisher": "The Detroit News"
+        },
+        {
+          "title": "Governors Must Act Quickly on AI in Schools",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeUpFUVRyd3l6UDdXRF9aVTZRclZFU09iUGkwQ2IzX0RXZC1yZmduYlB3SDZCTkRiMFlCNFFxWkRmX0ttYVpTUEZCR0FZa2RvdzVHM3NMTFpMNFRxaWJEUzdHTHBNaVJ1YWRHLTRPQ3N6ZWc0dFFRS19EYU9BOF9qdzkwdkMtaVUw?oc=5",
+          "publisher": "The 74 Million"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Michigan",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-24T21:13:04.569502+00:00"
+    },
     {
       "id": "disp-2026-12-38804",
       "slug": "utahs-political-reset-gop-losses-ai-backlash-and-the-race-to-1798138804",
@@ -12151,127 +12272,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-07T18:00:03.304775+00:00"
-    },
-    {
-      "id": "disp-2026-12-62803",
-      "slug": "seattle-childrens-sees-surge-in-youth-mental-health-crises-1796662803",
-      "title": "Seattle Children's Sees Surge in Youth Mental Health Crises",
-      "summary": "Seattle Children's Sees Surge in Youth Mental Health Crises Wisevoter. Additional coverage confirmed by Avi-Go.",
-      "implications": "Directly impacts Washington regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "WA",
-      "topic_family": "washington_ai_politics",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Seattle Children's Sees Surge in Youth Mental Health Crises",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYWpZaVFEZk13RU84d2RMVngxWDNYamtiQUdBc2otd3BtanpqcnV1cVdMZkZDZlgwTzVjNEpFR2F4M3FaNmRFX3dQTWwwY24yZFdtMUk4UWRQWmp4ay1BVlRfRWZfbGU0QTh4NDJUZkFOVlRwcVNrR0JudmI2RjNyOWVuZnRuX05SV0w1ZDVGd2pqYkZhZzVGWlFzbw?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "Runway SAFE-T Act on Airport Driver Training Placed on Senate Legislative Calendar",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oUXd1UnNNdkdGVE5nUHlCY0JOdVZoRndOVllOR2VrUE90cjdlLXFzX3AtOHdHdmpZRkR1UUg2cG90Y3V2LUpZdzV5X0xlNHNxR2dzOTk5TUZIMk9BTXMxejlNU0FpcFduUE4zR1Rjbl8xQVk?oc=5",
-          "publisher": "Avi-Go"
-        },
-        {
-          "title": "At Politico event, state pols herald moves to corral AI, while Tan, Larsen at odds on risk approaches",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUm56NjhibU1FME40cEtERy1xdlEtb2J4MnBGMTRlOW5vOU12LUF6WFU3RDB3blRxTVdSakhqZzkxcUszeDVJU3NrUEN4VGdtajRSNmwwWW1vRGdCMzRjT2VaYlZTSTdrU096aEVwakpneE5saldpczRhV3BwNC1haDAtTXJyckF6ZlFNU0hsT25lUW9tVVNhSnNhaHRkQjVuc0J4Q1RtMDBhOXpEcjMwcTlBdG1NTXpncGgyeXlNbw?oc=5",
-          "publisher": "The Voice of San Francisco"
-        },
-        {
-          "title": "Where Becerra stands on AI",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWxuVV93RWNuVkd3TDZKbjVkdHlaVl9keHEtWXVVQlhqZDNVTGhIM1haM2dzZTNuQy1Mb2pqdnVhSzFWQ1RIM2NxSXN2ckc0Z1o1TDF1RjhNOE9mVjdORm5yU2E5dm5pcFBRNVRabm9ySEM4WnQ1WWFFcjhSeWR2ZjR0N0JQVmlrZWZOZTRsdUYwd3lmYXVRaHRKeWtpTlk5dFk1a2tR?oc=5",
-          "publisher": "Politico"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Washington",
-        "Washington State AI"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-07T17:00:03.548427+00:00"
-    },
-    {
-      "id": "disp-2026-12-59202",
-      "slug": "california-lawmakers-to-introduce-ai-safety-bill-1796659202",
-      "title": "California Lawmakers to Introduce AI Safety Bill",
-      "summary": "California Lawmakers to Introduce AI Safety Bill Wisevoter. Additional coverage confirmed by The Guardian.",
-      "implications": "Directly impacts Illinois regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "IL",
-      "topic_family": "illinois_ai_politics",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "California Lawmakers to Introduce AI Safety Bill",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcmNyTlg0OTZDVUE3WjlQRDR5b1UxMHRLTTJPeGFBejVMM0VYUjF0S29BeG1UbGF0X1lrMDdhdW93U0dIS01DNmRkd2I4V0J4NUNrdlBmcVZncE0xTUV2MmlLMG55QVZ6RUxuRTF1MEtNNkRNaWJRTXRkRlVNaWFidEFuMG9yb2hQWmItVHlUcUZPWWktNVE?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXVCc1VUZEw2eWJabDhxaXMySmRhckExVTBvYm5SZ0MyR2FMcl9wdHJTeWRySVI5LTFOOUp4R3BlSExhdnNFbWxmem02bHJUUlpxWG1FUF9TVGlMOHpBd04wTU1YNTdGSGc5YkxwaXJOWHhyMkR1cnpjMFdGMGFQWE9vX2ZLV1E2eThHTFpkb1NxYVF0cDVuTzZlMmxHel84RmM2TGRzMA?oc=5",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "Data center regulations stall in Springfield as Chicago Bears stadium talks continue",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0l2YmRoU3BvNGR3RzduN0cwZExMV3hRWXlTNkNMRnVsV2w5b1M0ZmE3UlhTNmZTMFFxX2ZnNm1nU215eW5FblhsSlFiRy00eWI2N040VGU0QnF4WmRwYnV2ZUdtVkYwR01WYXlEamVKRkZZakhxWWRBWnJ5SWdXMXoweDhKRGZIQTZ3eDhRX2FtYk1QRkszNFdmSkZTQXdlLUY0?oc=5",
-          "publisher": "Yahoo"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Illinois",
-        "Illinois AI Law & Ch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-07T16:00:02.980672+00:00"
-    },
-    {
-      "id": "disp-2026-12-55603",
-      "slug": "slotkin-calls-for-ai-pause-new-agency-to-regulate-industry-1796655603",
-      "title": "Slotkin calls for AI pause, new agency to regulate industry",
-      "summary": "Slotkin calls for AI pause, new agency to regulate industry Detroit Free Press. Additional coverage confirmed by PodcastingToday.",
-      "implications": "Directly impacts Ohio regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "OH",
-      "topic_family": "ohio_ai_politics",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Slotkin calls for AI pause, new agency to regulate industry",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQVRtd0k5NnFrd2JMNVN6NG1qZFRDOVdaMjYyWklCdDV4QnkxU2NrTGRjZnB3RktaOHlHaUE3c0puWVFPaXFpc2RfQ1VReGlBSWxsX0o1R1RKRzU4b01wMFpKMXg4NThHUHJTRzF3RXctZ1R2R3JUTUlFWVAyQW1TMVltX2FKcDBpMHpQWk53M0ZMNXN5bjRDTkJRbTh2SkQxRUd1TlZ1TkhMQmtaWGtIMmtFY1l1aElhUGZDX3VWM0ZWMkJUcUZYRWl6TVY?oc=5",
-          "publisher": "Detroit Free Press"
-        },
-        {
-          "title": "The Political Scrimmage podcast brings AI voices to US political debate",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd3duQlkzQ0xVOS01bTI5SF80ajFhbWhTN1RxSkV1d2VnTjdNbHl4c1AyMUV5QUZxM3VMNjdOa04xa3JYT0tUZmY5NDlKRUl5UERLdzdYbkFGNW14NTh6OEx4SFpKaVpNeWhVX04xMzlMclRocERpWmxtc2VERENRSFhkZHR0T25SUVZzYVgzR1VKeXFqc0JWY2RDX2JlaDdDbWhQYQ?oc=5",
-          "publisher": "PodcastingToday"
-        },
-        {
-          "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPclg1dHdGcXNTeU9EdExpLVJyQ2N3U1Z4bkFkQ2JpYUdLSXR1WV8xcXJOZVVFOXlOOHpjbjVWVmZxZk5uSngzZWJsWWpyS0F2Q1R2TEdLWmZhLTRwR0FoTmxHZHB5Yi01b0RpUTJKREJnYVVfcXVZdzNMM3Fid1Z5MGhpSnNnWGJVWEhERGlMYmxJY3hGU2Fpb0JOM2V2UEdrWkxTMUNIeFY0NG1xa21kRmJKUF9SR3lKUjJuMkJCa0JHYVBJU1AwWFR3?oc=5",
-          "publisher": "WSIU NEWS"
-        },
-        {
-          "title": "Anthropic boss backs global AI pause if China included",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMlgxeWFNdEwzMk5CNzZIa1I3RkJVTU1PMmZKelZObDVZSUhHeDVkVlVZOXpoMmE2YkRic21KRHk4NkxlOWo2NW5zdlNnWl9PWXBBSHdHczFHMFBnWmc3NXh4LVF0bjRPemdPN3hoVGh1bVJqeUo2QjdJNFVSaFQ2ZXI5eTNYS0xjN2tSaEZCTF9FMEZN?oc=5",
-          "publisher": "Yahoo"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Ohio",
-        "Ohio AI Legislation"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-07T15:00:03.518098+00:00"
     }
   ]
 }
