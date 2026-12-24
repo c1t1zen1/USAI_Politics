@@ -2,6 +2,83 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-24T10:43:50.532187+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Testing the Discourse on S1 Requirement for Legislative Candidates: Enhancing Quality or Eroding ...",
+      "details": {
+        "slug": "testing-the-discourse-on-s1-requirement-for-legislative-cand-1798109030",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T10:43:48.909305+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: U.S. Sen.-elect Adam Hamilton says AI, immigration, health care and national debt are priorities ...",
+      "details": {
+        "slug": "us-sen-elect-adam-hamilton-says-ai-immigration-health-care-a-1798109028",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T10:43:47.263117+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "IN"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T10:43:45.523234+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "DE"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T10:43:43.759286+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Congress passes legislation to increase restrictions on exports to China",
+      "details": {
+        "slug": "congress-passes-legislation-to-increase-restrictions-on-expo-1798109023",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T10:43:42.054413+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive ...",
+      "details": {
+        "slug": "exclusive-trump-says-bill-restricting-chip-exports-to-china--1798109022",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T10:43:40.251619+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Illinois Re-Proposes AI-in-Employment Notice Rules",
+      "details": {
+        "slug": "illinois-re-proposes-ai-in-employment-notice-rules-1798109020",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T10:43:38.597457+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: ID sources not AI-politics related",
+      "details": {
+        "state": "ID"
+      }
+    },
+    {
       "timestamp": "2026-12-24T07:15:47.145241+00:00",
       "status": "SUCCESS",
       "topic_id": "texas_ai_politics",
@@ -1902,86 +1979,6 @@
       "message": "Published dispatch: Alberta tightened its AI data centre rules. Your power bill could still take a hit",
       "details": {
         "slug": "alberta-tightened-its-ai-data-centre-rules-your-power-bill-c-1797660134",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T06:02:14.283919+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_copyright_culture",
-      "message": "Published dispatch: Trump gets power to pick the US Copyright Office chief: what it means for AI",
-      "details": {
-        "slug": "trump-gets-power-to-pick-the-us-copyright-office-chief-what--1797660134",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T06:02:13.679834+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_antitrust_market_power",
-      "message": "Published dispatch: Portland City Council passes temporary moratorium on new AI tools within city government",
-      "details": {
-        "slug": "portland-city-council-passes-temporary-moratorium-on-new-ai--1797660133",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-14T15:34:22.595313+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_healthcare_biopolitics",
-      "message": "Published dispatch: AI Mental Health Regulation: UK Launches Sandbox to Test Safety of AI Tools",
-      "details": {
-        "slug": "ai-mental-health-regulation-uk-launches-sandbox-to-test-safe-1797262462",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-14T15:34:21.981045+00:00",
-      "status": "SUCCESS",
-      "topic_id": "tennessee_ai_politics",
-      "message": "Published dispatch: AI Minister Evan Solomon Makes an Announcement in Toronto",
-      "details": {
-        "slug": "ai-minister-evan-solomon-makes-an-announcement-in-toronto-1797262461",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-14T15:34:20.275612+00:00",
-      "status": "SUCCESS",
-      "topic_id": "utah_ai_policy",
-      "message": "Published dispatch: The people who really write the rules on AI",
-      "details": {
-        "slug": "the-people-who-really-write-the-rules-on-ai-1797262460",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-14T14:20:54.970147+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: York Public Library to host programs on AI, data centers in Maine",
-      "details": {
-        "slug": "york-public-library-to-host-programs-on-ai-data-centers-in-m-1797258054",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-14T14:20:53.288108+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: 'Let Data Reign': Trump goes all in on controversial data centers - ABC News",
-      "details": {
-        "slug": "let-data-reign-trump-goes-all-in-on-controversial-data-cente-1797258053",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-14T14:20:51.674953+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: New Democratic leadership eyes Wisconsin data center regulations",
-      "details": {
-        "slug": "new-democratic-leadership-eyes-wisconsin-data-center-regulat-1797258051",
         "model": "Deterministic Multi-Source Engine"
       }
     }
