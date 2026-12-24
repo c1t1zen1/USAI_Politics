@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-24T07:15:47.145241+00:00",
+      "status": "SUCCESS",
+      "topic_id": "texas_ai_politics",
+      "message": "Published dispatch: Texas' Angela Paxton seeks to bar AI from marriage, leadership",
+      "details": {
+        "slug": "texas-angela-paxton-seeks-to-bar-ai-from-marriage-leadership-1798096547",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T07:15:46.630188+00:00",
+      "status": "SUCCESS",
+      "topic_id": "california_state_ai_acts",
+      "message": "Published dispatch: California’s AI Power Grab",
+      "details": {
+        "slug": "californias-ai-power-grab-1798096546",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T07:15:46.091197+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_ga",
+      "message": "Published dispatch: AI agents are accelerating cyberattacks against states. Can they keep up?",
+      "details": {
+        "slug": "ai-agents-are-accelerating-cyberattacks-against-states-can-t-1798096546",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-24T01:37:05.897704+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1953,34 +1983,6 @@
       "details": {
         "slug": "new-democratic-leadership-eyes-wisconsin-data-center-regulat-1797258051",
         "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-14T14:20:50.036769+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Lead story already in manifest",
-      "details": {
-        "state": "MI"
-      }
-    },
-    {
-      "timestamp": "2026-12-14T14:20:48.439100+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Virginia governor announces legislative proposals to safeguard against AI",
-      "details": {
-        "slug": "virginia-governor-announces-legislative-proposals-to-safegua-1797258048",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-14T14:20:46.679359+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: MA sources not AI-politics related",
-      "details": {
-        "state": "MA"
       }
     }
   ]
