@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-24T10:43:50.518486+00:00",
+  "generated_at": "2026-12-24T15:36:20.293286+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1120,
+    "verified_sources_count": 1122,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,90 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-26580",
+      "slug": "donald-trump-singles-out-three-states-for-data-center-develo-1798126580",
+      "title": "Donald Trump Singles Out Three States for Data Center Development",
+      "summary": "Donald Trump Singles Out Three States for Data Center Development Newsweek. Additional coverage confirmed by The National Interest.",
+      "implications": "Directly impacts Virginia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "VA",
+      "topic_family": "data_center_energy_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Donald Trump Singles Out Three States for Data Center Development",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVdTTENDcFBHLXN1dG52b1BEaGFrbl9ZYjdKUEF0ME1qeXpPZFJXdmgzLTVwVVN4X2FCTmJiNmVXRnh6NlhLZHJ4aG9RTWhRNFNNLUNlYWp4WnBmVUp4NURZMmhkelJoMUUybUFRcF94OWYySDE2ampsTTM1UEllZDdZWVR2bXJXb0NiQWFHN1ZFSGVtU3NmdGd0Q1ZZU2lv?oc=5",
+          "publisher": "Newsweek"
+        },
+        {
+          "title": "How the AI Race Is Shifting Foreign Policy Power to States and Cities",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS0drTm5TNk5yQmZrQzh5NzFDYmxWWmVjb2xpeENsSWUxRVRHQjBFMFhlanY4N0dJNzcwVFZLMmpBU1E0eGdvZU03SWJWVVM5bC1KdjdRbHloaExLU2wzSHZmRmJZMWtVeDZ0SDFXdFc5N216RmtnQVJ0bWVVb2F4RHE0WjZmSXdfeHpvaEozTF91aXlUS3MzTFhaeDQzUlcyZDVQTWhSTjJPQjJlYnEzRHln?oc=5",
+          "publisher": "The National Interest"
+        },
+        {
+          "title": "How the AI Race Is Shifting Foreign Policy Power to States and Cities",
+          "url": "https://www.msn.com/en-us/news/other/how-the-ai-race-is-shifting-foreign-policy-power-to-states-and-cities/ar-AA2k2MDA",
+          "publisher": "msn.com"
+        },
+        {
+          "title": "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers?",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50QXY4N21nUVZ3TEZKY0tSNVhvOGpGNkpyelNfNnl1S0pFNEVkNTVxTlpJMzZNYUp6REwzalNmOFo1RzQ5THVVRVJ4dDBaSVU3Znd2ejhsd2lnOGQwVWF0UlVmaXExdw?oc=5",
+          "publisher": "Electric Choice"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Virginia",
+        "Data Center Politics & G"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-24T15:36:20.292972+00:00"
+    },
+    {
+      "id": "disp-2026-12-26578",
+      "slug": "this-is-an-urgent-moment-for-ai-sam-altman-warns-smarter-tha-1798126578",
+      "title": "‘This is an urgent moment for AI’: Sam Altman warns ‘smarter than people in some important ways’ ...",
+      "summary": "‘This is an urgent moment for AI’: Sam Altman warns ‘smarter than people in some important ways’ as he calls for government help Yahoo. Additional coverage confirmed by BeritaJejaring.co.id.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "fec_political_ads",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "‘This is an urgent moment for AI’: Sam Altman warns ‘smarter than people in some important ways’ as he calls for government help",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQzZpWUN6eEJPem1GYlM2N1Q2VXNxQXhIcmJYSjlRcGVJTXdxdmhRT2JHQkN4YlNBQ3ZSTXh1bXFQNG01VzIxZ0xvWm4xVVp4QWJjMnlHQ0RLLXc4Sm1WZ2FEYTFQdVo5c295aW40bUMyN18wMDRMUFhxNE1UX0JPNnJFU2VpRXZGQ3Yta0t5VU0?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Catholic Voters Push Politicians to Regulate Artificial Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzUl84TFY3c2VNeUU5NDNxeEllckZmaEtHNzJyOWlPMXJmdDQ2TmNFQXg3aFNhLU9uNlUwbTlHbjNOX0ppTWpra2ltV1hIQjNoWUpSOHBUR1BnaEg3TW54ZkFXUTF3WmlaS0NURHRn?oc=5",
+          "publisher": "BeritaJejaring.co.id"
+        },
+        {
+          "title": "Catholic Voters Push Politicians to Regulate Artificial Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1TjF5eFc3UExhaWVIc1BtTE5kNlY5bGVHZUt5WTBrUFlKbF8yU3dVVVdsOWhpRXoyWFh5NkpQVm9tR2ZyQ3NaeW0wTUVjUzJJN0JvRFRGRDRoOUp2eTVVTnBB?oc=5",
+          "publisher": "cwibc.co.id"
+        },
+        {
+          "title": "OpenAI CEO Sounds the Alarm on Artificial Intelligence: \"We Need an Agency to Regulate the Most Powerful Models\"",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdEZJRWhua09GcFM2MDNKbUZ6S1ZHc29FSTFRWDRQQU1PZnRURGdmTms5LUVVRkhGclNoRW1wMkZWNk5Qcmo2RGFkcjZ3T3BIUmtiUlA2YlY5RG9IQ2FELWxQbjF2dlBGV19MbEdrbTFfeDA3eHY0VGJ5aGNDZjQ0X1ZNYlQ?oc=5",
+          "publisher": "jiji press"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "FEC & Campaign Finance A"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-24T15:36:18.456565+00:00"
+    },
     {
       "id": "disp-2026-12-09030",
       "slug": "testing-the-discourse-on-s1-requirement-for-legislative-cand-1798109030",
@@ -12188,80 +12272,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-07T13:00:03.206065+00:00"
-    },
-    {
-      "id": "disp-2026-12-44803",
-      "slug": "why-the-un-remains-central-to-ai-weapons-rules-from-a-senior-1796644803",
-      "title": "Why the UN remains central to AI weapons rules, from a senior UN official",
-      "summary": "Why the UN remains central to AI weapons rules, from a senior UN official DNP India. Additional coverage confirmed by Arms Control Association.",
-      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "global",
-      "state_code": "GLOBAL",
-      "topic_family": "global_nato_defense_ai_doctrine",
-      "category": "global",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Why the UN remains central to AI weapons rules, from a senior UN official",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHF4VHUtVmRsNnQ1Q1NHS3dXT1RDLVk3TndFaFBvdGcxbFlWYlBfX1IwUVlNVlVPSVpWTW54OFZhNnB1MHdpZFJLaFU5bHZmMVlkMjN1Q2pXT2JEQlNnMWt4OFQ3TG1WcTRiSWt0NlZOeW1iNXVxMDFoZnRNNjVnUWJ2ZWJWYVhwRzE4UF8yM0pib2FkUTlrTk82aVRFTmlMRUFfRjVB0gGmAUFVX3lxTFB0cXhUdS1WZGw2dDVDU0dLd1dPVEMtWTdOd0VoUG90ZzFsWVZiUF9fUjBRWU1WVU9JWlZNbng4VmE2cHUwd2lkUktoVTlsdmYxWWQyM3VDaldPYkRCU2cxa3g4VDdMbVZxNGJJa3Q2Vk55bWI1dXEwMWhmdE02NWdRYnZlYlZhWHBHMThQXzIzSmJvYWRROWtOTzZpVEVOaUxFQV9GNUE?oc=5",
-          "publisher": "DNP India"
-        },
-        {
-          "title": "U.S. Challenges UN Arms Control Efforts",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUTBRVFZhaWgxNUY0Y0lqZ2dQbWxBdGNTNkU4OGpoYk1pMHhvWE1uVFlYdThJZTVyWER0MnF5dEtPUjA5enhZcENRaVlOZDRMeGxrQjF6R2pxdWE3QVd5RFJ3RU1pdkxxSTE4YVVpZGxocnp4T1NaNWhYaVBhOVZYalhvQlh6T3Ryb2c?oc=5",
-          "publisher": "Arms Control Association"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Global",
-        "NATO & Global Autono"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-07T12:00:03.605895+00:00"
-    },
-    {
-      "id": "disp-2026-12-41202",
-      "slug": "uschina-relations-what-to-expect-over-the-next-90-days-1796641202",
-      "title": "US–China Relations: What to Expect Over the Next 90 Days",
-      "summary": "US–China Relations: What to Expect Over the Next 90 Days Modern Diplomacy. Additional coverage confirmed by https://debuglies.com.",
-      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "global",
-      "state_code": "GLOBAL",
-      "topic_family": "global_us_china_ai_competition",
-      "category": "global",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "US–China Relations: What to Expect Over the Next 90 Days",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZzNRT1EtdkFZbi1GRjFJb3k2LWRJVFltZ01qZE10M1hQZnhkMUgxcTZZZDd2dEdEa1licmlxTGRPUXFSR05KMG1qbW5TV1hVVTFnSENiOFZ6TWlUQkphSFF0a0lORlhJQnBUdnZJeTU2SGpqczJUUkQ0WGp3LTc4RjU0YmFmRXhzdkEtTmdkZWZHSGIzNmhaa29R?oc=5",
-          "publisher": "Modern Diplomacy"
-        },
-        {
-          "title": "AI and the Global Capital Markets: Industrial Power - Financial Concentration and Systemic Risk",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQal9CcnkzSHozM1BlMXQ1VnRYWkI2LURNblQ1TDNGOUI3YnBISG16TzVISk1xMGNmcUo0TTRLVTRkeVA5SGtmV2t2dV9yLXdZUlV3b0dZNnk1X0hsVVdsLWlSclhTb2gzbE9jTW5IVkJLRm41cElTbEJsTWhYU3BKcU5xZ21jTlJvWDdJUEVGSmdwWlA0U3QzRDVEeW5ZZUZldm5sOHVIQk1CNWxVNEt4Y2N6cF9OaGtnNDlOWEZzYjhnTUJn?oc=5",
-          "publisher": "https://debuglies.com"
-        },
-        {
-          "title": "The Chip War Moves Beyond Silicon: Washington Targets China’s AI Lifeline",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMEJ1VTlqLVJZSGltaWtfR1hxTXh3UzRJTk53NEJaNE9wUXBxUXdlaThQQ3NGMWJoRkx1bThHUG9hX1VFOFRPY2VrczJnY3k4VEJSV2gwMHdpQkpaam9zUEtQNDY0YmhJbkloVldsZTE0eGZWWmxHUl9Qbk9vWTExQjRWUQ?oc=5",
-          "publisher": "The Dark Side Of The Boom"
-        },
-        {
-          "title": "Amid US-China business risk clash, companies on ground point to a calmer reality",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOajJqZjkxcmE5UlpEc0xtNTl5Uy1waVZHVHdyc3I5NWVYQ0ttSWoyN1FINVpmQnlsaDVyeFRaaXEyV0ZpWThHOWdsSG1HRGZBVS1hMlVOYWRMY2FaZDZUNlM4SzN0YVdEZGNJOGp1OFpZM0hZUVNWT0R5TkJIdWdGUjFscXd4MDFpbDBUaHJJS3YxQzdhOFR0OUZZVzdCckpKU2VDejhjeHZLdk5Sa0s1U0Vma1pTV29pRDQ5enljNTNKd9IBwgFBVV95cUxORlNpT0RYZWV4MXg1WHo5Nk44c0ZOVzdDZVd0WFlOQ1dHTXgtb21pZjYtbzlVbDdxZTY1Y2huSDNBUlFiWXJDUnBmR3R5SVh1VnowTzVaS3NOREpYTTRzeWlPOElzMzRqOFBSYXpUN3Q0ZXdKZm9FTTFlOFBMVDBSRXVrWjQ4V0JnSGxQTXo4MHFrRGhHYnYtTE5HTEt0bkVaV1h6ZXNySy0yTXZqVloyVDBfUVNac0N2WS0zWHdKbXY1Zw?oc=5",
-          "publisher": "South China Morning Post"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Global",
-        "US-China Geopolitics"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-07T11:00:02.723965+00:00"
     }
   ]
 }
