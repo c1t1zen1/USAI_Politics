@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-25T10:52:44.965849+00:00",
+  "generated_at": "2026-12-25T17:34:54.511346+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1125,
+    "verified_sources_count": 1123,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,122 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-20094",
+      "slug": "knudsen-abandons-enforcing-montana-plan-1798220094",
+      "title": "Knudsen abandons enforcing Montana Plan",
+      "summary": "Knudsen abandons enforcing Montana Plan Bozeman Daily Chronicle. Additional coverage confirmed by FIRE | Foundation for Individual Rights and Expression.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "court_challenges_precedents",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Knudsen abandons enforcing Montana Plan",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUGRCTjhZd1RHZUNWVURTRVB2VU44Ni1EYU1oX1lNc3hDTmdRT2tXMnVheEVqT2t1aFhHcXUwNHJNNVRmazBHWm9ZdVVmN005M2VqbUt6QkczX01MQVVDaGZLZGllcDgwQkNHVU9KdVBNQ0NBaVU2dkRYbV9BeVh1a0NTR2lHOUVpWFU5cmU0SncxRnJWMlNiMVByOXZ1cFZ1UWJOQUk0b2g3aXNEZ1J3RURVNXhMMWdKVlpURDc5ZW0xWjBtc3hCdXcwZlVOcmNreU5fSDlSQzc?oc=5",
+          "publisher": "Bozeman Daily Chronicle"
+        },
+        {
+          "title": "Did AI-generated attack ads backfire on candidates using them in the 2026 midterms?",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX3pMRE1hckdvNGRMOW81dk5FOTlyTTU2SHlhbUdWaEVMbG9lNktna2owYWdZNGdoOFdNaW1KeXQ5akdVa29jMFVFTmYyMjZJZFpPNENyQThfQWQ4Z1lqWjgzeEdhSkdrY3FBd3dQa1pVTkRVc1dEUEdrSUhtRlpNN0NWZkpVcHRnb2RReUIzSExuWFZIZ1JkbklLdm1vLUk?oc=5",
+          "publisher": "FIRE | Foundation for Individual Rights and Expression"
+        },
+        {
+          "title": "D. Md.: Interim Stay Halts USCIS Ban on Voter Help at Naturalizations",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnN4TEpXR0NCMjE3d0dIdHNESmVvNzIzUmpaMkZnd2ZPSHRiWXJ1X1FON0Y2Y2tObVFmMmx1eC1qZ3owUGV6ZGZkY0t6eEpkc3ROMzhCRUppUU01TXNfd3RxN1d2aktkdE9lYmwtUGdoOUVBTjQ5Q3htTkdoTWtCUzZfNkF6aDJvVGJ6MURucEVoVmpqa0ZYaFlCTnJQeTM4TnBGcDRqMnBLQXppYzVHd3Zn?oc=5",
+          "publisher": "immigration-analytics.com"
+        },
+        {
+          "title": "Opinion | Censoring Corporations Loses in Court",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ldXZ2OVlTNnp3XzJ2WTZ1QVlLVk96alhaQ3c5bVhtWU52NG92dmE2eDdWYmROQjF6Mnh0WlBWbExwc2xCRDJ4aE1odVhUWUNVZWx5QjhJeFp5UzNvQk5yWVE5QTExX3B5cGZoTk42X0kwQTVnWkVGVEtwZWpUZDQ?oc=5",
+          "publisher": "WSJ"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Courts & Judicial AI Pre"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-25T17:34:54.511014+00:00"
+    },
+    {
+      "id": "disp-2026-12-20093",
+      "slug": "colorados-new-ai-law-what-to-do-before-january-1-2027-1798220093",
+      "title": "Colorado's New AI Law: What to Do Before January 1, 2027",
+      "summary": "Colorado's New AI Law: What to Do Before January 1, 2027 The National Law Review. Additional coverage confirmed by NewsBreak: Local News & Alerts.",
+      "implications": "Directly impacts Colorado regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "CO",
+      "topic_family": "colorado_ai_act",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Colorado's New AI Law: What to Do Before January 1, 2027",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcXFlRDBTaVlrakFSWFJNeVdudy1YbDE5ZU14TEdacnNQbG1JV0RlM3Q1Q2hyWm40ZzY2bW40NTJMUVFlMXhNQVlueHdLSGtYVkxOaW0wUjdJSVZmNTBxYVFfWEVGMEEwM2ZlU2ZYQ3luVVk1QVUxdFBmOVAwTG05SFJB0gGHAUFVX3lxTFB2UXl4NThfTHpwN1RneGxYRDZfRW9xLW5Qak1DREVyMDQ2bUx1amxpbFVmWlZWZjRVWklLbVVGX1RTTVV4VldTREtReXJmQWlCZjF0bDE2ZzJUVEw5YWVVeVJFZjF0cWR6M01qc0ZVVzlMUWVaNGdXMnh6c28yS3Bha2EwTTR1NA?oc=5",
+          "publisher": "The National Law Review"
+        },
+        {
+          "title": "Colorado's New AI Law: What to Do Before January 1, 2027",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdjRmMVZKOWFCX0tZZGwtb2VFaUNFemk4eldZZ2F2c2VNWVB4aHZuQ0lKTHAtUEIwRDFaSWYwaHdoaU9FN0cxZHJrZVBhNVNYbGtPMVZ1SEFINmFBZV9NRmoyNllnaFFYQ0JYUzdNRUp0WkY4YlFrajZrcU9qWFFwRGZ0cVM2RG9LOHZEQ3BlaFc1cXVPcXFyaldaRlQ1WV9PY2Z5SHdJa1R0OGxaMlY2NUUyRGhxcGcxNG1lOE5HNEJHZ0FlaVA4?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Colorado",
+        "Colorado Landmark Consum"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-25T17:34:53.148906+00:00"
+    },
+    {
+      "id": "disp-2026-12-20092",
+      "slug": "stephanie-ruhle-on-the-impact-of-ai-in-2026-1798220092",
+      "title": "Stephanie Ruhle on the impact of AI in 2026",
+      "summary": "Stephanie Ruhle on the impact of AI in 2026 MS NOW. Additional coverage confirmed by Georgia Today.",
+      "implications": "Directly impacts Florida regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "FL",
+      "topic_family": "florida_ai_legislation",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Stephanie Ruhle on the impact of AI in 2026",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPendFQURyUnVuU095b0hxTTNHOWQ4UElzVjNaalgzZkVoVTcyLTV4cTJsenIta2lZem1XQXYxbGdNR0FkLS1Qamt6ejNJdHNQMW5pZUtKZHI5X0IyTW9nRzdsOWxRa05QczM4STRiZVdZSVBwV2x3NkF2TVVsWDRCRjRSbkVJS2MybDlMX09zc2xWSkFxMVl1WDVVdldZLVFzSDRVWmxB?oc=5",
+          "publisher": "MS NOW"
+        },
+        {
+          "title": "Armenia Expands AI Education and University Research through New Investment Programs",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeDlSbmtaYmNzWWsyclZaa3BkUWc0NXdnbTVMM0VzTURpUjRDem43QUtSY3l1UXA1TEVCT21LaG1VTHVRNXIzZVBHeVhqbFAyTFJLeVhLMmlFRFJqdElGVnhIQUg5MElObkJKZ2ozOU04bTY5WUZkazNUVWdrdFYxWldjWUFBaVhVSkxtOGZGRVlONG9LeVhwX0duMlNoaEZaQzh1NG5IYnBOVGhaNWc?oc=5",
+          "publisher": "Georgia Today"
+        },
+        {
+          "title": "AI politics comes to the ballot box",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObXNTU1ZFazh3clNONm9UTDZOa2RVRXlXcGd4X1h3M2NuQ3RoaUtOR3ZnTlR4aU80Ukx5Vy1KTnpoajY5MFdzeGxUb21NQTBPR1NLUHlNZ3BKRGhHTGtlaXZkZkdhQzB6ekpHTVRaaXJDRWhDdWhSVHZyb2lmcXdYQzBn?oc=5",
+          "publisher": "Blaze Media"
+        },
+        {
+          "title": "IRGC Warns of Retaliatory Strikes on Enemy AI Datacenters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOG9Bd2UzY213bzlMMjRDdlhOVmYtc210ek1TcVhWZmE2eUhXNXUxUi1RNmdOSVJQV0JHOHZ0MktFRFQ0aTRmTkRSTDBTWUpEVjZPNG9PcVI3RUlYX05LUngwVnpCeU5NTzRFaDNoTmNNRUtQbGhFT2RSRFUxejZKQjFRQm5acEwzclNjRkFjSGt5S05BRnFTRHlkVF9ZRmE1WWlBcGl3YWRINFBTb2hz0gG0AUFVX3lxTFBLSlQxZE9KRmRVNFZMVnhrN3NrSHd2Z1hYUF9UNE83bnBiMkh6YkN4UTBkeUIySldyWEd0Q3VXSTNkekJabGJOUExmTk5MdTd5X0dRX0hLb25PRTdDdjQ3Y0NKakJXRTcwczA4VnA4T3Nmd2VWX0p6YklQMjBZN0VuZy1RTEdpby1xMUZObmllUWpYRjJ0MV8yU2M2aE43enJ5SDZ1WDFoR3NCb1RWd1dVbGY0bg?oc=5",
+          "publisher": "Tasnim"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Florida",
+        "Florida AI Laws & Campai"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-25T17:34:52.623940+00:00"
+    },
     {
       "id": "disp-2026-12-95964",
       "slug": "senate-passes-sweeping-ai-chip-export-controls-targeting-chi-1798195964",
@@ -12161,132 +12277,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-08T12:00:13.002176+00:00"
-    },
-    {
-      "id": "disp-2026-12-27614",
-      "slug": "ai-regulations-take-center-stage-in-congress-with-new-bipart-1796727614",
-      "title": "AI Regulations Take Center Stage in Congress With New Bipartisan Caucus",
-      "summary": "AI Regulations Take Center Stage in Congress With New Bipartisan Caucus Newsweek. Additional coverage confirmed by Lawfare.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "congressional_ai_bills",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "AI Regulations Take Center Stage in Congress With New Bipartisan Caucus",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeHJIdE1OMXo1Rk9FbTNWVE5aZ3ljOWpaRURWaXVBTTU3MWJVYmlURDlCM3FkNlpMRkF0anI0cFlxMlhybmNYbEp0MzhtQmxmYm5fNGtGcm9mUlVpa1YwQXhGQVZxcGt4ejRnVVZfVVpVX3o3VzBHbERWRnA5WC1xUTcyVkhzTjJRQTJkWnhDUEJ6UGRMbC1YRU1XbDFIRjN2SnBiLWRxTnQ?oc=5",
-          "publisher": "Newsweek"
-        },
-        {
-          "title": "What the Blue Wave Means for AI Policy",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5",
-          "publisher": "Lawfare"
-        },
-        {
-          "title": "California Sets Sights High on New AI Safety, Liability Rules",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQjY1TlhudEowX1o0TU11b3M2ejNJSHJsNFl0WG9HUEdERVZacG43cnl3WkRMRWZOMmhyOWh0azhzRVlUaDUtMkloMzVEWjNRUmM4Z3VMUVZFSDJzSUxoQWVsdmlHbTJRVlFUdVpyOFBvZGlTcmdQSktVaG1qcHRLWUtxWXFGNG1KMTVmWUlrU0tDSjNrSmVSTUx4Y0VRWG9XNUt1VUNEb0xQbjhm?oc=5",
-          "publisher": "Bloomberg Government News"
-        },
-        {
-          "title": "Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc0dLLW1xMUpNUUlLT1BIaU0tNENjQldXRnFpM1d4cGhMWWNuQVdVcHpSeFRPamNoNWtNaVFjemtKOElwM1QyNDVIdkdONlBGWDg0MUxjT0F4YmFYOHZJRWhmUm92M1RleXQ4NjA4aGJsN3JLTUU1bjZ5ZDI1X0V2cGZZSm5CaUk?oc=5",
-          "publisher": "Macomb Daily"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "Capitol Hill AI Legi"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-08T11:00:14.827101+00:00"
-    },
-    {
-      "id": "disp-2026-12-24004",
-      "slug": "department-of-the-air-force-renames-chief-data-and-ai-office-1796724004",
-      "title": "Department of the Air Force Renames Chief Data and AI Office to Reflect Super Intelligence Shift",
-      "summary": "Department of the Air Force Renames Chief Data and AI Office to Reflect Super Intelligence Shift ExecutiveGov. Additional coverage confirmed by Newsweek.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "white_house_exec_orders",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Department of the Air Force Renames Chief Data and AI Office to Reflect Super Intelligence Shift",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZkdGbjdwZ3RicV9wTjRFckdubER6N2FGeHpiZWtfSWJSUmRpREg3OXRZTUlrNmZXVGdnUVFkNUpHM0NnaU5jTkxQNVpHQ2l3QktfZW1kWmRlUVJBTWc5NzVCVzhySXlWbk9fNlRjT0pKYkdkTUwxTGM3QXFtYkdpRnVTTXotRHdodVRLREFlWDdEVU1YYVBNaHJULVVvV0MydU5JRkRR?oc=5",
-          "publisher": "ExecutiveGov"
-        },
-        {
-          "title": "From ‘Friendly Fire’ to ‘AI’: How Trump Admin Has Changed Language",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOWF6emVOU1hDWTBlc3RoZ2xxQzE1MjgzUWZ3cmJjLXBLVXNyMzNSTDNnWGlwb0JsTloxUG5DOWw5cVBzZFRsT1JnSUJ3NXBpYVJSR2R3NTVic3R6bXowTjJuMjlkNU4tUmNnNm11WGZZTTRiUXVLSF9WbnNQUFN5WmJJRmp0dw?oc=5",
-          "publisher": "Newsweek"
-        },
-        {
-          "title": "Trump’s ‘Super Intelligence’ Order Runs Into Mixed Messages Across Agencies",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLWRDQnBuOHdHZXE2d1ZmWWVKMnNobTgtRS1NM1VKMFE4ODRSclMzalRLUmNibXZGQldNckxyMWl3MkNGbXhtd2dpanRXR2ZkWjE2Vnp4MWNqU2VxZVFSRXg0bE5qVXJqbHJlbHQ1LTNJLVAtX2tWTWZPMVIxajZzQ2N5M2RHLWJ2QjZlazVKMU9MVWthVmFoeVd1R2FYb1VkZkFLX3pZRnJmcEVKYlFZNXpn?oc=5",
-          "publisher": "Periskopi"
-        },
-        {
-          "title": "Embracing AI safety could give GOP presidential candidates a major boost, new poll shows",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOVRFakU2bVBBZWt4X3hZbXBmN1V5SmxBWXE0LTFMMFpBQ1p5bXNhTXVNYVg4YzRyRzVhMTRFQ0ZyVTI1M1hwUEV5NHJSU3JRUnhrbFQtek5DNVFpR2hHbng1SkJWbDV2ZWxLREd1UlZ5d2lHVTRJeWVvZlBvUkVxTWlxci1rdUhxdDUxemdJTjRHLWtYT0ZpNVVxaDdldk9VSnlaRmdvRnFoRlE5c25NN2JwNTk0VTItN0o5QzktRFNFUmJwdTNTeVdSUHotMjhQdVE?oc=5",
-          "publisher": "BizPac Review"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "White House & Federa"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-08T10:00:04.064550+00:00"
-    },
-    {
-      "id": "disp-2026-12-20404",
-      "slug": "meet-hunger-striker-protesting-ai-and-anthropic-at-the-calif-1796720404",
-      "title": "Meet hunger striker protesting AI and Anthropic at the California Capitol (Video)",
-      "summary": "Meet hunger striker protesting AI and Anthropic at the California Capitol (Video) Sacramento Bee. Additional coverage confirmed by jiji press.",
-      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "global",
-      "state_code": "GLOBAL",
-      "topic_family": "global_authoritarian_ai_surveillance",
-      "category": "global",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Meet hunger striker protesting AI and Anthropic at the California Capitol (Video)",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nR3AteUFlVEtiZmtSOTZwZ1EwRzF6MnlBeC1hZXl1bEVoRm9DcWlnMm5VbERvN3RvWnBxd1o5d0RBaHJqZDBycFBzeEFGWXByekRrb1QtUUZNakFJY1JFNFEtWDhua3JZYm14Y044Y1BhYzV5TWZjdg?oc=5",
-          "publisher": "Sacramento Bee"
-        },
-        {
-          "title": "Japan Govt to Draw Up AI, Digital Reform Principles",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4MFZlZGsxNlJfMnVwWWtDUGRiVzBRTDVtS0FEd0xMck9UalUwZXlzNEJkY2dVREpaVUgtX0M3aVlqV19ralQ5bzNGNU56MFZkdWZvOFRlYnJsRjJlZWNn?oc=5",
-          "publisher": "jiji press"
-        },
-        {
-          "title": "Vance: AI development could lead to increased political censorship in US",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTdueFBOU25OVTluVE82QUtWaDJ5ajJFbVRmRGUzd0RiUzVVNGNRVWxmYWhFVjBBNVY3Y2dJa1JiMzVwT183dG5SRWl6RnJVSkNOWkp0djBGVmFmOUtPamNqdExheE45NWVadXBkcWM3WlktVHRudGw5bnhTQUFPODQ0ZzVwcnlCa3IxN1ZjdjdscjBTT2dkN0VHSW5DLUFKNVBSTU41TQ?oc=5",
-          "publisher": "Apa.az"
-        },
-        {
-          "title": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRm5XQzZzR0ozcFhldG9ncTB1UkoxY3I3bXJlZHhONEh2SjAzTnV0dk1GdUdhTXAxcFZXaU5TTFc1UHpDWW5RU3FqejI5Z3BHZVhJdEdtTDZHXzd6MHBPY1ZGVFNIckwwRkRxVWxoQWM3TXNrV1R1cFJnZTFNemgyVUVobmxIUW5jQzVOSlRDakRlc3FoSmdVems1R014UWtDSXVzVF93Q3dlaHN1ZllSQklfUjdPRjJIcVZQTU1lbGZlZHc?oc=5",
-          "publisher": "KGOU"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Global",
-        "Authoritarian AI & S"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-08T09:00:04.259345+00:00"
     }
   ]
 }
