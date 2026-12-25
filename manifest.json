@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-25T02:20:23.017261+00:00",
+  "generated_at": "2026-12-25T10:08:01.363867+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1125,
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-93281",
+      "slug": "hochul-cuts-deal-to-expand-nys-ai-data-center-ban-and-extend-1798193281",
+      "title": "Hochul cuts deal to expand NY’s AI data center ban — and extends it 6 more months",
+      "summary": "The Democratic governor agreed to wider restrictions and an extension of the ban through late 2027 as part of a last-minute deal with lawmakers late Wednesday, minutes before a midnight deadline .... Additional coverage confirmed by wxxinews.org.",
+      "implications": "Directly impacts New York regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NY",
+      "topic_family": "new_york_state_ai",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Hochul cuts deal to expand NY’s AI data center ban — and extends it 6 more months",
+          "url": "https://nypost.com/2026/12/24/us-news/hochul-cuts-deal-to-expand-nys-ai-data-center-ban/",
+          "publisher": "nypost.com"
+        },
+        {
+          "title": "NY Gov. Hochul cuts deal to sign data center moratorium bill",
+          "url": "https://www.wxxinews.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
+          "publisher": "wxxinews.org"
+        },
+        {
+          "title": "Hochul signs laws requiring disclosures on AI-generated content and training data",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqcjhaVVJGcUxNOG5mblcwZ3Z5ZnVHUjJiWGo1YUZNYzFtV1VodTdnZEJfN0QtSExlZUQ3YUIwX01FYW52YzZLaW40eEJsc2plR0tLU1htWUwwSlpFYTRpZU1INk5sQjRHY1FoY2VlQzNTMDjSAXhBVV95cUxOaVJzUUpaODVwcjFaMkNLVEJrRHBlX1hNSXk5UWhsRjlwMFpTazRMLURmVTV0aDNDQkNWTFI2OG9CR0ZBQnZVU1JVQ0lpT2U2eXZLNUQxMnRKZE5Yb3RSQmJKM1ozU2QxNVpMa0ZSYWYzRDJLMENOdEM?oc=5",
+          "publisher": "NEWS10 ABC"
+        },
+        {
+          "title": "New York Gov. Hochul Signs New AI Law Requiring Companies to Label Deepfakes",
+          "url": "https://www.yahoo.com/news/politics/articles/york-gov-hochul-signs-ai-154227376.html",
+          "publisher": "yahoo.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New York",
+        "New York State AI Policy"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-25T10:08:01.363611+00:00"
+    },
+    {
+      "id": "disp-2026-12-93280",
+      "slug": "south-carolina-lawmakers-prepare-to-debate-ai-rules-for-scho-1798193280",
+      "title": "South Carolina Lawmakers Prepare To Debate AI Rules For School Classrooms In January",
+      "summary": "South Carolina Lawmakers Prepare To Debate AI Rules For School Classrooms In January About Chromebooks. Additional coverage confirmed by WBTV.",
+      "implications": "Directly impacts North Carolina regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NC",
+      "topic_family": "state_policy_nc",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "South Carolina Lawmakers Prepare To Debate AI Rules For School Classrooms In January",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaVVRc3ZvQmlTOS1IQWFRQk1LUkMzeENITEE5aS0tdnZqMlI4YllhTFdaQUpMTmx6OWtJakMzQUFvajdPYWs0azFtX0FZWTFmeGRpZzFmY3M1UDR4Rk50U2V6eGdmUFJNeXdZUEYzbksxY2ZxMUZSR3c4LUFfVEoxdVJsTk44LTE0SnJKcTZEX3RrTWJ1RklENC1kVHc1Q0hDbnhmRVVxNnZ4NWhRR2x2SVpJR0I3ZVJYZ2c?oc=5",
+          "publisher": "About Chromebooks"
+        },
+        {
+          "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcHlJNHNBalhNcURBd28wTDEzYzVWNGhFcEUwa2RvM0xJSThpRGZzbVh5THA0VDZaNVRsSXZfZWdvWjVVaFFSeWR2aS1LZVB6RzdBVTJ5VG9nT3JySDloZGdfR3hrbkV1SWI5cHh3akZkTFFEa2dNRXF4QVQ1dlZqRS01TThZN3VxdkkyeVNVY1Uxdm1LMVZmTGhRY0V1MUxlZVp3b0tn0gG6AUFVX3lxTE5DQm9rTTNLNHhuXzhSSWpMV0dzN3ZTNmhja3BmaERtM3N3T2pBempEc2V1UHREMWZNdmVlYWhuekFvWHZrTFpmUG1VMFlqUHgwc3hfUWl2Z2sxTE5ydDRrR1ZwSGJZbXg0aHgxU2tJVmxxaGp0ZldvQ0hDeGMxVzZQRVYyaG1pc2dXN19NV2M0bU1oVVhCdGZ4X1hPMHZWZzNyYjVlNGN4WlpyZFM1YWZnb2NLMFJsbHk1Zw?oc=5",
+          "publisher": "WBTV"
+        },
+        {
+          "title": "AI regulations, consumer measures among new 2027 laws",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdmpSS0xLbE9mUzVqcEowRjdLV2pCTVZkb1lhMDlSclhDa3VmdE9IWE14UU4zR3RZMUl4dVd4Sm1wUE9wWHA2UmQ4UEZUMzROaU5YRGZLUGZzNEZqeFdqb3NVdUhkckplTi1qbjdHVlNVZzBzOEc4bkJKNnJDQ1YyRGN6TnRtbWc2YjV3THlDell5Ti1Pd2xRM3BR?oc=5",
+          "publisher": "News From The States"
+        },
+        {
+          "title": "Briner addresses fraud, local government finances",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbVBxN3ZEcXI4dnJTZXNGQTVCTEhUa1l5T0pxS0sySG13bVJWdVVla3dZODl0VWRsQ0NFaUhrbVo3Mlc0djEtMDNFVk1sYnRnWU1VQjI0MS1mSW5xR2xQVm04SVl2WEZIa05Fdy1MSHlRamlNMXFzRzFUTm96OFppdWFCN196N3ZQ?oc=5",
+          "publisher": "Carolina Journal"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "North Carolina",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-25T10:08:00.855206+00:00"
+    },
+    {
+      "id": "disp-2026-12-93280",
+      "slug": "racing-to-get-these-things-built-data-center-gas-plant-clear-1798193280",
+      "title": "‘Racing to get these things built’: Data center gas plant clears hurdle, continues to draw pushback",
+      "summary": "‘Racing to get these things built’: Data center gas plant clears hurdle, continues to draw pushback Nevada Current. Additional coverage confirmed by NewsBreak: Local News & Alerts.",
+      "implications": "Directly impacts Nevada regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NV",
+      "topic_family": "state_policy_nv",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "‘Racing to get these things built’: Data center gas plant clears hurdle, continues to draw pushback",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUDBQdW5BSHd2azZuQzZuUUZJNnVfWVlLdDJoX1FhRkNVNjFyLWxzWW5RMzlJSkJ4S0JoQ3liSmQxM3pWOFBrTlplVm8wV0JzcmhjUWJVc3NESjZIZUE3c18wV1Y5Qk1xdThMZnZTOVlzOHkyQ3hfVGVUeGM2N1BuTXpvMHZRQW1rTl94RVNNWjVJLVRmU2MtUzFyN2tIMkJSM3FjNFhqa3ZuUnBzZDlUdUFlY1VoeHQ1c1hzb0lkTlpZdzliNm1fcWJSeDRuZw?oc=5",
+          "publisher": "Nevada Current"
+        },
+        {
+          "title": "Hochul signs AI bill; vetoes surveillance pricing ban",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMEpmNmREWkN1aklHTlJuMXFBYVhTdGl0OWxxZlBxLVV2ak50RjBGTU1OZGNVYzdNVDRkMG54UHB6d1VFbDVaY2tmWFlfNFk0UnNSRks5cHQ4b0tqcEdUbVFrZzl5UE9Ja1EtWmF6S0lpaG52SmVISm1hcVZ5SGFwU3JEY2VHVkFKN3NIVl9BYW5NTjd3OGplbkpXX2VtMndJZTBWeTEtSVhxcUhaQ3RHd2JJY3ZLWG5M?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "Hochul signs AI bill; vetoes surveillance pricing ban",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLXA2Z2NyY1oydDFLS0cxV2xDT09xY0h5YXlDSzhWWWd4QV9fVmlHaWtzTnZ2Z2FzdFo2b05hbGpubzVPTHdPYTY0RUwwUFg5ZGhfVTVXalFSTTY0cl91WlJCb3ZiM2RQdnlkVWhjUUpXOWZwa2ZIVHMxcTBjaVc4eERVaFU2bEgtRDdZV3g1ZnZTSngxNzllVGl30gGaAUFVX3lxTE4tcDZnY3JjWjJ0MUtLRzFXbENPT3FjSHlheUNLOFZZZ3hBX19WaUdpa3NOdnZnYXN0WjZvTmFsam5vNU9Md09hNjRFTDBQWDlkaF9VNVdqUVJNNjRyX3VaUkJvdmIzZFB2eWRVaGNRSlc5ZnBrZkhUczFxMGNpVzh4RFVoVTZsSC1EN1lXeDVmdlNKeDE3OWVUaXc?oc=5",
+          "publisher": "The Center Square"
+        },
+        {
+          "title": "Georgia judge overturns a Democrat’s state House victory, narrowing the party’s majority",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2R4NG5CeVRoOXBxZTNFd0NPNDRfYUZxTDBnMENPTXZ5S0ZLNnpydlFTZWZOQ1J6NTZlUkdtZEZENFpnNkZKODYwazRMNm1heVdpUHo0ZU1ublJjYXVzTFFTTVdYUXlBbUNTOGRtU3M1MmJwQl9RQjlzUjE2RjVOS1hoek1QV3dnT19RMGdtQzRmaDJmcVdkdG9pcE94S2dDQnp6WTNfanc3WVJWd0pCZEVYNkxBUHRnZHplM3B6U1NKaVJndlE?oc=5",
+          "publisher": "NBC News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Nevada",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-25T10:08:00.335262+00:00"
+    },
     {
       "id": "disp-2026-12-65223",
       "slug": "trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai--1798165223",
@@ -12161,132 +12287,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-08T04:00:04.231218+00:00"
-    },
-    {
-      "id": "disp-2026-12-98803",
-      "slug": "seeing-isnt-believing-how-virginians-can-spot-ai-generated-f-1796698803",
-      "title": "Seeing Isn't Believing: How Virginians Can Spot AI-Generated Fakes Before They Share",
-      "summary": "Seeing Isn't Believing: How Virginians Can Spot AI-Generated Fakes Before They Share Augusta Free Press. Additional coverage confirmed by Wisevoter.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "ai_journalism_media_trust",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Seeing Isn't Believing: How Virginians Can Spot AI-Generated Fakes Before They Share",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcDJ5VjJ1YjhrRTk5QkpjSWVnSnQ1MlYybVlBOGl5U0p1cjlheTlqRWNqZ2FoT19RUkpPRGQ5RkFKb0EtY1U2SjV2SUJqekVjSnNlcUZzOEZGRk9hcFZBWFZVcTN6UGlSZDUySFZGT2VmNUpqbzdTdDlzdml2elZiT3NKdTltTFdFWVVOVDd2cF9hVWx2NHFIUERSajdHVGl6ZHF1ODhqdTE5UG9YMHJHdVNNN1d0WTNKZi1Kd1RMZzQ?oc=5",
-          "publisher": "Augusta Free Press"
-        },
-        {
-          "title": "California Attorney General Backs AI Control Bill",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVzFVSUdxRklXcjFiWEh5OEYyQUVBUkJ0Z3VRaVh3T2QtbzdkZWt0V1MzdHhUZ010bm5UTXoxcHQxS0JmUXBCYndLRXByUE5CSnZGT3d3QXpLa1pFZF9GNUVpd3hfZDIzYXN3Sm9pM2JzQnBIcC1PWXVybzFOb2NIcjB3TEVmSHF5?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation | AI (artificial intelligence)",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUEdJRkxSM2w4Y1IwX0dpNGdMNlRyWndMcXFhQksxcTM3ZXpwZ0s4OHNMajRoUjB3b0hrR3RySzdRbFZ3ckd0VzdraWZ1WWhJX0Noa2V3cHZkd080eVM2bDhrWUtfMURDNERsTS1tQVF6amtpb1hzQ0IzQ2FVYkwyaTVwSWRMVmRKT0l3YmlfcGpPMDlMSHZYR09UOA?oc=5",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "Αθηναϊκό - Μακεδονικό πρακτορείο ειδήσεων",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZWFwWC11Qnh4WTJzcm9nLWJGcEJCSHZjQXhXdDJFNW53bWp6Nmc1eF9qU0xGelNJWDBreVhrd0hVUC1qZWMwLVVXYlFvMlk2TmZ3MHpJUDhwcHZXUmVySlRfT1ZSYXpZR011RkV5WDZsV0E4bVQzVEpGYk1OZk5HTFFHemhiSllLX1BsVEZhcWwxTk1hbm9QRmVyN0hkT1JTeHg4aG1uSVFPbTh2RTQyZUh0Rk5TYlFndDNPdVJMUzhzUk9ZQVh3WW9YaUw1WmtlV1RiWg?oc=5",
-          "publisher": "Μακεδονικό Πρακτορείο Ειδήσεων"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "AI, Journalism & Med"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-08T03:00:03.435226+00:00"
-    },
-    {
-      "id": "disp-2026-12-95204",
-      "slug": "california-lawmakers-announce-more-than-a-dozen-new-ai-bills-1796695204",
-      "title": "California lawmakers announce more than a dozen new AI bills. Here are some of them",
-      "summary": "California lawmakers announce more than a dozen new AI bills. Here are some of them Sacramento Bee. Additional coverage confirmed by Los Angeles Times.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "ai_culture_entertainment",
-      "category": "campaigns",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "California lawmakers announce more than a dozen new AI bills. Here are some of them",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa3p4NDZuOEp2azU5dC11T05UaU9VSmlLZERYZGtYalprSElRbWE2QjQxc2Z2dDNRV3RPS0tHX0NjNndvOWxsYWRtN0NMMWlDeTB6cXZPYlVvbGR4cTJFMFpuZWJvSVJ1NUZmUUVjdVZOaGJIRDI2VkdpT1c1ZktQTEI5VlRSa2pPLVdN0gGLAUFVX3lxTFB6cEp4UEVTc09VUWEwN3FFNUhFM3hHUUR4dHpxX05qeU9TMTljUjRERDIyeGZlZ201QVdvdlBXbmt6U1E4Y2tYbzVUODFaU1dWTWhIWWdhUEpjelFDN0hDR2NCXzZrdnhKNHJfT2tBb21sNFpWX0xqUVpfdk5XMHlvTFBkLU1ZX20zSGM?oc=5",
-          "publisher": "Sacramento Bee"
-        },
-        {
-          "title": "Controversies over immigrant healthcare, AI dangers, wildfire costs to test Sacramento lawmakers",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU0FqQjJJbXRNaF9aZHVyb1dxNU93bENNekZXZVZWSzBicXctcEhvRk1MM290OWk2QWNEbnY2QlBEellhTllUeWtENzVFYkNVaTJLT0dOSzRpaTkydDVkbzJoNzZBVWVPMWkydGJZNEppOWgtYzBmUzNWWkc4RDNKeDgxOUFIMmh0aGk2NjRlaTdPNVBxRWVGT3NOekljRUZ4OTRDYUJBeVU2aE9wQ3JOSTJsV2NOQ3B3NWJnQTkyQS1zQmRGLWQ1WEhKbmRrRkpHaXlac0txSWpjQm9GTXNF?oc=5",
-          "publisher": "Los Angeles Times"
-        },
-        {
-          "title": "Japan sets AI adoption targets for sectors facing labor shortages",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nUzV4OGRoeFVreGpaUzhwQUcya0N3MW4zSDRZSG52MDBKbWtmNTMzMWxRNnJzekk0TnBFdmYyMWZBb2NHZW5jQVd6a0lkMEFNNGdZWHBlNGNpRWRxaWVpdXoxMzU2eDcyR0VfYzVDN0ppS3M?oc=5",
-          "publisher": "毎日新聞"
-        },
-        {
-          "title": "Vance: AI development could lead to increased political censorship in US",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTdueFBOU25OVTluVE82QUtWaDJ5ajJFbVRmRGUzd0RiUzVVNGNRVWxmYWhFVjBBNVY3Y2dJa1JiMzVwT183dG5SRWl6RnJVSkNOWkp0djBGVmFmOUtPamNqdExheE45NWVadXBkcWM3WlktVHRudGw5bnhTQUFPODQ0ZzVwcnlCa3IxN1ZjdjdscjBTT2dkN0VHSW5DLUFKNVBSTU41TQ?oc=5",
-          "publisher": "Apa.az"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "AI Culture: Hollywoo"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-08T02:00:04.537746+00:00"
-    },
-    {
-      "id": "disp-2026-12-91603",
-      "slug": "vance-ai-development-could-lead-to-increased-political-censo-1796691603",
-      "title": "Vance: AI development could lead to increased political censorship in US",
-      "summary": "Vance: AI development could lead to increased political censorship in US Apa.az. Additional coverage confirmed by Michigan Public.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "social_media_algorithm_politics",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Vance: AI development could lead to increased political censorship in US",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTdueFBOU25OVTluVE82QUtWaDJ5ajJFbVRmRGUzd0RiUzVVNGNRVWxmYWhFVjBBNVY3Y2dJa1JiMzVwT183dG5SRWl6RnJVSkNOWkp0djBGVmFmOUtPamNqdExheE45NWVadXBkcWM3WlktVHRudGw5bnhTQUFPODQ0ZzVwcnlCa3IxN1ZjdjdscjBTT2dkN0VHSW5DLUFKNVBSTU41TQ?oc=5",
-          "publisher": "Apa.az"
-        },
-        {
-          "title": "US Sen. Elissa Slotkin calls for moratorium on advanced AI projects",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdnc0Rjkwb1FFd2w0VWVuNFBHZnZUbEplX3o4dGRaSWJTcmlyOTkzN194Q0ZfNWJrUm0yZE1OY2x1cjdrNi1WUW12M1RsQmI4NElJMFF1YlZSWXhiTFpENDRCWnNxY1NUNHFSbXJZQUxQWU1lcGd3VXJzSEV5eGpNY2oxcWl6Y1cxbFNmWjZ2X19RVVpD?oc=5",
-          "publisher": "Michigan Public"
-        },
-        {
-          "title": "Sen. Dave McCormick shares thoughts on Nvidia, AI and a potential government shutdown",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQXzNXYThGLTVVMTlDYl85anpLa3dpaDhmVUV4WFlaV0F4a3JoSkJFOUdzT3RNcjZvdkgtZWNBVzVtdFNtdWo5SWR1NkVGcHB3cnBLcW9vWFlfZHBkOUt2SzduSkpieVJpb3duRUNYYkNwSmZDRXBxZllOWWY0MXF3RldxYmtfSGRKcHRjMloxNGJHbUxURHotVDB4QXJZaFRxcWR3SzIwT3JVYWhqeHVaMU1DWVFyanQ5aUNJLTV5RkFuVWUteDhwejBLcmF2UWdGMHc?oc=5",
-          "publisher": "Pennsylvania Capital-Star"
-        },
-        {
-          "title": "Slotkin calls for nationwide pause on data centers and advanced AI development",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWEF4OV9EVjh3Q1NtbjRvamptbjBLaFgwZldPV3dibmIzX3MxQjYwamV1MS1yVnY2QnQ0QnRjUTJ0a3pLYThoc3pPQ3pQeUt3N3RsM2ZnNk91dDJ0eF9kREk3VU5IMUZ6QzhDY01wTmZtS2EydjZBcHVWZkJWNjc3bzVhOUt5MWN3RGhuYUFzWUdNTHJVU0pTWlI0NG0?oc=5",
-          "publisher": "Crain's Detroit Business"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "Algorithmic Feeds &"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-08T01:00:03.932113+00:00"
     }
   ]
 }
