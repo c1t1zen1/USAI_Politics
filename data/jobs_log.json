@@ -2,6 +2,82 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-25T01:29:09.180036+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: House sends crackdown on AI chip smuggling to Trump’s desk",
+      "details": {
+        "slug": "house-sends-crackdown-on-ai-chip-smuggling-to-trumps-desk-1798162149",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T01:29:07.582118+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: US AI regulations, from principles to (a lack of) actions",
+      "details": {
+        "slug": "us-ai-regulations-from-principles-to-a-lack-of-actions-1798162147",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T01:29:05.882007+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Waterville students protest AI amid education concerns",
+      "details": {
+        "slug": "waterville-students-protest-ai-amid-education-concerns-1798162145",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T01:29:04.195958+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: TN sources not AI-politics related",
+      "details": {
+        "state": "TN"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T01:29:02.607323+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: 2027 Issue Preview: Artificial Intelligence",
+      "details": {
+        "slug": "2027-issue-preview-artificial-intelligence-1798162142",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T01:29:00.800904+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "IN"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T01:28:59.155214+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "DE"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T01:28:57.434428+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: ID sources not AI-politics related",
+      "details": {
+        "state": "ID"
+      }
+    },
+    {
       "timestamp": "2026-12-24T21:13:05.969243+00:00",
       "status": "SUCCESS",
       "topic_id": "state_policy_az",
@@ -1892,86 +1968,6 @@
       "message": "Published dispatch: Western Lawmakers to Advance Data Center Regs",
       "details": {
         "slug": "western-lawmakers-to-advance-data-center-regs-1797700382",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T17:13:01.196871+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Press Release: Josh Brecheen Co-Chairs House Homeland Security Hearing on AI and Cybersecurity",
-      "details": {
-        "slug": "press-release-josh-brecheen-co-chairs-house-homeland-securit-1797700381",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T17:12:59.616130+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
-      "details": {
-        "slug": "commerce-secretary-lutnick-shifts-blame-over-nvidia-ai-chip--1797700379",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T17:12:57.807231+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: House Democrats want AI agents to say up front whose side they're on",
-      "details": {
-        "slug": "house-democrats-want-ai-agents-to-say-up-front-whose-side-th-1797700377",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T17:12:56.000204+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Sherrill proposes AI safety regulations as other states move to rein in tech companies",
-      "details": {
-        "slug": "sherrill-proposes-ai-safety-regulations-as-other-states-move-1797700375",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T17:12:54.402362+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: The Latest: Trump administration begins tracking how AI is transforming the US economy",
-      "details": {
-        "slug": "the-latest-trump-administration-begins-tracking-how-ai-is-tr-1797700374",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T17:12:52.670227+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Data center tax breaks face repeal as lawmakers cite voter anger",
-      "details": {
-        "slug": "data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-a-1797700372",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T17:12:50.919644+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: AI, license-plate readers, open meetings among topics for state attorney general’s 2027 legislation",
-      "details": {
-        "slug": "ai-license-plate-readers-open-meetings-among-topics-for-stat-1797700370",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T16:52:06.044459+00:00",
-      "status": "SUCCESS",
-      "topic_id": "global_un_oecd_governance",
-      "message": "Published dispatch: Jin Liqun Weighs Shanghai’s Next Opening in Finance and AI",
-      "details": {
-        "slug": "jin-liqun-weighs-shanghais-next-opening-in-finance-and-ai-1797699126",
         "model": "Deterministic Multi-Source Engine"
       }
     }
