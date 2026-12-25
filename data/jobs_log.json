@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-25T17:34:54.535089+00:00",
+      "status": "SUCCESS",
+      "topic_id": "court_challenges_precedents",
+      "message": "Published dispatch: Knudsen abandons enforcing Montana Plan",
+      "details": {
+        "slug": "knudsen-abandons-enforcing-montana-plan-1798220094",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T17:34:53.173418+00:00",
+      "status": "SUCCESS",
+      "topic_id": "colorado_ai_act",
+      "message": "Published dispatch: Colorado's New AI Law: What to Do Before January 1, 2027",
+      "details": {
+        "slug": "colorados-new-ai-law-what-to-do-before-january-1-2027-1798220093",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T17:34:52.648392+00:00",
+      "status": "SUCCESS",
+      "topic_id": "florida_ai_legislation",
+      "message": "Published dispatch: Stephanie Ruhle on the impact of AI in 2026",
+      "details": {
+        "slug": "stephanie-ruhle-on-the-impact-of-ai-in-2026-1798220092",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-25T10:52:44.974962+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1936,36 +1966,6 @@
       "message": "Published dispatch: North Georgia lawmaker is fined after blaming AI tool for errors on campaign finance filings",
       "details": {
         "slug": "north-georgia-lawmaker-is-fined-after-blaming-ai-tool-for-er-1797741432",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T04:37:11.767262+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_policy_pa",
-      "message": "Published dispatch: Pennsylvania’s AI advertising disclosure law: What advertisers need to know",
-      "details": {
-        "slug": "pennsylvanias-ai-advertising-disclosure-law-what-advertisers-1797741431",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T04:37:11.051420+00:00",
-      "status": "SUCCESS",
-      "topic_id": "congressional_ai_bills",
-      "message": "Published dispatch: Telephone And Texting Compliance News: Regulatory Update — Senate Holds Hearing On \"Protecting Am...",
-      "details": {
-        "slug": "telephone-and-texting-compliance-news-regulatory-update-sena-1797741431",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T23:48:14.448244+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ohio_ai_politics",
-      "message": "Published dispatch: Amazon plans nuclear-powered data centre campus to fuel AI needs",
-      "details": {
-        "slug": "amazon-plans-nuclear-powered-data-centre-campus-to-fuel-ai-n-1797724094",
         "model": "Deterministic Multi-Source Engine"
       }
     }
