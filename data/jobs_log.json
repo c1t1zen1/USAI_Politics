@@ -2,6 +2,84 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-25T18:52:47.502019+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI companies would be legally responsible for chatbot harm under bill advancing in NJ Assembly",
+      "details": {
+        "slug": "ai-companies-would-be-legally-responsible-for-chatbot-harm-u-1798224767",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T18:52:45.724887+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI firms seek to shape US rules before Democrats take control of Congress",
+      "details": {
+        "slug": "ai-firms-seek-to-shape-us-rules-before-democrats-take-contro-1798224765",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T18:52:44.058890+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Local South Dakota governments debate data centers",
+      "details": {
+        "slug": "local-south-dakota-governments-debate-data-centers-1798224764",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T18:52:42.405438+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Protect College Sports Act passes in overnight Senate vote, setting up Trump signing",
+      "details": {
+        "slug": "protect-college-sports-act-passes-in-overnight-senate-vote-s-1798224762",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T18:52:37.675843+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Congress cracks down on chip exports to China in final votes of the year",
+      "details": {
+        "slug": "congress-cracks-down-on-chip-exports-to-china-in-final-votes-1798224757",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T18:52:36.012674+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: A year of deception: The AI fakes that shaped 2026",
+      "details": {
+        "slug": "a-year-of-deception-the-ai-fakes-that-shaped-2026-1798224756",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T18:52:32.810468+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "IN"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T18:52:31.067299+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "DE"
+      }
+    },
+    {
       "timestamp": "2026-12-25T17:34:54.535089+00:00",
       "status": "SUCCESS",
       "topic_id": "court_challenges_precedents",
@@ -1887,85 +1965,6 @@
       "message": "Published dispatch: 31 States Regulate Election AI, 19 Don’t: What’s Next",
       "details": {
         "slug": "31-states-regulate-election-ai-19-dont-whats-next-1797744196",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T05:23:14.725052+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
-      "details": {
-        "slug": "democratic-leader-jeffries-unveils-agenda-for-the-first-100--1797744194",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T05:23:13.079928+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Former JBER soldier sentenced to 15 years in AI child exploitation case",
-      "details": {
-        "slug": "former-jber-soldier-sentenced-to-15-years-in-ai-child-exploi-1797744193",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T05:23:11.415833+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: AI oversight bill proposes an FDA-like regulatory agency for industry",
-      "details": {
-        "slug": "ai-oversight-bill-proposes-an-fda-like-regulatory-agency-for-1797744191",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T05:23:09.822309+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Colorado AI Rules Take Effect January 14, 2027, Amid AG Concerns",
-      "details": {
-        "slug": "colorado-ai-rules-take-effect-january-14-2027-amid-ag-concer-1797744189",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T05:23:08.215585+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Democrats Retake Congress, US AI Regulation Shifts: The End of Big Tech's Self-Regulation Era",
-      "details": {
-        "slug": "democrats-retake-congress-us-ai-regulation-shifts-the-end-of-1797744188",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T05:23:06.529899+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: NY governor to veto nation's strictest ban on algorithmic pricing",
-      "details": {
-        "slug": "ny-governor-to-veto-nations-strictest-ban-on-algorithmic-pri-1797744186",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T05:23:04.802562+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: NV sources not AI-politics related",
-      "details": {
-        "state": "NV"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T04:37:12.693382+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_policy_ga",
-      "message": "Published dispatch: North Georgia lawmaker is fined after blaming AI tool for errors on campaign finance filings",
-      "details": {
-        "slug": "north-georgia-lawmaker-is-fined-after-blaming-ai-tool-for-er-1797741432",
         "model": "Deterministic Multi-Source Engine"
       }
     }
