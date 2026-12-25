@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-25T02:20:23.032398+00:00",
+      "status": "SUCCESS",
+      "topic_id": "voter_targeting_llms",
+      "message": "Published dispatch: Trump says he will sign bill curbing China’s access to U.S. AI computing chips",
+      "details": {
+        "slug": "trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai--1798165223",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T02:20:21.292018+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_ags_antitrust_ai",
+      "message": "Published dispatch: Attorneys general secure privacy terms in Character.AI sale",
+      "details": {
+        "slug": "attorneys-general-secure-privacy-terms-in-characterai-sale-1798165221",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T02:20:20.647865+00:00",
+      "status": "SUCCESS",
+      "topic_id": "defense_pentagon_ai",
+      "message": "Published dispatch: AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review",
+      "details": {
+        "slug": "ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-i-1798165220",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-25T01:29:09.180036+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1938,36 +1968,6 @@
       "message": "Published dispatch: House Panel Examines AI Threats to Encryption and Cybersecurity",
       "details": {
         "slug": "house-panel-examines-ai-threats-to-encryption-and-cybersecur-1797711039",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T20:10:39.096213+00:00",
-      "status": "SUCCESS",
-      "topic_id": "global_authoritarian_ai_surveillance",
-      "message": "Published dispatch: 2026 AI Predictions Reviewed — AI Limits, New Models, ROI and Midterms",
-      "details": {
-        "slug": "2026-ai-predictions-reviewed-ai-limits-new-models-roi-and-mi-1797711038",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T20:10:36.940961+00:00",
-      "status": "SUCCESS",
-      "topic_id": "global_elections_ai_democracy",
-      "message": "Published dispatch: Global post-election report",
-      "details": {
-        "slug": "global-post-election-report-1797711036",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T17:13:02.955512+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Western Lawmakers to Advance Data Center Regs",
-      "details": {
-        "slug": "western-lawmakers-to-advance-data-center-regs-1797700382",
         "model": "Deterministic Multi-Source Engine"
       }
     }

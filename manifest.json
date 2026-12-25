@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-25T01:29:09.165977+00:00",
+  "generated_at": "2026-12-25T02:20:23.017261+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1125,
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-65223",
+      "slug": "trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai--1798165223",
+      "title": "Trump says he will sign bill curbing China’s access to U.S. AI computing chips",
+      "summary": "Trump says he will sign bill curbing China’s access to U.S. AI computing chips Spectrum News. Additional coverage confirmed by The Guardian.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "voter_targeting_llms",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Trump says he will sign bill curbing China’s access to U.S. AI computing chips",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWl9BY2l1MXBIYmdzWjZtZ0tUNTk1dk5HUzRQTG8zN2U3dlNpMXFXaUVsT3ZpbnA4bDJnTHpzQ1lLQS1iNG5aR09CMjJaWnA3X25JWVlvc09zUU90QjRBWFNBU2VLWU9salQwRmRKQWstZHNBRHl6RGNYZm1ZYWk4YlZJUVZXc2FFZ29qWDJGTVhlUW02N1RhUGJzd1RJaXRmNUd4YzFkWVFSNC1ETDhzMmQ3a0ZxNl9hQ1JsQm82d05JMkJuc3dudVNmRDFMM0RfdFk2U0JFQ2Zzdw?oc=5",
+          "publisher": "Spectrum News"
+        },
+        {
+          "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oeGx6NklWdFhQWVVVSVdMRDVIY0dnZTFFMHZPeG5QdVpDNDVJQXYtRDdpRGs2QlgtUWpfUmlQRlRtWE9vcjB4em9zRlVScDNhVFpsQjJqMVY4aG1Obk5ZZGlXUVRGUHdIT2tTTGFiSWtMYTJFN3ZxcGJSRQ?oc=5",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "FG, Labour Advocate Digital Skills Acquisition As Artificial Intelligence Reshapes Work",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbFN4RTl2RHF5YWd1R0c5MUdhSFJpdmwyVFFmX09JYnM0UFRCaUdULVYyZnh4TnJyQTNqLWVvSlNSMUp6dFdUVkdfR3N5N2I0cl9hNHVkT0FkdGdqNDBETWJaZXRRalJwSXlOTkJ0bWtBYTJhdHNTcmNHUE9YaUdHVEpLbjBiSnNvajJkTWpaYkd0UjJUWmxNanU5enpYRjdKaEpzcTRaSQ?oc=5",
+          "publisher": "AIT LIVE"
+        },
+        {
+          "title": "Tajikistan may declare 2027 the \"Year of Artificial Intelligence\": Rahmon gave the government a one-month deadline",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbjV0MjhjN1RfQlhBWkJobUNiSHFxTnRPYjJoTnB3dHZNRzNkU3g2Y3JQOU5POHFZR0lHMW91MnNnZlZWanREU2FpZk5vSjNZRkZBbVhPMVVib1RDVmlGT1RycWFuU1E5U3c2cGZXYnBFSEFqU2RKSVBDUndYZUJnRHRSV2hhSjJFQ0tjOC1uSm0xb09vb3ljTXJMOUYtdE9vNEdha3NncjF4a1VBTUwxMFRSaTZ4Wk9veUhmcDFKUERUYmJfR1hrQXRkdWs4NlJ5VUg4TTRKLVViUQ?oc=5",
+          "publisher": "Zamon.uz"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "LLM Voter Microtargeting"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-25T02:20:23.016950+00:00"
+    },
+    {
+      "id": "disp-2026-12-65221",
+      "slug": "attorneys-general-secure-privacy-terms-in-characterai-sale-1798165221",
+      "title": "Attorneys general secure privacy terms in Character.AI sale",
+      "summary": "Attorneys general secure privacy terms in Character.AI sale Minnesota Lawyer. Additional coverage confirmed by Idaho Office of Attorney General (.gov).",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "state_ags_antitrust_ai",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Attorneys general secure privacy terms in Character.AI sale",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQXU2aGluVzRJUWdRZ1ZvWVdtT1hhLXh5TU5hYjZqNTk2Zl9JcFRYYmgyd1d5cFhBbTdlMHFJVl9hQ1RvNWVmRmN1Zk45ZXRKbHhRbGc0MUw3VmcxMlFWNVQ3SzBycDFGV3h6WW5Qa1lkZkEzb0J5S1F6aWFGTGtlYk53QWRMV0stZlY0UXpiOWdWRnVTSGpsM3NUVjI5eGVBM2xlbnh0MTg4NnRtYkE?oc=5",
+          "publisher": "Minnesota Lawyer"
+        },
+        {
+          "title": "AG Labrador Secures Major Data Privacy, AI Safety Protections in Character.AI Bankruptcy Sale",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUEtRX3RwVUxFQW9QSHo4Y2E5ZElnU3pEQTEzM3IyR3NwNE1ZOHE1RF9hUU9rNEpNNm9BeUY1aC1WS1YyRjNiR2JlUlJOdzkwaER2TzZKbS1zbUtIRGtjVHotNlhZZ2ZKN29jejRZNFRHcHlmekZNUDdrQVVwQkhPSlV0T3l5SV9ZOWdnakhOSldmcVAwQXhaRjJaWXpqWktKUjZsT2VERUwwUXNMUUxkNTBaeXdvbENldVhZM1FhcW9FcHJGUXc?oc=5",
+          "publisher": "Idaho Office of Attorney General (.gov)"
+        },
+        {
+          "title": "New York Governor Vetoes One Fair Price Act, but Surveillance Pricing Remains an Enforcement Priority",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNDFJWnUtaVZqczNQdkotdUR3YWV4aWwzYU83VmRBcW5JS19WVmdXeHFyWjFVeTdIbW1YN3lNNXBNbkRyVTByRlJPQXc5U2RfMEd3eEE3ckkwVEYtRnl1Z2ZqQlZ5S05iaENWSjhUV2F2aVNmVWhUTWdhMjFiYXptcktBdzVhSWhYenN3cGx6dmJ4QU16NTdmeU0zb2hHeDZCLVZiT2hLS0tyeDFRTHBIRDdUODJBVVdCcHpLR2JjelJxNHE5YTRMd2lIeUNDX29BLTFDM0hRRG9oMHN4STBZd1pXZ1o?oc=5",
+          "publisher": "Crowell & Moring LLP"
+        },
+        {
+          "title": "New Hampshire, Coalition Sue to Require Safety Oversight of Leading AI Companies, Stop Unsafe Development of High-Risk AI, Require Disclosure of Safety Incidents, and Protect Whistleblowers",
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQbGNjSUt0YjN2cF9TUXV2eFFxSEl0aUNsNVRsRXNRMXh4eTBpb3lFamtFd3NlZW5CRVpJdXktV18tdWE3MHd1X1Fyc3lSRFZsZ1JpXzZEY2hRNUUxLUxvUURvZzhnaDJFVnRNR3lsM0QxSkswLXljVHJiMXZ6WFZNSWQwZXM0T3AwelMzY3hIdUREU1dMNzJvNUQ5cUZTYlk0Zk5YcnpwN0JqMExMbGptNVpGaWpsellGSTVxaGxMNEo5Q29ON2FSLWtieHJiTW9tbHIyczB4bkl3bUl6SEJwVnBueWFUZkRrOFFscGVYSU9yUjNzMlhQZVBQWmJBalJENEU1RUZOVWpEWnJsV2ZleE1kNUQ2dWc1NE44NGJITWNIYTlKRHhENXkxTnRUTnhnMkhqSF9qWk45VjQ?oc=5",
+          "publisher": "The Rochester Post (.gov)"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "State AGs & Tech Antitru"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-25T02:20:21.276864+00:00"
+    },
+    {
+      "id": "disp-2026-12-65220",
+      "slug": "ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-i-1798165220",
+      "title": "AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review",
+      "summary": "AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review Breaking Defense. Additional coverage confirmed by Modern Diplomacy.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "defense_pentagon_ai",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWdTUlpQQzI5Y19GUXJtN2Q0UnpoZ29jR3FwNHlaa3ZJLXc3NTNqTWZyN2NScHFWN2JnTTdEalk5OEwxeDNxbmppdHRVNUlrOVJES1NGSTUyWWNYS1dyNmIyTEJiZmFsY0Y4XzdYQldQV3BwVllZTVhXOFEwc2N2Y1czSU5BeThaSTcxOG9YenJEd2NLc3F6a0F6cEY3a2FVcmFleE1OQU8?oc=5",
+          "publisher": "Breaking Defense"
+        },
+        {
+          "title": "The New Arms Race: Measuring the Global Shift Towards Military AI and Autonomous Warfare",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3MjhHSkVSR1p0emI1S0QwV0FLZmdQSVVVbXp4RXFhdVJyOVNCMXlCU2J1bzVrRXVYZVFZRnJTMFM4NFNlRjhld0ZxOTZhYW5XU1ZMY0xGcmY0UTBJMWZ5T1l1ZWRmQmViSjRYOFBBZmVjX3ZXOGpLVDJoZFJ4djA?oc=5",
+          "publisher": "Modern Diplomacy"
+        },
+        {
+          "title": "Defense and military officials spotlight complexities of new Autowarcom standup",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcFZlZ0g0di1IQ0JoM0Q0SVNGMENCeTZqVjJMNjMyYWNBbTJMR1EzYzJvTmN1blpOc2lWU3RoVU5QZzZIN3BKczlWMWh5RkRjaE12cXRwSjdRd1hoVVVqYVM1bFhoYVkteWRocWYwamJUU3VCLWhpa3hJMXpfRlRRQThQSXdaTVB2YVBlZGhaYTEyOUlSc2stVkpR?oc=5",
+          "publisher": "DefenseScoop"
+        },
+        {
+          "title": "Pentagon Awards $500 Million Counter-Drone Contract to DZYNE",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DMi1hdllVV2tybDdyWnRySHB2bU5fb1dkYlFScWhVU3N0ZUd0TlZlTFpPZzZOa2YtdjBXN2phVWZjc2p3dlJLY2QzSzJnMzNVSWw1OENrLTI?oc=5",
+          "publisher": "Israel Defense"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Pentagon & National Secu"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-25T02:20:20.632254+00:00"
+    },
     {
       "id": "disp-2026-12-62149",
       "slug": "house-sends-crackdown-on-ai-chip-smuggling-to-trumps-desk-1798162149",
@@ -12161,132 +12287,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-08T01:00:03.932113+00:00"
-    },
-    {
-      "id": "disp-2026-12-88002",
-      "slug": "senate-appropriators-propose-up-to-300-million-for-doe-ai-re-1796688002",
-      "title": "Senate appropriators propose up to $300 million for DOE AI research, with more oversight",
-      "summary": "Senate appropriators propose up to $300 million for DOE AI research, with more oversight Superpower Daily. Additional coverage confirmed by Environment+Energy Leader.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "ai_energy_grid_politics",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Senate appropriators propose up to $300 million for DOE AI research, with more oversight",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX292eW5mVjJPUFVpb3lXX1JsTndtc3lzaUxINTZ5ZkEtRHl3N0FIblRzbzVzc0FWQmEzQ0w0aHViRDAzYmZQTFlNQU11Uk82bWtpUFp2ZWlrMjhTSi1nRlpUVjFKZ1c0R3VBX3pFQWk0bGd3ekZjbGwxNHZVcUIzeWhzMVdXeVduQ1B4TkxyLXQ0ZHdIUGxyZHZ0TzI4NzNHRlNTeE5McFF4VVhUZ3UwQXdHaXZwVGlrUU5CZw?oc=5",
-          "publisher": "Superpower Daily"
-        },
-        {
-          "title": "Data Center Large-Load Tariffs Explained: Who Pays for Power, Grid Connections, and the 2027 Rules",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3pGbGpYTlEybm16UU9TdTloTHJmcXpzR2RVQ1dZNHo5MGo0bXd1TXBNaUwxazItVVo4azNGYzBhS0JremZsWktWQTVWZk1UNDV4ZU0tMDU5SWUtUFVuM0pzdDJXTVp4VUh4ekgzM2xIV09hSi1GY09RQzFtRUhkUmhMNlQyMHhvTHhJSXhUcGUyUkVqT1RqVWlJaw?oc=5",
-          "publisher": "Environment+Energy Leader"
-        },
-        {
-          "title": "NIT Rourkela Kicks Off ICSPCRE-2026 With 1,629 Paper Submissions and Focus on Grid Resilience",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRThFVHFydUU4N21wc21OQkpYZlM2SVJRQTBVU1FqU05zWm1yYTlNeHlIb2tFaWY0bHBOX1UtSEtxemFnZDNzaU9xbzY5YkhzWTlFb29hME5pZHd1SXJLOWJ0Z1R6b0JmQWN4Ui1ydlZLTGVuanQwWlVXMEFtNVB0TEZWNEltVExkcEF3M2FobFo1MkJQNDhr?oc=5",
-          "publisher": "Pragativadi"
-        },
-        {
-          "title": "Saudi Arabia’s energy advantage could make Riyadh a global AI powerhouse - BLiTZ",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmVld3dKLVBka1dzUkxjdnlCcVQtYmk5Y0tRcWZPTnJtRW5rcjItdGRBSU5YTG9rdUFHWHRJdDB1U0hWNFh1RXVMSFFJTXR2SlNfeUZ1enFFMzh3cklrSDV3MVRyNGNiZ0lnY0ZYMGtlUERpZnh6VUFVaEpmeEtVSWo4N3pJLVI2U1V6dnZaUlB3eUhuTFZNSVlReXhUeGNaNjVvak0zMm8xVTg?oc=5",
-          "publisher": "BLiTZ - Fears None But God"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "AI Energy Demand & N"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-08T00:00:02.957246+00:00"
-    },
-    {
-      "id": "disp-2026-12-84404",
-      "slug": "us-sen-elissa-slotkin-calls-for-moratorium-on-advanced-ai-pr-1796684404",
-      "title": "US Sen. Elissa Slotkin calls for moratorium on advanced AI projects",
-      "summary": "US Sen. Elissa Slotkin calls for moratorium on advanced AI projects Michigan Public. Additional coverage confirmed by Pennsylvania Capital-Star.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "ai_copyright_culture",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "US Sen. Elissa Slotkin calls for moratorium on advanced AI projects",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdnc0Rjkwb1FFd2w0VWVuNFBHZnZUbEplX3o4dGRaSWJTcmlyOTkzN194Q0ZfNWJrUm0yZE1OY2x1cjdrNi1WUW12M1RsQmI4NElJMFF1YlZSWXhiTFpENDRCWnNxY1NUNHFSbXJZQUxQWU1lcGd3VXJzSEV5eGpNY2oxcWl6Y1cxbFNmWjZ2X19RVVpD?oc=5",
-          "publisher": "Michigan Public"
-        },
-        {
-          "title": "Sen. Dave McCormick shares thoughts on Nvidia, AI and a potential government shutdown",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQXzNXYThGLTVVMTlDYl85anpLa3dpaDhmVUV4WFlaV0F4a3JoSkJFOUdzT3RNcjZvdkgtZWNBVzVtdFNtdWo5SWR1NkVGcHB3cnBLcW9vWFlfZHBkOUt2SzduSkpieVJpb3duRUNYYkNwSmZDRXBxZllOWWY0MXF3RldxYmtfSGRKcHRjMloxNGJHbUxURHotVDB4QXJZaFRxcWR3SzIwT3JVYWhqeHVaMU1DWVFyanQ5aUNJLTV5RkFuVWUteDhwejBLcmF2UWdGMHc?oc=5",
-          "publisher": "Pennsylvania Capital-Star"
-        },
-        {
-          "title": "Slotkin calls for nationwide pause on data centers and advanced AI development",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWEF4OV9EVjh3Q1NtbjRvamptbjBLaFgwZldPV3dibmIzX3MxQjYwamV1MS1yVnY2QnQ0QnRjUTJ0a3pLYThoc3pPQ3pQeUt3N3RsM2ZnNk91dDJ0eF9kREk3VU5IMUZ6QzhDY01wTmZtS2EydjZBcHVWZkJWNjc3bzVhOUt5MWN3RGhuYUFzWUdNTHJVU0pTWlI0NG0?oc=5",
-          "publisher": "Crain's Detroit Business"
-        },
-        {
-          "title": "Fact-Checking Trump’s Statements on Nvidia’s Chips, A.I. and Data Centers",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lalhvdGNxTkhSMTJzUlVDX3BMc0ZFRG44UkFIVTdHSG9hc3ZGWGRIaGtlYVJ1X09GNTRiT1dZUGl0OXF3SFUwY0lld211WExLTHQzTDNEYlcxTDJrOHlJbmZhQ2ZQQUxyTE9OWGg1by1XVUp2ZHQ1RWY3OA?oc=5",
-          "publisher": "The New York Times"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "AI Copyright, Music"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-07T23:00:04.741975+00:00"
-    },
-    {
-      "id": "disp-2026-12-80804",
-      "slug": "us-sen-elissa-slotkin-calls-for-moratorium-on-advanced-ai-pr-1796680804",
-      "title": "US Sen. Elissa Slotkin calls for moratorium on advanced AI projects",
-      "summary": "US Sen. Elissa Slotkin calls for moratorium on advanced AI projects Michigan Public. Additional coverage confirmed by Pennsylvania Capital-Star.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "ai_antitrust_market_power",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "US Sen. Elissa Slotkin calls for moratorium on advanced AI projects",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdnc0Rjkwb1FFd2w0VWVuNFBHZnZUbEplX3o4dGRaSWJTcmlyOTkzN194Q0ZfNWJrUm0yZE1OY2x1cjdrNi1WUW12M1RsQmI4NElJMFF1YlZSWXhiTFpENDRCWnNxY1NUNHFSbXJZQUxQWU1lcGd3VXJzSEV5eGpNY2oxcWl6Y1cxbFNmWjZ2X19RVVpD?oc=5",
-          "publisher": "Michigan Public"
-        },
-        {
-          "title": "Sen. Dave McCormick shares thoughts on Nvidia, AI and a potential government shutdown",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQXzNXYThGLTVVMTlDYl85anpLa3dpaDhmVUV4WFlaV0F4a3JoSkJFOUdzT3RNcjZvdkgtZWNBVzVtdFNtdWo5SWR1NkVGcHB3cnBLcW9vWFlfZHBkOUt2SzduSkpieVJpb3duRUNYYkNwSmZDRXBxZllOWWY0MXF3RldxYmtfSGRKcHRjMloxNGJHbUxURHotVDB4QXJZaFRxcWR3SzIwT3JVYWhqeHVaMU1DWVFyanQ5aUNJLTV5RkFuVWUteDhwejBLcmF2UWdGMHc?oc=5",
-          "publisher": "Pennsylvania Capital-Star"
-        },
-        {
-          "title": "Slotkin calls for nationwide pause on data centers and advanced AI development",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWEF4OV9EVjh3Q1NtbjRvamptbjBLaFgwZldPV3dibmIzX3MxQjYwamV1MS1yVnY2QnQ0QnRjUTJ0a3pLYThoc3pPQ3pQeUt3N3RsM2ZnNk91dDJ0eF9kREk3VU5IMUZ6QzhDY01wTmZtS2EydjZBcHVWZkJWNjc3bzVhOUt5MWN3RGhuYUFzWUdNTHJVU0pTWlI0NG0?oc=5",
-          "publisher": "Crain's Detroit Business"
-        },
-        {
-          "title": "Slotkin calls for nationwide pause on data centers and advanced AI development",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYzhlNlByTFg3Sl95M3BRLXM4S2RaWUNabmNOZmZkeVotcFNnMjJPdnVUWklJMmFJWE9hSzFsMUhIRUt2Y0xFMzFFRzhLeTctM1FYNVdWWFNzVWNQWk1hNHhMZEtlZTNvRllEaE5PQWFPRV9ZeVN5UUp6ZlAtU1ltcUpJVGVYNVZMbVZTSlpFVHJXYjA2VllvVTNoLXNmcWNCbEE?oc=5",
-          "publisher": "Crain's Grand Rapids Business"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "AI Antitrust & Marke"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-07T22:00:04.213620+00:00"
     }
   ]
 }
