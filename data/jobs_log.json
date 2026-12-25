@@ -2,6 +2,33 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-25T22:40:50.235013+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_us_china_ai_competition",
+      "message": "Published dispatch: Congress Passes Tighter Chip Export Controls in Final Hours of 119th Congress",
+      "details": {
+        "slug": "congress-passes-tighter-chip-export-controls-in-final-hours--1798238450",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T22:40:49.571939+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "global_eu_ai_act_transatlantic",
+      "message": "Sources not AI-politics related",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-25T22:40:49.041275+00:00",
+      "status": "SUCCESS",
+      "topic_id": "foreign_influence_disinfo",
+      "message": "Published dispatch: Microsoft: AI political video network with 7m followers chased ad money",
+      "details": {
+        "slug": "microsoft-ai-political-video-network-with-7m-followers-chase-1798238449",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-25T18:52:47.502019+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1935,36 +1962,6 @@
       "message": "Published dispatch: Artificial intelligence and the climate challenge",
       "details": {
         "slug": "artificial-intelligence-and-the-climate-challenge-1797763308",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T10:41:46.842573+00:00",
-      "status": "SUCCESS",
-      "topic_id": "texas_ai_politics",
-      "message": "Published dispatch: President Donald Trump announces creation of 'Super Intelligence Force' AI task force - ABC News",
-      "details": {
-        "slug": "president-donald-trump-announces-creation-of-super-intellige-1797763306",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T10:41:45.449829+00:00",
-      "status": "SUCCESS",
-      "topic_id": "california_state_ai_acts",
-      "message": "Published dispatch: OpenAI funds local reporters on its own legal and lobbying turf",
-      "details": {
-        "slug": "openai-funds-local-reporters-on-its-own-legal-and-lobbying-t-1797763305",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T05:23:16.297793+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: 31 States Regulate Election AI, 19 Don’t: What’s Next",
-      "details": {
-        "slug": "31-states-regulate-election-ai-19-dont-whats-next-1797744196",
         "model": "Deterministic Multi-Source Engine"
       }
     }
