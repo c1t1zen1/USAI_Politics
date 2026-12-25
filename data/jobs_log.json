@@ -2,6 +2,83 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-25T10:52:44.974962+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Senate passes sweeping AI chip export controls targeting China",
+      "details": {
+        "slug": "senate-passes-sweeping-ai-chip-export-controls-targeting-chi-1798195964",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T10:52:43.374261+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Marc Elias built AI election database before 2026 midterms",
+      "details": {
+        "slug": "marc-elias-built-ai-election-database-before-2026-midterms-1798195963",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T10:52:41.684983+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: New California law requires transparency when AI replaces workers",
+      "details": {
+        "slug": "new-california-law-requires-transparency-when-ai-replaces-wo-1798195961",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T10:52:40.033660+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Sam Altman calls for creation of new federal agency for artificial intelligence",
+      "details": {
+        "slug": "sam-altman-calls-for-creation-of-new-federal-agency-for-arti-1798195960",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T10:52:33.834637+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: TN sources not AI-politics related",
+      "details": {
+        "state": "TN"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T10:52:32.306707+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "IN"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T10:52:30.714138+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "DE"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T10:52:29.091444+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Idaho’s school AI framework should cover agents that choose their own goals",
+      "details": {
+        "slug": "idahos-school-ai-framework-should-cover-agents-that-choose-t-1798195949",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-25T10:08:01.379685+00:00",
       "status": "SUCCESS",
       "topic_id": "new_york_state_ai",
@@ -1889,86 +1966,6 @@
       "message": "Published dispatch: Amazon plans nuclear-powered data centre campus to fuel AI needs",
       "details": {
         "slug": "amazon-plans-nuclear-powered-data-centre-campus-to-fuel-ai-n-1797724094",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T23:48:13.212227+00:00",
-      "status": "SUCCESS",
-      "topic_id": "global_uk_ai_policy",
-      "message": "Published dispatch: OpenAI, Anthropic to share AI models with US govt",
-      "details": {
-        "slug": "openai-anthropic-to-share-ai-models-with-us-govt-1797724093",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T23:48:12.338709+00:00",
-      "status": "SUCCESS",
-      "topic_id": "campaign_deepfakes_audio",
-      "message": "Published dispatch: 2027 Outlook: AI Surge and Post-Midterm Politics Projected to Define the Year Ahead",
-      "details": {
-        "slug": "2027-outlook-ai-surge-and-post-midterm-politics-projected-to-1797724092",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T21:31:56.255420+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: AI, License-Plate Readers, Open Meetings Among Topics For South Dakota AG’s 2027 Legislation",
-      "details": {
-        "slug": "ai-license-plate-readers-open-meetings-among-topics-for-sout-1797715916",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T21:31:54.694016+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: 4 states sue AI companies to require safety measures before release of ‘high-risk’ models",
-      "details": {
-        "slug": "4-states-sue-ai-companies-to-require-safety-measures-before--1797715914",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T21:31:51.386280+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Other states have adopted data center restrictions. What could West Virginia do?",
-      "details": {
-        "slug": "other-states-have-adopted-data-center-restrictions-what-coul-1797715911",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T21:31:49.716070+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: NC’s Valerie Foushee helps author an ‘AI Bill of Rights’ + A Democrat’s drum duet",
-      "details": {
-        "slug": "ncs-valerie-foushee-helps-author-an-ai-bill-of-rights-a-demo-1797715909",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T21:31:48.158814+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Public sentiment sours on AI as Americans weigh its promise and peril",
-      "details": {
-        "slug": "public-sentiment-sours-on-ai-as-americans-weigh-its-promise--1797715908",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T21:31:45.020453+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: New Bill and Lawsuit Show Bipartisan AI Clampdown Coming in 2027",
-      "details": {
-        "slug": "new-bill-and-lawsuit-show-bipartisan-ai-clampdown-coming-in--1797715905",
         "model": "Deterministic Multi-Source Engine"
       }
     }
