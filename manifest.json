@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-25T18:52:47.491161+00:00",
+  "generated_at": "2026-12-25T22:40:50.220260+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1121,
+    "verified_sources_count": 1123,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,80 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-38450",
+      "slug": "congress-passes-tighter-chip-export-controls-in-final-hours--1798238450",
+      "title": "Congress Passes Tighter Chip Export Controls in Final Hours of 119th Congress",
+      "summary": "Congress Passes Tighter Chip Export Controls in Final Hours of 119th Congress Inside Global Tech. Additional coverage confirmed by The Tech Buzz.",
+      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "topic_family": "global_us_china_ai_competition",
+      "category": "global",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Congress Passes Tighter Chip Export Controls in Final Hours of 119th Congress",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT2FuY1ZneWVWZHpuaXpwUEFqdU5sR2dqN2o4eEJZZGVLOHVTcjZBZDUxSW1idU9XajltTUhGd3p6TkYyY005ZENsQWJUVjh5dTJHRkRNSXE4T3hGTFFwQTdNbG5QWnZHNG9kT1BKbWluU28xSkVMVVE1bzNncHR5d0hUNmJaaWY3eURydFRKNGQzcmU4VHNfY0Y0aDZaeHpfV0dTWFhGOHpHUXBybmJKeUdSeEpISzdYdXZ2SkJlcw?oc=5",
+          "publisher": "Inside Global Tech"
+        },
+        {
+          "title": "Trump Wavers on AI Chip Export Bill, Nvidia Hangs in Balance",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRzZ2LVQzVzZ2eUNKVi1kYjlYLUFfTm1yM2FGMEhEWGdYYmtBakJtd0ppODJTZVV5QkpvSDlhSm9fb3l3ak9xSDl0VEFLODZhc1ZKd281ZHBOU0lILUVYVWJyRmM1azRxOGxfTmJkTUZYY3JSbWh5MThtbVZLbE16ZlhubmttNG92M1huNlpPNGFfenZvUTNB?oc=5",
+          "publisher": "The Tech Buzz"
+        },
+        {
+          "title": "Trump warns proposed US chip export curbs to China could trigger large-scale trade war",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcmtYRUpHZTdIT1ZWdkhFTUVQQ09xUllaeENOZUhwZWw0OU1OeFF1d0p1V0lfTFZ2T1pTc2RsVmkwV2gyVlM1TWpYeFdGZ1dhNHJNaVB3bUVrRlRTRl9BZVRPc2lmSzJTV21ERTdLSUtaTUs2YkJGQVF0WUpDNzRkc2QzQjRCYVlkdkJBbFhsR1lpVWZJa2dDZmx2aTBvQzR3a1lTVGNzeVdwZFhJeU5NZkNoX1FoeUpyMWk1RERxWi1HeDRncG9pLTRHLU5wNlc4Z1ZNazJaRlFVbFJycThiblREdkFDSVBXejJXdEVoZ0loMFVKX0U3VVNxSzVtUE1x?oc=5",
+          "publisher": "Dailyhunt"
+        },
+        {
+          "title": "China Weighs Rare Earth Export Restrictions in Response to US Semiconductor Legislation",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWWctZ2FsY2ptdndwNV9BX1pycWJHR0lmWXF3ZkdsSkYzQTA0SUM4bTlkZGVwVGdwYnhHbVhkT0piaS1aM0dmSm9IVlRCYnFmY0xkSC1fSHpMdFJ5YTBnV1dWZGliY0U4OHB1cFhZNjg4Yk5xRExmLVdhRm5uX19sQU55R2J4V1JxWUozcWViOEx0ZXNkUUdwXzg5QzhkeGIzSUpiaXNlWklmNTlRVkkxYXJaQmtWUEtTcU9xQzRsbC1zOENv?oc=5",
+          "publisher": "Modern Diplomacy"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Global",
+        "US-China Geopolitics & A"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-25T22:40:50.219958+00:00"
+    },
+    {
+      "id": "disp-2026-12-38449",
+      "slug": "microsoft-ai-political-video-network-with-7m-followers-chase-1798238449",
+      "title": "Microsoft: AI political video network with 7m followers chased ad money",
+      "summary": "Microsoft: AI political video network with 7m followers chased ad money PPC Land. Additional coverage confirmed by The Friday Times.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "foreign_influence_disinfo",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Microsoft: AI political video network with 7m followers chased ad money",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZEo4T210ajBqdEg0ME85X0M4dG1JaGVacVhIYjdWSDh5WFhvUjZUY3ZYTTdGYnNMWVdXT3ZXSnJlSzEtRC1xM0VFaVNZTGZodVhoQzJYTVQzVXhJY0VhVHlBSHJWVklyNkoxMnFQRWQ3b05Va1A0bVJYbkJ5cVZCSkFZYXY3ZDQyXzV5VVpIMG5Wdw?oc=5",
+          "publisher": "PPC Land"
+        },
+        {
+          "title": "Slopaganda: The word That dominated Global Politics And Warfare In 2026",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZllTOHE3cU9FZTV1WFBZeUE0Y2tCazhOVlpvNlVJV3hHY2dlNlhGQkFuS2l2cVVjLXV3U2J6RWVUcXRGX21xY3NqdFBtVnRwVjNnd1lRTGRfV0drWHRDcmdTcUI5RlRGWTZIck1iWnBSZy1tdWVpOHdfRGYtVlV5UTRHUGlqd3A3WjlnRnZFdmJHQnRsdC11UHQzdVlZQQ?oc=5",
+          "publisher": "The Friday Times"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Foreign AI Influence & E"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-25T22:40:49.026185+00:00"
+    },
     {
       "id": "disp-2026-12-24767",
       "slug": "ai-companies-would-be-legally-responsible-for-chatbot-harm-u-1798224767",
@@ -12203,70 +12277,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-09T11:01:11.185868+00:00"
-    },
-    {
-      "id": "disp-2026-12-79237",
-      "slug": "what-the-blue-wave-means-for-ai-policy-1796779237",
-      "title": "What the Blue Wave Means for AI Policy",
-      "summary": "What the Blue Wave Means for AI Policy Lawfare. Additional coverage confirmed by Brookings.",
-      "implications": "Directly impacts Iowa regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "IA",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "What the Blue Wave Means for AI Policy",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5",
-          "publisher": "Lawfare"
-        },
-        {
-          "title": "Answering the call for AI oversight",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRNjNnTG96WGZ6Sm0zOTl5YndKd29FX2hMRDdJTjJRRFU2cmU2cVk5TkprTUpTVEZmN3JXdDU1WmFUbWZHUzdlS29Qel84OXZqLUtONXpJejN5NXdxNGpPOEZZTU8tNXVESXd4ay0zMzZUNzlPM1UwaUxPbw?oc=5",
-          "publisher": "Brookings"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Iowa",
-        "State Capitol Watch:"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-09T01:20:37.912557+00:00"
-    },
-    {
-      "id": "disp-2026-12-79234",
-      "slug": "errors-and-ai-in-hawaii-county-plan-fuel-conspiracy-theories-1796779234",
-      "title": "Errors And AI In Hawaiʻi County Plan Fuel Conspiracy Theories",
-      "summary": "Errors And AI In Hawaiʻi County Plan Fuel Conspiracy Theories Honolulu Civil Beat. Additional coverage confirmed by Wisevoter.",
-      "implications": "Directly impacts Hawaii regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "HI",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Errors And AI In Hawaiʻi County Plan Fuel Conspiracy Theories",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWk4wM0dMUFRoZXdHcF9XQVltWXFBb1hzQmo5dmFaUjRDTlBickZCXzNSdnN2RVRDX205S0RwRDBma0dqX3ZEYXFoTk5rdjRWbTZweDRPWF9pVTJET3B4THdiaDkzRXRRV3duMDJpN3g0RmRIMTlBY3NPMXktanA2RjFSMEM3N0FyVXVkMnR3dUg3eDQzRHZtVXZwTQ?oc=5",
-          "publisher": "Honolulu Civil Beat"
-        },
-        {
-          "title": "LA County Legislators Leave Office Before New Session",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNTIxdVg0OUhsbkVVcHhlUnBnZE92Q1g1cFBCN1lvMGdfR0hQc0h1bU8tWTY1VTF2TmYyaUpnU0ZiUi1tX0k4Q2lHZTUzY0FZZ0t1LW9ONlh3US1HcU5faG1QNTFSOTRRa3EtdnNUVldRci1jSllfYnd0a0k0Vll2cEtjaTc5MG9ZcnF1VjR3UW9IVVpQWGxEWQ?oc=5",
-          "publisher": "Wisevoter"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Hawaii",
-        "State Capitol Watch:"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-09T01:20:34.388096+00:00"
     }
   ]
 }
