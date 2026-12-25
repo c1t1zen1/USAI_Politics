@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-25T10:08:01.379685+00:00",
+      "status": "SUCCESS",
+      "topic_id": "new_york_state_ai",
+      "message": "Published dispatch: Hochul cuts deal to expand NY’s AI data center ban — and extends it 6 more months",
+      "details": {
+        "slug": "hochul-cuts-deal-to-expand-nys-ai-data-center-ban-and-extend-1798193281",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T10:08:00.870897+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_nc",
+      "message": "Published dispatch: South Carolina Lawmakers Prepare To Debate AI Rules For School Classrooms In January",
+      "details": {
+        "slug": "south-carolina-lawmakers-prepare-to-debate-ai-rules-for-scho-1798193280",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T10:08:00.352031+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_nv",
+      "message": "Published dispatch: ‘Racing to get these things built’: Data center gas plant clears hurdle, continues to draw pushback",
+      "details": {
+        "slug": "racing-to-get-these-things-built-data-center-gas-plant-clear-1798193280",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-25T02:20:23.032398+00:00",
       "status": "SUCCESS",
       "topic_id": "voter_targeting_llms",
@@ -1939,35 +1969,6 @@
       "message": "Published dispatch: New Bill and Lawsuit Show Bipartisan AI Clampdown Coming in 2027",
       "details": {
         "slug": "new-bill-and-lawsuit-show-bipartisan-ai-clampdown-coming-in--1797715905",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T21:31:43.343030+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: NV sources not AI-politics related",
-      "details": {
-        "state": "NV"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T21:31:41.663118+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: 4 State Attorneys General Want a Federal Judge In Rhode Island To Set America's AI Policy",
-      "details": {
-        "slug": "4-state-attorneys-general-want-a-federal-judge-in-rhode-isla-1797715901",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-19T20:10:40.008828+00:00",
-      "status": "SUCCESS",
-      "topic_id": "white_house_exec_orders",
-      "message": "Published dispatch: House Panel Examines AI Threats to Encryption and Cybersecurity",
-      "details": {
-        "slug": "house-panel-examines-ai-threats-to-encryption-and-cybersecur-1797711039",
         "model": "Deterministic Multi-Source Engine"
       }
     }
