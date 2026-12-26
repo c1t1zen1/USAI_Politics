@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-26T20:43:35.325300+00:00",
+      "status": "SUCCESS",
+      "topic_id": "social_media_algorithm_politics",
+      "message": "Published dispatch: AI Bill 'Explosion' Has Congress Scrambling to Hire Lawyers",
+      "details": {
+        "slug": "ai-bill-explosion-has-congress-scrambling-to-hire-lawyers-1798317815",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T20:43:33.333492+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_energy_grid_politics",
+      "message": "Published dispatch: Data centers are straining the grid toward blackouts, nation's top operator warns",
+      "details": {
+        "slug": "data-centers-are-straining-the-grid-toward-blackouts-nations-1798317813",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T20:43:32.717252+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_copyright_culture",
+      "message": "Published dispatch: Congress Unanimously Passes Bill to Restrict AI Chip Sales to China",
+      "details": {
+        "slug": "congress-unanimously-passes-bill-to-restrict-ai-chip-sales-t-1798317812",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-26T17:46:03.071399+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1920,36 +1950,6 @@
       "message": "Published dispatch: Business demands answers on cheap Chinese AI models",
       "details": {
         "slug": "business-demands-answers-on-cheap-chinese-ai-models-1797829396",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-21T05:03:14.320653+00:00",
-      "status": "SUCCESS",
-      "topic_id": "new_york_state_ai",
-      "message": "Published dispatch: Hochul Vetoes NY Bill to Ban Replacing Journalists With AI Tools",
-      "details": {
-        "slug": "hochul-vetoes-ny-bill-to-ban-replacing-journalists-with-ai-t-1797829394",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-21T05:03:13.724895+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_policy_nc",
-      "message": "Published dispatch: Press Release: Hakeem Jeffries, House Democrats Release AI Bill of Rights",
-      "details": {
-        "slug": "press-release-hakeem-jeffries-house-democrats-release-ai-bil-1797829393",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-21T00:32:08.973727+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: States sue OpenAI, Google, Meta to stop high risk AI models",
-      "details": {
-        "slug": "states-sue-openai-google-meta-to-stop-high-risk-ai-models-1797813128",
         "model": "Deterministic Multi-Source Engine"
       }
     }
