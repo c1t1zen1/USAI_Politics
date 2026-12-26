@@ -2,6 +2,82 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-26T10:23:39.149521+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Van Hollen on Huang, economic risks from AI, his case to lead Democrats",
+      "details": {
+        "slug": "van-hollen-on-huang-economic-risks-from-ai-his-case-to-lead--1798280619",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T10:23:37.476362+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Senator Mike Rounds introduces S. 5894: Artificial Intelligence Security and Threat Information S...",
+      "details": {
+        "slug": "senator-mike-rounds-introduces-s-5894-artificial-intelligenc-1798280617",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T10:23:35.855255+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI-driven cyberattacks disrupt state unemployment systems; SSA cuts state data access",
+      "details": {
+        "slug": "ai-driven-cyberattacks-disrupt-state-unemployment-systems-ss-1798280615",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T10:23:29.607932+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Abbott departs as W.Va. chief information officer as state grapples with A.I., cyber-attacks",
+      "details": {
+        "slug": "abbott-departs-as-wva-chief-information-officer-as-state-gra-1798280609",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T10:23:27.865148+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: RI sources not AI-politics related",
+      "details": {
+        "state": "RI"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T10:23:26.223393+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "OK"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T10:23:24.669308+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "IN"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T10:23:23.021443+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "DE"
+      }
+    },
+    {
       "timestamp": "2026-12-26T09:40:02.632122+00:00",
       "status": "SUCCESS",
       "topic_id": "utah_ai_policy",
@@ -1878,85 +1954,6 @@
       "message": "Published dispatch: Pentagon Weighs $50 Billion AI Computing Budget Boost as Cloud Giants' Defense Orders Set to Follow",
       "details": {
         "slug": "pentagon-weighs-50-billion-ai-computing-budget-boost-as-clou-1797796423",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T19:53:43.115469+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_policy_az",
-      "message": "Published dispatch: Arizona congresswoman introduces AI oversight legislation",
-      "details": {
-        "slug": "arizona-congresswoman-introduces-ai-oversight-legislation-1797796423",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T19:53:42.472477+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_policy_wi",
-      "message": "Published dispatch: How Epic is helping draft legislation in its home state to oversee health AI pilots",
-      "details": {
-        "slug": "how-epic-is-helping-draft-legislation-in-its-home-state-to-o-1797796422",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T19:25:49.195556+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Senator Marsha Blackburn introduces S. 5927: AI Fair Use Clarification Act",
-      "details": {
-        "slug": "senator-marsha-blackburn-introduces-s-5927-ai-fair-use-clari-1797794749",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T19:25:47.608348+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Lawmakers must urgently protect healthcare data in the AI sandbox",
-      "details": {
-        "slug": "lawmakers-must-urgently-protect-healthcare-data-in-the-ai-sa-1797794747",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T19:25:45.967352+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: King bill seeks to hold AI developers liable if models used in cyberattacks",
-      "details": {
-        "slug": "king-bill-seeks-to-hold-ai-developers-liable-if-models-used--1797794745",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T19:25:44.186697+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: AL sources not AI-politics related",
-      "details": {
-        "state": "AL"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T19:25:42.576280+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Wisconsin Gov.-elect Crowley says regulating AI will be a top priority",
-      "details": {
-        "slug": "wisconsin-gov-elect-crowley-says-regulating-ai-will-be-a-top-1797794742",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T19:25:40.807299+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Maryland Declares State of Emergency Following AI-Driven Cyberattacks on State Systems",
-      "details": {
-        "slug": "maryland-declares-state-of-emergency-following-ai-driven-cyb-1797794740",
         "model": "Deterministic Multi-Source Engine"
       }
     }
