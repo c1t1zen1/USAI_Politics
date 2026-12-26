@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-26T10:23:39.140543+00:00",
+  "generated_at": "2026-12-26T16:10:58.433252+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1125,
+    "verified_sources_count": 1128,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-01458",
+      "slug": "city-of-bettendorf-officials-eyeing-uses-for-artificial-inte-1798301458",
+      "title": "City of Bettendorf officials eyeing uses for artificial intelligence",
+      "summary": "City of Bettendorf officials eyeing uses for artificial intelligence The Quad-City Times. Additional coverage confirmed by Modern Ghana.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_antitrust_market_power",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "City of Bettendorf officials eyeing uses for artificial intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmpGd3NiUEZvRFV6WDRqTmkwdWhjRHZxdHllM2FsdHNzNUt6YV8xeDRvRmRsSUdjdjE1azlIV3FJTFg2TVRjaHBvUUxPMjJqZEl5aUpFU1VqeGtPVnJtaUJ0ZlRmQllINTV0dW11Szh4T0NYZjFWczByeGFSZy10Nmk2bGlOZURGZXhpNVNfdldhanBHZGdDWEozS0tUNDRHTVE?oc=5",
+          "publisher": "The Quad-City Times"
+        },
+        {
+          "title": "How Artificial Intelligence Is Exposing The NPP's Political Falsehoods & Governance Failures",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQkEwakpWc1NlM1lodXVOMk9YVWRuWTdBR3BxdnBLQTF3UEJUVEdPSFZScXdNRWZhUWVIbUpXakZhVDlpZzA1TXdxWXQ0clRoLXQ5VWc3UTlld3YxZ2J4Vmp1OWtDVkxlMjJWa0hUc1g0SVdNMWhKejhyeHVVdGhpSnFnd2ZzMjgzZ0IyUEg2RFAyVURzcThsMjJB0gGYAUFVX3lxTE80T1NfY1owb3BuNEhDeHd4OFN0djlnLVVmSkEwc0dkSEExMHktZE0tWEVaWjhwWElnVEp6U0xQYlRMZnNFSklLVlpacFFtMzF4Zm1kQjlvZUVpVFNvYWpGRFRNcmJhU05QVUs0S2FTU2N4VWEwVUQxbGo3cllVMjZWalRBRElzUjF4YVkycW51UUNveEdCQ3lK?oc=5",
+          "publisher": "Modern Ghana"
+        },
+        {
+          "title": "AI's potential for good and bad seems endless. Who will control its development?",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOa2hsMkxiVjdpN0NORzZXN25Xa3E0cl9vVmNHSjFIcmlzbDcwUUdJLWNRM0FhbTZPemFqU2k1dGdHajJ4WU02TWIyY0lzLU1POU9qNTd5QTN6X2hPRXd4YVo1enBqX3hoc25WZlEteHVwdm4zaE03a0JseGgzU09nZERpTmY3eG5kQ0FfQ0dOWC11UldNOTloLVkwWTVyU0N1RkFOeWlnc2dzNVZvVGUxVjdMUGJ1dklrU2JhR0dwRXh6VnRleEx4d2NXc1lBM2FKMU43bEtoQ2Q2RzlPUDloeEg2MGZWNnFKV3VqSXdLNjhZYk9DTllCN0tic0JEZw?oc=5",
+          "publisher": "sharonherald.com"
+        },
+        {
+          "title": "Iran threatens to destroy US artificial intelligence centers if war resumes after Trump's chilling Christmas warning",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNempsSjZhWjdoU3NLNHZ3cWZPNm1yR1M3UUVmU1JzNm9ERUpVYU5mRlU4a2piZ1U1a0UtQ0czVWl3Vk1wYVhUNzdrQXpPUDAxRHVmbEs4Mi1SSjMzYmhCSEU3V1pmQ0paZ19wMFg2ejdEOTBpNExNUzlSUGtyUHBmbjF1YU9wYzE0VndhdDRwM0VLNFlsS1RyWEFjbW1IVTZZTGlWRDJxQ05FNmJWVE1iZFVUZ1pfTV9SQzdTS2ZEcw?oc=5",
+          "publisher": "Daily Mail"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Antitrust & Market Po"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-26T16:10:58.432932+00:00"
+    },
+    {
+      "id": "disp-2026-12-01457",
+      "slug": "top-medtech-ai-stories-of-2026-1798301457",
+      "title": "Top medtech AI stories of 2026",
+      "summary": "Top medtech AI stories of 2026 MedTech Dive. Additional coverage confirmed by Legal 500.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_healthcare_biopolitics",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Top medtech AI stories of 2026",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1abVJOZkJYb3hPLURLbDVxdTJHTWNrODJJTDJJREtvS1JSOHU1aEVjRHRMVDg2QmpnbC1GWkxwdWVYdm54bU5kWm9mbldBRzRCMEV5NkRXbTVtNU00ZUhvNTNtcXI4ZFFaTl9OYXNKUkNTOFQyRVNBaXh0bw?oc=5",
+          "publisher": "MedTech Dive"
+        },
+        {
+          "title": "Rethinking Device Regulation For The AI Era: Key Takeaways From The FDA–MDIC Regulatory Science Public Meeting",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNSEowUy1iY0hUWGJhdHV6RFNsOTgwNG84RzEyalJzZ0VwZWZTellhdnVJRjdJVzg1UUVPM29oUGtjZG1sNUV1VTY0YjY2dV9CbGtuZHN4QTdDYUVpV0hxTlFfTWRPREJKdzZ6aldnMFNGS3pXeHBvb2FiNm1yYTE5MWk4dnpqRFRweEFmMnVCOGgyOUhqYmJzblphaHpDaUdfVElkeGJTSUhDWmtCRmxvdzlqWk5nbEgtM1ZqQjItS2J0d1kxUVFMQXN6dkNrZlMwWVdrZjRNWmxERTFMX2RFQ0UzM3hPVGo0MnNuMFEtd1g2R2s5TnoxUzVwRlc2djJnV1hmOUVuZlZTWVFjcXNBY21GNHRPVlNiUGNUbHdYanFJTkk?oc=5",
+          "publisher": "Legal 500"
+        },
+        {
+          "title": "Reimagining Omnichannel Medical Affairs: Artificial Intelligence, Governance, and Selected US and EU Regulatory Perspectives",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMkJKUTl1Y2VqdTJzbTVHZWZHZXhkcXI1ZXhfTW9DUmh2MXNZRUxYdHNfMC15T0NTTkxPS1I1bExtOXk4cVFadWlWUkVUWV9ZRHIxSWplRklFQW16Z2oybFdSYldDdm94d1ROVmJmOFM3bklyUE5VVVk3dUEySDNFUDZ4MWsxSGFocmMwRklndXVnb3EteHZXVDlNQ2t0QnJhZ2pBdTBOenhtel9xOWxwdTNjcEduMGZPRW4tTWJ3N3ZhSkdjcGdneEx2Y09ybENLUi0yb0J1WnE3SVZubG9yR2dCM3EwbHA4Z1gydExRNkttQQ?oc=5",
+          "publisher": "Cureus"
+        },
+        {
+          "title": "New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, AI safety, healthcare, insurance",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVDN2aFZfRVVVNGFubzFuM0tjbW56aEFxRFc2UnZYWkx4OFJLZWc1NFhPRDM1bVdnRjNUSW12NHJYRHUtbkxxdTZkNi1ISkRBdGJRTlhITGl3RmVJZ0RYUlcyZVMwTVdVYmZmQi0xdG44dllDY3daUnRQUDRQZWhBdU96V2g2b3dZamlpSm1NWVF3UEU3TUxvZklwWk5wYjNlcWUxT1RVenloMFQ1bjB6RUlySHZ3S0ZaQm5vc2N5M1p3ZngzWThFWEIxUk1sZkdpaWZ6ZXNZcVh1N2pJR2xCZHBYSE1kQUJTU1pIa2h6Q2IteTTSAfgBQVVfeXFMTjBwSGdPZ0N0M1AtS2VzbVI5MHhmQVdKR2Q1UG94Y1lpMU1KYVJQTmVrbjJlWXRNSTRxZGpXTE9YOXA2enJqMFZHaFh1TF8zSHVEVTJRY3ZjYWV0SnlJNmpDR3A4VXQtUHVIS0FGdmQ1S2pzUEtqTy1WRUozOXlMbWxGX3ZzRzA5VFcyMTdROWI1SmZzLTNIMFRPWUNZRlpWZTVXZktfSTVxb0Y5d2d0ZHN2M01IWHhOSmJCYm1rMm1ibjdZRDdoNUZXUGFQdzB4QURfRVE2NnotSmJuclozSmJVcUh0VDJ0YW1wWERPT2VzU250bWRqWW0?oc=5",
+          "publisher": "ABC7 Chicago"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Healthcare Policy & B"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-26T16:10:57.202143+00:00"
+    },
+    {
+      "id": "disp-2026-12-01456",
+      "slug": "how-artificial-intelligence-is-exposing-the-npps-political-f-1798301456",
+      "title": "How Artificial Intelligence Is Exposing The NPP's Political Falsehoods & Governance Failures",
+      "summary": "How Artificial Intelligence Is Exposing The NPP's Political Falsehoods & Governance Failures Modern Ghana. Additional coverage confirmed by The Quad-City Times.",
+      "implications": "Directly impacts Tennessee regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "TN",
+      "topic_family": "tennessee_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "How Artificial Intelligence Is Exposing The NPP's Political Falsehoods & Governance Failures",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQkEwakpWc1NlM1lodXVOMk9YVWRuWTdBR3BxdnBLQTF3UEJUVEdPSFZScXdNRWZhUWVIbUpXakZhVDlpZzA1TXdxWXQ0clRoLXQ5VWc3UTlld3YxZ2J4Vmp1OWtDVkxlMjJWa0hUc1g0SVdNMWhKejhyeHVVdGhpSnFnd2ZzMjgzZ0IyUEg2RFAyVURzcThsMjJB0gGYAUFVX3lxTE80T1NfY1owb3BuNEhDeHd4OFN0djlnLVVmSkEwc0dkSEExMHktZE0tWEVaWjhwWElnVEp6U0xQYlRMZnNFSklLVlpacFFtMzF4Zm1kQjlvZUVpVFNvYWpGRFRNcmJhU05QVUs0S2FTU2N4VWEwVUQxbGo3cllVMjZWalRBRElzUjF4YVkycW51UUNveEdCQ3lK?oc=5",
+          "publisher": "Modern Ghana"
+        },
+        {
+          "title": "City of Bettendorf officials eyeing uses for artificial intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMmpGd3NiUEZvRFV6WDRqTmkwdWhjRHZxdHllM2FsdHNzNUt6YV8xeDRvRmRsSUdjdjE1azlIV3FJTFg2TVRjaHBvUUxPMjJqZEl5aUpFU1VqeGtPVnJtaUJ0ZlRmQllINTV0dW11Szh4T0NYZjFWczByeGFSZy10Nmk2bGlOZURGZXhpNVNfdldhanBHZGdDWEozS0tUNDRHTVE?oc=5",
+          "publisher": "The Quad-City Times"
+        },
+        {
+          "title": "AI's potential for good and bad seems endless. Who will control its development?",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOa2hsMkxiVjdpN0NORzZXN25Xa3E0cl9vVmNHSjFIcmlzbDcwUUdJLWNRM0FhbTZPemFqU2k1dGdHajJ4WU02TWIyY0lzLU1POU9qNTd5QTN6X2hPRXd4YVo1enBqX3hoc25WZlEteHVwdm4zaE03a0JseGgzU09nZERpTmY3eG5kQ0FfQ0dOWC11UldNOTloLVkwWTVyU0N1RkFOeWlnc2dzNVZvVGUxVjdMUGJ1dklrU2JhR0dwRXh6VnRleEx4d2NXc1lBM2FKMU43bEtoQ2Q2RzlPUDloeEg2MGZWNnFKV3VqSXdLNjhZYk9DTllCN0tic0JEZw?oc=5",
+          "publisher": "sharonherald.com"
+        },
+        {
+          "title": "Iran threatens to destroy US artificial intelligence centers if war resumes after Trump's chilling Christmas warning",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNempsSjZhWjdoU3NLNHZ3cWZPNm1yR1M3UUVmU1JzNm9ERUpVYU5mRlU4a2piZ1U1a0UtQ0czVWl3Vk1wYVhUNzdrQXpPUDAxRHVmbEs4Mi1SSjMzYmhCSEU3V1pmQ0paZ19wMFg2ejdEOTBpNExNUzlSUGtyUHBmbjF1YU9wYzE0VndhdDRwM0VLNFlsS1RyWEFjbW1IVTZZTGlWRDJxQ05FNmJWVE1iZFVUZ1pfTV9SQzdTS2ZEcw?oc=5",
+          "publisher": "Daily Mail"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Tennessee",
+        "Tennessee ELVIS Act & Me"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-26T16:10:56.604874+00:00"
+    },
     {
       "id": "disp-2026-12-80619",
       "slug": "van-hollen-on-huang-economic-risks-from-ai-his-case-to-lead--1798280619",
@@ -12176,117 +12302,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-10T07:41:26.555506+00:00"
-    },
-    {
-      "id": "disp-2026-12-88483",
-      "slug": "hawley-bill-would-pause-new-ai-data-centers-for-one-year-pen-1796888483",
-      "title": "Hawley bill would pause new AI data centers for one year pending guardrails",
-      "summary": "Hawley bill would pause new AI data centers for one year pending guardrails Washington Examiner. Additional coverage confirmed by Wisevoter.",
-      "implications": "Directly impacts Alabama regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "AL",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Hawley bill would pause new AI data centers for one year pending guardrails",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR0ZNMExHRE9NcHhkaUxhZUtBcVRwMzJvaDUzS1d0Zy1jeFJJVjhNbHZqcmhtVF85RU1qX0JHU0t2ejZRTVVEdkE5VFZSQ3dieGsxNzVfTUh6aE05cmVtT0NpbVlVTWljU1Y3U2JldlRkcm9ySWtPVGRNNVdmTXhEU1RjRE9nQUNiNVdyZkl3U0hCTjJHZkwyYlNZSUpXcWpVb3ZDSk1vM193c0U?oc=5",
-          "publisher": "Washington Examiner"
-        },
-        {
-          "title": "Figures to Speak at Hearing on Tuskegee Airmen Memorial",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc1ZTTGhwQUkwYk1WSmJGTy0yNXdxUml5OUVmMHBTVkJRTl9lclpvbnVFXzhJRXN2Z1NkV1ZXcXQycVlGVTI4Z2ZqcmdsX1MybGlDb2tpWEp3NENCMnRDX2dIcE0wNFE3MVFoX0VfZEJEb1JkYzVGM3llSXp0S0lyZmZrTC1KOUVTLXc?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "Ledbetter names Mike Shaw chair of new House tech committee",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNWRIeF9RUVRoOVBMbGhtT3FacVFYc2wxZ19uODB1MkNaZm45RjJ0MVMxdUdzbXVXcjg3STFFcGJnMnhwM1N1eERMSUdFb0JveEJKb3dnQUxvN0M4cnBLLXJndkc0QVI0aENsM1laQm9HekpwOC1DTUZ0YzBSMENEag?oc=5",
-          "publisher": "Alabama Political Reporter"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Alabama",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-10T07:41:23.361034+00:00"
-    },
-    {
-      "id": "disp-2026-12-71346",
-      "slug": "assembly-democrats-kill-goat-committee-add-climate-and-ai-co-1796871346",
-      "title": "Assembly Democrats Kill GOAT Committee, Add Climate and AI Committees",
-      "summary": "Assembly Democrats Kill GOAT Committee, Add Climate and AI Committees Wisconsin Right Now. Additional coverage confirmed by Urban Milwaukee.",
-      "implications": "Directly impacts Wisconsin regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "WI",
-      "topic_family": "state_policy_wi",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Assembly Democrats Kill GOAT Committee, Add Climate and AI Committees",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hNHJwbmVMeFRuYVI2ZVI0V3JMOE5fT0tXaUxzWFpLNjJjWERsV2pjMm9pSjhndWVNZVJhQnc5RjltZmJrSlNRd0FzOVNDWXpWWm1KQmdQZWd5WjQ2dXpiOW9hX09jZTdsUklZajZ6VXVCRjIwVDA1bWo2Ukk1Zw?oc=5",
-          "publisher": "Wisconsin Right Now"
-        },
-        {
-          "title": "New Democratic Leadership Eyes Wisconsin Data Center Regulations",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGxad3c0RVJZTEc4aWx1cjlQYVFSZDFaNE5yODJWeXpQSVYwMEZkYi14aVozZTIwS3JYNlMxVGFfb0o4RTNyT3ZWY19sZG42SF9jbXp1Rkw1YmdZYTFod3RpZFY0YlZqc3BKRXhBOVlwc2EwSmFyaWFscFFqRTZ2OTBMVVlMUXpsRnk2bFZqbTh5SlYzMGZEVmd1cHlidEZNcGhGUEVn?oc=5",
-          "publisher": "Urban Milwaukee"
-        },
-        {
-          "title": "Democrats Win Wisconsin Trifecta as Data Center Secrecy Draws Scrutiny",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTzZ0Y2I2RDBPVG4yNjFMVWxIYUk3WC1oT1J4aTdtcXhqaFpVbHM0T05hLUdmME0yem85c0RINFdkLW00d3hkazlXOVVHY1dNd0tJQmR2R21UUkZHcDFDaXNmSnFqYnNWZ3hucnlkWHhqa1N2Q2lwUWNXTDI3S1owRFVTdnZNNjlienRYbFBhOXNVa2ExU2c?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "NAACP Wisconsin chapters call for data center regulations",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSzlidW53bmE2bkNnMzJDZTI5aG5vOXJBREZjTXM2TlNRakFQNlBaU3I0RW1MWU1Rb0xQQlVqbDFNaDRPQ2VsZlZCZzluMTNTNmJnN3ZZM2FLZDRpeF9rUWxOb2Y2am52RnhyT1VmZlBSNzhDQlJrRnNLeHpXMVZTODFwUi1kSGE4eDFUWElLaVpQNWF3TklrekhkQktmQ1Rlbzd3?oc=5",
-          "publisher": "Spectrum News"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Wisconsin",
-        "State Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-10T02:55:46.533872+00:00"
-    },
-    {
-      "id": "disp-2026-12-71345",
-      "slug": "slotkin-calls-for-nationwide-pause-on-data-centers-and-advan-1796871345",
-      "title": "Slotkin calls for nationwide pause on data centers and advanced AI development",
-      "summary": "Slotkin calls for nationwide pause on data centers and advanced AI development Crain's Detroit Business. Additional coverage confirmed by Center for American Progress.",
-      "implications": "Directly impacts Michigan regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "MI",
-      "topic_family": "state_policy_mi",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Slotkin calls for nationwide pause on data centers and advanced AI development",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWEF4OV9EVjh3Q1NtbjRvamptbjBLaFgwZldPV3dibmIzX3MxQjYwamV1MS1yVnY2QnQ0QnRjUTJ0a3pLYThoc3pPQ3pQeUt3N3RsM2ZnNk91dDJ0eF9kREk3VU5IMUZ6QzhDY01wTmZtS2EydjZBcHVWZkJWNjc3bzVhOUt5MWN3RGhuYUFzWUdNTHJVU0pTWlI0NG0?oc=5",
-          "publisher": "Crain's Detroit Business"
-        },
-        {
-          "title": "State and Local Policymakers Should Raise Standards and Build Power for Workers",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcEozLTR3Rlh2ZFRzSmJFcVRJUmJjOEJ6cWlsNkxmQnJGVTFZQ2EyUUtneGNOUHlEQUxVMXhsMno4a0tvSGpfNGNSVFlwdV8zVDQ4SDdZS2NNbl9qeFR2VnNfOTJFems5dVpMMEozcHJIWVo5dVhkem53MUxHUjhUaFVMZVhMM2xUMHpZY2JXT2EwWThwZ3M2M0tLTWZkUjlFRWg0RGJvNGViT19PZ25NeTFOSjNNVV9LRXFuQWdB?oc=5",
-          "publisher": "Center for American Progress"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Michigan",
-        "State Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-10T02:55:45.917546+00:00"
     }
   ]
 }

@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-26T16:10:58.468369+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_antitrust_market_power",
+      "message": "Published dispatch: City of Bettendorf officials eyeing uses for artificial intelligence",
+      "details": {
+        "slug": "city-of-bettendorf-officials-eyeing-uses-for-artificial-inte-1798301458",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T16:10:57.223657+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_healthcare_biopolitics",
+      "message": "Published dispatch: Top medtech AI stories of 2026",
+      "details": {
+        "slug": "top-medtech-ai-stories-of-2026-1798301457",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T16:10:56.627069+00:00",
+      "status": "SUCCESS",
+      "topic_id": "tennessee_ai_politics",
+      "message": "Published dispatch: How Artificial Intelligence Is Exposing The NPP's Political Falsehoods & Governance Failures",
+      "details": {
+        "slug": "how-artificial-intelligence-is-exposing-the-npps-political-f-1798301456",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-26T10:23:39.149521+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1924,36 +1954,6 @@
       "message": "Published dispatch: The evolving politics of AI",
       "details": {
         "slug": "the-evolving-politics-of-ai-1797808655",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T23:17:34.536219+00:00",
-      "status": "SUCCESS",
-      "topic_id": "voter_targeting_llms",
-      "message": "Published dispatch: Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-      "details": {
-        "slug": "congress-rushes-to-tighten-ai-export-controls-in-aftermath-o-1797808654",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T23:17:32.784052+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_ags_antitrust_ai",
-      "message": "Published dispatch: NJ attorney general secures privacy, AI safety protections in Character.​AI bankruptcy sale",
-      "details": {
-        "slug": "nj-attorney-general-secures-privacy-ai-safety-protections-in-1797808652",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T19:53:43.689731+00:00",
-      "status": "SUCCESS",
-      "topic_id": "defense_pentagon_ai",
-      "message": "Published dispatch: Pentagon Weighs $50 Billion AI Computing Budget Boost as Cloud Giants' Defense Orders Set to Follow",
-      "details": {
-        "slug": "pentagon-weighs-50-billion-ai-computing-budget-boost-as-clou-1797796423",
         "model": "Deterministic Multi-Source Engine"
       }
     }
