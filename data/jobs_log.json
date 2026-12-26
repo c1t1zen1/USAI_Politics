@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-26T09:40:02.632122+00:00",
+      "status": "SUCCESS",
+      "topic_id": "utah_ai_policy",
+      "message": "Published dispatch: Parents would never say this to kids. AI chatbots did",
+      "details": {
+        "slug": "parents-would-never-say-this-to-kids-ai-chatbots-did-1798278002",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T09:40:02.012867+00:00",
+      "status": "SUCCESS",
+      "topic_id": "maryland_ai_politics",
+      "message": "Published dispatch: Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities",
+      "details": {
+        "slug": "wyoming-links-weekend-cyberattack-to-ai-assisted-exploitatio-1798278001",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T09:40:00.958730+00:00",
+      "status": "SUCCESS",
+      "topic_id": "washington_ai_politics",
+      "message": "Published dispatch: Altman calls for federal AI regulator that could cap model intelligence",
+      "details": {
+        "slug": "altman-calls-for-federal-ai-regulator-that-could-cap-model-i-1798278000",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-26T02:51:15.636400+00:00",
       "status": "SUCCESS",
       "topic_id": "illinois_ai_politics",
@@ -1927,35 +1957,6 @@
       "message": "Published dispatch: Maryland Declares State of Emergency Following AI-Driven Cyberattacks on State Systems",
       "details": {
         "slug": "maryland-declares-state-of-emergency-following-ai-driven-cyb-1797794740",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T19:25:36.185884+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
-      "details": {
-        "slug": "senate-passes-sweeping-ai-chip-export-controls-house-vote-ne-1797794736",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T19:25:34.516162+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: NV sources not AI-politics related",
-      "details": {
-        "state": "NV"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T16:01:55.637853+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_policy_mi",
-      "message": "Published dispatch: Congress Is Poised to Take the Lead on AI Regulation in 2027",
-      "details": {
-        "slug": "congress-is-poised-to-take-the-lead-on-ai-regulation-in-2027-1797782515",
         "model": "Deterministic Multi-Source Engine"
       }
     }
