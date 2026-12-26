@@ -2,6 +2,33 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-26T02:51:15.636400+00:00",
+      "status": "SUCCESS",
+      "topic_id": "illinois_ai_politics",
+      "message": "Published dispatch: New Illinois laws 2027: AI accountability, junk fee bans, price-gouging protection and more laws ...",
+      "details": {
+        "slug": "new-illinois-laws-2027-ai-accountability-junk-fee-bans-price-1798253475",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T02:51:15.065059+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "federal_procurement_gov",
+      "message": "Sources not AI-politics related",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-26T02:51:14.598930+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_nato_defense_ai_doctrine",
+      "message": "Published dispatch: Texas Sen. Angela Paxton wants ban on AI marriage as OpenAI bots stage wedding",
+      "details": {
+        "slug": "texas-sen-angela-paxton-wants-ban-on-ai-marriage-as-openai-b-1798253474",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-26T01:25:23.469107+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1929,36 +1956,6 @@
       "message": "Published dispatch: Congress Is Poised to Take the Lead on AI Regulation in 2027",
       "details": {
         "slug": "congress-is-poised-to-take-the-lead-on-ai-regulation-in-2027-1797782515",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T16:01:55.060902+00:00",
-      "status": "SUCCESS",
-      "topic_id": "data_center_energy_politics",
-      "message": "Published dispatch: Data Center Moratoriums (2026) — Which States Are Restricting Data Centers?",
-      "details": {
-        "slug": "data-center-moratoriums-2026-which-states-are-restricting-da-1797782515",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T16:01:54.490576+00:00",
-      "status": "SUCCESS",
-      "topic_id": "super_pacs_tech_lobbying",
-      "message": "Published dispatch: Anthropic employees donated more than $1.1M to Congress — including most senators who pressed Nvi...",
-      "details": {
-        "slug": "anthropic-employees-donated-more-than-11m-to-congress-includ-1797782514",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T12:41:47.732107+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Illinois’ nation-leading AI regulations take effect Jan. 1",
-      "details": {
-        "slug": "illinois-nation-leading-ai-regulations-take-effect-jan-1-1797770507",
         "model": "Deterministic Multi-Source Engine"
       }
     }

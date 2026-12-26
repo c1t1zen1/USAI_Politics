@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-26T01:25:23.459913+00:00",
+  "generated_at": "2026-12-26T02:51:15.620507+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1123,
@@ -63,6 +63,90 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-53475",
+      "slug": "new-illinois-laws-2027-ai-accountability-junk-fee-bans-price-1798253475",
+      "title": "New Illinois laws 2027: AI accountability, junk fee bans, price-gouging protection and more laws ...",
+      "summary": "New Illinois laws 2027: AI accountability, junk fee bans, price-gouging protection and more laws starting Jan. 1 CBS News. Additional coverage confirmed by Southern Illinoisan.",
+      "implications": "Directly impacts Illinois regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "IL",
+      "topic_family": "illinois_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "New Illinois laws 2027: AI accountability, junk fee bans, price-gouging protection and more laws starting Jan. 1",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbU1VcjMyRnAxcGxKejBranl4RjRFdWdMOS1DZ01zMjVDOUFjQjA2bG80RzhPb2F5Y3FzLURMdW1DeDdCN0JtTGVkamJKZ1FnRzllWFgtSGlpZm5CcENENEwxUHAyRFlOQkxuMTF5MnZjTFZuMk85bS1iZFZPMmp4ZjZkd3Y3X1Q1emtLX0pCYmMza1RS?oc=5",
+          "publisher": "CBS News"
+        },
+        {
+          "title": "AI regulations, consumer measures among new 2027 laws",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTDJYeTJjSlZsRTRrWXQ3eFBLZ3dhZDBjQVJCUTJ1MXBQUjlSaFFTd2w1TjRUaGpiUTFtOTZQbkVROV9uVHFJSTl6eHBrUjZZRmhKMndFZkJNQW5fYzhsSHVMTDlobk94MjZTaWIxeFY4c1Z5dElwa0lwdnF1Q3ZsMnFGTXUxbWxJTEJ2Xzc5NjNLRkxjZ0c0Z0xBWFJJTVExeTNMS3NVN1F4Nk1aUDFKY3dVQlUtb25STjk3Wld0ODVJcUU0V09qX2VKaw?oc=5",
+          "publisher": "Southern Illinoisan"
+        },
+        {
+          "title": "IDHR Proposes Rules on Employer Use of AI",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPenNJaXNFMU1RVWV1WV91U1dUWTZzQjgwRHlFaE5NNjlELW85OVI1UmNQMlM4bHhUOEIxZzNXenA3RXFTWWRFdFNRTEVTOUw0Q2FsaUdjWXBSdHNVbkRjbkxXQmN3YTQ4enpPSEhJT0ZhNEFRaXhodlBPc0RZR1ZEUUtXU1hZMzlJ?oc=5",
+          "publisher": "JD Supra"
+        },
+        {
+          "title": "AI Guardrails, E-Bike Restrictions and ‘Junk Fee’ Bans Among Illinois’ New Laws for 2027",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmZTSTg4NTVyWTFiMjh3OE1pNmFCY2lyOUtkWnRZTkhHLWRZSmpFR1ViN0JvZUhjYV82RmhRUkRHcnVJaUE5c003MUhnNmktU2tRTGtXcGpyWTd2YzdPSW44X0U0YmtvTGExUlZMSGRjQ1JiWlNYd05hdUsxbHhjX1RBaEMwcTRrWjJJSFE5ZmlJVFQ3eS1kb015QWZpbVZrRGhnbGJ1bzlqeHVLQ0pCSFRKMA?oc=5",
+          "publisher": "WTTW News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Illinois",
+        "Illinois AI Law & Chicag"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-26T02:51:15.620205+00:00"
+    },
+    {
+      "id": "disp-2026-12-53474",
+      "slug": "texas-sen-angela-paxton-wants-ban-on-ai-marriage-as-openai-b-1798253474",
+      "title": "Texas Sen. Angela Paxton wants ban on AI marriage as OpenAI bots stage wedding",
+      "summary": "Texas Sen. Angela Paxton wants ban on AI marriage as OpenAI bots stage wedding San Antonio Express-News. Additional coverage confirmed by The Jerusalem Post.",
+      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "topic_family": "global_nato_defense_ai_doctrine",
+      "category": "global",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Texas Sen. Angela Paxton wants ban on AI marriage as OpenAI bots stage wedding",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSmlhbFV5TWZIOGFlZ1hFbm9nZTg5UmtSbmVhaUMxaHJBYzRudjkzNV9ETkJyOGJlMnUwSDV4ckFrR3RhQW51c0lVWmViUkZkczRMSjhTV1JPQ2ZlSWZlaTdDdnFDVTlpS3dXekJabS13ZElTVmxmMDhIUmRYVWtVdzBYeEhoUm8xZ1NYdWZwN21vTmNHUHdtZEkzeXJZeGZH?oc=5",
+          "publisher": "San Antonio Express-News"
+        },
+        {
+          "title": "'AI will outsmart humans the way we outsmart dogs,' Bennett warns, citing Claude blackmail test",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTQ19YcGkxRDgyQUdtUlpIRTF4bXZucHEwSEZmZ2Mza1dPMTJBRVkxb1BxTHZseXdGM1k4N1U1RWRhRGdNcUNickgzb3pFVDRKRjlKZzgwcXZZUGJ3WWlxVFlHZmpVQ085X2l1bmtxLXFzcjlTSm1ydXZuaw?oc=5",
+          "publisher": "The Jerusalem Post"
+        },
+        {
+          "title": "Armenia Expands AI Education and University Research through New Investment Programs",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeDlSbmtaYmNzWWsyclZaa3BkUWc0NXdnbTVMM0VzTURpUjRDem43QUtSY3l1UXA1TEVCT21LaG1VTHVRNXIzZVBHeVhqbFAyTFJLeVhLMmlFRFJqdElGVnhIQUg5MElObkJKZ2ozOU04bTY5WUZkazNUVWdrdFYxWldjWUFBaVhVSkxtOGZGRVlONG9LeVhwX0duMlNoaEZaQzh1NG5IYnBOVGhaNWc?oc=5",
+          "publisher": "Georgia Today"
+        },
+        {
+          "title": "Stephanie Ruhle on the impact of AI in 2026",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPendFQURyUnVuU095b0hxTTNHOWQ4UElzVjNaalgzZkVoVTcyLTV4cTJsenIta2lZem1XQXYxbGdNR0FkLS1Qamt6ejNJdHNQMW5pZUtKZHI5X0IyTW9nRzdsOWxRa05QczM4STRiZVdZSVBwV2x3NkF2TVVsWDRCRjRSbkVJS2MybDlMX09zc2xWSkFxMVl1WDVVdldZLVFzSDRVWmxB?oc=5",
+          "publisher": "MS NOW"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Global",
+        "NATO & Global Autonomous"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-26T02:51:14.582026+00:00"
+    },
     {
       "id": "disp-2026-12-48323",
       "slug": "voters-outline-their-hopes-and-fears-about-ai-in-new-focus-g-1798248323",
@@ -12193,90 +12277,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-09T16:54:44.057026+00:00"
-    },
-    {
-      "id": "disp-2026-12-14545",
-      "slug": "the-ai-industry-is-using-aipacs-playbook-to-court-democrats-1796814545",
-      "title": "The AI Industry Is Using AIPAC’s Playbook To Court Democrats",
-      "summary": "The AI Industry Is Using AIPAC’s Playbook To Court Democrats The Lever. Additional coverage confirmed by Breitbart News.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "super_pacs_tech_lobbying",
-      "category": "campaigns",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "The AI Industry Is Using AIPAC’s Playbook To Court Democrats",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HR2xPY21RYW5lbU9aOGEyX2xhWU5Ta01wY2RNVkk1NXlNd1hpOTZHWURQY1ZlcG1WY1NGWWY4dE5nQWhXUmcwUGZHUGJrNndqUWh5QUJHSWt5ckN0OWJlRGQ4d0FnSG9qS2VDeFhDU1k?oc=5",
-          "publisher": "The Lever"
-        },
-        {
-          "title": "19 of 23 Senators Who Questioned Huang Have Received Money from Anthropic",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUhiczNSS0h3ZGYwa0tpSzdfX1A4UFNuc0JBc1JLMS01NTVYMGh3bnQ1UXdPOGpva1NncTh1T0VIbzlVc1FlNm83WkxQZGpUN01XVU1KREp5dnpQLWlrLVVreGp0Vnc1QVd0LWIxaE9WZ1F0TmcwM3Z1RVdPVlRMYjlyUmxrSGJMb3VRYVBDZ0hKUlBFVHRzeUdpeWxfRjRsenoxVnpjcWUtRFVIS0NzSmVSZi1xeUNOdVBtbQ?oc=5",
-          "publisher": "Breitbart News"
-        },
-        {
-          "title": "AI defense startups, chasing Pentagon deals, surge lobbying 60%",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejZfYVF5TzlmcFFxekZaalVwcHJ0aFpkbG5kc0hIbk52QXM3SG1PLXcxakd6dVF6UmhMcS1jUUczcHl4SV9NTFowRzdkTXY3OHpTYXZ6STRtYjBhMmRWMVJ0czlvb01FVVIwbmd2S285Zm1rWkhLNlIzV3hGUkFncnFrc3BXSl8wQkVYdXQwQXBwc0NrdENlYklRZ21jZ2RRVXJMajA2T0lZVDRJYWNXSnFOS24?oc=5",
-          "publisher": "OpenSecrets"
-        },
-        {
-          "title": "Lobbying coalition behind permitting bill stretches far beyond the energy sector",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWjhaSjZmdV90SzAwblN4OTdKaFhFVWxTaVNqamR2MXRUQ0VTaVVkZXB3S2tYSTlMVTY1M3RjTkd4ZThCV0FJZU50UFlrNWRRamY4QUlVbklsWG9FMEdxY0JOVzM4R0s2NHQ4WG5jMUlGWV8zeUVPZmdHZ1BqenJfQTBzVlFqSVVkZjNPWVVOSWd0akxQVnI0bFp3LW5wTFNPbWJPSlVPY1FjSllscEd5RDZnVG9vLTkzcEJzNHZ3?oc=5",
-          "publisher": "Arkansas Advocate"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "Tech Super PACs & AI Lob"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-09T11:09:05.596366+00:00"
-    },
-    {
-      "id": "disp-2026-12-14545",
-      "slug": "prohens-wants-to-extend-artificial-intelligence-to-all-of-th-1796814545",
-      "title": "Prohens wants to extend artificial intelligence to all of the Govern’s conselleries",
-      "summary": "Prohens wants to extend artificial intelligence to all of the Govern’s conselleries Demócrata. Additional coverage confirmed by WSJ.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "fec_political_ads",
-      "category": "campaigns",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Prohens wants to extend artificial intelligence to all of the Govern’s conselleries",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS1NGTkFxT1AyUlNqY2VpdkpSLUxuM0Q3Um5Ua1FSNlJacVlrOTN5VkZSLTNtdjZGNzJYa3U3Tk1vZFVsczVYVmM1ejNLLUlFZU5KUGZTREgteWZ4dTktMFQ2OC1jdUM1Y3czZlhNclJhZURzTUpkeDNjeF9WbUlMVE5CbFRUZVZ6NTUwVW9Sa1RDbUZxdUVfcUk3QWFLN2lwY20zbGNWc19lSkg4Q3VUd0Q2OFVrM3B3Mkc4MllwYmdESEpB0gHKAUFVX3lxTE1vWWZnb3lxcW0wdjVJY3Z0N0ZhOU5MU1hYamRYSmlqLVVaNWZVRVFyMV9NTlNWQy1nSThseHp4ZEZYTzFyOVowbzhJV0p6azVxN3gydEpDbnFmbTltUVZ3cFk2ZFBLZ3lTOWhxRWlfYmdzSWZqUzBrbFZsUk5HQ2drWXlyc0lCX1lOTGkwMzY4R3g3bEhpRTIyMTFrLW01bTd5aUhDb1d4SmJYMzJSUWdXVnRmMGowVmVtSHFJeHBVQjhUb3dnWUEzanc?oc=5",
-          "publisher": "Demócrata"
-        },
-        {
-          "title": "Exclusive | Elizabeth Warren’s Next Target: AI Companies",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORXBSTEFrbHFLai1fSlNmTGt5aU9IcWc5T01rSGZDNnNyVmtWZVU2MG5JTExObWxFS2dlUGdWUUp0ajJ6QloxYnQ5azJyelBFT2dXYnJKN0g1X191c19JSGYxTzJncmtjOV80eGc3VHRTWjliYWtkb25wMDRvZ1J3b1k0TjB0TW1XaUhCN0pXaHE?oc=5",
-          "publisher": "WSJ"
-        },
-        {
-          "title": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY3FTUmtsR2NuTElkSEtULVZ6MW1xTzVUNV8zQ3B2Zy1KOHNMZjl2WjNFeU5va1ItV19Hcm5rd0NDaDU0cEhtR3BYSFl0Y0VKTGxHWkZMcXl1ZTRvdmFqRnVXTDBiYndzMjBGR1ZoMWE0NEpKV1I5YWdfSGU1M1hnd1A3S2pUaGFDWHBHQWpPSkJBd2pDWXJPN29QSGhqNzFsbXV6UGlPMXNMUnBieXZyQzdZSFA1TnBORlJzaWZVS2czaDV2SjVzbHNFcjdrTUVrOVM5cTMyMk5zWXVhMExiaVFMWEkwMnN6Y0dF?oc=5",
-          "publisher": "Delawareonline.com"
-        },
-        {
-          "title": "Hundreds of parliamentary speeches likely written with AI, analysis finds",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSXI4cDdkcTFRQkVhc3RKTjd4VmVuZlBXODF4UUVkTlFRY3l2MGRHMmJhVEVsakVCTzl0NVhPR2JySlg1UlJlUnp2cDMzMU9SajFPelh2ZEd6d1cycU0tNF9oRlN6NHVZZU1nMENFWjIwalc2VWNpLTJoajhMbTA1dm04Skh6Q1dvbFhjaENhUHdmcEk?oc=5",
-          "publisher": "CBC"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "FEC & Campaign Finance A"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-09T11:09:05.121033+00:00"
     }
   ]
 }
