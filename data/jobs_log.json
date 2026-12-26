@@ -2,6 +2,83 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-26T22:09:28.701707+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Texas state Sen. Angela Paxton seeks to bar AI from marriage, leadership",
+      "details": {
+        "slug": "texas-state-sen-angela-paxton-seeks-to-bar-ai-from-marriage--1798322968",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T22:09:27.029683+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: A coalition of labor, environmental, and civil rights groups plans to ask presidential candidates...",
+      "details": {
+        "slug": "a-coalition-of-labor-environmental-and-civil-rights-groups-p-1798322967",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T22:09:25.369407+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: New Georgia laws in 2027 target ambulance bills, HOA oversight and artificial intelligence",
+      "details": {
+        "slug": "new-georgia-laws-in-2027-target-ambulance-bills-hoa-oversigh-1798322965",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T22:09:23.714089+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: [Global Focus] Preparing Society for AI's Potential Threat to Humanity",
+      "details": {
+        "slug": "global-focus-preparing-society-for-ais-potential-threat-to-h-1798322963",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T22:09:20.625530+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: RI sources not AI-politics related",
+      "details": {
+        "state": "RI"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T22:09:18.938752+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "OK"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T22:09:17.161249+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "IN"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T22:09:15.558820+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Delaware is puzzling over rules for AI autonomous corporations",
+      "details": {
+        "slug": "delaware-is-puzzling-over-rules-for-ai-autonomous-corporatio-1798322955",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-26T20:43:35.325300+00:00",
       "status": "SUCCESS",
       "topic_id": "social_media_algorithm_politics",
@@ -1871,85 +1948,6 @@
       "message": "Published dispatch: Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case",
       "details": {
         "slug": "four-states-sue-anthropic-openai-and-others-to-halt-high-ris-1797850584",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-21T10:56:22.298355+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: US at risk of crippling AI attacks, congressional panel told",
-      "details": {
-        "slug": "us-at-risk-of-crippling-ai-attacks-congressional-panel-told-1797850582",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-21T10:56:20.628122+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Chips export controls get Senate nod",
-      "details": {
-        "slug": "chips-export-controls-get-senate-nod-1797850580",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-21T10:56:18.969410+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Americans See AI as Personal Gain but Societal Risk",
-      "details": {
-        "slug": "americans-see-ai-as-personal-gain-but-societal-risk-1797850578",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-21T10:56:17.338869+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: In the news today: Frankie Valli dead at 92, cyber warnings, AI phone scams",
-      "details": {
-        "slug": "in-the-news-today-frankie-valli-dead-at-92-cyber-warnings-ai-1797850577",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-21T10:56:15.631126+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
-      "details": {
-        "slug": "many-americans-balk-at-ai-in-a-new-poll-timothe-chalamet-is--1797850575",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-21T10:56:13.985864+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: ID sources not AI-politics related",
-      "details": {
-        "state": "ID"
-      }
-    },
-    {
-      "timestamp": "2026-12-21T10:56:12.408405+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Millions bet on South Dakota election contests in 2026 through prediction markets",
-      "details": {
-        "slug": "millions-bet-on-south-dakota-election-contests-in-2026-throu-1797850572",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-21T05:03:16.217899+00:00",
-      "status": "SUCCESS",
-      "topic_id": "florida_ai_legislation",
-      "message": "Published dispatch: Business demands answers on cheap Chinese AI models",
-      "details": {
-        "slug": "business-demands-answers-on-cheap-chinese-ai-models-1797829396",
         "model": "Deterministic Multi-Source Engine"
       }
     }
