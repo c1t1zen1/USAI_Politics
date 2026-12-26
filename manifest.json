@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-26T02:51:15.620507+00:00",
+  "generated_at": "2026-12-26T09:40:02.615599+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1123,
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-78002",
+      "slug": "parents-would-never-say-this-to-kids-ai-chatbots-did-1798278002",
+      "title": "Parents would never say this to kids. AI chatbots did",
+      "summary": "Parents would never say this to kids. AI chatbots did KSL. Additional coverage confirmed by Legal 500.",
+      "implications": "Directly impacts Utah regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "UT",
+      "topic_family": "utah_ai_policy",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Parents would never say this to kids. AI chatbots did",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObkwzanAtZG5aMzBGOFJCWnRHWDlEY09DNEhZWmxkU3dtS1podFVyMEJBSGY0Tk9JeGFEZGs0RE9HcG5lOFhIQTR2MmxwM3lHRUpkcVFOMHlkVU1ObDdzdngzSGFJSGdqZzhvZzJXdk1TUFhnZG8wVE1KOHZEemtaejFwMnBTNVZlMHVNLTl0VFhNeUE?oc=5",
+          "publisher": "KSL"
+        },
+        {
+          "title": "AGs Demand XAI Do More To Stop Grok Deepfakes",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUE5T0xBOWpPdWhvYWFVTmVqMWRzWUFlZlptSVNvRjBXb1lZYkNRV1VXNmt5cjl5VDczYy03ZG5hb1RIQkZNT3dKellTZjFURmNBalFMVlJpUWRnR2NuMWIzMzlndk8xSi03OEpSZWNJeW9ybmhlVEk3ZDNvYXBOb3M0SWl2emZyMzBURVk3MW5NTzlxVmhoblVZTGpQaUpydXJ6dDBzVVRaanZZ?oc=5",
+          "publisher": "Legal 500"
+        },
+        {
+          "title": "Texas bill banning AI from getting married filed day before rogue bots plan group wedding",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNT2RVVGN5Z3JXejhHS3MzZVdJTlRxaHkyLVd2dldXcHpDdXNRNmIxX2lrc2laRXlRNldLbGdOY3lST1d2Q3k1M3pVeXUxTDkxSVpBVjQ2S1RqS1RNQXk3NlB3TF9ickVxLXFWRDVJU2Jyd2VtTC13SEt2TFJydTJUMXpiQTMxMU9WUkdRa2VxWnpCVzhOcnJfOTByMXNQcjFnT0RmSDVNSWptdEVwdkxMQ0RGM3F5dGNlRHpIbk8tRzJ4WUp3U1hHZmNyOE5Ya2hVejM3Tg?oc=5",
+          "publisher": "New York Post"
+        },
+        {
+          "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb1RlSF9fQkRsUEQ3eXJfLTRPSXhCWEZXQ2RxRDdubFlFYlF2ZGY2a29keEdIUkQwYmswVzRoRFhGSlhWdEtRLTdsNGtiQWVVc3ljczdiNGtNN0dPUE9qRGRGMkNlWlFvb0E2SWF4UmRodmV1a2MyMklSRkVXRnJrNlFuTnpBQVNSN2FrZEFUVTBNUmZKOThXa21ZRkxYSXlGOUlnbzdtbUpvaXpnQ09NbTVDN1AyNjVvWUc5Q01yRHNEczg?oc=5",
+          "publisher": "Inside Privacy"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Utah",
+        "Utah AI Policy Act & Gov"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-26T09:40:02.615297+00:00"
+    },
+    {
+      "id": "disp-2026-12-78001",
+      "slug": "wyoming-links-weekend-cyberattack-to-ai-assisted-exploitatio-1798278001",
+      "title": "Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities",
+      "summary": "Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities StateScoop. Additional coverage confirmed by NewsBreak: Local News & Alerts.",
+      "implications": "Directly impacts Maryland regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MD",
+      "topic_family": "maryland_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXlucGtUY3U5SUVFaHh5UFIxd2VFQm9LVHZIZzE4Zi11VUZhbTBZMmZLTzZFM2tuaDJNS0MxOWlOVzMwUnF2S2twNUVWcERqYTJsZDZwOTJsMzctUG1nZ1dvcEJxYWlaLXVzX0JpYlRiT0s3ajJudXZDR25hNEJiU2phMVM3Yl9vOU1yeDYtWGFJV0tjT0x1NU91SFJtNWtPNXBCMXhWakFHTG1LNGRqYQ?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "Hochul signs AI bill; vetoes surveillance pricing ban",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc09rUTNsYzhRUXhwZ3hxcGNneXNLTzkxMEZFa1ZlTDNuYXp4T0xmR0dhM1lPQWhYd2RJYVdPQ1ZzazRWMFlrV3hWSXVNaU9CMGtIMTFiS3cySUtETmxDZTVGS29WVUNYWDhfNmx3dm8wZVJ3QW1OYkpxZnJIT3F5ZmpIWU90MzlXeDlOeGdlN2dJREozWVpfeEJ2SmRoS2lRVlNPeEFjOWhvUEtOZzNLaDRRY09RZlFm?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "Missouri Declares Cyber Emergency to Protect State Systems",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNFhZeWhveFlrZ1BMRjhHMVpabzhCSUY3RGl5bHQ3cERZR0sxSEVLR19vZmJJUWpfSDNXWlpOamJCWkZaUDltY19Vbjc4MW9PR2k5Z2VGSWFjOWRZOWtuenhWS2M0VFVSRWJVd2Q4cjVFZ1pfcFRqemlYVWozWU55V1BkeVc2cmJIWVMzMHlaTzJLUHYxNDAw?oc=5",
+          "publisher": "The Defiant"
+        },
+        {
+          "title": "State of disaster declared in Kansas following massive cyberattack",
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOR3RuLVRGYlMteVg4aXBPYnpuUXNyMFNvX25mUnZleFdFcWNfb0hLakZiOUdWTWk0U2JrNFNEZGYzdHphV0FxdVA1aURWVXhFWnE2d0dZYUdHRndaVHdyWmlXUExjMHJvMXUtbEI3aUY4SnlOdzhiVzZkME40N01oeUxkdzFKMktxaEsxOU5YQnZSYXZtSFV5aUwwTU56N0dmMEwxMWZ4b0tVTF9MbkV6Rl9fZllfNm5mdFo5Tm1WUEhELVhKdHZyTzFtOHpjUlBNQjhrREx2bXJVbjY1QlpiMlNBRmp5NldPQmtwS0NoS2h5VUcyRC1YRV94SG9YRVZ6d2lYUHNBM1RQNENZa1M0Smc4bnI4Wjh1ZnhtZFF4U0V0QTNEaG9fRmFIWlRsU2s?oc=5",
+          "publisher": "WATM"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Maryland",
+        "Maryland AI Policy & Cyb"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-26T09:40:01.996349+00:00"
+    },
+    {
+      "id": "disp-2026-12-78000",
+      "slug": "altman-calls-for-federal-ai-regulator-that-could-cap-model-i-1798278000",
+      "title": "Altman calls for federal AI regulator that could cap model intelligence",
+      "summary": "Altman calls for federal AI regulator that could cap model intelligence BetaNews. Additional coverage confirmed by CT Mirror.",
+      "implications": "Directly impacts Washington regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WA",
+      "topic_family": "washington_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Altman calls for federal AI regulator that could cap model intelligence",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BN3dpSjZIeHdFZDNUUkdmM1ZKTHBmVEh4Ymp2RWpmZXVIVDVxYjFDRkpTa1g0VmhtNk9Vc3VvbTFFaW43QW9Ea2hQUUhzZHNFVjVlWl84WDZLTWFaWTFBdzZsOGk2SFk0OUdLcm55ekQyNm5IM1dMb3lra2s?oc=5",
+          "publisher": "BetaNews"
+        },
+        {
+          "title": "CT lawmakers say they must confront data center issues in 2027",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uZ1c2LUJjS3NNVS1IWG9KYUhuazBaMlJ1ZVBURG1KVzFjVEEwUnZOVmxjZG16b0hmTlc0UlRKWE5YdjJ6Z3Q1TXVzakRfSTlZU0Y5OTJMU2twbjZzRnhXaFlkUEtFN2I4UldoTkpkYXplZw?oc=5",
+          "publisher": "CT Mirror"
+        },
+        {
+          "title": "Trump’s AI task force tells agencies to address risks with existing laws",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UTF9XNlZNMnZubHc4VXV2VVNzSW1DSVNMSi1pQjVOYUpKcXlSWm9rNGM1MFd4V1d6T3lzWlp4YllhT3N2MU1CT1d2ZWxoeEZsdmxWQ3VGOWtvV2EwbEtyRjd2Y3dHM0ZTYmNVX0owT2dYYXpzSnpoSQ?oc=5",
+          "publisher": "FedScoop"
+        },
+        {
+          "title": "State agencies didn’t report their use of high-risk AI, and now lawmakers want answers",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaTk0LWlYT2p2NnktM1NfQVdrOG4wLTBnT3ppc3llYWZhT3NZd3lkb2ZVX3BQZFVIMzNWMlhSOHBTNTA0TmdlRW9kX3pIaHVhbHRRaTdsbTNLR2t2NDZKN1JvX2FnMmVUeUtDSnVvbnVzak9CWTdkTS1tQjltb2dVaVM4RFp0bGdEZTBmQVR2eXdGLTA?oc=5",
+          "publisher": "CalMatters"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Washington",
+        "Washington State AI Task"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-26T09:40:00.941895+00:00"
+    },
     {
       "id": "disp-2026-12-53475",
       "slug": "new-illinois-laws-2027-ai-accountability-junk-fee-bans-price-1798253475",
@@ -12151,132 +12277,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-09T16:54:50.857408+00:00"
-    },
-    {
-      "id": "disp-2026-12-35289",
-      "slug": "oura-receives-2-million-from-arpa-h-to-build-ai-tool-that-de-1796835289",
-      "title": "Oura Receives $2 Million From ARPA-H to Build AI Tool That Detects Worsening Heart Failure",
-      "summary": "Oura Receives $2 Million From ARPA-H to Build AI Tool That Detects Worsening Heart Failure Wisevoter. Additional coverage confirmed by Institute for Family Studies.",
-      "implications": "Directly impacts Kansas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "KS",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Oura Receives $2 Million From ARPA-H to Build AI Tool That Detects Worsening Heart Failure",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeDJsbU5QdVhrRWMtZXBvczg3Z0FHTTIwZmQ1c1JsdzFsQWZjYzRsTXNreGUwY2x3bHB4TjBRdkdrS2stbVVzZk55ZHotdEZPajF3ZU5BTUQ1eUhqOFRCeEdRbjVJVWZuMFRPWk5QUldGM2d4X0l2VzkwODQ1SzZnNE14YmM2SjA?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "Accelerated Defeat: How AI Politics Contributed to the Midterm Results",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOS02Q19mVERtZEwwa3liOHNkX0RtVktqU0tVby1wd0VZcFZJbGVzLWQ1UnJtQk9KMTcwZHpDVXVNQXNTVmNueXpxZnB2MW5xQjVwSVFEWUhVTFl4NEY2TDBkUm1NaWpyckNwUlQ2U1I2bjhZc0s2aHdoN2tDeUZMS3NQSG5aZm9lVE9YQTN0cmc2UnVrT1h6UmQ5WU5MeXRvSjFONEdHcw?oc=5",
-          "publisher": "Institute for Family Studies"
-        },
-        {
-          "title": "A Kansas town sued two women who collected signatures to ban large data centers amid plans for an $860 mi",
-          "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNa2VKM01sVTFWdV9VbXlVckdMUFhsQkMyYUZhR0xEaW9ZdVh2VVpycERXZlZJaGk2dTgtdnZSRElDR3hsQXZoMUhZbnctUjRuVVpDUG0zZzN3dkhaS1B2dngtNGFERy0ya1NoVi1MNmo0V05VMDNCbE9FSGtROERiRHp1U183eGxmUXZIaFhMOHhjdDNIM2N5VUhrS21LcFZLYUtyNG9JQ214bFN0UF9pY0QyaEVSZW1qcjJYZ2dCS3ZwcDUxVG5LOHlhTWJxVUg4ZGFuRUxjbGxNWTVWaGVDQXl2a1Z6TGhIR0FfSjNrTVplNHFkbVJjR1JmTm95ZkRUVFBmZGFsSEU4Q3NFdm93R1M1dGM0d3R3T2FPUm03ODUyandTZk9yUHhpaXZyUGRlWmNjOFgzNDNLQjRiZVpoaTAweXM5eXZOcW9WZWh3VnVNam5ublFKLU96dG9XR1BpbDNsajhabW13UkFxd3pvNkJHWjdWYXY5MkNxSXh0OV9iQ0tVWnfSAYsDQVVfeXFMUHJmZ3AwbE9hdkNhbjdSUVBlS25iZ2Fma3duZktteENaYzVGVnRRQl9BOWU5anRzV1RlNXkxU0YyQWxuUS1kOUxFdUtodWZLOUFKRmJxN2VWZzZIbE51dFhHbmMyOUt5bnlwcFEyRUJFUlVPNnFZUmZDQmlZajhDaEpONS1HTTU3amxSZHJ0RmF5S0RWbGRfZEZvdkMtYkh0aVJycEZZaTlBX3ZKQmd0LXB4TExuY3FybWtLclQzOWFVYWVKTkl5Nk50YTBsbEg5S05Rcms3X2lZNHozdXdvWGxrTENoQk5KVnp4M0poQ2M5ZlVlRTlGNE9rRWpqNWQ0WmhiVFI3aHBwTVd4MVNJMTBhd2tncjdoTGJNSkZUUkUwY2pfV2d5WWYtZDdsVEQzR21xUEYtRU1XOHFrVzl5cUczSEFvOWV5cDdhQXJZRWJWa3pqME5waUktcktac2RGWDFON1Vvd0pMb0Q5XzVIMEFsVzMtOEYxSHJJUjV2ZHgyYzgwbUtSVUhFeXM?oc=5",
-          "publisher": "The Times of India"
-        },
-        {
-          "title": "What the Blue Wave Means for AI Policy",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5",
-          "publisher": "Lawfare"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Kansas",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-09T16:54:49.189002+00:00"
-    },
-    {
-      "id": "disp-2026-12-35287",
-      "slug": "california-lawmakers-propose-sweeping-new-safeguards-for-adv-1796835287",
-      "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
-      "summary": "California lawmakers propose sweeping new safeguards for advanced AI systems StateScoop. Additional coverage confirmed by newsweek.com.",
-      "implications": "Directly impacts Indiana regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "IN",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjQtUzNlbWh1ZkdFLURuSzYzMjFZbE5DSnVqODdBNmZGOGVPWmw1ZlFqRndqQTkwNE01TmpUdFhHSzVtYXBsVjA4czAyY2dGQi1KRExhMldzMnFZR3UtQXlDWkFoVHZpYS1HOTdlNjRKejZKMVJIY1pJUnVkVEVoVGpvTFBlSV9EcEJyTXNGM29KOTdvdENBUjNxanRwWnFNT0E?oc=5",
-          "publisher": "StateScoop"
-        },
-        {
-          "title": "AI Regulations Take Center Stage in Congress With New Bipartisan Caucus",
-          "url": "https://www.newsweek.com/ai-regulations-take-center-stage-in-congress-with-new-bipartisan-caucus-12802091",
-          "publisher": "newsweek.com"
-        },
-        {
-          "title": "Indiana, Citizens Action Coalition release data center development reports",
-          "url": "https://www.chicagotribune.com/2026/12/05/indiana-citizens-action-coalition-release-data-center-development-reports/",
-          "publisher": "chicagotribune.com"
-        },
-        {
-          "title": "State study finds data center tax breaks top $825 million",
-          "url": "https://www.indystar.com/story/news/environment/2026/12/04/state-study-finds-data-center-tax-breaks-topple-825-million/93038023007/",
-          "publisher": "indystar.com"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Indiana",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-09T16:54:47.534616+00:00"
-    },
-    {
-      "id": "disp-2026-12-35284",
-      "slug": "ca-lawmakers-unveil-more-than-a-dozen-ai-bills-on-first-day--1796835284",
-      "title": "CA lawmakers unveil more than a dozen AI bills on first day of legislative session",
-      "summary": "CA lawmakers unveil more than a dozen AI bills on first day of legislative session Sacramento Bee. Additional coverage confirmed by Delawareonline.com.",
-      "implications": "Directly impacts Delaware regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "DE",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "CA lawmakers unveil more than a dozen AI bills on first day of legislative session",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85NDlYeVJGUFZMeFpSNnZBOS1BTFdhdC1PNnVaVzBPbkg4N1ZTTWlld2ZqMUZFQndkNXZwNXVGNFBkOUtuS3AydlRGYWtDOXRDNEE2aVlrcmhRRzdXelZMeE9XbnBqYjZsY051VTBPUldqYmtmeWV0Tw?oc=5",
-          "publisher": "Sacramento Bee"
-        },
-        {
-          "title": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY3FTUmtsR2NuTElkSEtULVZ6MW1xTzVUNV8zQ3B2Zy1KOHNMZjl2WjNFeU5va1ItV19Hcm5rd0NDaDU0cEhtR3BYSFl0Y0VKTGxHWkZMcXl1ZTRvdmFqRnVXTDBiYndzMjBGR1ZoMWE0NEpKV1I5YWdfSGU1M1hnd1A3S2pUaGFDWHBHQWpPSkJBd2pDWXJPN29QSGhqNzFsbXV6UGlPMXNMUnBieXZyQzdZSFA1TnBORlJzaWZVS2czaDV2SjVzbHNFcjdrTUVrOVM5cTMyMk5zWXVhMExiaVFMWEkwMnN6Y0dF?oc=5",
-          "publisher": "Delawareonline.com"
-        },
-        {
-          "title": "Texas Lawmakers File Bills to Regulate AI",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc2wtQldWT1JlZUtHWWY4QTNsZ0Q4UW0zOEtRckFvY3NJTFBDbEhfUXVGQ2xubE1TbGFCV2tsVFFCd3B5d25OV0trc0hqaXdYLWthY3lpX1E3TmM0RTUyQUFoTTNvd1ZKdUluZFUzZUZmSjc1X3ZMLWJNbHRhMGluR0pPWW1OZEVqeTlVSG1R?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "Helsing Doubles Lobbying Amid Debate Over Military AI Oversight",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jVFQtZDE4ZTZ5UFppWjBoRnBIanFNb2g4VERiTE9qelNFaW82ZWRobEFNcUhRZTRia1lDZTJ0YzdGRjM4MzdSSW9xaG5mMkxyMmNTN3dzZV94ZFVpTU5oVFFFVWFTaGh3V2NPRjhncktIWktheERJR1ExWQ?oc=5",
-          "publisher": "Legis1"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Delaware",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-09T16:54:44.057026+00:00"
     }
   ]
 }
