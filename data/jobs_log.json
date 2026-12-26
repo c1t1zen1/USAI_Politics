@@ -2,6 +2,82 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-26T01:25:23.469107+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Voters outline their hopes and fears about AI in new focus groups",
+      "details": {
+        "slug": "voters-outline-their-hopes-and-fears-about-ai-in-new-focus-g-1798248323",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T01:25:21.858599+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI strategist steps into Nebraska lawmaker role as cyberthreats step up",
+      "details": {
+        "slug": "ai-strategist-steps-into-nebraska-lawmaker-role-as-cyberthre-1798248321",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T01:25:20.238724+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: RI sources not AI-politics related",
+      "details": {
+        "state": "RI"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T01:25:18.652089+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: US Senate passes export-control bill amid Nvidia concerns",
+      "details": {
+        "slug": "us-senate-passes-export-control-bill-amid-nvidia-concerns-1798248318",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T01:25:17.007092+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "OK"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T01:25:15.377978+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Hochul Endorses Ocasio-Cortez for New York Senate Seat",
+      "details": {
+        "slug": "hochul-endorses-ocasio-cortez-for-new-york-senate-seat-1798248315",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T01:25:13.802825+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "IN"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T01:25:12.071333+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "DE"
+      }
+    },
+    {
       "timestamp": "2026-12-25T22:40:50.235013+00:00",
       "status": "SUCCESS",
       "topic_id": "global_us_china_ai_competition",
@@ -1883,85 +1959,6 @@
       "message": "Published dispatch: Illinois’ nation-leading AI regulations take effect Jan. 1",
       "details": {
         "slug": "illinois-nation-leading-ai-regulations-take-effect-jan-1-1797770507",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T12:41:46.093548+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Meta’s Louisiana AI push triggers a $15 billion power buildout reshaping the state’s energy grid",
-      "details": {
-        "slug": "metas-louisiana-ai-push-triggers-a-15-billion-power-buildout-1797770506",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T12:41:44.348264+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Kentucky AG joins 3 other AGs to sue ‘high-risk’ AI companies seeking safeguards",
-      "details": {
-        "slug": "kentucky-ag-joins-3-other-ags-to-sue-high-risk-ai-companies--1797770504",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T12:41:42.650559+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: The Latest: Beijing says Trump told Xi he’s willing to send more AI chips to China",
-      "details": {
-        "slug": "the-latest-beijing-says-trump-told-xi-hes-willing-to-send-mo-1797770502",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T12:41:40.995456+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Indiana lawmakers know data centers are unpopular. But don’t expect much to change",
-      "details": {
-        "slug": "indiana-lawmakers-know-data-centers-are-unpopular-but-dont-e-1797770500",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T12:41:39.309737+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Brazil's Congress approves a 22-member committee for AI and data protection",
-      "details": {
-        "slug": "brazils-congress-approves-a-22-member-committee-for-ai-and-d-1797770499",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T12:41:37.570425+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Iowa's Sunshine Board Reaches for Its Window Shades: Iowa Public Information Board's Staff Enacte...",
-      "details": {
-        "slug": "iowas-sunshine-board-reaches-for-its-window-shades-iowa-publ-1797770497",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T12:41:35.905217+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: NV sources not AI-politics related",
-      "details": {
-        "state": "NV"
-      }
-    },
-    {
-      "timestamp": "2026-12-20T10:41:48.071571+00:00",
-      "status": "SUCCESS",
-      "topic_id": "fec_political_ads",
-      "message": "Published dispatch: Artificial intelligence and the climate challenge",
-      "details": {
-        "slug": "artificial-intelligence-and-the-climate-challenge-1797763308",
         "model": "Deterministic Multi-Source Engine"
       }
     }

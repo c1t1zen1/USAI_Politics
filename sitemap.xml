@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://usaipolitics.com/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -10,6 +10,30 @@
     <loc>https://usaipolitics.com/sponsor.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/voters-outline-their-hopes-and-fears-about-ai-in-new-focus-g-1798248323.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/ai-strategist-steps-into-nebraska-lawmaker-role-as-cyberthre-1798248321.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/us-senate-passes-export-control-bill-amid-nvidia-concerns-1798248318.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/hochul-endorses-ocasio-cortez-for-new-york-senate-seat-1798248315.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://usaipolitics.com/html/congress-passes-tighter-chip-export-controls-in-final-hours--1798238450.html</loc>
@@ -1783,30 +1807,6 @@
   </url>
   <url>
     <loc>https://usaipolitics.com/html/prohens-wants-to-extend-artificial-intelligence-to-all-of-th-1796814545.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://usaipolitics.com/html/exclusive-elizabeth-warrens-next-target-ai-companies-1796814543.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://usaipolitics.com/html/fintech-wrapped-a-month-of-cyber-scares-nvidia-turmoil-and-a-1796814074.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://usaipolitics.com/html/legislator-advocates-promote-bill-to-add-guardrails-on-ai-1796814071.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://usaipolitics.com/html/delaware-lawmakers-talk-ai-from-sandboxes-to-deepfakes-exclu-1796814071.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>

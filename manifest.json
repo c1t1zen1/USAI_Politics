@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-25T22:40:50.220260+00:00",
+  "generated_at": "2026-12-26T01:25:23.459913+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1123,
@@ -63,6 +63,174 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-48323",
+      "slug": "voters-outline-their-hopes-and-fears-about-ai-in-new-focus-g-1798248323",
+      "title": "Voters outline their hopes and fears about AI in new focus groups",
+      "summary": "Voters outline their hopes and fears about AI in new focus groups NBC News. Additional coverage confirmed by Post and Courier.",
+      "implications": "Directly impacts South Carolina regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "SC",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Voters outline their hopes and fears about AI in new focus groups",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeTJoVEwydjdnY21hZlBTaU1LSEd3aFc1VTZ0NXpSX3Q1Sm9hNmJkc1VEWlFqaExIQ3UxenQtakxGNXJBbzkzMVprRzM0a1FwbEhqQktvcHhZM09LUGpzbTREZnRMSGREUXE2Zm1iOVBCMDJsb042QkRQTmVDYkJGQzFJTEUtV3Q1a2tiQlpvcUNoUnNHLTczdE1iemhUdTN0YWZwMVhXQQ?oc=5",
+          "publisher": "NBC News"
+        },
+        {
+          "title": "Most of the State Senate District 31 candidates are using AI in their campaigns. Here's how and why.",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVlRIQzNlWkNBNkIybWpCRHg2blh1R3dKWkVrU1dTRVNlejBGVDdPcF9oT1dHMmFoWmhsaXdtVkF0Y3dLcnVBM1oxMWNmUDBJTW92MFdCMHprdjhwVnI3TDVUb1NNQ1lhZEVfNVFLeFFoRWw1Q0JRVXFoVWh5MllXalRVZXUtNXVTQlA3Ql9EXzJINmRQLWU1OHJfdjZoVm05ZXpUMGlQUFp6YnZWdFhWVEdIMGtSTjdfMGIwaGkyNkxlMDJPN1VzRGotRWlkNm1FanE0UzJhWjc?oc=5",
+          "publisher": "Post and Courier"
+        },
+        {
+          "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcHlJNHNBalhNcURBd28wTDEzYzVWNGhFcEUwa2RvM0xJSThpRGZzbVh5THA0VDZaNVRsSXZfZWdvWjVVaFFSeWR2aS1LZVB6RzdBVTJ5VG9nT3JySDloZGdfR3hrbkV1SWI5cHh3akZkTFFEa2dNRXF4QVQ1dlZqRS01TThZN3VxdkkyeVNVY1Uxdm1LMVZmTGhRY0V1MUxlZVp3b0tn0gG6AUFVX3lxTE5DQm9rTTNLNHhuXzhSSWpMV0dzN3ZTNmhja3BmaERtM3N3T2pBempEc2V1UHREMWZNdmVlYWhuekFvWHZrTFpmUG1VMFlqUHgwc3hfUWl2Z2sxTE5ydDRrR1ZwSGJZbXg0aHgxU2tJVmxxaGp0ZldvQ0hDeGMxVzZQRVYyaG1pc2dXN19NV2M0bU1oVVhCdGZ4X1hPMHZWZzNyYjVlNGN4WlpyZFM1YWZnb2NLMFJsbHk1Zw?oc=5",
+          "publisher": "WBTV"
+        },
+        {
+          "title": "AI regulations, consumer measures among new 2027 laws",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdmpSS0xLbE9mUzVqcEowRjdLV2pCTVZkb1lhMDlSclhDa3VmdE9IWE14UU4zR3RZMUl4dVd4Sm1wUE9wWHA2UmQ4UEZUMzROaU5YRGZLUGZzNEZqeFdqb3NVdUhkckplTi1qbjdHVlNVZzBzOEc4bkJKNnJDQ1YyRGN6TnRtbWc2YjV3THlDell5Ti1Pd2xRM3BR?oc=5",
+          "publisher": "News From The States"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "South Carolina",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-26T01:25:23.459613+00:00"
+    },
+    {
+      "id": "disp-2026-12-48321",
+      "slug": "ai-strategist-steps-into-nebraska-lawmaker-role-as-cyberthre-1798248321",
+      "title": "AI strategist steps into Nebraska lawmaker role as cyberthreats step up",
+      "summary": "AI strategist steps into Nebraska lawmaker role as cyberthreats step up Nebraska Examiner. Additional coverage confirmed by India Today.",
+      "implications": "Directly impacts Nebraska regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NE",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI strategist steps into Nebraska lawmaker role as cyberthreats step up",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdm9CQmc2ZVdVbWdoZ0llSnRNQTFtNlNrMkFINFhkOTU4MXF6dFFFYnVyYVpZOGZTOXIzTEdTNGh1UW9kRWNDOWdvVFNTdFk5d3hTcDRhalVVaDQzZk1oeFpJZGhKeXFBNXhCcW8xUmpiRkVsYmtZbDdzQ2UxX2RucWpTMWhCT0dHNkYwTmRsRC1uMWFZYXhOSVM1UnZEeWVpU2ZpY0pELUpLbkpNS284Ynl3?oc=5",
+          "publisher": "Nebraska Examiner"
+        },
+        {
+          "title": "No wedding bells for AI: Texas bill bans chatbots from marriage and property rights",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNakltaEtodkl2SkFoeGNYU2ZoVTBBdUxZU2Y4c3pGQ2lxcktTVDE4d1dnX2xTckpMWmVLSUJzOHdNNWlzcXlKVE5qVDItWEk1UURKamx2aWRFSnViaDBzX3M3SV9zNXdFdkJTVEI3dmFlTzFCVHZSd2k0SDd3MDY0eVdtM0pZWWQ4dXEwNHdtcXh2WUg5UENLZnJyTkNtaUtvTm9XRVRaN2tGQWQ5c0d2M21odmJ4bmQwOHA0R0JGb3FLNzdxak9waUE2bmFVQzQ1MmFxODdId3BXWTEweUVxcHozbw?oc=5",
+          "publisher": "India Today"
+        },
+        {
+          "title": "CoreFactory AI Hires Ballard Partners to Lobby on Data Centers",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44UkZhYnozdDdTR0FKNUdsZkJRRlFfbVpURXdzSS1GUmlJejhzbklUWXpIVmZNbEQ4SUlubndwTEhSX3ZPWVRESUE0THlKTUEtaVdsbzRScXJ5el9BY0Nfc2lNeVNiRkRJcGRDMGt3RVRhcnJPaDlYUUk2Umhzdw?oc=5",
+          "publisher": "Legis1"
+        },
+        {
+          "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdFR6QmlFbkxWSzR1aG1XNHlXVUhpQkRKYUpBczMxQUsydFQwcVVKTkxlQUFhcEppbTVQWEs5SFRBRG5mYnpxcjNWQ1plV1VYSzA0QVhnX2ZaX0dLcXpxSmZMVFVTSWRyU1YwRmlhSEJvY3RmZi1RRnBVVHNjNWRDak5aVThrMVFDQnViZ29JT2JWZzR0aXVmQXI5dEgxc2NEYTFVSlRRaEUtczVyLWt5TE5qUFRSZWZHXzlNV2VFMlQ1QdIBwgFBVV95cUxOdFR6QmlFbkxWSzR1aG1XNHlXVUhpQkRKYUpBczMxQUsydFQwcVVKTkxlQUFhcEppbTVQWEs5SFRBRG5mYnpxcjNWQ1plV1VYSzA0QVhnX2ZaX0dLcXpxSmZMVFVTSWRyU1YwRmlhSEJvY3RmZi1RRnBVVHNjNWRDak5aVThrMVFDQnViZ29JT2JWZzR0aXVmQXI5dEgxc2NEYTFVSlRRaEUtczVyLWt5TE5qUFRSZWZHXzlNV2VFMlQ1QQ?oc=5",
+          "publisher": "KSNB"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Nebraska",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-26T01:25:21.849321+00:00"
+    },
+    {
+      "id": "disp-2026-12-48318",
+      "slug": "us-senate-passes-export-control-bill-amid-nvidia-concerns-1798248318",
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "summary": "US Senate passes export-control bill amid Nvidia concerns The Guardian. Additional coverage confirmed by Demócrata.",
+      "implications": "Directly impacts Oregon regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "OR",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Texas wants to prohibit artificial intelligence from marrying, owning properties, running companies, and filing lawsuits",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUDg4VHQydU9UZjVWRkFpWHNKVUstLVktLWVrWWJfeHhPNDB5T3BwVU5VMk55Tm83My1IS2NQb1haWEQ4VEpzc09oYlRZZE9kNHk0dFZPOWtUOFVFSkJmM3BEeFFKTzRuYTc5c2xmb3dNM2xjeG8tUG1SSHFaN2Z5dUVOSGtCS0w4NWlJa1JOcEttb200Zkhkb0lEdkJqNzY5LU5FTU9YWDVRY1lkdVJlWTVfNnB0ZWxHQjQ0MENqdF9uREp4bTdFazU5bUo5aU9pcFhfcFhENFgwSUJVcDBUa01kX1ZmZ1hzbGlnZDZ4aWtud9IB9wFBVV95cUxNQ0lnajhadHRPNm92OVNkUWo3bUpQdXZyVjBtMlg4RTNLeXd4YjE4dFFQdWIxZVlRcDZvbUtxbVF1OUJYN0VVcG02bkN6Y0VmeE5hVlBMaHNzQWM2MVU3Zkc0RmRkUWRVMnpwbUxtTF8zdUFXY3JxTWdqOUtCbktsMFRDUW5fRlhCZzRGVElCOHQwYk1GVXZMQkRjYldBV2lHVjdEVzdvNTlGVDJucGFNbFNZNHRCOTFzbHdScFRrZG5rQlFMeE0yd3E4TXRkdlJxWGxZYVFzckpxcG9QQTVENnQzOU1JN3BCT1dUd0ZFc01fQlh4RVpR?oc=5",
+          "publisher": "Demócrata"
+        },
+        {
+          "title": "Oregon Leaders Differ on Need for Statewide Data Center Ban",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0VoclZidVRDcmZtN1lIWTc2VDZDSmVjT3NDUVNWaENaUDhMcGs5RnEwNUwyQ0xXX3VITFNsSlMwRWNmekVBTEVtUWJUeGRMZUd3LWNwMzZvcVlXMnVXOXYxOERCeHpLMEYtN1lVOW5HeFE4Umw3amY3NHZCMmlOMHZldGQxR1J1WFZMMTZqT1M?oc=5",
+          "publisher": "RTO Insider"
+        },
+        {
+          "title": "Hochul signs AI bill; vetoes surveillance pricing ban",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMEpmNmREWkN1aklHTlJuMXFBYVhTdGl0OWxxZlBxLVV2ak50RjBGTU1OZGNVYzdNVDRkMG54UHB6d1VFbDVaY2tmWFlfNFk0UnNSRks5cHQ4b0tqcEdUbVFrZzl5UE9Ja1EtWmF6S0lpaG52SmVISm1hcVZ5SGFwU3JEY2VHVkFKN3NIVl9BYW5NTjd3OGplbkpXX2VtMndJZTBWeTEtSVhxcUhaQ3RHd2JJY3ZLWG5M?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Oregon",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-26T01:25:18.642254+00:00"
+    },
+    {
+      "id": "disp-2026-12-48315",
+      "slug": "hochul-endorses-ocasio-cortez-for-new-york-senate-seat-1798248315",
+      "title": "Hochul Endorses Ocasio-Cortez for New York Senate Seat",
+      "summary": "Hochul Endorses Ocasio-Cortez for New York Senate Seat Limapagi. Additional coverage confirmed by NewsBreak: Local News & Alerts.",
+      "implications": "Directly impacts New Mexico regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NM",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Hochul Endorses Ocasio-Cortez for New York Senate Seat",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tTFVkNjRPbndNOGcxeDFGTDdReTc2SmFvcTgxUGZjdmFUQTd5Y0VMakhxVDZGZURWVFJSZTR3UnFCeURYOFFCSjJvMUxpWTBLTHBvWW5OWm5zVURoalFzLW5sVXZicXVsZ3JJQ1lScVY?oc=5",
+          "publisher": "Limapagi"
+        },
+        {
+          "title": "New California law requires transparency when AI replaces workers",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaHpLdWVKQk1kcF9PZndxd2psVVVWaXo1SG1QX0t3RFlJQjdOb2F3bmJZRUt0MFpLWC1WclRPVHRtaE4xT0VOTXZ5dVdrb3M5SUh4YjFkQnFyVXNBcTJZdk9LNXNRRjBZWXZvRmVqelNFd29UUmFTc011eThXVHVNTjYzRl9ZX0RjTUtSMi1lNFlnYkdZZnduRnNtVVZhd2c2Zk9neUdmSndrbldMZkhZWm91bEFiWF9mNWlMQ3YxdTJHWXJCVVR4alJGWnVhLXNw?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYnN2OF9qNkhqMzBwUG85aURFaE91NHV0QllxbXFOOTZFS1ZFR0h4YlF1UjN0UmsxWDN5V3VoS3BCX0ZuTEFUdTJTamdmdWI5NXF1T0NmYUtIMjFPbHMxMXVkajUyWHduVnF6VkZqSWtzOGZZQV9MbmhVS1pXQ3BxNWZsTjVVS3J3dkprOUNiZUpla0lZRTE4Qnppc3huOFZqejh6ZEZMeVF0RzhOaEpldzBJMXFsc0FuX1dfbV9ENVUxRGZxYm5DTlM3ZXpIb2Z3dzQ3SHBveUJwTUdsR0Rabk91ZVYzWU12Wlp4ODhOTVpUcE02YWxIdVFkWmFnRFdYS1lVcEdR?oc=5",
+          "publisher": "Santa Fe New Mexican"
+        },
+        {
+          "title": "Gina Hinojosa | Texas Governor, Political Beliefs, Family, Education, & Biography",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwQjI5ZEFRQzVMV2VnMUl1XzVOdC1VSVVjWDJuWE5FUVFwYXZXUTE3M1JhSjF1bmJVMkVtTVhYQW5mZHJhZkVLYVFKbXNtb0toSzVmb2xqbU1aQ25UUjRz?oc=5",
+          "publisher": "Britannica"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New Mexico",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-26T01:25:15.368082+00:00"
+    },
     {
       "id": "disp-2026-12-38450",
       "slug": "congress-passes-tighter-chip-export-controls-in-final-hours--1798238450",
@@ -12109,174 +12277,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-09T11:09:05.121033+00:00"
-    },
-    {
-      "id": "disp-2026-12-14543",
-      "slug": "exclusive-elizabeth-warrens-next-target-ai-companies-1796814543",
-      "title": "Exclusive | Elizabeth Warren’s Next Target: AI Companies",
-      "summary": "Exclusive | Elizabeth Warren’s Next Target: AI Companies WSJ. Additional coverage confirmed by Delawareonline.com.",
-      "implications": "Directly impacts Texas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "TX",
-      "topic_family": "texas_ai_politics",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Exclusive | Elizabeth Warren’s Next Target: AI Companies",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORXBSTEFrbHFLai1fSlNmTGt5aU9IcWc5T01rSGZDNnNyVmtWZVU2MG5JTExObWxFS2dlUGdWUUp0ajJ6QloxYnQ5azJyelBFT2dXYnJKN0g1X191c19JSGYxTzJncmtjOV80eGc3VHRTWjliYWtkb25wMDRvZ1J3b1k0TjB0TW1XaUhCN0pXaHE?oc=5",
-          "publisher": "WSJ"
-        },
-        {
-          "title": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY3FTUmtsR2NuTElkSEtULVZ6MW1xTzVUNV8zQ3B2Zy1KOHNMZjl2WjNFeU5va1ItV19Hcm5rd0NDaDU0cEhtR3BYSFl0Y0VKTGxHWkZMcXl1ZTRvdmFqRnVXTDBiYndzMjBGR1ZoMWE0NEpKV1I5YWdfSGU1M1hnd1A3S2pUaGFDWHBHQWpPSkJBd2pDWXJPN29QSGhqNzFsbXV6UGlPMXNMUnBieXZyQzdZSFA1TnBORlJzaWZVS2czaDV2SjVzbHNFcjdrTUVrOVM5cTMyMk5zWXVhMExiaVFMWEkwMnN6Y0dF?oc=5",
-          "publisher": "Delawareonline.com"
-        },
-        {
-          "title": "Prohens wants to extend artificial intelligence to all of the Govern’s conselleries",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS1NGTkFxT1AyUlNqY2VpdkpSLUxuM0Q3Um5Ua1FSNlJacVlrOTN5VkZSLTNtdjZGNzJYa3U3Tk1vZFVsczVYVmM1ejNLLUlFZU5KUGZTREgteWZ4dTktMFQ2OC1jdUM1Y3czZlhNclJhZURzTUpkeDNjeF9WbUlMVE5CbFRUZVZ6NTUwVW9Sa1RDbUZxdUVfcUk3QWFLN2lwY20zbGNWc19lSkg4Q3VUd0Q2OFVrM3B3Mkc4MllwYmdESEpB0gHKAUFVX3lxTE1vWWZnb3lxcW0wdjVJY3Z0N0ZhOU5MU1hYamRYSmlqLVVaNWZVRVFyMV9NTlNWQy1nSThseHp4ZEZYTzFyOVowbzhJV0p6azVxN3gydEpDbnFmbTltUVZ3cFk2ZFBLZ3lTOWhxRWlfYmdzSWZqUzBrbFZsUk5HQ2drWXlyc0lCX1lOTGkwMzY4R3g3bEhpRTIyMTFrLW01bTd5aUhDb1d4SmJYMzJSUWdXVnRmMGowVmVtSHFJeHBVQjhUb3dnWUEzanc?oc=5",
-          "publisher": "Demócrata"
-        },
-        {
-          "title": "Hundreds of parliamentary speeches likely written with AI, analysis finds",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSXI4cDdkcTFRQkVhc3RKTjd4VmVuZlBXODF4UUVkTlFRY3l2MGRHMmJhVEVsakVCTzl0NVhPR2JySlg1UlJlUnp2cDMzMU9SajFPelh2ZEd6d1cycU0tNF9oRlN6NHVZZU1nMENFWjIwalc2VWNpLTJoajhMbTA1dm04Skh6Q1dvbFhjaENhUHdmcEk?oc=5",
-          "publisher": "CBC"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Texas",
-        "Texas AI Legislation & E"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-09T11:09:03.870358+00:00"
-    },
-    {
-      "id": "disp-2026-12-14074",
-      "slug": "fintech-wrapped-a-month-of-cyber-scares-nvidia-turmoil-and-a-1796814074",
-      "title": "Fintech wrapped: A month of cyber-scares, Nvidia turmoil and AI regulation",
-      "summary": "Fintech wrapped: A month of cyber-scares, Nvidia turmoil and AI regulation Finextra Research. Additional coverage confirmed by Delawareonline.com.",
-      "implications": "Directly impacts California regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "CA",
-      "topic_family": "california_state_ai_acts",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Fintech wrapped: A month of cyber-scares, Nvidia turmoil and AI regulation",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS3Bubk5TVDVnLW1relZMc0g0aThIYTZFcHk1cGlTbVpPeWFlbFgzVGpOdmNKY1lHN1NTYV9BUk1HeGNmOU1CRFBRT2h6bzBpMTRzZjBkSkV2MlBrdXA1UkNVQ0N3cHh2aUlOMUxVeUY5aU1rZV94MUdObzBUN1pxbzRXdGxvUHhjcmhNS2RCU3NWTndXVFNvWTVEQXowS3I1bWZRX2Z3ME5VUS1KTVFJTFdkWjZQT1E?oc=5",
-          "publisher": "Finextra Research"
-        },
-        {
-          "title": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY3FTUmtsR2NuTElkSEtULVZ6MW1xTzVUNV8zQ3B2Zy1KOHNMZjl2WjNFeU5va1ItV19Hcm5rd0NDaDU0cEhtR3BYSFl0Y0VKTGxHWkZMcXl1ZTRvdmFqRnVXTDBiYndzMjBGR1ZoMWE0NEpKV1I5YWdfSGU1M1hnd1A3S2pUaGFDWHBHQWpPSkJBd2pDWXJPN29QSGhqNzFsbXV6UGlPMXNMUnBieXZyQzdZSFA1TnBORlJzaWZVS2czaDV2SjVzbHNFcjdrTUVrOVM5cTMyMk5zWXVhMExiaVFMWEkwMnN6Y0dF?oc=5",
-          "publisher": "Delawareonline.com"
-        },
-        {
-          "title": "UN human rights chief urges AI regulation amid growing risk concerns",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMWIxbzlmeDlkbDNOWm5sQm5PV3RfQkdlZVFJME5qSFM4RG1wOTNTcFpDTFJUSG81eVd1TjlMZ3ptckNCVVNBNjBnOHk5SU1MdFFEYnZtMmYya25mZHpNYjA3MWo4a3ZKNUY3ZUdINGVaRVVuWE9WSndSM1hzaUVqTHRZcWhUT25DTnJ2d1ZwSXpHZHMxUG5MRmpoYWxJWENRYlhIMVNpWG9JUHdyZUlpUVk0a3ZTNW5nWUx5dXRB?oc=5",
-          "publisher": "Reuters"
-        },
-        {
-          "title": "Tech bros need to see the sense in AI regulation or risk losing it all",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR21zdTFpbEVZVC1EQXFoZ3BUUU5KM3ZBZ2czZHdSX3dfV3RxbU14eEVSR1ZlRHZnc204a3VPR1d2NUtyVXBkMFhjeWszRFV4aFYtSEdvRkJKNEhEdWstVjBVU09XR0xpZGplbjJFRUhUUk9aSktpeXFjeEpsZXZnU3Mzem5HbDVnckptWklTa3pSRkduZ1NpYjFyakxEV2lGY0E1QTVHSUhvSWd2R2E5b3VwSkZUVFhyLTFNMGViMVctMU9uSFhXc3Nn?oc=5",
-          "publisher": "The National"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "California",
-        "California AI Regulation"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-09T11:01:14.187222+00:00"
-    },
-    {
-      "id": "disp-2026-12-14071",
-      "slug": "legislator-advocates-promote-bill-to-add-guardrails-on-ai-1796814071",
-      "title": "Legislator, advocates promote bill to add guardrails on AI",
-      "summary": "Legislator, advocates promote bill to add guardrails on AI The San Joaquin Valley Sun. Additional coverage confirmed by FOX40.",
-      "implications": "Directly impacts Georgia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "GA",
-      "topic_family": "state_policy_ga",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Legislator, advocates promote bill to add guardrails on AI",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ0M2M0pySGNjYnJ0ZkhaUUxSWEFOblRKOG5KV2N6WV9BQmllbVl2VjR0U0ZXOGJ0Q0pkN1RQWHA1WF9RR0RnRXpXdU5PRFd3aDhVUHlwU0diNTFkdDZLV3I2cFgwTF80SmxVQ3V2N2ltQ1ZOblFqTHF5bDFyMENrYndzcHRabjNtbEF5cm9YdXhkQQ?oc=5",
-          "publisher": "The San Joaquin Valley Sun"
-        },
-        {
-          "title": "‘Gold standard’: California lawmakers push to regulate AI",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PQ3RsRTIzTTNtWFRmRUdhUmRFZjMzYzAyUkdFbWU3czctRmZzR2ZpWkh3WHMySFo3cm80NS1hcDlmdVEzY0FQNXpMOUt1T0RUbkhZWnFhdjVFUEttdkp3Ui1DcUVQMlBfRFJCTmMtbnlRNkVuWG9kVmlCZnHSAYIBQVVfeXFMTWVMMTNaemVzYmt6YmNCVFd4OFZvMGxxWm5heFgxTXVyZ1ZoSkVxekZqVVJnZVpQNGQ3UzljY1JxQmhZQW5kSmJ0ZEg1bkdxQkd2a1Q4N0NpcUQ3M25KTUtnWVoydHJKb2FDeFNDVVBNTk8wcldQSFpEU3ZibkZISGV2QQ?oc=5",
-          "publisher": "FOX40"
-        },
-        {
-          "title": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOE5fYUdiQjhqU0Z5OGw3eHNmRnhaTGtOc2FyV2thY1pvZXE1VWNlTTgzbmY1T3ZTQ3ZfeUNTcmFEamVXSWx1anBrMFRxdjhlSmpFVUxfZkFYYjJTd0FFSzl1QTZwTDRMSG4tRVZGNks3cm1BMk5na3hNZWc2dTl6LU5KX2xuRHYwQzZEZTlEMHhJeVJCUVdfUFNDeFd3QQ?oc=5",
-          "publisher": "Georgia Public Broadcasting"
-        },
-        {
-          "title": "California Sets Sights High on New AI Safety, Liability Rules",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRlpYanlXR2RHeWY4QWRLUTFGcGJkalJ5VnZfbktvY1VBZmV2elFIX2RVTjR3eUxQTWFXdEY4RjhMOUgzaGRWdjdsX0tBSnVqUm1wTFRDSjlmUjlNamxBUGstbHBmNG1PQkhUb1ZqQlNVU1MxUEdlaGxBQmNUX3JaQWNPbXVyQy1PMkNjdm5VR1NtZEJ0V2RLb2gtVEo3ZXFWZTI2Ng?oc=5",
-          "publisher": "Bloomberg Law News"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Georgia",
-        "State Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-09T11:01:11.716262+00:00"
-    },
-    {
-      "id": "disp-2026-12-14071",
-      "slug": "delaware-lawmakers-talk-ai-from-sandboxes-to-deepfakes-exclu-1796814071",
-      "title": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive",
-      "summary": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive Delawareonline.com. Additional coverage confirmed by Demócrata.",
-      "implications": "Directly impacts Pennsylvania regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "PA",
-      "topic_family": "state_policy_pa",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY3FTUmtsR2NuTElkSEtULVZ6MW1xTzVUNV8zQ3B2Zy1KOHNMZjl2WjNFeU5va1ItV19Hcm5rd0NDaDU0cEhtR3BYSFl0Y0VKTGxHWkZMcXl1ZTRvdmFqRnVXTDBiYndzMjBGR1ZoMWE0NEpKV1I5YWdfSGU1M1hnd1A3S2pUaGFDWHBHQWpPSkJBd2pDWXJPN29QSGhqNzFsbXV6UGlPMXNMUnBieXZyQzdZSFA1TnBORlJzaWZVS2czaDV2SjVzbHNFcjdrTUVrOVM5cTMyMk5zWXVhMExiaVFMWEkwMnN6Y0dF?oc=5",
-          "publisher": "Delawareonline.com"
-        },
-        {
-          "title": "Prohens wants to extend artificial intelligence to all of the Govern’s conselleries",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS1NGTkFxT1AyUlNqY2VpdkpSLUxuM0Q3Um5Ua1FSNlJacVlrOTN5VkZSLTNtdjZGNzJYa3U3Tk1vZFVsczVYVmM1ejNLLUlFZU5KUGZTREgteWZ4dTktMFQ2OC1jdUM1Y3czZlhNclJhZURzTUpkeDNjeF9WbUlMVE5CbFRUZVZ6NTUwVW9Sa1RDbUZxdUVfcUk3QWFLN2lwY20zbGNWc19lSkg4Q3VUd0Q2OFVrM3B3Mkc4MllwYmdESEpB0gHKAUFVX3lxTE1vWWZnb3lxcW0wdjVJY3Z0N0ZhOU5MU1hYamRYSmlqLVVaNWZVRVFyMV9NTlNWQy1nSThseHp4ZEZYTzFyOVowbzhJV0p6azVxN3gydEpDbnFmbTltUVZ3cFk2ZFBLZ3lTOWhxRWlfYmdzSWZqUzBrbFZsUk5HQ2drWXlyc0lCX1lOTGkwMzY4R3g3bEhpRTIyMTFrLW01bTd5aUhDb1d4SmJYMzJSUWdXVnRmMGowVmVtSHFJeHBVQjhUb3dnWUEzanc?oc=5",
-          "publisher": "Demócrata"
-        },
-        {
-          "title": "Hundreds of parliamentary speeches likely written with AI, analysis finds",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSXI4cDdkcTFRQkVhc3RKTjd4VmVuZlBXODF4UUVkTlFRY3l2MGRHMmJhVEVsakVCTzl0NVhPR2JySlg1UlJlUnp2cDMzMU9SajFPelh2ZEd6d1cycU0tNF9oRlN6NHVZZU1nMENFWjIwalc2VWNpLTJoajhMbTA1dm04Skh6Q1dvbFhjaENhUHdmcEk?oc=5",
-          "publisher": "CBC"
-        },
-        {
-          "title": "Mayors Across England Receive Nine Million Pounds to Test Artificial Intelligence in Public Services",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVVJlbXoyU1g3TEt0aDlmZ3kzQ2tyOW9QeWN2ZXpXVFgyNC1WV1VoazVacEVEeXE0QmNiNl9iZFZDYzllVmM1ZnAtZ25YdFBCNFBHcUpyRElCZnBqZE8zSEM2TUM3clkwYkJnUmRZdldEcDZSM3pLdWdZblJSZ0kwbWhsY0RfMTVTV2lzS1g2UTJIVkpHdkN0VUNZbXZXcVJXUUkydDB6NEw2T25WVUExOVRicEVfazE5OWZBS1BodFZ4RDQzSzVoZW5jQ0ZFTjJD?oc=5",
-          "publisher": "The Daily Scrum News"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Pennsylvania",
-        "State Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-09T11:01:11.185868+00:00"
     }
   ]
 }
