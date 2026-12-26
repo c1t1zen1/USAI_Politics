@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-26T17:46:03.057401+00:00",
+  "generated_at": "2026-12-26T20:43:35.303279+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1129,
+    "verified_sources_count": 1132,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-17815",
+      "slug": "ai-bill-explosion-has-congress-scrambling-to-hire-lawyers-1798317815",
+      "title": "AI Bill 'Explosion' Has Congress Scrambling to Hire Lawyers",
+      "summary": "AI Bill 'Explosion' Has Congress Scrambling to Hire Lawyers Yahoo. Additional coverage confirmed by Modern Ghana.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "social_media_algorithm_politics",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI Bill 'Explosion' Has Congress Scrambling to Hire Lawyers",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbWdpa0N3Z2hiSlc1Q1lzdk1fOXVOWkZ1RHA3S05GMGpBZDNETGFmNW1nMEEzbmkyV01aSXdtbXI5bXFUNlVHdEUzQ0s3S3NPY2JqTDE1ZWUzRW12NmtFTDlqMWlwMWRhcmVMSW1XOXg0OWNtMDhHaFh3ZzQyYnBxYmdZNDVyM0J0SWIyVnJxRThyY0ZhS2w4S3VIWkg4Zw?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "How Artificial Intelligence Is Exposing The NPP's Political Falsehoods & Governance Failures",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQkEwakpWc1NlM1lodXVOMk9YVWRuWTdBR3BxdnBLQTF3UEJUVEdPSFZScXdNRWZhUWVIbUpXakZhVDlpZzA1TXdxWXQ0clRoLXQ5VWc3UTlld3YxZ2J4Vmp1OWtDVkxlMjJWa0hUc1g0SVdNMWhKejhyeHVVdGhpSnFnd2ZzMjgzZ0IyUEg2RFAyVURzcThsMjJB0gGYAUFVX3lxTE80T1NfY1owb3BuNEhDeHd4OFN0djlnLVVmSkEwc0dkSEExMHktZE0tWEVaWjhwWElnVEp6U0xQYlRMZnNFSklLVlpacFFtMzF4Zm1kQjlvZUVpVFNvYWpGRFRNcmJhU05QVUs0S2FTU2N4VWEwVUQxbGo3cllVMjZWalRBRElzUjF4YVkycW51UUNveEdCQ3lK?oc=5",
+          "publisher": "Modern Ghana"
+        },
+        {
+          "title": "City of Bettendorf officials eyeing uses for artificial intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTlVZWhic1R2SG9BYXMxZVlic19sMUstbG44amRqYUgxMjJGRThzTW9SU3k4d1NabWF5NjUwajVXX3RpVjlldFhKVTJrZHRGWlRPNVc3blVGeEtHZWEyMWpCOC12c1N5QVp5SWFlT21JTExHS0dGUDMwX2QzXzJDRmdlU2xPcC1XY01yTUt6X0FfMHdRVWQxaGsyV2dONmQtaFJz?oc=5",
+          "publisher": "Dispatch Argus"
+        },
+        {
+          "title": "AI's potential for good and bad seems endless. Who will control its development?",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOa2hsMkxiVjdpN0NORzZXN25Xa3E0cl9vVmNHSjFIcmlzbDcwUUdJLWNRM0FhbTZPemFqU2k1dGdHajJ4WU02TWIyY0lzLU1POU9qNTd5QTN6X2hPRXd4YVo1enBqX3hoc25WZlEteHVwdm4zaE03a0JseGgzU09nZERpTmY3eG5kQ0FfQ0dOWC11UldNOTloLVkwWTVyU0N1RkFOeWlnc2dzNVZvVGUxVjdMUGJ1dklrU2JhR0dwRXh6VnRleEx4d2NXc1lBM2FKMU43bEtoQ2Q2RzlPUDloeEg2MGZWNnFKV3VqSXdLNjhZYk9DTllCN0tic0JEZw?oc=5",
+          "publisher": "sharonherald.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Algorithmic Feeds & Sect"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-26T20:43:35.302928+00:00"
+    },
+    {
+      "id": "disp-2026-12-17813",
+      "slug": "data-centers-are-straining-the-grid-toward-blackouts-nations-1798317813",
+      "title": "Data centers are straining the grid toward blackouts, nation's top operator warns",
+      "summary": "Data centers are straining the grid toward blackouts, nation's top operator warns Washington Times. Additional coverage confirmed by The Texas Tribune.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_energy_grid_politics",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Data centers are straining the grid toward blackouts, nation's top operator warns",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaGQyOTFhdUdvZG5zV2hCbVUwQ0hTUE96WTQ4cjI0RXhqR204bWJjV0NYTlJyendtSHctR0sxa2l1RUZzd1VpTVR2bnJXcFFWM05SZGtqZlpJQWlBUDlRVmcyWExHVVY0LTd4aUpFOUdHdHdjakZHOUg5bkh3TmViNF9DcHZxMi1GVE9VZFowa3hHcV9jTFJFbE9xWE9xalFLSnB5MmxDYXVkWjg0VlFfZzl4SF9UN1Qz?oc=5",
+          "publisher": "Washington Times"
+        },
+        {
+          "title": "How big is Texas’ data center boom? Officials still aren’t sure.",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkxFVkhuV1JkTW1OV252QjFaUjAtM0JuWHhlWFp0LTlRR21KaEVuVFY3T0IzQ3M1UTF1NEFNLXRCMW1nVWg4QnN2VlhYN3VkZnNGTGk1YUxDaVJBVlAtbTJRYTJ1bTFhdUItUGdya0xlLU5DVlRwZkozQUkxZ3NzRHNNMmRRSV9YR2c?oc=5",
+          "publisher": "The Texas Tribune"
+        },
+        {
+          "title": "AI's power grab is rewiring the US grid",
+          "url": "https://www.reuters.com/commentary/reuters-open-interest/ais-power-grab-is-rewiring-us-grid-2026-12-23/",
+          "publisher": "reuters.com"
+        },
+        {
+          "title": "The Nuclear Option: Growing Commercial Insurance Activity in an AI-Adjacent Field",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd1V4a3dsVzFadHZHa0hfNUhPT0xSYjN4dEgwSUxsd2hUR3M0dlhnUDE0V3dCR25ydkRHWTluRld3WlBLYUttV0l0VzdpWG1valFERkJ4Mk9jVU5uNk55QkRiTFhGUjVNdlExR0JuOTlGOEN1YmxuSEhFZ2ZIcTRtN3VONjg1a0VKdDhza3dUaDJsMjc3aWRwcE9BNEd1XzNPTHVwWVV6ay01SlZ2Qmc2WQ?oc=5",
+          "publisher": "Hunton Andrews Kurth LLP"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Energy Demand & Natio"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-26T20:43:33.310653+00:00"
+    },
+    {
+      "id": "disp-2026-12-17812",
+      "slug": "congress-unanimously-passes-bill-to-restrict-ai-chip-sales-t-1798317812",
+      "title": "Congress Unanimously Passes Bill to Restrict AI Chip Sales to China",
+      "summary": "Congress Unanimously Passes Bill to Restrict AI Chip Sales to China Law Commentary. Additional coverage confirmed by Indiatimes.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_copyright_culture",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Congress Unanimously Passes Bill to Restrict AI Chip Sales to China",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTk11b2c0TWdVTFFKS0lxMm1FSkFVSHhiU3kyVV8yQUQ0SE82V19WZlgtTkxrMXpoUlZjNkxhMUtTZmNLTndpV2tGTlJhV251QVVVdzhFVkg2NExudkFBWEQ5NTFndi1DSHFXSUVFLVNfS2I5T3dZT1NQdVFhWDFwOS0zLXNQTFE1R2ZjTDItaHNJc21CemdhX2VlWjNqYXlibjB2Z1NLcGxGdw?oc=5",
+          "publisher": "Law Commentary"
+        },
+        {
+          "title": "'Are talented artists lacking in Korea?' K-pop fans question KOMCA's decision to accept AI-assisted songs for copyright",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUWpLWVRnd0Rrd0dVeExpWlJFWmpCMlQ0WHppOWJRWTJuVlhLQlkzSDlycXFoWFp5YVNwY0Jzd21WNmRiekxmZUwxaERiNEM5WVhUcHRCaWJyOFJwOV8wSjNIdFNEZzBRZW9aRlVkZ2J2ZkxJWjZKNkJ1OWhfN2Vwc1lDMXRHcThtNHJPc0dQeHROYmlzamFkTnB5NjQxSGFlQlpOcWJIX3NQcFVIa29PRDh3WE1GaGtCNjc3OXVfWW9sOGowekhmU3lKcGlzQjhxQ1NxbXhFMGx0aWhtM3dDOUFJSTg0ZkQ3ZEZYc29hdHNmWTdmemRUQV9Sbml1UzN0WklqMWJyTGdoQdIBjwJBVV95cUxPV1NJdkl6S2dJLTZSTlVtUUV6LW5XUDNucUNqSFZ5RUYyeVVuV0dRelNxMmRqMWl2TGlZQ3pfbUZZOHNiaWhNWG1sNm11TENsaE1tYnVSRFQzTGdvbUl1QUlKOGIyWTdZbFNXMy1MWmlhMlo3MTVXTWNkLXRuNnplalFjdDJUeVhVSWMwQWxtMFlBWUctNEJ1ckY5WjFwMW1IME51RjhqcW9OOWtYVFNqd0dwMllpb1NlU0Q0RzVRU051MnhlZklGSW93a3NWZUhKRl9uc05jMWw2MDlZSzZpc2NpdjF5cE9XY0FwNjRpQl9Bd0NUbnVteEdxTW5GT0RkUW4ySUNORG9oT2FXcDdn?oc=5",
+          "publisher": "Indiatimes"
+        },
+        {
+          "title": "Brazil delays artificial intelligence bill until February as copyright and oversight talks reopen",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdzE1Zm9ES3k1TkhxM2QwUUdVREVUSHZSZWxWNmZ0ek9JY251d0NHVlZ0QUNjQkFfTDFOc3hLSmFHLWdpcG5welY0TWM5YTVwTVdJeEdKSU4xa1ZDYXJaU0dnWW9OMHJVb2tDcXY5dGdrZnFRcmdadGt2QW40WDdyajRKWC00dzVtcXc1T20za2szTHhVV2pKUjJvOGszR0UtMmRWcWZRNFdSZDA?oc=5",
+          "publisher": "www.razonysaber.com"
+        },
+        {
+          "title": "What the Copyright Office’s 2026 Agenda Means for Rights Owners in the New Year",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONEc2QXVscU02aGRXRlVKcDZTTGw5cE1VVlRlUVJub2M1RWFRRk1pUUlRWFJQV1FmdGJYZTJhWHBoQjhsTnM1dDNVcEQ3eVVRS2FRYk1iUWlTbkFrcTlsWGNNVkNhR21BcllxY2dmd0JCcWVyOUlqQUQ4ZEcxTFhpZXZCZld6VGFoYkFWWFk0UXNCVjFCUTRDT3FYMHBiaFpvaFVyUTFxcWZ5aXFqVUZ1cEgwRQ?oc=5",
+          "publisher": "IPWatchdog"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Copyright, Music & Cu"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-26T20:43:32.693755+00:00"
+    },
     {
       "id": "disp-2026-12-07163",
       "slug": "ct-lawmakers-say-they-must-confront-data-center-issues-in-20-1798307163",
@@ -12196,117 +12322,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-10T17:59:24.027406+00:00"
-    },
-    {
-      "id": "disp-2026-12-25563",
-      "slug": "nga-urges-governors-to-plan-now-for-ai-job-disruption-1796925563",
-      "title": "NGA urges governors to plan now for AI job disruption",
-      "summary": "NGA urges governors to plan now for AI job disruption Arizona Capitol Times. Additional coverage confirmed by TechCrunch.",
-      "implications": "Directly impacts Arizona regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "AZ",
-      "topic_family": "state_policy_az",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "NGA urges governors to plan now for AI job disruption",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkE0WkF5VFNQMmgtdnYzZTk3ZXRIcERrZ1pWUDZ6R3FQenNlWnFnZUhkeS1TVUN4emxncVBkdEN1QmxlS3pieEFaLVR6LS1jR3lSOXpuQ3N6UjVaWVdRNFQxc094ZXZpNUY4TEVYc0R2OE1rQ1NGMU5kcDE5NEpWM0xDNWYxZzgyZUdtRjhuRmlla1BGS01kekJzbmZQdw?oc=5",
-          "publisher": "Arizona Capitol Times"
-        },
-        {
-          "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObXhuZkZhSE1IMVExejRKandmLVE4Rl9WMFU3UHFzM1J4dWY3akktMXY1X1VtR3prdXluclB1cTNWdDd3M2ZqbUVKLWwySzJvYS1tc1dRZjNpay04eVlpSDV5aUh2M3U1V3FWUDJuY19RbmNSUHZHNGdqdDZUZEY0b0duRXNZQjFZQ3pUODJBY2lURnN5X2NqbVktajRpb3l2amE3azJCd0N5Z1dEUkM3bXNrNFBCRU9TMS1PWmFDZmt0MWdac0xNTTNXQ295eGNE?oc=5",
-          "publisher": "TechCrunch"
-        },
-        {
-          "title": "More US lawmakers seek new AI rules after Anthropic researchers warn of human extinction",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdVY5clpiUGlkUERiMzlqd2N6YXB0cXo5bV9EcnhpQV80LTVNcFNXUTdmVkdxVGs1UW5GbmRhY0FXZkxOUG5sVVFzU0VUVmt0eTF2UnRKMmppMm5CS1lUVzVQRXhQYW1Pa2ljQWVPZVcySWFEbGJYR2h1ZmxZOGd4VGZVODJMdmE5WVRWa1U5Y1RucUVoTE5ZME1KSW5oT1Z5SzhHZVM4dk1lMUo3SnZiQXNPbmQ?oc=5",
-          "publisher": "DD News"
-        },
-        {
-          "title": "CA lawmakers unveil more than a dozen AI bills on first day of legislative session",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85NDlYeVJGUFZMeFpSNnZBOS1BTFdhdC1PNnVaVzBPbkg4N1ZTTWlld2ZqMUZFQndkNXZwNXVGNFBkOUtuS3AydlRGYWtDOXRDNEE2aVlrcmhRRzdXelZMeE9XbnBqYjZsY051VTBPUldqYmtmeWV0Tw?oc=5",
-          "publisher": "Sacramento Bee"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Arizona",
-        "State Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-10T17:59:23.385849+00:00"
-    },
-    {
-      "id": "disp-2026-12-88499",
-      "slug": "commentary-the-new-sd-legislature-may-feel-more-kindly-towar-1796888499",
-      "title": "Commentary: The new SD Legislature may feel more kindly toward large data centers. That should co...",
-      "summary": "Commentary: The new SD Legislature may feel more kindly toward large data centers. That should concern us. Yahoo. Additional coverage confirmed by Prairie Public News.",
-      "implications": "Directly impacts North Dakota regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "ND",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Commentary: The new SD Legislature may feel more kindly toward large data centers. That should concern us.",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUEcwLWJoSGtKRnJUZXFoMnp4ejFNOFdlMFJKSms2UC14WDVKNWJWQk1QMTBiMjNGaXZBOGNFd2xMMlk1aW5RX2JjdWNQUy1EOWFaWTE1UDlHT21jb0xFcm03SkU0WFZDTHhsY0M1UDVhc3NrX3FoUFk3eTZtZC1XMzExVFpLWm9iNVR4UmZ4azd4TkZaMFNoLXF3?oc=5",
-          "publisher": "Yahoo"
-        },
-        {
-          "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdVdxR0pTaVhHNVl1Q1V2WElSaUxIZDAtQW9WU1VLc2JTWUlPU2NydWZFUVFiR1pad3QxR2VGVk1uRkw1ay1UU2dQOU1fMjFmOXo3UXV1cWZ0UHprT2FGWDMwdGN0aDJUbmlSOXhVRnRCdGw1VGM4RHRmaXFtS3QtMzNHc0QxWXZBcm5MSUM4b2JDMGdCYVdVQTRkblFlanZMMVBWWUg0Y3pmb1B3Tkx5UkN6dk96bW5memFwOGdQbWlOR3NORHpUSkR3dkY0bEE3?oc=5",
-          "publisher": "Prairie Public News"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "North Dakota",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-10T07:41:39.069596+00:00"
-    },
-    {
-      "id": "disp-2026-12-88496",
-      "slug": "italy-urges-firms-to-map-encryption-systems-as-ai-quantum-th-1796888496",
-      "title": "Italy urges firms to map encryption systems as AI, quantum threats grow",
-      "summary": "Italy urges firms to map encryption systems as AI, quantum threats grow The Jerusalem Post. Additional coverage confirmed by Big News Network.com.",
-      "implications": "Directly impacts Montana regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "MT",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Italy urges firms to map encryption systems as AI, quantum threats grow",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kVDVXemFyekx0NU43X3ZvR1N5cE5TRzU2WjZKWl83S2N1NnlWY3JnbXk5VGFZQ3dvZFBFSEFYRFJnaE9taTByY0EyNGZaMXdIWmFjMmJ2V2lzaGhUM3BsM0ZaTTNqUlBnbFpfeg?oc=5",
-          "publisher": "The Jerusalem Post"
-        },
-        {
-          "title": "Over 15% of UAE critical infrastructure entities begin transition to post-quantum cryptography: Cyber Security Chief",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSDFhWjhCZTJLd3hxdFl6akNJNTNiVHNwNmVScVRJeWFjZVdGZ20zTVBGS18xdUU3QW1iaDFnQklyZTBBTXY2UWRvTXdISGhSZFY0S1hsRGFkVGRfN1AwTm4ydlVYNGtKRUpybDV4bDNPMjlCMFZyeU5SZzlXOU5lY0UteE96OFJrV1l2R1FSVXlOMmVHNnFrQ2Z5bEVJVEMyMmE3Q1BmSlotNHBucFhXNTVzUUJUNXE5S3E1ZTVOSGtqUlY1TW81aWN3SnRPMUk3ZU5Od01oTVlKSVkyVEk2VDlmV09PQUQ2ejZsemhwdmJ0QQ?oc=5",
-          "publisher": "Big News Network.com"
-        },
-        {
-          "title": "Why the digital locks protecting modern life may not hold forever",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMlBaLWc4bWM1cGkxOUxGUzgxVnZ1bTB3bk5IdzdTTnpINFZKR3B4T21ZRUtGdWtEZ0FudXJiQlp5YklyRFAwZEZidjNOMnFPdl93blU2bi1CMkxzeTE2MG9mWTRxTGJieXpLbHBGMzF0YWRVYWZZcG50dm5ZWWNUMFdyOWZPdFlTVHNNOGNHUlJkdjBpQTJ2ZTJlRXhMLVFveDFVVERmc0FHS3d3QkxFYnJHQUV6U2l0bTdVdzQxSW5KdWNSSWJNNllSVVlZRmhteEowMDI4RUVGZFNLVzRvWHZ0UDF4cVZSa19ZYTBGc253Mm9lNGZsVEx6SQ?oc=5",
-          "publisher": "Bozeman Daily Chronicle"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Montana",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-10T07:41:36.056992+00:00"
     }
   ]
 }
