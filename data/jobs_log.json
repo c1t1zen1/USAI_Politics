@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-27T19:33:15.494578+00:00",
+      "status": "SUCCESS",
+      "topic_id": "congressional_ai_bills",
+      "message": "Published dispatch: Why an Anthropic Exit Has Congress Talking About Pausing AI",
+      "details": {
+        "slug": "why-an-anthropic-exit-has-congress-talking-about-pausing-ai-1798399995",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T19:33:14.930018+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ohio_ai_politics",
+      "message": "Published dispatch: Old Nuclear Plants Gear Up To Pump Out More Power For AI Data Centers",
+      "details": {
+        "slug": "old-nuclear-plants-gear-up-to-pump-out-more-power-for-ai-dat-1798399994",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T19:33:13.722916+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_uk_ai_policy",
+      "message": "Published dispatch: China and EU criticise US move to restrict AI chip exports",
+      "details": {
+        "slug": "china-and-eu-criticise-us-move-to-restrict-ai-chip-exports-1798399993",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-27T14:21:46.067838+00:00",
       "status": "SUCCESS",
       "topic_id": "campaign_deepfakes_audio",
@@ -1910,36 +1940,6 @@
       "message": "Published dispatch: Senate Passes College Sports Overhaul and Surveillance Extension, Fails to Advance Defense Bill",
       "details": {
         "slug": "senate-passes-college-sports-overhaul-and-surveillance-exten-1797935552",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T10:32:30.490443+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "details": {
-        "slug": "us-congress-passes-ai-chip-export-restrictions-in-wake-of-nv-1797935550",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T10:32:28.862043+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability",
-      "details": {
-        "slug": "new-jersey-governor-unveils-ai-safety-framework-with-focus-o-1797935548",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T03:12:33.785998+00:00",
-      "status": "SUCCESS",
-      "topic_id": "washington_ai_politics",
-      "message": "Published dispatch: How the AI Race Is Shifting Foreign Policy Power to States and Cities",
-      "details": {
-        "slug": "how-the-ai-race-is-shifting-foreign-policy-power-to-states-a-1797909153",
         "model": "Deterministic Multi-Source Engine"
       }
     }
