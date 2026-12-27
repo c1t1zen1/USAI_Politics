@@ -2,6 +2,81 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-27T13:42:49.392261+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Senate Dems Outline Plans For Majority — But Are Light On Specifics",
+      "details": {
+        "slug": "senate-dems-outline-plans-for-majority-but-are-light-on-spec-1798378969",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T13:42:47.754888+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "AZ"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T13:42:46.015523+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Tom Still: Holiday gifts for people who could help (or hurt) Wisconsin’s economy",
+      "details": {
+        "slug": "tom-still-holiday-gifts-for-people-who-could-help-or-hurt-wi-1798378966",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T13:42:44.459831+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Michigan Sen. Elissa Slotkin Warns Of A ‘Cyber Or AI 9/11’ Within 18 Months, Reveals She’s A Prepper",
+      "details": {
+        "slug": "michigan-sen-elissa-slotkin-warns-of-a-cyber-or-ai-911-withi-1798378964",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T13:42:42.892311+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "KS"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T13:42:41.321052+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: RI sources not AI-politics related",
+      "details": {
+        "state": "RI"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T13:42:39.741866+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "OK"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T13:42:38.190716+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "IN"
+      }
+    },
+    {
       "timestamp": "2026-12-27T06:58:20.553253+00:00",
       "status": "ABORTED_OFF_TOPIC",
       "topic_id": "global_elections_ai_democracy",
@@ -1865,86 +1940,6 @@
       "message": "Published dispatch: Data Center Developers Bet Texas Democrats Won’t Derail Them",
       "details": {
         "slug": "data-center-developers-bet-texas-democrats-wont-derail-them-1797907585",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T02:46:23.273115+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns",
-      "details": {
-        "slug": "thousands-of-kaiser-nurses-across-california-begin-48-hour-s-1797907583",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T02:46:21.454400+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: UH Mānoa wins $4.7M NSF grant to create AI disaster tool",
-      "details": {
-        "slug": "uh-mnoa-wins-47m-nsf-grant-to-create-ai-disaster-tool-1797907581",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T02:46:14.534368+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: CBIA Adds Technology Policy Advocate",
-      "details": {
-        "slug": "cbia-adds-technology-policy-advocate-1797907574",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T02:46:12.836555+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Fairbanks school district begins work on AI policy with community conversation",
-      "details": {
-        "slug": "fairbanks-school-district-begins-work-on-ai-policy-with-comm-1797907572",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T02:46:10.942605+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Bernie Sanders Questions Big Tech’s Role In Regulating Advanced Artificial Intelligence",
-      "details": {
-        "slug": "bernie-sanders-questions-big-techs-role-in-regulating-advanc-1797907570",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T02:46:09.238252+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Trump Suggests Building Data Centers in Few Remaining Red States",
-      "details": {
-        "slug": "trump-suggests-building-data-centers-in-few-remaining-red-st-1797907569",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T02:46:07.489068+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: AP News in Brief at 9:04 p.m. EST",
-      "details": {
-        "slug": "ap-news-in-brief-at-904-pm-est-1797907567",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-21T21:37:05.590276+00:00",
-      "status": "SUCCESS",
-      "topic_id": "global_nato_defense_ai_doctrine",
-      "message": "Published dispatch: What Canadians Fear: Trump Remains the Greatest Perceived Threat, but AI Is Rising and Canadians ...",
-      "details": {
-        "slug": "what-canadians-fear-trump-remains-the-greatest-perceived-thr-1797889025",
         "model": "Deterministic Multi-Source Engine"
       }
     }
