@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-27T06:06:58.228109+00:00",
+  "generated_at": "2026-12-27T06:58:19.433872+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1128,
@@ -63,6 +63,90 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-54699",
+      "slug": "global-ai-governance-from-advancements-in-2026-to-collaborat-1798354699",
+      "title": "Global AI Governance: From Advancements in 2026 to Collaboration Needs in 2027",
+      "summary": "Global AI Governance: From Advancements in 2026 to Collaboration Needs in 2027 Vietnam.vn. Additional coverage confirmed by Digital Watch Observatory.",
+      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "topic_family": "global_un_oecd_governance",
+      "category": "global",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Global AI Governance: From Advancements in 2026 to Collaboration Needs in 2027",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGtyaWJPSzZmTjc3eDVrc0tJMllkbkNlLUFMN0wtTGdHU042WURtdTVUaHpPSUZpOVBEMEZhTDFfQ3pPRGl5VTJvdkxTLW9LV2xFOENtTGJsMkhOWjlMYnJxRVYta1dxdVI2TEtabU1fS0UwSFBDSjVRVmxxMDdrNVl6RVlXdWRRanBpZWpvQWdRd0hoWHpvaXN1WlV1ZXRjdzNnMTJn?oc=5",
+          "publisher": "Vietnam.vn"
+        },
+        {
+          "title": "UN General Assembly adopts resolution on AI governance",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43UjJmUWpYUVpOam1iVUVPa2hzb2Z2TXRXN0ZBS0JfZjFLT0o2OFVvZkNMYzhUZkdMWFRyQnppZ1VQSExudC0xaVlMUmFhbjV6ZUdpcVB5TFZOcEtBMmh1UUh3Q2xNSUtBVERwXzdLZEFjQ0tMS3BsRE13?oc=5",
+          "publisher": "Digital Watch Observatory"
+        },
+        {
+          "title": "Partners for Multilateralism (P4M) Initiative, 2026: Can Middle Powers Turn Shared Commitments into Collective Action?",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0FTZ2paQmFaU2pmSV9YTnNEclk0T3l3bjBHc0hlblZZRGVldFFvWjl2S0x2YjBDb3J1Zld0SU9iaVBzY3NTSEhCQU9KZTFsSF9NckFlV3lXRUdxVDlaM0N2a2w2WWdzcWd6eFNERkQ1Z2daMjN5WFV1X09yMmplS1BOMlJ3enNTZTdUQkwyUnFFZG5yY0dkUzRCektPYjl2RmI4aW9LM216WjlFQXRrSkdOby1pZXhTazlMYi0zSnAzbGc?oc=5",
+          "publisher": "IMPRI Impact and Policy Research Institute"
+        },
+        {
+          "title": "Explainer: Ireland’s Triple Lock Debate",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3aEFZR1RPa2VtcUNGVHdlTGMyVEM5Q0tjMzBsMy1xVE1oS1k3aUhwVWFBNXRzNnF0Um80Wi1KUV80YjgtWGlHQzY0N1JfLVBoYmd6Q085cndiSnBucnoyQ1laMm5rMkhTbG5mb09R?oc=5",
+          "publisher": "India's World"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Global",
+        "UN & OECD Global AI Gove"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-27T06:58:19.433577+00:00"
+    },
+    {
+      "id": "disp-2026-12-54698",
+      "slug": "how-is-india-chatgpts-biggest-market-overtakes-united-states-1798354698",
+      "title": "How Is India ChatGPT’s Biggest Market? Overtakes United States and Crosses OpenAI’s 1.2 Billion U...",
+      "summary": "How Is India ChatGPT’s Biggest Market? Overtakes United States and Crosses OpenAI’s 1.2 Billion User Milestone Jagran Josh. Additional coverage confirmed by Georgia Today.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_education_curriculum_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "How Is India ChatGPT’s Biggest Market? Overtakes United States and Crosses OpenAI’s 1.2 Billion User Milestone",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPOUpfUDJmdnQ3MGJVTjVPQTAwZzZDMm5CUnVMUXpiZUlkVkYtajNHZ1lmVXlIdng2czk0a0JXZUNGNEdPaEIyR2RWZnZIeXpyazdpY3ZZOFdzeUJ6My1KY0JBS3VLd0J3UUhyeWJ2eXljcjZBeFJ0NmZXQjRFTV9Eejh6c0VPWHhGSjhUYTR0TjdZZm5wcm1hdHJ5WlVmckpCWkpyN3NTQzFETnVUQm5yUU1qNFpVQ1U0UUVRQnlKcVlKYUtGSWZsVWVXVF9udGQxb3E4dzRsRzJ1QThWcmZqMS11UDJITGpUZnZUal9Gc3VwUExWNXJJ0gH-AUFVX3lxTE9EWWRVZFlCcGQ4b1hZQkwzRkVwaFJEenpRQ0NYV1FwWDhUekYtMDNJVnJ3WXF5eFk1UHhMNUE2bXRkX3UtcjJxcmlDNHZsNXJUZGJJek5PYng3QnAxYkY3LXgwUHoza3BlX0VlQzBFZXFfQWM3VFdwNVVPd3BRclVsSTV1TWpmbE5lajktNFFSVHpuY0N3Z1lPaS01Q3BLWmNOUmMwdFppelJkd3pocXFoVG9Wakg3NlBtc3g0a05SanhaUUZ4T2xId1NqZzJmVTNNSUtiNEF6dTZjWC1tN0FlRUZQb2t5NWQtSi1DRmotWnZPbF93aS0wSy14Mkh3?oc=5",
+          "publisher": "Jagran Josh"
+        },
+        {
+          "title": "Armenia Expands AI Education and University Research through New Investment Programs",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeDlSbmtaYmNzWWsyclZaa3BkUWc0NXdnbTVMM0VzTURpUjRDem43QUtSY3l1UXA1TEVCT21LaG1VTHVRNXIzZVBHeVhqbFAyTFJLeVhLMmlFRFJqdElGVnhIQUg5MElObkJKZ2ozOU04bTY5WUZkazNUVWdrdFYxWldjWUFBaVhVSkxtOGZGRVlONG9LeVhwX0duMlNoaEZaQzh1NG5IYnBOVGhaNWc?oc=5",
+          "publisher": "Georgia Today"
+        },
+        {
+          "title": "Caught between a ban and an embrace: Schools try to figure out AI",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN212aXh3djZVRmFJcFUwR2pQeno4cFAzQ2JEM2JtNk1QU1RobDRUWnUxZ0Q0TnplMS1GWGd0LXZCV0lqWmJkd095eXczcUNnMTNKR21meEYtYkU4UVJtNnhuVmVuTVFwOWF4dk1Qc2lYWXJqYXl4eWRxZHVOcnhSb3czbjVRZw?oc=5",
+          "publisher": "The Atlanta Journal-Constitution"
+        },
+        {
+          "title": "New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, AI safety, healthcare, insurance",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVDN2aFZfRVVVNGFubzFuM0tjbW56aEFxRFc2UnZYWkx4OFJLZWc1NFhPRDM1bVdnRjNUSW12NHJYRHUtbkxxdTZkNi1ISkRBdGJRTlhITGl3RmVJZ0RYUlcyZVMwTVdVYmZmQi0xdG44dllDY3daUnRQUDRQZWhBdU96V2g2b3dZamlpSm1NWVF3UEU3TUxvZklwWk5wYjNlcWUxT1RVenloMFQ1bjB6RUlySHZ3S0ZaQm5vc2N5M1p3ZngzWThFWEIxUk1sZkdpaWZ6ZXNZcVh1N2pJR2xCZHBYSE1kQUJTU1pIa2h6Q2IteTTSAfgBQVVfeXFMTjBwSGdPZ0N0M1AtS2VzbVI5MHhmQVdKR2Q1UG94Y1lpMU1KYVJQTmVrbjJlWXRNSTRxZGpXTE9YOXA2enJqMFZHaFh1TF8zSHVEVTJRY3ZjYWV0SnlJNmpDR3A4VXQtUHVIS0FGdmQ1S2pzUEtqTy1WRUozOXlMbWxGX3ZzRzA5VFcyMTdROWI1SmZzLTNIMFRPWUNZRlpWZTVXZktfSTVxb0Y5d2d0ZHN2M01IWHhOSmJCYm1rMm1ibjdZRDdoNUZXUGFQdzB4QURfRVE2NnotSmJuclozSmJVcUh0VDJ0YW1wWERPT2VzU250bWRqWW0?oc=5",
+          "publisher": "ABC7 Chicago"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI in Schools & Curricul"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-27T06:58:18.797275+00:00"
+    },
     {
       "id": "disp-2026-12-51618",
       "slug": "white-house-democrats-to-clash-over-ai-policy-in-120th-congr-1798351618",
@@ -12218,90 +12302,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-11T19:44:04.361384+00:00"
-    },
-    {
-      "id": "disp-2026-12-18242",
-      "slug": "attempts-at-state-data-center-rules-renewed-as-fights-ramp-u-1797018242",
-      "title": "Attempts at state data center rules renewed as fights ramp up across SC counties",
-      "summary": "Attempts at state data center rules renewed as fights ramp up across SC counties South Carolina Daily Gazette. Additional coverage confirmed by FOX Carolina News.",
-      "implications": "Directly impacts South Carolina regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "SC",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Attempts at state data center rules renewed as fights ramp up across SC counties",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODBidTdBTTh3WWM2dWQyQUlOcnJFTUl5QlJZOGR5eEEtdGIwWDRmMlZhVl9nQXE5aFQ0amVORWxwRW5xeHpQeFpHVV9FXzRXLWhmeUxkek43UHpEaGNFS0k2UU9KLWhnenhjc0VNbzhpODM5VGpNSVBjSUU0QXlobktlS1NRRzViTGFKU3I3X0UzanptOHpnaFRpSWJPRDgwV2U0NGo5cm9BZEo5amRtdC1lWWtXRHVlWG1j?oc=5",
-          "publisher": "South Carolina Daily Gazette"
-        },
-        {
-          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVXliN081Q1ZLTDBQY012UHJLbUdEc3Q0c1lpYTRQeEJlVFVfTjhfc1VVZnZKVUI1MzBnalY2Z3MxSTRpRV9sbElEV0RBT0tUZnZQRVQ1QzQySHZ1YzMyWk1PLXFmbjd4R2J0ekZycTdnQXNBbmVvSjFuVTkzVk5DMHVCVFRMal9nM1R0b2pJMVgzOW5tZVE2LWFn0gGuAUFVX3lxTFBZeFJTdjV3b0xtdFhMT2MxSzl6c3RPMEdtLXZDYXVPclBoTFl1TEpicHE2eTVoSkc1R1dFVEtJLXpwSGFWb29uSjdoWXY4cW9LSHM4QzZaSEg5VFNNY2JUMjVFUE1PVzhNVDVMUWNWNG5ZX2Q4Rmo3WmF1MlFLT3ZEdTVkQ2pqRDJJZlBKQ1B0Qjk0S1Z4VDJpS3ZUOEZIQlNmTFJiSURreWRZOEtydw?oc=5",
-          "publisher": "FOX Carolina News"
-        },
-        {
-          "title": "Democrats propose Bill putting Congress on record against an AI bailout",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR1ZIZUc5ZF94R21zNmF0R1BYT2VsRXlRWHZFT0J1aF9NMmlYT0FCREhNOE9Bc01Kd2o2WmpfQzc3SDVKS3FoajlXSjJLcFA0eFN3TDczLVdSVHlRZjVrb2NvcHd1YWZ0aERiMkI3VmJZSnplMTQzakktNVpnaXNHbzFzTXMtbm10TURzVlo2SVFITktNSEF2VGItMU9JTURRVmU3RWhFRUVOVTlrV0xDeTdn?oc=5",
-          "publisher": "The Business Times"
-        },
-        {
-          "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVG03Vm8xRzd6MUdtOXBiZVpKZ1h3WS1FWVZSUjJ6QXdfMWJxRjMzZFNaTlJTaU9HaVZFc09XRmtRUmVyUEVZeXhkckZzcTVtYXpiOWhpdGJDOEk2M09UbkNKdG1VemhSWDRYZTVWckJwWEVXcjZVMDVRUHJWcTZOMHd30gGHAUFVX3lxTE1QZzJzUjhRcTFKZUJsMG1WQzA3V3FRYTVQT3lzTGxzWUl5dlFFTXVrc1BOd2VMWGZsdVdQcWFHc1lyT2lWb2t3YU5OLWg3d1RYZ3IyMGlnbU1IXzFNTmt6SFRYbHE5MjkyaVEzQU5help6Z2pXaGktd0lEYUVNRGR1X2V0eHlvaw?oc=5",
-          "publisher": "The Hill"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "South Carolina",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-11T19:44:02.603647+00:00"
-    },
-    {
-      "id": "disp-2026-12-18240",
-      "slug": "banks-confront-growing-risks-as-ai-reshapes-cybersecurity-th-1797018240",
-      "title": "Banks confront growing risks as AI reshapes cybersecurity threats",
-      "summary": "Banks confront growing risks as AI reshapes cybersecurity threats KHGI. Additional coverage confirmed by JournalStar.com.",
-      "implications": "Directly impacts Nebraska regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "NE",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Banks confront growing risks as AI reshapes cybersecurity threats",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPV1pGS3dqYV9OWWpnMS1rajVuTUVFc0Z6TG4yMDBjYk9iajF1TXROX3czWndwSnU2d05yT1dHOTZJcFQ5M3RrRnBpSjlFNXlUQVhUMU51VXlOalhtOEJFdGhIOUxWU2lrV2k5bE9DYVkzV2k1emNpN0ljbTlpRWdlSFVnWU4tR1hkNENhcjZkcVFwWFoxWlAyVDB3NG1zb0paSG8tSFlmNExGM2M1RFdISzFpMk9GOGJlTFlUcEhGS3VLMW84c09nWHQtbVN2dUZpd3FzVkViNjhZMGV2ajN3T21qT01vd3VHamNnTUhMUUdHZw?oc=5",
-          "publisher": "KHGI"
-        },
-        {
-          "title": "AI is changing the high school transfer game. The NSAA wants to get ahead of it",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVlZRXzhBLVM3TTNkN19SMnd2eU9MdUNDZmNSUzY0cDhQSFplS3gwUGpralY0TjJWclNhcjQyS240UTNOV1ktNjQyejJlM1JnQXMxMC16WTFkV0RLbm1rX3h1YjlGbWU2cmd2c0ZPNEhEZWlVQmxqeW9nZDZrVE9pYUJ3YmVsRXc5RmNBV0c4SDdzQ191c3JZ?oc=5",
-          "publisher": "JournalStar.com"
-        },
-        {
-          "title": "US Labor Department says it's investigating AI-assisted attacks that hit state unemployment systems",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQnNMMmdCU2dYR2V5aFk0Z21oXzNwcTJpaHVuZnVYMmc2VGxpajROeW1reVJpSUYzcDJ6RXEtN0FvSHR4OTEwSEhLclpGcTZMNllXUXFGc1RWeEttbmIzd0lJZWxfdG53UXFYYWJqVlV4S1FqYXRTZ3EyVmhtZmJ0X3MwSEVFUVVwOHMySVdKXzRUTmRnTnUxcnp6V2lsSEtJSzdvc1BSSU1sSE1XdV9DMm5heV9PMlZoeVRlaXRLeGU3UQ?oc=5",
-          "publisher": "KLKN-TV"
-        },
-        {
-          "title": "Nscale Pauses West Virginia AI Data Center Construction",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HYlZGNWxVd0V5a1R6T1llU1FsZmIwQmJxVS1rSnE3V0xmZ09XMlFmbElIZE1zT0VXMnRfOXZnRjN3dldUZjczVjRxU19wWGNhdXF6a3AwaGZVcHFjdF9qX2NPUGV2ZVZmXzVudA?oc=5",
-          "publisher": "bsinews.id"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Nebraska",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-11T19:44:00.904959+00:00"
     }
   ]
 }
