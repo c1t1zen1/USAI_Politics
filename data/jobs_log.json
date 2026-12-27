@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-27T23:38:29.950186+00:00",
+      "status": "SUCCESS",
+      "topic_id": "california_state_ai_acts",
+      "message": "Published dispatch: AI employees get a pointed ask: Will your company back California’s safety bills?",
+      "details": {
+        "slug": "ai-employees-get-a-pointed-ask-will-your-company-back-califo-1798414709",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T23:38:29.398600+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_ga",
+      "message": "Published dispatch: Bottoms reaffirms pledge to pause data centers as Georgia advocates press for action",
+      "details": {
+        "slug": "bottoms-reaffirms-pledge-to-pause-data-centers-as-georgia-ad-1798414709",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T23:38:28.886891+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_pa",
+      "message": "Published dispatch: New Jersey Assembly Votes to Ban AI Companies From Selling Your Chatbot Conversations",
+      "details": {
+        "slug": "new-jersey-assembly-votes-to-ban-ai-companies-from-selling-y-1798414708",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-27T19:54:06.034312+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1909,33 +1939,6 @@
       "message": "Published dispatch: Brazil delays artificial intelligence bill until February as copyright and oversight talks reopen",
       "details": {
         "slug": "brazil-delays-artificial-intelligence-bill-until-february-as-1797966212",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T19:03:32.066638+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "ai_antitrust_market_power",
-      "message": "Sources not AI-politics related",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-22T19:03:31.241163+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_healthcare_biopolitics",
-      "message": "Published dispatch: New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, ...",
-      "details": {
-        "slug": "new-2027-illinois-laws-address-e-bike-regulation-fair-ticket-1797966211",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T11:16:04.781783+00:00",
-      "status": "SUCCESS",
-      "topic_id": "tennessee_ai_politics",
-      "message": "Published dispatch: Factbox-AI Giants Seek to Shape US Rules Ahead of Democratic Takeover of Congress",
-      "details": {
-        "slug": "factbox-ai-giants-seek-to-shape-us-rules-ahead-of-democratic-1797938164",
         "model": "Deterministic Multi-Source Engine"
       }
     }
