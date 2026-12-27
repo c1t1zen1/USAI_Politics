@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-27T13:42:49.378780+00:00",
+  "generated_at": "2026-12-27T14:21:46.045640+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1128,
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-81306",
+      "slug": "washington-failed-on-ai-safety-all-year-how-californians-in--1798381306",
+      "title": "Washington failed on AI safety all year. How Californians in Congress want to change that",
+      "summary": "Washington failed on AI safety all year. How Californians in Congress want to change that Los Angeles Times. Additional coverage confirmed by News24.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "campaign_deepfakes_audio",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Washington failed on AI safety all year. How Californians in Congress want to change that",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2ZkYnAzT0RaTGh0VXFWMlNoMXh3RG9PZ2JYbXFCRGU4T1Z2NWZxNkYwSTRmcnR1MHNrS0h1ZEY2aGdzdXpkREZmMC1aZHF3Q1QycU55eUtvR1RpUkhCZFBQaGVocmgyUWc4X2ZhbTh3Yng5M1hzcGRhU0JGcXZ6MWtNZFRNaXhPTVhJcnVqU1RuV0psTm80dm9xOU83N092aENXSGV3S0NjVjlfUkxKY0tn?oc=5",
+          "publisher": "Los Angeles Times"
+        },
+        {
+          "title": "Inflation, AI and political pressure will test central bankers’ mettle in 2027",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV1hVX3lKWEJHNFJ6TVFDZmsyVk56eU1HVHh2SWxrSHdOSERyb2M5WmlBak9EY1dBdXVJX0I5eGcxbzFLcGplNG9LNjRpQnkxZER4SWxnVDh3cVQ4cG04bVM4UjJsSXAwNFlMX28xMXlOUUdDNklGVmdTM3lvRklqejNnMEhRa0h0ajRsMlYyZ1RXQk9SSzBMNmRaZ1JTMkNFdDN4SHZ4eE9JZEVBR1FBd3BzNmY2VVNwOTJSOERRNG5GSk1h?oc=5",
+          "publisher": "News24"
+        },
+        {
+          "title": "Will our political leaders get a grip on artificial intelligence in 2027? - David Behrens",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcm1UQ3RsaUh0dVZCWnlmTG84bm1JVlBSeVhyZXJibkpEVDZHam4yUllPYU1oUlNXaUNhTHIzU3FpeHNUdzBWbUJFUFI4NHpDSlNJWXpxVU5aa2hzdlhLTkx1WWV6Q2pfNEtob0lESVJoLXcxZDJ4ZUEwenBOdjBvOWdWdUctbnN1ZUJOaGJWSXhYenJyVFl6SHFYaVpKNGVWaElHTXZxS3JpaVhmYVNHb2VSaXpnaGcyOVBKRFY1NTBXLWllQmR3cEEtSDhtcjZyUW5vaS1HOVB2Rk5mQnV2dkMtX3Q?oc=5",
+          "publisher": "Yorkshire Post"
+        },
+        {
+          "title": "How fears of an AI apocalypse broke into the mainstream in 2026",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOXNDNjdtelpkVjNsY1lPYkhvMTJwamY0N3pwaVgzSXRQSi0wSEZGN3hVUk1jUHBFOUFDLXFKSURiR1lsQlNQMFhMY2VCTTdXODFDelJtdG8waHJrbHlkbFlXQmdUalcyMDVsanp0b2tLWVdLMWM5MU10eVlfejZidlA1dzJMYUxrOTJvRlZpMW8zVVBjNlZYZG9HVjIxR3lR?oc=5",
+          "publisher": "1News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Campaign Deepfakes & Syn"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-27T14:21:46.045255+00:00"
+    },
+    {
+      "id": "disp-2026-12-81304",
+      "slug": "the-blogs-ai-is-arming-familiar-adversaries-1798381304",
+      "title": "The Blogs: AI Is Arming Familiar Adversaries",
+      "summary": "The Blogs: AI Is Arming Familiar Adversaries The Times of Israel. Additional coverage confirmed by The Times of India.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "white_house_exec_orders",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "The Blogs: AI Is Arming Familiar Adversaries",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyUnVnVFNxZWNXYWZwX2I1TExyN0NTQU5XcUx4MnpvMHFRdXJ3ZHozcXlpQjZXWjNBRFEweFc2UVBBT000dTZ3cmdTMWExMk5BVUduOVd6QkNLMU1Ha1RWdnlHZVFVVThqU0lsZzdSV2Z5T2c5?oc=5",
+          "publisher": "The Times of Israel"
+        },
+        {
+          "title": "Why US intelligence agencies are sharing information about China's AI capabilities with OpenAI, Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSjZ3SlU3M0ZmaVJiVERRalIwMlJOSXF6Sy1HZi1HaFJrMFN6bDVTRmtaVzdETXc2N2FXMmJCUnI3X3BRd0hBMXBfWTJac3dwLXVZb0tjSXk2UEpXMFZQNzcxek5UZUxfN0JuQzhjRy1NWWJHOFNqU1hXWjBoSEhES3drNnhST2sybXBBNGIwUjBhd0piR2Uxd0lubTFPNjVQeWFrWmlucW9aQkJGbndDbGRkMU1KTmRyaWRtSVVUOUhYWkQwRzBNWml5Ulk2ME95QVhKR0tIOXA3dWR6TG1JUlIwR0xsX3FGbE1aSFowVVJwZmtqWlR4YnVienp4WFZud2FSaGxwVEVkMlRrWUtzTzYzUU84MjV0Y1J6OGFhNTZsU3A0Q1l6ZlYxZlIzOVdSNXVONUtNRThVd1hnX0FER9IBxgJBVV95cUxQYWQwTW0yOTA2XzR1VGY2R0p2VW1oUFpiV0VrWGMxd1Vfc3ZxZHpfc1NKOHgwcVVBZ01vM1FqdFotTVNMZmdvRDNZbG5qazctZ0RsdlZmd1NjRVJxbUlfOEQ5UDJKQ3NyeFFKcV9JS0h6TUpZRi1zNkRwWUh2aUhERHZ2ekpKZ3JZcEZIUmU2S0NYOHZ1RHZJVWJwZzJWcXk1YlFsTWRNWlk2WUJHZlhKNjZaVVNwbkdtMkZZTVllUmFoTHJaczhEUVNTN282YkZ6QVhoLXpWaUlUbVkzTzV1bFplTk1nXy1fZjlsb0FET18xd0haNUFGRm9YTC1pb1hOLWI2ejRCVnRWYW1PajB5ekx4bnZ3ME9leWFsdHF6RGw3OHF4N2J0dzdqcTFGSmMwN0xFSFdmbm4tX0JmMEtTWjVwOUJJZw?oc=5",
+          "publisher": "The Times of India"
+        },
+        {
+          "title": "Anthropic was asked by SEC to use Trump’s preferred ‘super intelligence’ term in IPO filing",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM0FneVRtXy1BcDJvTjdYc01lclFCSS15dERDUWN3Q0tRNks0N2R1eVh4NmN1cDdhazYyN2tHTV9yTmNNeWZZVVNNQ1hsUm5hRnZjTWN0OEFZLUFzek9fZE9GbUVmNGZMZGZROWRoZ2gtNTJ2VlJndlJtNDN4WDNReEpFOGY3NnJEXzJjdmFEaHY1RFpCSk5peEtsalRhYjkwNkxIMDl5OWFFUGoxbGtZQ2xQYm90MXFoNWZHb0N2QUpLdDRBTnRkVmhjRFBWZ9IB0wFBVV95cUxQNG1nSVg0bWt6QktEZXd0akJ4bTF2U2tKWGFZQkRTSDVEcmdGNWxUSDRQZzZSVnAyX2p2UWc4dmo4Y3NDay1XTHlMZ1hMTlExNnB3ZGNRRVAyQWptOUZHSjREMHUydGRZZnlTTTBhSFNVdk5fQTAyaGFBRmQzUVY0U1JyajFMbDROYlhza19oQ0NONHdEOVNSWlJ6aU1FdHVuMi1rNjFGczdXaW91dDEyYWJJSm8wSkNmRUp5ZUF3YjdTcWxfekdCTWpnbVVMQWE1VnhB?oc=5",
+          "publisher": "Firstpost"
+        },
+        {
+          "title": "Beyond AI adoption: Why future of education depends on preparing teachers, not just deploying tech",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWk9vejZXb1pwRFludmd0Q05hYW56UDlsaV9hNnlZR3RZczZob0ZiRldhQWhSNWh3Tm1xQlA2Q2trZ2FKcGNSQVM4ZDg2OWNCNGNRM3FEQ3E4Wm5QeDRmNFdlMHJBTDItUGZkcFV0ZkdybGpPY0JwUkE2Nlg5dDh0SHUxaF9VUENYelFfbU5fM2NxaTROMmlLYzYtV3ZzcHhueTJ5QkJFMENRa3NfV3dxSFU5aW51R2E2OTlqWmJWcWpRanNXenF3?oc=5",
+          "publisher": "Uganda Observer"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "White House & Federal AI"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-27T14:21:44.884768+00:00"
+    },
+    {
+      "id": "disp-2026-12-81304",
+      "slug": "inflation-ai-and-political-pressure-will-test-central-banker-1798381304",
+      "title": "Inflation, AI and political pressure will test central bankers’ mettle in 2027",
+      "summary": "Inflation, AI and political pressure will test central bankers’ mettle in 2027 News24. Additional coverage confirmed by Los Angeles Times.",
+      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "topic_family": "global_authoritarian_ai_surveillance",
+      "category": "global",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Inflation, AI and political pressure will test central bankers’ mettle in 2027",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV1hVX3lKWEJHNFJ6TVFDZmsyVk56eU1HVHh2SWxrSHdOSERyb2M5WmlBak9EY1dBdXVJX0I5eGcxbzFLcGplNG9LNjRpQnkxZER4SWxnVDh3cVQ4cG04bVM4UjJsSXAwNFlMX28xMXlOUUdDNklGVmdTM3lvRklqejNnMEhRa0h0ajRsMlYyZ1RXQk9SSzBMNmRaZ1JTMkNFdDN4SHZ4eE9JZEVBR1FBd3BzNmY2VVNwOTJSOERRNG5GSk1h?oc=5",
+          "publisher": "News24"
+        },
+        {
+          "title": "Washington failed on AI safety all year. How Californians in Congress want to change that",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2ZkYnAzT0RaTGh0VXFWMlNoMXh3RG9PZ2JYbXFCRGU4T1Z2NWZxNkYwSTRmcnR1MHNrS0h1ZEY2aGdzdXpkREZmMC1aZHF3Q1QycU55eUtvR1RpUkhCZFBQaGVocmgyUWc4X2ZhbTh3Yng5M1hzcGRhU0JGcXZ6MWtNZFRNaXhPTVhJcnVqU1RuV0psTm80dm9xOU83N092aENXSGV3S0NjVjlfUkxKY0tn?oc=5",
+          "publisher": "Los Angeles Times"
+        },
+        {
+          "title": "Will our political leaders get a grip on artificial intelligence in 2027? - David Behrens",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcm1UQ3RsaUh0dVZCWnlmTG84bm1JVlBSeVhyZXJibkpEVDZHam4yUllPYU1oUlNXaUNhTHIzU3FpeHNUdzBWbUJFUFI4NHpDSlNJWXpxVU5aa2hzdlhLTkx1WWV6Q2pfNEtob0lESVJoLXcxZDJ4ZUEwenBOdjBvOWdWdUctbnN1ZUJOaGJWSXhYenJyVFl6SHFYaVpKNGVWaElHTXZxS3JpaVhmYVNHb2VSaXpnaGcyOVBKRFY1NTBXLWllQmR3cEEtSDhtcjZyUW5vaS1HOVB2Rk5mQnV2dkMtX3Q?oc=5",
+          "publisher": "Yorkshire Post"
+        },
+        {
+          "title": "How fears of an AI apocalypse broke into the mainstream in 2026",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOXNDNjdtelpkVjNsY1lPYkhvMTJwamY0N3pwaVgzSXRQSi0wSEZGN3hVUk1jUHBFOUFDLXFKSURiR1lsQlNQMFhMY2VCTTdXODFDelJtdG8waHJrbHlkbFlXQmdUalcyMDVsanp0b2tLWVdLMWM5MU10eVlfejZidlA1dzJMYUxrOTJvRlZpMW8zVVBjNlZYZG9HVjIxR3lR?oc=5",
+          "publisher": "1News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Global",
+        "Authoritarian AI & Surve"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-27T14:21:44.317228+00:00"
+    },
     {
       "id": "disp-2026-12-78969",
       "slug": "senate-dems-outline-plans-for-majority-but-are-light-on-spec-1798378969",
@@ -12176,132 +12302,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-12T03:18:00.235649+00:00"
-    },
-    {
-      "id": "disp-2026-12-18257",
-      "slug": "senate-democrats-vote-to-create-a-joint-select-committee-on--1797018257",
-      "title": "Senate Democrats vote to create a Joint Select Committee on AI",
-      "summary": "Senate Democrats vote to create a Joint Select Committee on AI Gray TV. Additional coverage confirmed by StateScoop.",
-      "implications": "Directly impacts Colorado regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "CO",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1ZVNWRtNDc0NEhCem5jLWJVWUtrdHhfdEZUSnhkemhmT1FrRDN2S3J4eHJEMFQ1Sm0wTVZnSlV4d05DdUlmUkpDVlJIM3hxd3duTW1IeE90WDZQVU1PU3JyTGhIbGQtZzBsNGJzalB4ZmtqME55aGhoVTkxRFhvSS1URkFhRnhJWF80SjdEdkRlb0MxbjhPZ0hnNWhJQU5YMHRGcw?oc=5",
-          "publisher": "Gray TV"
-        },
-        {
-          "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjQtUzNlbWh1ZkdFLURuSzYzMjFZbE5DSnVqODdBNmZGOGVPWmw1ZlFqRndqQTkwNE01TmpUdFhHSzVtYXBsVjA4czAyY2dGQi1KRExhMldzMnFZR3UtQXlDWkFoVHZpYS1HOTdlNjRKejZKMVJIY1pJUnVkVEVoVGpvTFBlSV9EcEJyTXNGM29KOTdvdENBUjNxanRwWnFNT0E?oc=5",
-          "publisher": "StateScoop"
-        },
-        {
-          "title": "Exa CEO Says Exa-Powered Devices Could Evaluate Politicians' Statements in Real Time in 2028",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRE5KNWY3ckgwOFlaUlViYkNGaGp2T3VBMElfTFlJRjRubGhfM2F4dDJFR0NheHJad2dqQ0taUk9HUml6RGR5X0pOelAxbUthX3VyU0pQRm41UjZpc3RXRUpKMjhSNDhBVjgyZXlQRThMT1BYQXZXSGowc2hLTUZ0MFpCVGN4UWwzYVptTUpieGh4dDEy?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "How Outcomes of 2026 State Ballot Initiatives Are Shaping K-12 Education",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY2VXVnh2M0ZMTEM3R0dHWVhYWTBMV0dWakY0MnNKYlFxRUhOSzE5ckFRMk5sNXIyWnZGRmwybG45eVBEYXA5UlpTZE1jLTdFN2JuYWdPTXJ3a2xvNlFIZlhnRkVfRjFSU19YZXYwTERuQURDemx0cjE4M21uLUl0TC1IS0UwMm1SaDRwVXpJUnFEWUFlUmZIM09XdmJEaXdFZ1hmVWZGdzJBQmRyWDd2U3gySlE?oc=5",
-          "publisher": "Center for American Progress"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Colorado",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-11T19:44:17.598010+00:00"
-    },
-    {
-      "id": "disp-2026-12-18255",
-      "slug": "florida-supreme-court-requests-24-new-judges-over-ai-caseloa-1797018255",
-      "title": "Florida Supreme Court requests 24 new judges over AI caseload surge",
-      "summary": "Florida Supreme Court requests 24 new judges over AI caseload surge Yahoo. Additional coverage confirmed by Gray TV.",
-      "implications": "Directly impacts Florida regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "FL",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Florida Supreme Court requests 24 new judges over AI caseload surge",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYVBXV3dkc1ZFbll2dW4yTUNjdTh1NnVzX1R3bU5YajFRVFk3clhaZHZrUkxaVDB1LS1oc1JpaDRqZVFTRU5DU25qZ1lCM25uZ0FXc1FrZFMyOEQ4REE1amxMaWxLQmg1QVpnZzM4Y1k0TFVlMVZIMDg3Qk82NkotV211QU5mTVV6TE5iSHJPR3k?oc=5",
-          "publisher": "Yahoo"
-        },
-        {
-          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1ZVNWRtNDc0NEhCem5jLWJVWUtrdHhfdEZUSnhkemhmT1FrRDN2S3J4eHJEMFQ1Sm0wTVZnSlV4d05DdUlmUkpDVlJIM3hxd3duTW1IeE90WDZQVU1PU3JyTGhIbGQtZzBsNGJzalB4ZmtqME55aGhoVTkxRFhvSS1URkFhRnhJWF80SjdEdkRlb0MxbjhPZ0hnNWhJQU5YMHRGcw?oc=5",
-          "publisher": "Gray TV"
-        },
-        {
-          "title": "DeSantis bucks Republicans on AI, carving out a potential 2028 advantage",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeFB6amRLN2RGWFVBTXY3X1F2N3V0R09SZ1FhU3gydVdyOHJoN3J6bXEyemRZSWpsLWxVNWpERW5oMjdxR0htUEtLdTV5QnpfeUwtWTJKMGRtYW9paFpIYVY2YWFGUVZKdUN4Wm9lNzhVMHFfc21KcXA1WDZTNXQ3V2JHWFpWeGlfVzJwR3BpSUZKaDZ3c1ZEVTBjdExpTE1uTHRvNEFfb2Fqb19qSGFMRjZ3Tjc1WDRpaTFz?oc=5",
-          "publisher": "Reuters"
-        },
-        {
-          "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ2l5ZENKV1RsZjhwMV80VFZUTUNhU0dnX2JUNC14Vm0wdEV1clNHOTVDNWNRSmlERkRMb1NDLWsydmVGYjM3VEdFdHcyVmNrZXBCMVRiV2JFS01HV3BDWVEtWjRLakUzM2tyc182bC1ibGdIVFNHaWx6MHNsZXh0OEpNcHdXNENmRF9EdWh6VnBsXzh0TENBNnVKQ1ozRE9QU2NDdEFuaW5kQUdacXNZX3NB?oc=5",
-          "publisher": "Floridian Press"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Florida",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-11T19:44:15.963346+00:00"
-    },
-    {
-      "id": "disp-2026-12-18254",
-      "slug": "ai-giant-anthropic-gives-600000-in-campaign-money-this-year--1797018254",
-      "title": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians",
-      "summary": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians Chicago Sun-Times. Additional coverage confirmed by Politico.",
-      "implications": "Directly impacts New York regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "NY",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNHRPWS1ZTWdEbHdBX0xUcTZneHg4ckppYk11WmotRlNpdWRXY3hUVTJSbkpuSWJSZXV1amY3Q0tNYlJ5Tld5cURxSmI5Y2JxQ0pkY1dOQlR6aGFrYmtBeVhvbjVNOVVRN2FHWnVoTkE0aHc2UFYtZW40RGhjd1YwQjVmWm4xOFM2OUZ4OEZTa2Z3RjJXbFhaY3pDcUxvandxSVY2QlBpeUkwMmY2Rm9ZTGEyYTJjN0pPMW53M2F3VlJITVhocmFJTmJaTnFsbWxXY3pmTlNocmpfbjQtRVpPUFd5Ymg2VlNKVHZmYURyem4yMTIwSzVXN3R2UXo0UjJxYXRvSUJvOWV5X1FaUXZYeUpB?oc=5",
-          "publisher": "Chicago Sun-Times"
-        },
-        {
-          "title": "Scoop: Newsom’s new move; why big investors have no say in AI",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ3lQUmN1c2lLZGdXLTFWR2VxUzJpVFhZNlI2ZHhwNzBYQ0pXcFljLTBjeTAwd2poY1BnemtUYU80WkJDSF9mQ0lhYmpJT2tWY2syUVdQZXkwRUliM21KZEtmRHpNTnRTS1kxaGZodHRGcm9TY1pwLUNkTUlNdTlPRm50ZHhzNnlyYlBXYm9zRnNacmwtNVJNWWFwQjZxTnd3aXJOQ2lLR29fNUN3R05veUYzRXdUUGdJcmFTLWlUclczdDhsZ1RZcmZwQ3VPbnFE?oc=5",
-          "publisher": "Politico"
-        },
-        {
-          "title": "The AI Industry Adopted an AIPAC Strategy to Court Democrats in the Midterms",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQejlkZ3pDOUxOV1dvSy1SSDhha1FQVXo0MjBnaWVVRUREd0ppNEM4cW1VZ3FWY05EVFZnZkU4eGhtUWdPNGsycTBnTVo2YjgxSUVQTS0zcWYxUmkxbmplMFN5akh6cnBMTmxqTjRGQjVRSVBCb1VCTjJpaFp1SWpPQ1liTzJTM3JuQnYwa3FJeHJvWGktUGY4ZDJuV1huSVM3OEFzVXRlejl3QkE?oc=5",
-          "publisher": "Truthout"
-        },
-        {
-          "title": "Spanberger seeks power to restrict dangerous AI models in emergencies",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTEIwbG9SNTU3WFVLb3VxOWM3bHFGYVJIZjNyLWxoZGJXNTczNklrMGFIdnRMMWNrd3pscEVaVXY2VmxvN0p0Wk5MZ2kzLUI1ZUNPemNkQ1k0ZFBCdW5xT19nbTVqR3NRS1FBdHlqTE9zbjBTajRManpVRWZTelp4V2ZJM01fLWZLN09JWl9qb0x1R19KbE5xMkx3cVJzdm84TUZiTjBjZzVEQnkzZGc?oc=5",
-          "publisher": "Virginia Mercury"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "New York",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-11T19:44:14.135915+00:00"
     }
   ]
 }

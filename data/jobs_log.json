@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-27T14:21:46.067838+00:00",
+      "status": "SUCCESS",
+      "topic_id": "campaign_deepfakes_audio",
+      "message": "Published dispatch: Washington failed on AI safety all year. How Californians in Congress want to change that",
+      "details": {
+        "slug": "washington-failed-on-ai-safety-all-year-how-californians-in--1798381306",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T14:21:44.904866+00:00",
+      "status": "SUCCESS",
+      "topic_id": "white_house_exec_orders",
+      "message": "Published dispatch: The Blogs: AI Is Arming Familiar Adversaries",
+      "details": {
+        "slug": "the-blogs-ai-is-arming-familiar-adversaries-1798381304",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T14:21:44.338846+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_authoritarian_ai_surveillance",
+      "message": "Published dispatch: Inflation, AI and political pressure will test central bankers’ mettle in 2027",
+      "details": {
+        "slug": "inflation-ai-and-political-pressure-will-test-central-banker-1798381304",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-27T13:42:49.392261+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1910,36 +1940,6 @@
       "message": "Published dispatch: How the AI Race Is Shifting Foreign Policy Power to States and Cities",
       "details": {
         "slug": "how-the-ai-race-is-shifting-foreign-policy-power-to-states-a-1797909153",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T03:12:33.137301+00:00",
-      "status": "SUCCESS",
-      "topic_id": "illinois_ai_politics",
-      "message": "Published dispatch: Illinois will require AI safety reports and outside audits starting January 1",
-      "details": {
-        "slug": "illinois-will-require-ai-safety-reports-and-outside-audits-s-1797909153",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T03:12:32.465306+00:00",
-      "status": "SUCCESS",
-      "topic_id": "federal_procurement_gov",
-      "message": "Published dispatch: Agentic AI Market Trends, Share, Analysis | Industry 2035",
-      "details": {
-        "slug": "agentic-ai-market-trends-share-analysis-industry-2035-1797909152",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T02:46:25.036242+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Data Center Developers Bet Texas Democrats Won’t Derail Them",
-      "details": {
-        "slug": "data-center-developers-bet-texas-democrats-wont-derail-them-1797907585",
         "model": "Deterministic Multi-Source Engine"
       }
     }
