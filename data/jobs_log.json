@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-27T00:30:33.478426+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_labor_automation_politics",
+      "message": "Published dispatch: AI's potential for good and bad seems endless. Who will control its development?",
+      "details": {
+        "slug": "ais-potential-for-good-and-bad-seems-endless-who-will-contro-1798331433",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T00:30:32.434389+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_journalism_media_trust",
+      "message": "Published dispatch: AI ‘newsroom’ coming to your town in Colorado?",
+      "details": {
+        "slug": "ai-newsroom-coming-to-your-town-in-colorado-1798331432",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T00:30:31.410638+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_culture_entertainment",
+      "message": "Published dispatch: As more firms adopt AI, more will look to the Government to ensure workers land jobs",
+      "details": {
+        "slug": "as-more-firms-adopt-ai-more-will-look-to-the-government-to-e-1798331431",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-26T22:09:28.701707+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1920,36 +1950,6 @@
       "topic_id": "foreign_influence_disinfo",
       "message": "Sources not AI-politics related",
       "details": {}
-    },
-    {
-      "timestamp": "2026-12-21T12:51:28.209270+00:00",
-      "status": "SUCCESS",
-      "topic_id": "court_challenges_precedents",
-      "message": "Published dispatch: Did AI-generated attack ads backfire on candidates using them in the 2026 midterms?",
-      "details": {
-        "slug": "did-ai-generated-attack-ads-backfire-on-candidates-using-the-1797857488",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-21T12:51:27.621276+00:00",
-      "status": "SUCCESS",
-      "topic_id": "colorado_ai_act",
-      "message": "Published dispatch: Colorado's AI Anti-Discrimination Law",
-      "details": {
-        "slug": "colorados-ai-anti-discrimination-law-1797857487",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-21T10:56:24.031264+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case",
-      "details": {
-        "slug": "four-states-sue-anthropic-openai-and-others-to-halt-high-ris-1797850584",
-        "model": "Deterministic Multi-Source Engine"
-      }
     }
   ]
 }
