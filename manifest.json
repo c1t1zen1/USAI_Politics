@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-26T22:09:28.692499+00:00",
+  "generated_at": "2026-12-27T00:30:33.454631+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1130,
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-31433",
+      "slug": "ais-potential-for-good-and-bad-seems-endless-who-will-contro-1798331433",
+      "title": "AI's potential for good and bad seems endless. Who will control its development?",
+      "summary": "AI's potential for good and bad seems endless. Who will control its development? sharonherald.com. Additional coverage confirmed by The Straits Times.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_labor_automation_politics",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI's potential for good and bad seems endless. Who will control its development?",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOa2hsMkxiVjdpN0NORzZXN25Xa3E0cl9vVmNHSjFIcmlzbDcwUUdJLWNRM0FhbTZPemFqU2k1dGdHajJ4WU02TWIyY0lzLU1POU9qNTd5QTN6X2hPRXd4YVo1enBqX3hoc25WZlEteHVwdm4zaE03a0JseGgzU09nZERpTmY3eG5kQ0FfQ0dOWC11UldNOTloLVkwWTVyU0N1RkFOeWlnc2dzNVZvVGUxVjdMUGJ1dklrU2JhR0dwRXh6VnRleEx4d2NXc1lBM2FKMU43bEtoQ2Q2RzlPUDloeEg2MGZWNnFKV3VqSXdLNjhZYk9DTllCN0tic0JEZw?oc=5",
+          "publisher": "sharonherald.com"
+        },
+        {
+          "title": "As more firms adopt AI, more will look to the Government to ensure workers land jobs",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbGpoQzJfa2JBVlJqQkc2UEhoSmtrVThSX1EzT0JFcXpDTzJkclg4cjcwWVVMMFhPdy1yWEZNSEMzLXJQLTRHZWZQTnpPMkFySlY0OXZKQ2lMZVZkOTBneEFPdDMxblhSVTVkN0ZTeDhXdktGYzZ4c2tpTUFwdHgtLTFCNExMdGViWkFjRXEwV05IejFma3ZVV0x4c25WLXFFRzRGU1g5TmtLZzc4bTB6eTR4MktmQkpJUmpaamNiajE4VnlBcG5XWldmRQ?oc=5",
+          "publisher": "The Straits Times"
+        },
+        {
+          "title": "How Artificial Intelligence Is Exposing The NPP's Political Falsehoods & Governance Failures",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQkEwakpWc1NlM1lodXVOMk9YVWRuWTdBR3BxdnBLQTF3UEJUVEdPSFZScXdNRWZhUWVIbUpXakZhVDlpZzA1TXdxWXQ0clRoLXQ5VWc3UTlld3YxZ2J4Vmp1OWtDVkxlMjJWa0hUc1g0SVdNMWhKejhyeHVVdGhpSnFnd2ZzMjgzZ0IyUEg2RFAyVURzcThsMjJB0gGYAUFVX3lxTE80T1NfY1owb3BuNEhDeHd4OFN0djlnLVVmSkEwc0dkSEExMHktZE0tWEVaWjhwWElnVEp6U0xQYlRMZnNFSklLVlpacFFtMzF4Zm1kQjlvZUVpVFNvYWpGRFRNcmJhU05QVUs0S2FTU2N4VWEwVUQxbGo3cllVMjZWalRBRElzUjF4YVkycW51UUNveEdCQ3lK?oc=5",
+          "publisher": "Modern Ghana"
+        },
+        {
+          "title": "City of Bettendorf officials eyeing uses for artificial intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTlVZWhic1R2SG9BYXMxZVlic19sMUstbG44amRqYUgxMjJGRThzTW9SU3k4d1NabWF5NjUwajVXX3RpVjlldFhKVTJrZHRGWlRPNVc3blVGeEtHZWEyMWpCOC12c1N5QVp5SWFlT21JTExHS0dGUDMwX2QzXzJDRmdlU2xPcC1XY01yTUt6X0FfMHdRVWQxaGsyV2dONmQtaFJz?oc=5",
+          "publisher": "Dispatch Argus"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Labor & Automation Po"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-27T00:30:33.454309+00:00"
+    },
+    {
+      "id": "disp-2026-12-31432",
+      "slug": "ai-newsroom-coming-to-your-town-in-colorado-1798331432",
+      "title": "AI ‘newsroom’ coming to your town in Colorado?",
+      "summary": "AI ‘newsroom’ coming to your town in Colorado? Yellow Scene Magazine. Additional coverage confirmed by allAfrica.com.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_journalism_media_trust",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI ‘newsroom’ coming to your town in Colorado?",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOHNWR2FwdENKeFE1YVotc1BDdWFNVEU2ZXZnTEJzWHJDRGtRNm1sU0RoOG5MTU1Lb2doZ1QxUE5NTUw5dWJKZk9ZTFQtcUxtbHoteUpyVEgydkVvaEFSNWdKdEJtRUNVUFU5TTlkRGRuNm1DUEwzR2xiQW5VM2VGSTBlWGJmQQ?oc=5",
+          "publisher": "Yellow Scene Magazine"
+        },
+        {
+          "title": "AI Newspaper Hoaxes Threaten Trust Ahead of Nigeria’s Elections",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WWE5vRWV5bFZ3Q0Y5SU9xYW5QT2VoWTB2c1lOa3dTUTljYml1ZUJWX1ZUdmxkSFRnZG5NWS1qSl9TWVQwQVFSM0RFNGdkLVRRV0NvZzM5X211S09aLWFiSXU3RWY2Q1JNN2Nr?oc=5",
+          "publisher": "allAfrica.com"
+        },
+        {
+          "title": "AI-generated fake newspaper front pages fuel disinformation ahead of Nigeria elections",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0VLRHl0bzdhOHJaRTJCck5ObmItVHBDWkxPbUw2QnYweUY0VkpYY2lueVREVTh2N1MzYTlqSnluRW5kLWlseENEbm9YMVdvWHVPeWN2ZHJjQk1NMGR5RUh5RzhLWVFILUt3VkUwb3Nfb1JFaS1qMmFNelkyNzQ2SGRQOWoxUHBuMjhjb3FQb05PT2VlcDFkXzhKN3BRQVZfV1N2elA3V1B0eEFNM19z?oc=5",
+          "publisher": "The Sun Malaysia"
+        },
+        {
+          "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDMxa1BVVF9jdnZTa3NfejRzZUNPNHRqQVk4UVVkay1HNGFHaEVOY0NzQUxVZTBHeDdYYzhsYkF2OEVBaDZlcTRxUHpydUNiMU1EUWpjWmNTRTRpQmZmVlBUV0J2cTZLLU5jVUpZQ1pDdEJMR2dNcGx0UktUX0thYmM4SG1xVjVoQUxKTUg4NTJIVTBRY0pudkhEamVVLXpzLXo4Vg?oc=5",
+          "publisher": "The Journalist's Resource"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI, Journalism & Media T"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-27T00:30:32.409874+00:00"
+    },
+    {
+      "id": "disp-2026-12-31431",
+      "slug": "as-more-firms-adopt-ai-more-will-look-to-the-government-to-e-1798331431",
+      "title": "As more firms adopt AI, more will look to the Government to ensure workers land jobs",
+      "summary": "As more firms adopt AI, more will look to the Government to ensure workers land jobs The Straits Times. Additional coverage confirmed by Modern Ghana.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_culture_entertainment",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "As more firms adopt AI, more will look to the Government to ensure workers land jobs",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbGpoQzJfa2JBVlJqQkc2UEhoSmtrVThSX1EzT0JFcXpDTzJkclg4cjcwWVVMMFhPdy1yWEZNSEMzLXJQLTRHZWZQTnpPMkFySlY0OXZKQ2lMZVZkOTBneEFPdDMxblhSVTVkN0ZTeDhXdktGYzZ4c2tpTUFwdHgtLTFCNExMdGViWkFjRXEwV05IejFma3ZVV0x4c25WLXFFRzRGU1g5TmtLZzc4bTB6eTR4MktmQkpJUmpaamNiajE4VnlBcG5XWldmRQ?oc=5",
+          "publisher": "The Straits Times"
+        },
+        {
+          "title": "How Artificial Intelligence Is Exposing The NPP's Political Falsehoods & Governance Failures",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQkEwakpWc1NlM1lodXVOMk9YVWRuWTdBR3BxdnBLQTF3UEJUVEdPSFZScXdNRWZhUWVIbUpXakZhVDlpZzA1TXdxWXQ0clRoLXQ5VWc3UTlld3YxZ2J4Vmp1OWtDVkxlMjJWa0hUc1g0SVdNMWhKejhyeHVVdGhpSnFnd2ZzMjgzZ0IyUEg2RFAyVURzcThsMjJB0gGYAUFVX3lxTE80T1NfY1owb3BuNEhDeHd4OFN0djlnLVVmSkEwc0dkSEExMHktZE0tWEVaWjhwWElnVEp6U0xQYlRMZnNFSklLVlpacFFtMzF4Zm1kQjlvZUVpVFNvYWpGRFRNcmJhU05QVUs0S2FTU2N4VWEwVUQxbGo3cllVMjZWalRBRElzUjF4YVkycW51UUNveEdCQ3lK?oc=5",
+          "publisher": "Modern Ghana"
+        },
+        {
+          "title": "City of Bettendorf officials eyeing uses for artificial intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTlVZWhic1R2SG9BYXMxZVlic19sMUstbG44amRqYUgxMjJGRThzTW9SU3k4d1NabWF5NjUwajVXX3RpVjlldFhKVTJrZHRGWlRPNVc3blVGeEtHZWEyMWpCOC12c1N5QVp5SWFlT21JTExHS0dGUDMwX2QzXzJDRmdlU2xPcC1XY01yTUt6X0FfMHdRVWQxaGsyV2dONmQtaFJz?oc=5",
+          "publisher": "Dispatch Argus"
+        },
+        {
+          "title": "AI's potential for good and bad seems endless. Who will control its development?",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOa2hsMkxiVjdpN0NORzZXN25Xa3E0cl9vVmNHSjFIcmlzbDcwUUdJLWNRM0FhbTZPemFqU2k1dGdHajJ4WU02TWIyY0lzLU1POU9qNTd5QTN6X2hPRXd4YVo1enBqX3hoc25WZlEteHVwdm4zaE03a0JseGgzU09nZERpTmY3eG5kQ0FfQ0dOWC11UldNOTloLVkwWTVyU0N1RkFOeWlnc2dzNVZvVGUxVjdMUGJ1dklrU2JhR0dwRXh6VnRleEx4d2NXc1lBM2FKMU43bEtoQ2Q2RzlPUDloeEg2MGZWNnFKV3VqSXdLNjhZYk9DTllCN0tic0JEZw?oc=5",
+          "publisher": "sharonherald.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Culture"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-27T00:30:31.372865+00:00"
+    },
     {
       "id": "disp-2026-12-22968",
       "slug": "texas-state-sen-angela-paxton-seeks-to-bar-ai-from-marriage--1798322968",
@@ -12186,132 +12312,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-11T02:42:59.326957+00:00"
-    },
-    {
-      "id": "disp-2026-12-56972",
-      "slug": "ai-campaign-ads-test-new-laws-in-washington-oregon-1796956972",
-      "title": "AI campaign ads test new laws in Washington, Oregon",
-      "summary": "AI campaign ads test new laws in Washington, Oregon KUOW. Additional coverage confirmed by Gray TV.",
-      "implications": "Directly impacts Oregon regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "OR",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "AI campaign ads test new laws in Washington, Oregon",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZE8xdXJwa0Foa01fTi04Vng4a19zRE9QLUx3WlFhTGlxNU5uV2lZTXcwTmtOOTRGN0UwMUNkOW5lT29wZDdMS3lFNy1wenZHV2FCZWZfSk85OXVvOF83MFA5bG1vOWlrWlQ0cndtS2JURlM5SUl5aEVlT1VLdmtiaWJITzJSY2g5azM3MzkzR0pQbTBxU3k4?oc=5",
-          "publisher": "KUOW"
-        },
-        {
-          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1ZVNWRtNDc0NEhCem5jLWJVWUtrdHhfdEZUSnhkemhmT1FrRDN2S3J4eHJEMFQ1Sm0wTVZnSlV4d05DdUlmUkpDVlJIM3hxd3duTW1IeE90WDZQVU1PU3JyTGhIbGQtZzBsNGJzalB4ZmtqME55aGhoVTkxRFhvSS1URkFhRnhJWF80SjdEdkRlb0MxbjhPZ0hnNWhJQU5YMHRGcw?oc=5",
-          "publisher": "Gray TV"
-        },
-        {
-          "title": "Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNDZUMlNuMnlmY3hkRjFfTnFsZVl0SkpGYmtCMFFIa1c0MV9nbHRUbzI4OXlqZXRmakRQbVluX3hMeGYzam00VnRINm81NDNRNWs1RjZyQU9qR3dscTNPVlExU3FCbk9hTzhJN2dlTkpkTEtVdGk3WVBSRTFaY2xDcGdjUDFZdVg2VlFv?oc=5",
-          "publisher": "CyberScoop"
-        },
-        {
-          "title": "Oregon Awards $10 Million to Nine Tribes for Housing",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRGJUNzhVeUMtdlNVVkhZWWVSeEd1SGtmd1ZJZVQyQlQ0UUdySWpWUFlIUEtlMk5hSDJKSTdHaG9wbHV6V2NVUmpCUmlMMUlqUUY1NDFUY0VfNjNWdVdCSFNHbGVvY0t4OVlRblVSNlBYdWxUUjBtZ0VZSUJfNHM0V2dUSUdZay1vRjR4U1Nn?oc=5",
-          "publisher": "Wisevoter"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Oregon",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-11T02:42:52.233398+00:00"
-    },
-    {
-      "id": "disp-2026-12-56970",
-      "slug": "jericho-energy-ventures-proposes-400-acre-ai-data-center-cam-1796956970",
-      "title": "Jericho Energy Ventures Proposes 400-Acre AI Data Center Campus in Pawnee, Oklahoma",
-      "summary": "Jericho Energy Ventures Proposes 400-Acre AI Data Center Campus in Pawnee, Oklahoma Wisevoter. Additional coverage confirmed by The Mighty 790 KFGO.",
-      "implications": "Directly impacts Oklahoma regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "OK",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Jericho Energy Ventures Proposes 400-Acre AI Data Center Campus in Pawnee, Oklahoma",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMkFpWF9pS01CUWtXanpNU1pEUGZzeW5jOVNuMVRjeWQ1QW1vRG55dDRxUFBVd0FpX29LeTBVLTVsZTRPMENEb21UMFMwQkdqV0pfSl9QdmgtWHFmbVo5U0kxNGxXbzdJa0Z6UnRpUG1pNmdIYk5XZGhLYnZaWWVNVlFfMXk2My1WWU1yanViLXMzLWRLOHpfdTVn?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "DeSantis bucks Republicans on AI, carving out a potential 2028 advantage",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0hseWFRYkVNMFV3b3VVNFlKa0U0WEY0cDBJek0xU0JTZVFVeklsbm9fcFVrNjR4NzNmMmlIMXp1MF9CeS1ZUUJoUjV2Rks2TmxrOGJRVmMtNHR2RGN3RFhTNGhXdVk1TVVBS1AwOHlNcWFhaXJELVlBUG5kQVBSN0M2enM1Tmt1M281c1pBVWZ1SW1QcjV6cG5FaHVpX0F6M3c?oc=5",
-          "publisher": "The Mighty 790 KFGO"
-        },
-        {
-          "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWnhSZ2g2UXhnM3VNd2tfZkF3azctbDVoeThaTzF1UmZpMm9pbzdteG5ZUEFobmdwTF93SFVFV2lMdTlod2dFVmNtM01mR1RkV2NiZWs1RGVSUURHbzFjOXlZUU5EVGZpcHVCMlR3MnVqamlnOFRUWkpURE42eEh3RHh4Tzg3Z9IBiwFBVV95cUxQVXZtZ2l3NGFDX3AxT1UxM21Zc3JMQW9ZZEFscllDdUhYQTZOaVBUYXlaRm5tU3RJLVhuQ3d1UWRfWmNGZEJqVlNyRkNNX0ltV2NJckpLSFd4YUM0d29PV3dHX2ZpU2dmTHRhdzkwSzZpR3VPTTZGRExOeWtlcWE5SHg3aTh5aVlVaEY0?oc=5",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "31 States Regulate Election AI, 19 Don’t: What’s Next",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmROdlhaYzBJa1kyQ3F5RlhQd1dWS2lsaVpIQkUyT2FUazlmbjNxOGJoM3c5anlrWndTSVBQcFZ2ekZaTkg2eEs5bHVlQ280NEUwNGFsX01rcWJnckNWMS1tbzZUN2hYaURIMUlSdUhnMGpYdEZwTlFUSHNkTXRQZXZ6ZFhFM0NOZmd4VEhB?oc=5",
-          "publisher": "shattered.io"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Oklahoma",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-11T02:42:50.310605+00:00"
-    },
-    {
-      "id": "disp-2026-12-56968",
-      "slug": "state-rep-linda-serrato-outlines-paid-family-leave-and-ai-le-1796956968",
-      "title": "State Rep. Linda Serrato Outlines Paid Family Leave and AI Legislation Priorities",
-      "summary": "State Rep. Linda Serrato Outlines Paid Family Leave and AI Legislation Priorities Wisevoter. Additional coverage confirmed by Santa Fe New Mexican.",
-      "implications": "Directly impacts New Mexico regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "NM",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "State Rep. Linda Serrato Outlines Paid Family Leave and AI Legislation Priorities",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSTdtazZzeUdPZjNrMk05TkpzemNMUDNlTkljVlJtRlZiVjY0MGdXcUEtOEUwNG1CT3hGZTdTbll0ajVsU09WREUxMWVvT2pKQV9Na2tQWnBwb0s1WFljWDZYN21oa1JWNDk5Ny1FNGlBN3lMYTBNX1BuRld3QThFVWhzVDdfUHUzWmprb00wMkZ3MDQ?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "Paid family leave and AI legislation for New Mexico are top priorities for Rep. Linda Serrato",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQLXdhWkhHUkxfV2d6NElZZWFQRUR6cHpuWDEta2hMT25PNVNXeXE4Q3ZMeDd4Ung4bTU5NHhpSUNlX1Z3Z19JMnlWa2Z6M2tmd3hGNHhXbmh4a1A2UHJfQ2hYWjZaX2daU284OHpOQnRZcElNZlJIeHRuLXA4QXVEb1JEQ1Ffekdhb2x1RGd5NnZKM09panRUVjBZZWZfZFlnbUFZNXJHZUdfclp1QklOOFctTlB1NG9iaUlmSWlSOHViTWs1S25aTnZZOUliWGZnVGZTSjd4VUxlQ1hMeUtFYmNBb01BV0sxeHJiZFBuVmFUSGJhWW5qY20xb0IyTlRWWDhZUWxVQV9FWHRMSFhEbTdMaw?oc=5",
-          "publisher": "Santa Fe New Mexican"
-        },
-        {
-          "title": "UNM confronts new challenges in the age of AI",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0U2eFp1VW9wdjI1YzlYYW1UT091VUVQVkZYMGtQYW0wbENhSWsyYkFWUU5qcUlVX2J5M05ZMzYwMHFiSFlZQzRFWWhHVjM1b19aWWMzd0Q2N2tFbHVBenNYYWd5VjlCenBnT0g2RWVCMzMzY3lWLTBaRXRPMjRZU01QRzRMVnkyUmt0RV9IZzE?oc=5",
-          "publisher": "The Daily Lobo"
-        },
-        {
-          "title": "How Outcomes of 2026 State Ballot Initiatives Are Shaping K-12 Education",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY2VXVnh2M0ZMTEM3R0dHWVhYWTBMV0dWakY0MnNKYlFxRUhOSzE5ckFRMk5sNXIyWnZGRmwybG45eVBEYXA5UlpTZE1jLTdFN2JuYWdPTXJ3a2xvNlFIZlhnRkVfRjFSU19YZXYwTERuQURDemx0cjE4M21uLUl0TC1IS0UwMm1SaDRwVXpJUnFEWUFlUmZIM09XdmJEaXdFZ1hmVWZGdzJBQmRyWDd2U3gySlE?oc=5",
-          "publisher": "Center for American Progress"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "New Mexico",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-11T02:42:48.188700+00:00"
     }
   ]
 }
