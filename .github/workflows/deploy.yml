@@ -84,8 +84,19 @@ jobs:
           cp html/*.html "$out/html/"
           echo "Staged $(find "$out" -type f | wc -l) files."
 
-      - name: Upload to the cPanel web root (FTPS)
+      # The FTPS connection from GitHub's runner to the server sometimes never
+      # opens ("Timeout (control socket)" before login). Retry with a pause, and
+      # log the runner's public IP so a failure can be checked against the
+      # server's firewall logs.
+      - name: Log the runner's public IP
         if: steps.gate.outputs.ready == 'true'
+        run: |
+          echo "Runner public IP: $(curl -s --max-time 10 https://api.ipify.org || echo unknown)"
+
+      - name: Upload to the cPanel web root (FTPS)
+        id: ftp1
+        if: steps.gate.outputs.ready == 'true'
+        continue-on-error: true
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
           server: ${{ secrets.FTP_HOST }}
@@ -95,3 +106,40 @@ jobs:
           protocol: ftps
           local-dir: ${{ runner.temp }}/usai-prod/
           server-dir: ./
+          timeout: 90000
+
+      - name: Wait before retrying the upload
+        if: steps.gate.outputs.ready == 'true' && steps.ftp1.outcome == 'failure'
+        run: sleep 60
+
+      - name: Retry the upload (attempt 2)
+        id: ftp2
+        if: steps.gate.outputs.ready == 'true' && steps.ftp1.outcome == 'failure'
+        continue-on-error: true
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_HOST }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          port: ${{ secrets.FTP_PORT || 21 }}
+          protocol: ftps
+          local-dir: ${{ runner.temp }}/usai-prod/
+          server-dir: ./
+          timeout: 90000
+
+      - name: Wait before the last retry
+        if: steps.gate.outputs.ready == 'true' && steps.ftp1.outcome == 'failure' && steps.ftp2.outcome == 'failure'
+        run: sleep 120
+
+      - name: Retry the upload (attempt 3)
+        if: steps.gate.outputs.ready == 'true' && steps.ftp1.outcome == 'failure' && steps.ftp2.outcome == 'failure'
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_HOST }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          port: ${{ secrets.FTP_PORT || 21 }}
+          protocol: ftps
+          local-dir: ${{ runner.temp }}/usai-prod/
+          server-dir: ./
+          timeout: 90000
