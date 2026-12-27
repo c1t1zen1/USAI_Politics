@@ -2,6 +2,33 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-27T06:58:20.553253+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "global_elections_ai_democracy",
+      "message": "Sources not AI-politics related",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-27T06:58:19.461991+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_un_oecd_governance",
+      "message": "Published dispatch: Global AI Governance: From Advancements in 2026 to Collaboration Needs in 2027",
+      "details": {
+        "slug": "global-ai-governance-from-advancements-in-2026-to-collaborat-1798354699",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T06:58:18.816816+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_education_curriculum_politics",
+      "message": "Published dispatch: How Is India ChatGPT’s Biggest Market? Overtakes United States and Crosses OpenAI’s 1.2 Billion U...",
+      "details": {
+        "slug": "how-is-india-chatgpts-biggest-market-overtakes-united-states-1798354698",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-27T06:06:58.238378+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1918,36 +1945,6 @@
       "message": "Published dispatch: What Canadians Fear: Trump Remains the Greatest Perceived Threat, but AI Is Rising and Canadians ...",
       "details": {
         "slug": "what-canadians-fear-trump-remains-the-greatest-perceived-thr-1797889025",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-21T21:37:03.578297+00:00",
-      "status": "SUCCESS",
-      "topic_id": "global_us_china_ai_competition",
-      "message": "Published dispatch: China threatens retaliation as US moves to put a tracker on advanced AI chips",
-      "details": {
-        "slug": "china-threatens-retaliation-as-us-moves-to-put-a-tracker-on--1797889023",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-21T21:37:02.717966+00:00",
-      "status": "SUCCESS",
-      "topic_id": "global_eu_ai_act_transatlantic",
-      "message": "Published dispatch: Europe’s AI Sovereignty Push: What US Technology Companies Need to Know",
-      "details": {
-        "slug": "europes-ai-sovereignty-push-what-us-technology-companies-nee-1797889022",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-21T21:11:55.471232+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: House Dems Urge Jeffries to Back AI Select Committee",
-      "details": {
-        "slug": "house-dems-urge-jeffries-to-back-ai-select-committee-1797887515",
         "model": "Deterministic Multi-Source Engine"
       }
     }
