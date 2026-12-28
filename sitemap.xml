@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://usaipolitics.com/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -10,6 +10,30 @@
     <loc>https://usaipolitics.com/sponsor.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/cammack-discusses-epstein-files-deepfake-protections-agricul-1798421076.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/new-york-city-eyes-75-billion-tax-windfall-as-anthropic-ipo--1798421071.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/factbox-ai-firms-seek-to-shape-us-rules-before-democrats-tak-1798421069.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/us-cybersecurity-crisis-deepens-as-ai-powered-attacks-hit-ov-1798421065.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://usaipolitics.com/html/ai-employees-get-a-pointed-ask-will-your-company-back-califo-1798414709.html</loc>
@@ -1784,30 +1808,6 @@
   <url>
     <loc>https://usaipolitics.com/html/elizabeth-warren-calls-for-jail-time-for-ai-executives-whose-1797136524.html</loc>
     <lastmod>2026-12-13</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://usaipolitics.com/html/25000-kaiser-nurses-plan-short-strike-over-ai-1797136522.html</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://usaipolitics.com/html/letourneau-president-steven-mason-joins-christian-colleges-a-1797136515.html</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://usaipolitics.com/html/how-the-peoples-republic-of-china-threatens-us-artificial-in-1797103923.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://usaipolitics.com/html/mike-bailey-praises-will-ospreay-criticizes-mjf-1797073975.html</loc>
-    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
   </url>
