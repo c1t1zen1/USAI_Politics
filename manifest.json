@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-28T11:58:02.947213+00:00",
+  "generated_at": "2026-12-28T16:08:02.279194+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1131,
+    "verified_sources_count": 1130,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,85 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-74082",
+      "slug": "michigans-least-productive-legislature-ends-with-a-rush-what-1798474082",
+      "title": "Michigan’s least productive Legislature ends with a rush: What passed? Failed?",
+      "summary": "Michigan’s least productive Legislature ends with a rush: What passed? Failed? Macomb Daily. Additional coverage confirmed by WILX.",
+      "implications": "Directly impacts Michigan regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MI",
+      "topic_family": "state_policy_mi",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Michigan’s least productive Legislature ends with a rush: What passed? Failed?",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXdjX3B3TWE1bjVEZzIxU2lJSUgwTXZVSU1fZV94RHRZM29IVFdfaUpHbGZ0OEhoWlFFaFJfdWd5d0xocGtmbDdWanlCb0ZucV9xWDN5eXg5Ylhxbk5aa2o3RHdNbFFKSXQyZEdjWnBzVEpYRHVBajE4MFRwbTJheWVQSGlkb2hNZUN4LWE0bXNIdUoxalBLQVdhXzBVOWFoUGlGOUw3TVB0eF83V3pCRzNfUm9hZw?oc=5",
+          "publisher": "Macomb Daily"
+        },
+        {
+          "title": "‘Should be a bipartisan slam dunk’: Michigan AFL-CIO seeks AI rules ahead of new legislative session",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVnUySmU1Ym5fMV9uT1JqcHFWb2RVSXJLTG16Zk1MbjNfSnpOUGQ1MXJyY3RPMmpxM0JwT2VjTWVxVE5EMG85SWVXMFBCMy05bkI3bUNoSW1qeXBqSDNrS1MydkQ3V0dkYjZHd0ZfV29rUTBvWEI3TUtWdnZ3SlBobWhPVEcwTFBKN1N1aGZBeHQwWGVqYlEyWFU2VnBEVlZ6S29BWXFEZVZpZnpXSlBIajVtOERpTF95aERNOWpzOTR3SmvSAdcBQVVfeXFMTVhIbHFmNzhvelRqNnZYaVE0bGYzZ01qZk1oNlBBSFB3OWhucDYyUG9taVVYNS05R3lmLUxPYW5pSVhheklZZTFIWFpDeUFsZlVVeW1LYWd6YmlpZndEeTB4Z1JLVjdHRFVndThGOENqdGNQMnY3QWF1RE85ZUYtbHFRX3owOGxCbHlSYjZEWTZPOW9FTlBBalJOdjN4SEJNTnlqaEp5ZGtyenZJbWp2VENkWWQyNno3bzhSU3A5NF83N0ZNVERtZndmRWxtUU1wQkxkd0Z6WEE?oc=5",
+          "publisher": "WILX"
+        },
+        {
+          "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQ2lhS1Fjejc2RFoxRnpJRHVmaU5fcFZFTnZjNkI5dV9QWGl6STY4NEVHaWh5T2ZZN1BQaWJfcV9ZYkNkazhMbjEwRVNhWWVmSjV2UWRFX3FEZ1Vlc3JjYUh4c1JrN0R2MHd6aVZaUnlHbE9scFhwNG03UDRXaHBfTUUwTXVRSzFFZEpZYXhheE5hSU1DRDVOeXRnaWZveEV6eUt1UjR3LTR0dVFpUVlZVUR5NHFxbFIzN0dYQVJSbkE4UjlmQzBZckltZFF1LVVreU54RjRQOXdpUnp1QmFGbWpSRzFtQTli?oc=5",
+          "publisher": "ClickOnDetroit | WDIV Local 4"
+        },
+        {
+          "title": "Hochul signs AI bill; vetoes surveillance pricing ban",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQXdaRmFBVWdIRlpaeXkyMjFsUDFsWHpwZG54bWVDM0kwQzR4Umc2MHVCQlQ3RmNOQm9VQ3JubmNadVJrRHBKSDJlVExsSHR5WG1zdkJWUDd0bzBSTjR3ajRKSnEtSnJkTEw5RXFaTnhKcW5qYVRXMnpkemxHdnM1ZHREX2lVLWxPYjBVX2RXb2c2V1cy0gGaAUFVX3lxTE4tcDZnY3JjWjJ0MUtLRzFXbENPT3FjSHlheUNLOFZZZ3hBX19WaUdpa3NOdnZnYXN0WjZvTmFsam5vNU9Md09hNjRFTDBQWDlkaF9VNVdqUVJNNjRyX3VaUkJvdmIzZFB2eWRVaGNRSlc5ZnBrZkhUczFxMGNpVzh4RFVoVTZsSC1EN1lXeDVmdlNKeDE3OWVUaXc?oc=5",
+          "publisher": "The Center Square"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Michigan",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-28T16:08:02.278800+00:00"
+    },
+    {
+      "id": "disp-2026-12-74081",
+      "slug": "the-hidden-environmental-cost-of-ai-data-centers-1798474081",
+      "title": "The hidden environmental cost of AI data centers",
+      "summary": "The hidden environmental cost of AI data centers DW.com. Additional coverage confirmed by JaxToday.",
+      "implications": "Directly impacts Virginia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "VA",
+      "topic_family": "data_center_energy_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "The hidden environmental cost of AI data centers",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUpYbjhCemF4MnFWUVZVY1BoSlIzZGhaMFhoaW5lX01rek9Oc0otYWZhcW0zenZHRWpISjNVUTlONncxSVNRR0pfUE5aZmZpcl9NRjJsRW5TMmZWOTJ5RDEtREdhZndkdWliVU1BN3VuNlhHWjdXS01QX2ZTMWhiS0txaExpclNJ0gGIAUFVX3lxTE14UGg0b2FyUW5pVW1PNF9LYnlkVVhIVElxeHE2bzVwazQ0ZVZGUkRFRHcwcFlZVGx5OWVMTnRwdGlVMThpRkRzd2FzMGZQajNid09wVmxITUwtRjNrVVppaFc5Z2ZuVXk4TnN3aVZIckN5aUFXN3RyV1Z5NHBZWU5YcWVwdURoUGE?oc=5",
+          "publisher": "DW.com"
+        },
+        {
+          "title": "Huge data centers face tough road ahead in Jacksonville",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KMmNMa204U0RtVmNqMDJRN1Z3dkxXdmFqalRDa2t6ZVBRQ2FfZW1YYjkxSzF0T1F3eTJiaENnd1JNdm1mQXBRWFNDX3JCWWhpUnpiRFpNWU8ydG9EcVFPRVpieWFQTkNaeDlhbzlaMjZlSVF1?oc=5",
+          "publisher": "JaxToday"
+        },
+        {
+          "title": "What Does Congress Want for Data Centers?",
+          "url": "https://www.independent.org/article/2026/12/24/what-does-congress-want-for-data-centers/",
+          "publisher": "independent.org"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Virginia",
+        "Data Center Politics & G"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-28T16:08:01.723328+00:00"
+    },
     {
       "id": "disp-2026-12-59082",
       "slug": "trump-says-he-will-not-sign-bill-tightening-ai-chip-export-r-1798459082",
@@ -12233,90 +12312,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-13T21:49:05.602555+00:00"
-    },
-    {
-      "id": "disp-2026-12-98543",
-      "slug": "indiana-university-expands-ai-health-and-defense-research-pa-1797198543",
-      "title": "Indiana University Expands AI, Health and Defense Research Partnerships",
-      "summary": "Indiana University Expands AI, Health and Defense Research Partnerships Wisevoter. Additional coverage confirmed by delawarepublic.org.",
-      "implications": "Directly impacts Indiana regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "IN",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Indiana University Expands AI, Health and Defense Research Partnerships",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0k3R0wwWlZmbk1aMGpiUzNaQnI1bFktOW95TDJYUnRUVUxlUHBjQ3Q4c1ZUR1BVVV9qNThsSUR3aGk2NXVYODZrR083WXhHSnhhemFQNzJHbmR1WlI3dFlzc0ItaWJJSXI4bHZtOFM4Z1IycElyMnZKcXRLd1BzakY2d0JnNjFCS08tcUY4Q25TZHhoNTdSR01jZHI?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "AI Commission legislative subcommitteee reviews draft bill to limit children's use of AI chat bots",
-          "url": "https://www.delawarepublic.org/politics-government/2026-12-10/during-inaugural-meeting-legislative-subcommittee-of-ai-commission-reviews-draft-bill-on-children-ai-chat-bots-use",
-          "publisher": "delawarepublic.org"
-        },
-        {
-          "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjQtUzNlbWh1ZkdFLURuSzYzMjFZbE5DSnVqODdBNmZGOGVPWmw1ZlFqRndqQTkwNE01TmpUdFhHSzVtYXBsVjA4czAyY2dGQi1KRExhMldzMnFZR3UtQXlDWkFoVHZpYS1HOTdlNjRKejZKMVJIY1pJUnVkVEVoVGpvTFBlSV9EcEJyTXNGM29KOTdvdENBUjNxanRwWnFNT0E?oc=5",
-          "publisher": "StateScoop"
-        },
-        {
-          "title": "Niki Kelly: It’s that time of year — legislative asks incoming",
-          "url": "https://www.therepublic.com/2026/12/12/niki-kelly-its-that-time-of-year-legislative-asks-incoming/",
-          "publisher": "therepublic.com"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Indiana",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-13T21:49:03.717780+00:00"
-    },
-    {
-      "id": "disp-2026-12-98542",
-      "slug": "ai-chip-export-controls-added-to-defense-bill-with-days-befo-1797198542",
-      "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack...",
-      "summary": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals CNBC. Additional coverage confirmed by StateScoop.",
-      "implications": "Directly impacts Delaware regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "DE",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWnhSZ2g2UXhnM3VNd2tfZkF3azctbDVoeThaTzF1UmZpMm9pbzdteG5ZUEFobmdwTF93SFVFV2lMdTlod2dFVmNtM01mR1RkV2NiZWs1RGVSUURHbzFjOXlZUU5EVGZpcHVCMlR3MnVqamlnOFRUWkpURE42eEh3RHh4Tzg3Z9IBiwFBVV95cUxQVXZtZ2l3NGFDX3AxT1UxM21Zc3JMQW9ZZEFscllDdUhYQTZOaVBUYXlaRm5tU3RJLVhuQ3d1UWRfWmNGZEJqVlNyRkNNX0ltV2NJckpLSFd4YUM0d29PV3dHX2ZpU2dmTHRhdzkwSzZpR3VPTTZGRExOeWtlcWE5SHg3aTh5aVlVaEY0?oc=5",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "California lawmakers propose sweeping new safeguards for advanced AI systems",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjQtUzNlbWh1ZkdFLURuSzYzMjFZbE5DSnVqODdBNmZGOGVPWmw1ZlFqRndqQTkwNE01TmpUdFhHSzVtYXBsVjA4czAyY2dGQi1KRExhMldzMnFZR3UtQXlDWkFoVHZpYS1HOTdlNjRKejZKMVJIY1pJUnVkVEVoVGpvTFBlSV9EcEJyTXNGM29KOTdvdENBUjNxanRwWnFNT0E?oc=5",
-          "publisher": "StateScoop"
-        },
-        {
-          "title": "Delaware lawmakers talk AI, from sandboxes to deepfakes | Exclusive",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY3FTUmtsR2NuTElkSEtULVZ6MW1xTzVUNV8zQ3B2Zy1KOHNMZjl2WjNFeU5va1ItV19Hcm5rd0NDaDU0cEhtR3BYSFl0Y0VKTGxHWkZMcXl1ZTRvdmFqRnVXTDBiYndzMjBGR1ZoMWE0NEpKV1I5YWdfSGU1M1hnd1A3S2pUaGFDWHBHQWpPSkJBd2pDWXJPN29QSGhqNzFsbXV6UGlPMXNMUnBieXZyQzdZSFA1TnBORlJzaWZVS2czaDV2SjVzbHNFcjdrTUVrOVM5cTMyMk5zWXVhMExiaVFMWEkwMnN6Y0dF?oc=5",
-          "publisher": "Delawareonline.com"
-        },
-        {
-          "title": "Helsing Doubles Lobbying Amid Debate Over Military AI Oversight",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jVFQtZDE4ZTZ5UFppWjBoRnBIanFNb2g4VERiTE9qelNFaW82ZWRobEFNcUhRZTRia1lDZTJ0YzdGRjM4MzdSSW9xaG5mMkxyMmNTN3dzZV94ZFVpTU5oVFFFVWFTaGh3V2NPRjhncktIWktheERJR1ExWQ?oc=5",
-          "publisher": "Legis1"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Delaware",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-13T21:49:02.031067+00:00"
     }
   ]
 }

@@ -2,6 +2,35 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-28T16:08:02.836685+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_policy_wi",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "WI"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T16:08:02.306791+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_mi",
+      "message": "Published dispatch: Michigan’s least productive Legislature ends with a rush: What passed? Failed?",
+      "details": {
+        "slug": "michigans-least-productive-legislature-ends-with-a-rush-what-1798474082",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T16:08:01.752820+00:00",
+      "status": "SUCCESS",
+      "topic_id": "data_center_energy_politics",
+      "message": "Published dispatch: The hidden environmental cost of AI data centers",
+      "details": {
+        "slug": "the-hidden-environmental-cost-of-ai-data-centers-1798474081",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-28T11:58:02.958271+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1904,36 +1933,6 @@
       "message": "Published dispatch: Caught between a ban and an embrace: Schools try to figure out AI",
       "details": {
         "slug": "caught-between-a-ban-and-an-embrace-schools-try-to-figure-ou-1798004502",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T05:41:42.236033+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_labor_automation_politics",
-      "message": "Published dispatch: China warns of countermeasures to US chip export controls",
-      "details": {
-        "slug": "china-warns-of-countermeasures-to-us-chip-export-controls-1798004501",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T05:41:40.098207+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_journalism_media_trust",
-      "message": "Published dispatch: Human Resistance to AI in Journalism Is Not Ignorance. It Is a a Warning.",
-      "details": {
-        "slug": "human-resistance-to-ai-in-journalism-is-not-ignorance-it-is--1798004500",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T01:30:07.530655+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Trump leaves open whether he’ll sign AI chip export control bill",
-      "details": {
-        "slug": "trump-leaves-open-whether-hell-sign-ai-chip-export-control-b-1797989407",
         "model": "Deterministic Multi-Source Engine"
       }
     }
