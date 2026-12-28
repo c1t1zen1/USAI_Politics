@@ -2,6 +2,84 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-28T22:47:17.303198+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Data centers, nuclear policy and 'techno-optimism': How NH's tech scene is evolving",
+      "details": {
+        "slug": "data-centers-nuclear-policy-and-techno-optimism-how-nhs-tech-1798498037",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T22:47:14.095186+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: North Dakota township enacts data center moratorium but proposed project still alive",
+      "details": {
+        "slug": "north-dakota-township-enacts-data-center-moratorium-but-prop-1798498034",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T22:47:12.395188+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: UK's biggest cellphone company Vodafone says digital business hit by a cyberattack",
+      "details": {
+        "slug": "uks-biggest-cellphone-company-vodafone-says-digital-business-1798498032",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T22:47:07.627589+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: U.S. Senate rushes through AI chip export restrictions in wake of Nvidia scandal",
+      "details": {
+        "slug": "us-senate-rushes-through-ai-chip-export-restrictions-in-wake-1798498027",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T22:47:05.791838+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: EDITORIAL: A new AI law, a new headache for Colorado",
+      "details": {
+        "slug": "editorial-a-new-ai-law-a-new-headache-for-colorado-1798498025",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T22:47:04.147976+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Commentary: Arizona should cap what AI agents and their operators can do",
+      "details": {
+        "slug": "commentary-arizona-should-cap-what-ai-agents-and-their-opera-1798498024",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T22:47:02.290938+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "OK"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T22:47:00.624665+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "IN"
+      }
+    },
+    {
       "timestamp": "2026-12-28T16:08:02.836685+00:00",
       "status": "SKIPPED_DUP",
       "topic_id": "state_policy_wi",
@@ -1853,86 +1931,6 @@
       "message": "Published dispatch: Rhode Island AG joins 3 other AGs to sue ‘high-risk’ AI companies seeking safeguards",
       "details": {
         "slug": "rhode-island-ag-joins-3-other-ags-to-sue-high-risk-ai-compan-1798021904",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T10:31:42.375880+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Defense bill fails to advance in Susan Collins’ final Senate vote",
-      "details": {
-        "slug": "defense-bill-fails-to-advance-in-susan-collins-final-senate--1798021902",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T10:31:40.758793+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: China warns of countermeasures if U.S. enacts Congress' AI export controls",
-      "details": {
-        "slug": "china-warns-of-countermeasures-if-us-enacts-congress-ai-expo-1798021900",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T10:31:39.001291+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Oregon Leaders Differ on Need for Statewide Data Center Ban",
-      "details": {
-        "slug": "oregon-leaders-differ-on-need-for-statewide-data-center-ban-1798021898",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T10:31:37.325756+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: NJDEP reaches nearly $2M settlement with Vineland data center",
-      "details": {
-        "slug": "njdep-reaches-nearly-2m-settlement-with-vineland-data-center-1798021897",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T10:31:35.547973+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Four states sue AI companies to require safety measures before release of 'high-risk' models",
-      "details": {
-        "slug": "four-states-sue-ai-companies-to-require-safety-measures-befo-1798021895",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T10:31:33.846696+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: District 4 and District 5 Legislators Preview State Budget, Lake Area Tech Funding and Session Pr...",
-      "details": {
-        "slug": "district-4-and-district-5-legislators-preview-state-budget-l-1798021893",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T10:31:32.203982+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Chastened by the US midterms, data center industry tries to win over wary Americans",
-      "details": {
-        "slug": "chastened-by-the-us-midterms-data-center-industry-tries-to-w-1798021892",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T05:41:43.373888+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_education_curriculum_politics",
-      "message": "Published dispatch: Caught between a ban and an embrace: Schools try to figure out AI",
-      "details": {
-        "slug": "caught-between-a-ban-and-an-embrace-schools-try-to-figure-ou-1798004502",
         "model": "Deterministic Multi-Source Engine"
       }
     }
