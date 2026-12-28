@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-28T05:50:11.557791+00:00",
+  "generated_at": "2026-12-28T11:58:02.947213+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1130,
+    "verified_sources_count": 1131,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,211 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-59082",
+      "slug": "trump-says-he-will-not-sign-bill-tightening-ai-chip-export-r-1798459082",
+      "title": "Trump says he will not sign bill tightening AI chip export restrictions",
+      "summary": "Trump says he will not sign bill tightening AI chip export restrictions France 24. Additional coverage confirmed by Seeking Rents | Jason Garcia.",
+      "implications": "Directly impacts Florida regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "FL",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Trump says he will not sign bill tightening AI chip export restrictions",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzYyYWVlUWlwUUc1NW9PSURqcXdsMFd1c3ViMDhUSjRfRW1nNUw2cXBYUEh2akphamIxZXhhNHk0dUZJWGoyTEROU1lQTlhseDdjRWZaY0I4cUdxeG9Bbng3LXFhTXI0eWRiV1laZVpNcXJ5SkFJQllQWHFKM0E4aWVSbGdfS2JadWVHNGYwWQ?oc=5",
+          "publisher": "France 24"
+        },
+        {
+          "title": "After Amendment 3, boosters sell data centers as a silver bullet for cash-strapped communities",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MejBvOTZCeHNCQk9paUc3eERVNWxiQnl1eVE3WnhIbGtaWmJLOHFrU3BEV2drbENVRUt5LUp5ckhDRm1EZmtxWTQ3YTdrTVI5b3lQSEtQY1g0ZU1TYTJ0VkpPU3B1SnM5VHVTX3R2OWhIOHRKTExwVjNFOA?oc=5",
+          "publisher": "Seeking Rents | Jason Garcia"
+        },
+        {
+          "title": "Trump to sign chip export bill but keep say on chip sales",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTGpBcF9YNndtX3duN08zYjhSSWRfeXVrWmNJajlZa1ctYWwxMGVtNDR0bXFwZXhtWWJJTk9oLTRMNDZZMUowTE9VSl9UeW90N2pTbFZ4bk1OR1hDMXZ6Ti1FSEhCY0RGZEFOcE5oTUt2UW83OEtEOGRKSlR0cjZWMGwtM1ZSbkQwTUVTbFl1M09wVUkxWnZWcU96YS13NW1BYXpz?oc=5",
+          "publisher": "https://www.indiagazette.com/"
+        },
+        {
+          "title": "Scott Franklin push for AI forecasting included in Weather Act passed by Congress",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX2xaOHNFZVotcDNnQTlHWklNZGlVeTlJOWhXUU1KSDIwOGJ4Z01pZmlqN1lYOS00T05mbnlLRXZnSWdxeVpQcUZRZnZWVGNBdnY1RHpGYjFzV0Z5UVc5R19YQWNyc2JFV2V2NV9WQXhWQnc2STk1VXotN0ZzcGJ4ZS1YdGRfcGI4enFBX3EwcEllVVV5ZXlXdWowNzdKYVhfQXVvLXFGWkNmYUFCS2RBTjVadk5EZTY2cTIzejRhU3hVZEts?oc=5",
+          "publisher": "Florida Politics"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Florida",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-28T11:58:02.946912+00:00"
+    },
+    {
+      "id": "disp-2026-12-59081",
+      "slug": "a-coalition-of-pastors-ministers-rabbis-and-other-faith-lead-1798459081",
+      "title": "A coalition of pastors, ministers, rabbis and other faith leaders signed a statement against AI p...",
+      "summary": "A coalition of pastors, ministers, rabbis and other faith leaders signed a statement against AI personhood. See link below ⬇️ 📸 Yara Nardi, Reuters Facebook. Additional coverage confirmed by kcur.org.",
+      "implications": "Directly impacts Missouri regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MO",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "A coalition of pastors, ministers, rabbis and other faith leaders signed a statement against AI personhood. See link below ⬇️ 📸 Yara Nardi, Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGRsM2d5dzc4b2drb09JTm1zbVFKT2dxRk1FdDVmRHJqQXl1LXdEdE53SHVaR2NVX1N1MzlYVVhmc1VKc3dvdGtnZlhRZVlvRmVXVGwyenAtNU9KN1I4dzVBVkVKXzEwdGhzdjdUMWhDVXliVlN5Y3RWb1oxOHdpY2xpZ0VTcW01WXBxZnhfbzh3b2ZrWEVfNkFQSFlkRzZuRjRDcGdkTnhUUG5QMGdFOHotM2MxbTQxSnhpcG5ENXhmYUxscGdPSzJub1FiU1VOUDFHZVR4MS0zVlRmWjhN?oc=5",
+          "publisher": "Facebook"
+        },
+        {
+          "title": "Missouri turns to AI to sort out Medicaid paperwork as new work requirements kick in",
+          "url": "https://www.kcur.org/health/2026-12-26/missouri-turns-to-ai-to-sort-out-medicaid-paperwork-as-new-work-requirements-kick-in",
+          "publisher": "kcur.org"
+        },
+        {
+          "title": "🌾 Rice withstands bacterial disease after editing with an AI gene editor",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wQXhYWERlX3ZzRDB4WndjWEVEc1cwSjJ0c3hCcXZZX19GeEdRN3JaREl3NWdxbmRGTzI1a1Y3MkZmTWlCb1dXZm56SC1qbEx4VlA4M2ZZZHB4cXU4czJSYnY0UmlPbWl6aUhhTy1TcVZvb0NxX2w0?oc=5",
+          "publisher": "www.theangryoptimist.org"
+        },
+        {
+          "title": "HB 539 would require large AI developers to publish safety frameworks, risk reports and audits",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMWZPcVpIWndQUDNnZGRtaU5NbDhpallsQzBHcDZydVJPZElZcFBDcHV3Q1N0OXBFRWJ0WWE4Y09IZ1RMVmIwZUNRbGRRbUxNMVAyZmRSMlhKRmt3ZnhCb3ZtR1d4ZkY3NTBsUUJnX0lyV1RnMUc0dWoxOVNnYWNBN0RMaWhWZmp2NnprZUU0S1lYdEJWV0kwTGNvWFVtN3pGQnlRTkttQmJOd2t3SWxRS1FWejZ3eWcteW9kNTlIN1FrdzQ5X242Y3pxX1hUbms1OGpGTjIweVFScUFKbUpHbEVjYWtYQQ?oc=5",
+          "publisher": "Park Hills Daily Journal"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Missouri",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-28T11:58:01.277393+00:00"
+    },
+    {
+      "id": "disp-2026-12-59074",
+      "slug": "trump-refuses-to-sign-ai-chip-bill-he-said-he-would-sign-day-1798459074",
+      "title": "Trump Refuses To Sign AI Chip Bill He Said He Would Sign Days Ago — But The China Export Law Will...",
+      "summary": "Trump Refuses To Sign AI Chip Bill He Said He Would Sign Days Ago — But The China Export Law Will Still Take Effect Without Him The Union Star. Additional coverage confirmed by WPR.",
+      "implications": "Directly impacts Minnesota regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MN",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Trump Refuses To Sign AI Chip Bill He Said He Would Sign Days Ago — But The China Export Law Will Still Take Effect Without Him",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObUpma1loQURBdXJ5d3R6dUNkWDdmanF4MkVBRXlSNDJhRXZPdDhOcXVoc2E1cTNYT0xNaktFMnlQNTlzMkJhMnJEbGRWSFNudUVPaXZ6cVA5UVA2dzBnX0xEeG9TbjFaNHBiU1ZpWlQ3VzZHcUF4YVBZQjA5YWhuNGdKTkZ0b09ydEsyd2tYYTctVGFpQlVrWmE2bmE2ZFo4MllDVEJXZDZQd09MYXJ1OWNkNVJnRllVTmotS1NBd2RJYm56aTNLc3JvdWl0NWQxWkhqRDlKSm1ENHJNTENxTURxR2JzVllzZ1dN?oc=5",
+          "publisher": "The Union Star"
+        },
+        {
+          "title": "Wisconsin Democrats say they’ll act on school meals, AI restrictions during first days in office",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZnYwYllWbk9yOF8tUkZnamIwZzdSVTJwTXVVTFVCWUNxclVIMy14dmtuTDBkU1ZKZWpkR2Y2Vm5lTUFuSVU2TXR1bURFX2k3azQtaDFJNXlTQ0RQdkxsUXNZdnpyZXBuM2tLNWNRRFZjc29MYU1wY0JzRi0zU3h4ZWV0QnBQWFhvX1Q1RUFsY2xGdk1Lejh0X2FrdWttUGpLdHJYckVvS1hNUVlR?oc=5",
+          "publisher": "WPR"
+        },
+        {
+          "title": "Meet Nevada’s New Attorney General: Nicole Cannizzaro",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc1Jrb0NCT1YxWTdwN215ZGkzLVZSNVRtVEN2RGlFb1B4anhUNHYtc0h2V1VqcDk5cHpnVmJLQ1FBVnlERW51UXNxMlgybHpPel9TYnhpeTJFaDN0STdHNHpGVWpselF5bEc1RHJLZXJsZEtncXIwRkQtcEVyYzlCcFM4bzEwVld5RU1lM25lblFYbHN6WFk5anlVa3p3dVVDX05yaTJGRG5Zc2ZfUGZFeGNEejhxU3pGTnA2aXpJMkVLalN3?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "Klobuchar taps Kelly Morrison for Senate seat, setting off race for Minnesota's 3rd Congressional District",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQXVBcXNDeUYzUFBmN1NJQ2I2NWwzX21GUjV5SUZsbHgyMWZuMl9peGtTMndjU1NEaWowbDRhTjFxQXRKMG51NjNpQ1lNZUcyOXp4S19ZdGN5TFpSekEyUjE3eUFIN1VFSS1QcHBDUndQem5jaVhWcUVLU3FEVUNDVXNQSHhmcnNuNUtqY2lzMnFQSXliV0lHZW1Nc08zeFZJWHlSTWpBeVkxb3ZXVFp5MkVvOFFaQ0phc1hUbDlYeFJkWFVNbFJYcmI2ZmdTa3BqVlFQRTBGd0RfdVBF?oc=5",
+          "publisher": "Heartland Signal"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Minnesota",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-28T11:57:54.372379+00:00"
+    },
+    {
+      "id": "disp-2026-12-59072",
+      "slug": "house-passes-ai-export-control-bills-sending-them-to-trump-a-1798459072",
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "summary": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout CNBC. Additional coverage confirmed by CFO Dive.",
+      "implications": "Directly impacts Massachusetts regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "5 state AI laws to watch in 2027",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObmo5NDZCeGF4UU9lbWpUcmdzNlBrbVV0QUlfNFA3d1UzaDN1QXV6c29GalJubklnRHV1djFnaHhCOERSODY2TVlldWNFelZRWTlzSjFEVkFHYnA2TzdLR3QwUVoxZzllaC1uV3BLbUVvcV9wWDZod0xDemNHZ2Uzd0lvRnFwU2xoR1ViR0dnRXEzNHYyTEE?oc=5",
+          "publisher": "CFO Dive"
+        },
+        {
+          "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01b29wMFlwangxUnd6UUtnbGsxVHBIZndlVlhHWEdQVTRMWUJDSWo1REctZFlqVFN1RTZDNXhoSU9Dc0phWFpMOW5IYnljMTZlSFNzVHdaZTVBdU9oWlhLdWJYTjItZ0hxR2pSTUZiVjI0bGs?oc=5",
+          "publisher": "Boston Herald"
+        },
+        {
+          "title": "Think Beacon Hill Moves Slow? Not so Fast!",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2V4N1NQcm94YUQ0cW9EaFhaMlRHa2VtVlllal9UN0RzTWFpNmRIZ1BVVXR1eVE3cXdaQlg1NU95X3ZTMHlid2xOaGRLR1RMOW9jajhaV1BFcF9RaF9oZi1LVlRCcEpySDJmcmlESms2Qm9OTWZyd01XS0pLZFY0VHZ4ZnJmd0hwUzhjNmxXZWdmVy1FeTdtc214NlJDR1g2UmdQR2Fn?oc=5",
+          "publisher": "Franklin Observer"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Massachusetts",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-28T11:57:52.758278+00:00"
+    },
+    {
+      "id": "disp-2026-12-59071",
+      "slug": "idaho-legislature-convenes-soon-for-2027-session-heres-whats-1798459071",
+      "title": "Idaho Legislature convenes soon for 2027 session. Here's what’s creating buzz",
+      "summary": "From kratom bans and Luma reconciliation delays to a new State Affairs chair — here's what's happening in advance of the 2027 session.. Additional coverage confirmed by Idaho Education News.",
+      "implications": "Directly impacts Idaho regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "ID",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Idaho Legislature convenes soon for 2027 session. Here's what’s creating buzz",
+          "url": "https://www.idahostatesman.com/news/politics-government/state-politics/article318688530.html",
+          "publisher": "idahostatesman.com"
+        },
+        {
+          "title": "Idaho’s school AI framework should cover agents that choose their own goals",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnRhRVhpNUdZZjlxYXYtN1JOaVdCOERQbnVKSElsRjNmOF9qLXl2UjU4bTFHZWpta0xQdXd4dTNNUXVMUGFPdVZrRmM5dGNlSld2UGpvazFGdmxIb3F4OXhoRHdvSmMxbTIxVHd2R2NRX29vVzNWUHJva0lsYnphQXp4d3JSQmRKMm5tY1g0bE12U1IxNTl0N0hraDFUbS1pWERCcV9RX3d1REV1Z3pv?oc=5",
+          "publisher": "Idaho Education News"
+        },
+        {
+          "title": "AP News in Brief at 9:04 p.m. EST",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTmlTSi1xQnNQSkhtNTFZbG9lZm1SRkhOOG52ZjJ2WEdDamN6cHJFUnBDZU1TdHYxY1MwWWxGbC1vNGdVZVZiYm94cUE2MjJOVk9NemhrMG5Ld2VmTjNrNXBsNWVQdXk0aWJXMVpzTVV5TDZ3bTNNa3VHMnNqQ1lVSl80RzA2eFZQMWlxSG9HaU5ZSlBKS3l2SkZ0anVnNERfZTROOXZZU0o0U1hfbFBieHBBVUtEUTlWQ2FHOGktRmVoSHhzVHBVbmpR?oc=5",
+          "publisher": "Idaho State Journal"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Idaho",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-28T11:57:51.085702+00:00"
+    },
     {
       "id": "disp-2026-12-37011",
       "slug": "burnham-must-resist-the-whims-of-a-handful-of-ai-billionaire-1798437011",
@@ -12112,206 +12317,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-13T21:49:02.031067+00:00"
-    },
-    {
-      "id": "disp-2026-12-98540",
-      "slug": "ai-power-bomb-hits-texas-1797198540",
-      "title": "AI power bomb hits Texas",
-      "summary": "AI power bomb hits Texas Politico. Additional coverage confirmed by Factchequeado.",
-      "implications": "Directly impacts Texas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "TX",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "AI power bomb hits Texas",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSnFUY3hjWktULUc1S3hsQVJKdUoyN3YtUEhKQlVxd21WSmh3aG9qYjNHNXlzWlZXV0FuejRtZnpHVnVYVzFvTnEzRzZ4bU42WlZZdUVia25YamdTRXJWUFdPcVRiTmdieFB3N28tRHhQYkpMRm8wZWJOckNBWE02ZU5VLTFhdHlwRGxhM3dIckpNN3RDQ1RZTTZNdXc?oc=5",
-          "publisher": "Politico"
-        },
-        {
-          "title": "The Texas Tribune leads AI links on the Texas election, and an Argentine newspaper stands out in Spanish",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVpzTTlkSUtJMGNSVTVhZzNmUk5adDNiQTlEY1dmTlhlWm54X2RoelBkSXltYmM0ajBHWDdtTldLbkpyS0hCc3lPeVE4Ny1JeEVOQ2lXb0hPMDQxOW5xNVR0V0V1TzRXNEtET1g3bWl5TTJIUnZ6VHBjay1qQkNWT285d2d4eW5vTjZZLWkyblRZR2t3akNTLTZENGNGYkp4N09RWlZYQmFUS1g0NmpJR01VRVI?oc=5",
-          "publisher": "Factchequeado"
-        },
-        {
-          "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVG03Vm8xRzd6MUdtOXBiZVpKZ1h3WS1FWVZSUjJ6QXdfMWJxRjMzZFNaTlJTaU9HaVZFc09XRmtRUmVyUEVZeXhkckZzcTVtYXpiOWhpdGJDOEk2M09UbkNKdG1VemhSWDRYZTVWckJwWEVXcjZVMDVRUHJWcTZOMHd30gGHAUFVX3lxTE1QZzJzUjhRcTFKZUJsMG1WQzA3V3FRYTVQT3lzTGxzWUl5dlFFTXVrc1BOd2VMWGZsdVdQcWFHc1lyT2lWb2t3YU5OLWg3d1RYZ3IyMGlnbU1IXzFNTmt6SFRYbHE5MjkyaVEzQU5help6Z2pXaGktd0lEYUVNRGR1X2V0eHlvaw?oc=5",
-          "publisher": "The Hill"
-        },
-        {
-          "title": "Texas Lawmakers File Bills to Regulate AI",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc2wtQldWT1JlZUtHWWY4QTNsZ0Q4UW0zOEtRckFvY3NJTFBDbEhfUXVGQ2xubE1TbGFCV2tsVFFCd3B5d25OV0trc0hqaXdYLWthY3lpX1E3TmM0RTUyQUFoTTNvd1ZKdUluZFUzZUZmSjc1X3ZMLWJNbHRhMGluR0pPWW1OZEVqeTlVSG1R?oc=5",
-          "publisher": "Wisevoter"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Texas",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-13T21:49:00.431045+00:00"
-    },
-    {
-      "id": "disp-2026-12-50734",
-      "slug": "from-ai-to-si-what-nists-draft-risk-management-framework-20--1797150734",
-      "title": "From AI to “SI”: What NIST’s Draft Risk Management Framework 2.0 Means for Your AI Governance Pro...",
-      "summary": "From AI to “SI”: What NIST’s Draft Risk Management Framework 2.0 Means for Your AI Governance Program Foley & Lardner LLP. Additional coverage confirmed by JD Supra.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "federal_procurement_gov",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "From AI to “SI”: What NIST’s Draft Risk Management Framework 2.0 Means for Your AI Governance Program",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNU0Q2WkZOWTc3MkRXRHY0ZlVwWDNUNXd3dGlqSlRiQmZNRFdCWjc2R20tQmNLUElZbV9hVzBCTDRmMnd3V0xtRllLN3J3S0thTkJRV2pTcks3c3paR2VmdTlxM1E2cXJlUzhCQkZ5VEN3THM5UFRLTjEycDRBVVZuMFg5ckRRMFc1WHZpbEJmQjdDSkpuNUhvb0VqMHQ2dlpicF9QR1JqdF9aVVRmeXdpQXhwdUxsUUNFVU9FRl94ZDRNOEJmZU1SQTVKWTN2TDdmTTV3MHJKaUxBVzRzcEo4VXhQZmI?oc=5",
-          "publisher": "Foley & Lardner LLP"
-        },
-        {
-          "title": "Artificial Intelligence In Fintech: US Legal And Regulatory Perspectives",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVnYyb3paeDNlcjF2ZDkzdFRrZjV0clNrRU1ZelAyMm5EZ3RrUUp6amhhYTczZTRxMzhoMG1pMnlxYkFHNmw1VHAwLUZpc1JDWFlyT0R1Wk80Zmk2c3FSaTlUNlQ0YXVuUjRyNkhTTGdOeEN5WVhUbDNES2JUVkF2cnNJVURaSEk?oc=5",
-          "publisher": "JD Supra"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "Federal AI Procurement &"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-13T08:32:14.913841+00:00"
-    },
-    {
-      "id": "disp-2026-12-50734",
-      "slug": "vance-wants-employers-to-share-wealth-generated-by-ai-with-w-1797150734",
-      "title": "Vance wants employers to share wealth generated by AI with workers",
-      "summary": "Vance wants employers to share wealth generated by AI with workers USA Today. Additional coverage confirmed by Los Angeles Times.",
-      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "global",
-      "state_code": "GLOBAL",
-      "topic_family": "global_nato_defense_ai_doctrine",
-      "category": "global",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Vance wants employers to share wealth generated by AI with workers",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVXFxMEk1cVVGNnhDU0RBTFcwVFFsUEMtWVkzcHRFdy04MW42TTB4THJHanIxSE5EMU16cFpwRFdEdHFQLVdZMDFIZDJjbW5Md0JsVkF6Tzg0SER6eTlkRDhFOG1nVENlb1cxZkZrTV9KZ2Z5Z3RlVkk3bmdWM090bGVIUjMybEdzcU9nRm5wcS0yMnVwbGZQTG9BblBkLU11QmxQYjU2ZkxwMzFl?oc=5",
-          "publisher": "USA Today"
-        },
-        {
-          "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNM3NIZTlGTUZSSnJlR080QlR1SDFlcU1FTmRYUUZWWUItNlFZQURJV1J3RTB2aDVzN3Z4OWhvUktic0pZdUdiTG55T3FjV2lGQ3MyWENvY1ZnSmh2SjJhWEc4cVhjSXdsczd4NXpDX3BaTi1YRWRRd1BXYmplTzRQUjNvNnpHS2xiSDNHTEMtRVVFbVpVQmxES1QzY0l6bGt0LXZ1ZlpJV05wbnkwUXJoaFdLeUhySDRMN1BVdERUbnliM2N1QWc?oc=5",
-          "publisher": "Los Angeles Times"
-        },
-        {
-          "title": "Florida Supreme Court cites artificial intelligence in need for new judges",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcE5WMG9PdlZGUXl0b0RaeGkyaEZNUllIbEk0Qy1BWG1zNjNiSFZrYVRfc2I4clROSml5YVRoX1RvTU9Xcy12VWk4cUoyWkE0bllxSDliMWgxOVdNSUI5aFk1OFpxNVQ1MlhsTVFKZS1VcS1fYkl5UmRVeVBVZmszSUthN09reWg4UEhhOFB2SW0zZzBELTdKZUZZNjg4SDhNT2lJ?oc=5",
-          "publisher": "Tampa Bay Times"
-        },
-        {
-          "title": "Media must adapt to challenges of AI and emerging technologies: Tripura CM Saha",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVHZTWHgxVU5pYTZQR25wSGRETm9STDRLTTNYNndiZGtLS2ZPWVpDekZIbm9kdGtGOEhfZjdrRFYxY1U5RFZ3Um1NcEdKcXQyMnBnT3BvNlh0cXpTa2lEeFA5M1cydDRUYmkzSmdJYllyNUQzdVpGMFFzSm02bXNuRFptMWFTWUNES3Azb3l5Q3FoU1BzU2xxZTN5VGt1UE5LaWgzaUZRZ0ZjZWlpSFNramx2ZkVJSkxYR2FnOWlOR1duUEdBNkVFc0ZpV2Y2cTdGUmEya21CTzVQNkU?oc=5",
-          "publisher": "ANI News"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Global",
-        "NATO & Global Autonomous"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-13T08:32:14.465353+00:00"
-    },
-    {
-      "id": "disp-2026-12-50732",
-      "slug": "nvidia-stock-erases-reinstatement-gains-jensen-huang-says-nv-1797150732",
-      "title": "Nvidia Stock Erases Reinstatement Gains; Jensen Huang Says Nvidia Will Own Regional Cloud AI Systems",
-      "summary": "Nvidia Stock Erases Reinstatement Gains; Jensen Huang Says Nvidia Will Own Regional Cloud AI Systems Tech Times. Additional coverage confirmed by The China-Global South Project.",
-      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "global",
-      "state_code": "GLOBAL",
-      "topic_family": "global_us_china_ai_competition",
-      "category": "global",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Nvidia Stock Erases Reinstatement Gains; Jensen Huang Says Nvidia Will Own Regional Cloud AI Systems",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOW1lQ2E3dTMycHdZNG03QWgyYko2ZDFHMUtjTnlac1pYbmJoUWljUzdnVU16RnpIaVRLNFNwelpGWndRNGdlN0ZvTzFBM0V1UktPNktWWlJMUzZkcHpBNHhkR09GQktGRXVueWF6RldtOVpUZzFGaGpPczhPODVVLV9tR3pGaFJVWThsSmh5YWVPVlUxZXpXVTgzRHFZdG9XZ1k0YXNWRG5yekV1N2w1WUtnUlVJTGJzZmI0RVhqQVc4RnpLLXpqZFRWampKdVk0ZDRsVzdzajBjcFhxVFdEMVNXWTNMLVZIOWc?oc=5",
-          "publisher": "Tech Times"
-        },
-        {
-          "title": "Tungsten: The Global South’s Chance to Ease an AI Chokepoint",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGJici14cDh0blFxdklLY1BHNW04V1U0ZVF5SUtoU1BMdFk1M21SQzhZSXBkZEJXZGg4VHZBSkNuVVpMM0czellpb0F2WUJCQWpaVV9oUFNteEpHUEFEOVZxa2JsRnpZc2dSYXJIX3JYWFQ5dU1xVUg0QmltdUtkZ18xWkthcXJKUjgxU2xlZms?oc=5",
-          "publisher": "The China-Global South Project"
-        },
-        {
-          "title": "China Strongly Opposes U.S. Tightening of Semiconductor Export Controls",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rRUM4TGNQdzY1NEdVMzlsQzRvNGxZZTJXVDVvMzAtV193d3FTaDRuRDVLN3JPN09JM01Wa19kZ01fc0VwRXhfZnpUQzU1Vlh0dTM0QmFzOTktVThpZkVPZnlR?oc=5",
-          "publisher": "재경일보"
-        },
-        {
-          "title": "China Showcases Military Drones, Stealth Fighters and AI Weapons at Major Air Show - Alibaba Gr Hldgs (NY",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaEFNWDZPNm5udHJMZlphbmxTMzl0b1lNZzhRQk44UVFUVW0wQnNkUVFPd0hhaEw2aUJrTkU2ZE1WdkQyY181VHNsYWpOODZzS0daRU9pRTlQRXJSWF9XTXUtSGFVcS1Nd01vYlZSMVMwM1VycTh1TmI4dU1iWW5SMXJfeUhQZ0dZU0hBYk9sX0t4aGZGUjNuVC1INzREWHN2OTBIR1RzTFR0MW9kd01pV19R?oc=5",
-          "publisher": "Benzinga"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Global",
-        "US-China Geopolitics & A"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-13T08:32:12.977439+00:00"
-    },
-    {
-      "id": "disp-2026-12-36529",
-      "slug": "newsom-wants-california-ready-to-pull-the-plug-on-dangerous--1797136529",
-      "title": "Newsom wants California ready to pull the plug on dangerous AI",
-      "summary": "Newsom wants California ready to pull the plug on dangerous AI The Mercury News. Additional coverage confirmed by Independent Voter News.",
-      "implications": "Directly impacts California regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "CA",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Newsom wants California ready to pull the plug on dangerous AI",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWHBjRnVfaDlta05zY2JOWklTeC10QVR0b2pIbW5uU2ZyQ25ESFd4aXlCbkV6dkh0X1doZ3F2MGxmdHN2VnNVblB6QUhPRkkyNGMzVjYzYVd3QXBaY3VpcDF6TjNybWNvUWdMVWxhdEdBQWlFSkg1Q3p2MnBoelZPNTJ0M1ltNDloN0U5Tld4dllGcWlNS1pJc2pNM1A4YWZVUjRXTg?oc=5",
-          "publisher": "The Mercury News"
-        },
-        {
-          "title": "Could California Pull the Plug on AI? Gavin Newsom Signs New Executive Order",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XQ2VUR3RUTzZMYU9zZ3BScEMzdURPZ3gzdVViWTVtdWJWZHllZk1UODBtMDdLV0laTlc5S2lZcm9OWVBhemM3ZnEtX3l5Q01qbGtrbEEzeU9SY0ZCNkozYzBhcTltNjNkV0FvcnptMWN0VThnNXc?oc=5",
-          "publisher": "Independent Voter News"
-        },
-        {
-          "title": "Newsom pushes tougher AI rules and cybersecurity protections before leaving office",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTFR4SnRmS201dW5vSzJpUmViVkNDSXd2TGVjSlhZRk8ycmVvdVhnUzBOZ3hwbkpFZl81cEJMN2JPS2tBNnFzZWpOcExRX0dDZWlpUWpFMmxQbmZjcVhncUltN3FPWVFfZm5oeEFKTWNIYWNuaEdpay1pQW5yV3NlSVZYYlk5QUZ5VnVnU20xNElDa3NyZzdOZ0x3aUh6S3g3OFgzY2hfMVVrT3ZXdkk2cDJfdEd0TWJHNXo0NjlNUGR4eVE?oc=5",
-          "publisher": "Washington Examiner"
-        },
-        {
-          "title": "With AI fears rising, California legislators take lead on bills to address safety measures, create 'guardrails'",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS0RHN1N4Y3JxZXVaSFF0M3hHMmJNX0poWHdRM19YUmxYT0hsN0dBSmxmLUZPemYxSjZGaElYOWoxZ0JpaENZaHcxcV85V29Wa0d1cmRMY25BRjVENjQwb05xbkxDQlhQUUFYbktZaGQtaUI1b2xYeVZjVFhlYVZhY2oxMHlibGZ1SjRPenZrZXFFcGpvdTRHeEE4WFJsTDJLaGhMSg?oc=5",
-          "publisher": "Times of San Diego"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "California",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-13T04:35:29.288301+00:00"
     }
   ]
 }
