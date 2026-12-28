@@ -2,6 +2,83 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-28T11:58:02.958271+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Trump says he will not sign bill tightening AI chip export restrictions",
+      "details": {
+        "slug": "trump-says-he-will-not-sign-bill-tightening-ai-chip-export-r-1798459082",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T11:58:01.288465+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: A coalition of pastors, ministers, rabbis and other faith leaders signed a statement against AI p...",
+      "details": {
+        "slug": "a-coalition-of-pastors-ministers-rabbis-and-other-faith-lead-1798459081",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T11:57:54.383580+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Trump Refuses To Sign AI Chip Bill He Said He Would Sign Days Ago — But The China Export Law Will...",
+      "details": {
+        "slug": "trump-refuses-to-sign-ai-chip-bill-he-said-he-would-sign-day-1798459074",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T11:57:52.769578+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "details": {
+        "slug": "house-passes-ai-export-control-bills-sending-them-to-trump-a-1798459072",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T11:57:51.096245+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Idaho Legislature convenes soon for 2027 session. Here's what’s creating buzz",
+      "details": {
+        "slug": "idaho-legislature-convenes-soon-for-2027-session-heres-whats-1798459071",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T11:57:49.480456+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "AZ"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T11:57:47.649532+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "OK"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T11:57:46.018282+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "IN"
+      }
+    },
+    {
       "timestamp": "2026-12-28T05:50:11.581777+00:00",
       "status": "SUCCESS",
       "topic_id": "super_pacs_tech_lobbying",
@@ -1857,85 +1934,6 @@
       "message": "Published dispatch: Trump leaves open whether he’ll sign AI chip export control bill",
       "details": {
         "slug": "trump-leaves-open-whether-hell-sign-ai-chip-export-control-b-1797989407",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T01:30:05.730976+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Four Priorities for a People-First AI Agenda",
-      "details": {
-        "slug": "four-priorities-for-a-people-first-ai-agenda-1797989405",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T01:30:03.924091+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Congress approves legislation tightening AI export controls in wake of Nvidia scandal",
-      "details": {
-        "slug": "congress-approves-legislation-tightening-ai-export-controls--1797989403",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T01:30:02.157052+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: AI-driven cyber threats intensify as data leaks hit three Israeli digital service providers",
-      "details": {
-        "slug": "ai-driven-cyber-threats-intensify-as-data-leaks-hit-three-is-1797989402",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T01:29:57.242503+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: AI Politics Comes to the Ballot Box",
-      "details": {
-        "slug": "ai-politics-comes-to-the-ballot-box-1797989397",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T01:29:55.525321+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Brian Moynihan’s message to Big Tech",
-      "details": {
-        "slug": "brian-moynihans-message-to-big-tech-1797989395",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T01:29:53.748859+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Is Kristi Noem’s Alleged Lover Still Pretending to Be a Federal Agent?",
-      "details": {
-        "slug": "is-kristi-noems-alleged-lover-still-pretending-to-be-a-feder-1797989393",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T01:29:52.048436+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: NV sources not AI-politics related",
-      "details": {
-        "state": "NV"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T23:46:15.809166+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_culture_entertainment",
-      "message": "Published dispatch: Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
-      "details": {
-        "slug": "artificial-intelligence-and-the-restructuring-of-news-jr-in--1797983175",
         "model": "Deterministic Multi-Source Engine"
       }
     }
