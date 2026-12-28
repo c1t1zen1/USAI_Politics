@@ -2,6 +2,82 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-28T01:24:36.380514+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Cammack discusses Epstein files, deepfake protections, agriculture",
+      "details": {
+        "slug": "cammack-discusses-epstein-files-deepfake-protections-agricul-1798421076",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T01:24:32.958206+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Lead story already in manifest",
+      "details": {
+        "state": "ID"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T01:24:31.201794+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: New York City eyes $7.5 billion tax windfall as Anthropic IPO brings in $60 million in a single d...",
+      "details": {
+        "slug": "new-york-city-eyes-75-billion-tax-windfall-as-anthropic-ipo--1798421071",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T01:24:29.350147+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Factbox-AI Firms Seek to Shape US Rules Before Democrats Take Control of Congress",
+      "details": {
+        "slug": "factbox-ai-firms-seek-to-shape-us-rules-before-democrats-tak-1798421069",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T01:24:27.602962+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "AZ"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T01:24:25.704082+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: US Cybersecurity Crisis Deepens as AI-Powered Attacks Hit Over 30 States",
+      "details": {
+        "slug": "us-cybersecurity-crisis-deepens-as-ai-powered-attacks-hit-ov-1798421065",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T01:24:23.945146+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "OK"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T01:24:22.305171+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "IN"
+      }
+    },
+    {
       "timestamp": "2026-12-27T23:38:29.950186+00:00",
       "status": "SUCCESS",
       "topic_id": "california_state_ai_acts",
@@ -1860,85 +1936,6 @@
       "message": "Published dispatch: 5 state AI laws to watch in 2027",
       "details": {
         "slug": "5-state-ai-laws-to-watch-in-2027-1797967760",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T19:29:18.606771+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-      "details": {
-        "slug": "congress-just-made-it-harder-to-sell-nvidia-chips-to-china-h-1797967758",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T19:29:16.961649+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: House to Vote on Chip Export Curbs in Likely Final Session",
-      "details": {
-        "slug": "house-to-vote-on-chip-export-curbs-in-likely-final-session-1797967756",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T19:29:15.257441+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: With new leadership role, Moore looks to build a more self-sufficient Alabama",
-      "details": {
-        "slug": "with-new-leadership-role-moore-looks-to-build-a-more-self-su-1797967755",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T19:29:13.630598+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: NV sources not AI-politics related",
-      "details": {
-        "state": "NV"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T19:29:11.782571+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: As Jay data center project restarts, Maine advisory council recommends new regulations",
-      "details": {
-        "slug": "as-jay-data-center-project-restarts-maine-advisory-council-r-1797967751",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T19:29:10.037501+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Democrats pledge broad trifecta agenda. 'We are not going to waste it'",
-      "details": {
-        "slug": "democrats-pledge-broad-trifecta-agenda-we-are-not-going-to-w-1797967750",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T19:29:05.601673+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Maine could ban AI surveillance cameras",
-      "details": {
-        "slug": "maine-could-ban-ai-surveillance-cameras-1797967745",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T19:03:33.065101+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_copyright_culture",
-      "message": "Published dispatch: Brazil delays artificial intelligence bill until February as copyright and oversight talks reopen",
-      "details": {
-        "slug": "brazil-delays-artificial-intelligence-bill-until-february-as-1797966212",
         "model": "Deterministic Multi-Source Engine"
       }
     }

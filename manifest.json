@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-27T23:38:29.933226+00:00",
+  "generated_at": "2026-12-28T01:24:36.369958+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1126,
+    "verified_sources_count": 1128,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,169 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-21076",
+      "slug": "cammack-discusses-epstein-files-deepfake-protections-agricul-1798421076",
+      "title": "Cammack discusses Epstein files, deepfake protections, agriculture",
+      "summary": "Rep. Kat Cammack discusses Epstein files, bipartisan victories, legislative setbacks and agricultural priorities in Congress.. Additional coverage confirmed by factcheck.afp.com.",
+      "implications": "Directly impacts District of Columbia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "DC",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Cammack discusses Epstein files, deepfake protections, agriculture",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/21/cammack-touts-bipartisan-efforts-criticizes-congressional-setbacks/93277854007/",
+          "publisher": "usatoday.com"
+        },
+        {
+          "title": "A year of deception: The AI fakes that shaped 2026",
+          "url": "https://factcheck.afp.com/doc.afp.com.E392263",
+          "publisher": "factcheck.afp.com"
+        },
+        {
+          "title": "The Fake Photos That Defined 2026",
+          "url": "https://www.newyorker.com/culture/2026-in-review/the-fake-photos-that-defined-2026",
+          "publisher": "newyorker.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "District of Columbia",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-28T01:24:36.369660+00:00"
+    },
+    {
+      "id": "disp-2026-12-21071",
+      "slug": "new-york-city-eyes-75-billion-tax-windfall-as-anthropic-ipo--1798421071",
+      "title": "New York City eyes $7.5 billion tax windfall as Anthropic IPO brings in $60 million in a single d...",
+      "summary": "New York City eyes $7.5 billion tax windfall as Anthropic IPO brings in $60 million in a single day | Hindustan Times Hindustan Times. Additional coverage confirmed by Northwest Arkansas Democrat-Gazette.",
+      "implications": "Directly impacts New York regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NY",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "New York City eyes $7.5 billion tax windfall as Anthropic IPO brings in $60 million in a single day | Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUzIzNjhyQ3YyOUlnTFdZckloREpkRF9hZUFpZUphN0hjbzZlZE5JTHNMNkJ0N29CZlBSeVhVYk1id1JwNU1sOWY2aVVWTXM2cTI4X0MxNUEySXVJa3JnM05GMlRTQlBrMV9aX1laUFZzRU4xSXM0b2ljS1dXRmVOd2c1NTZPU3YtbFVYNG9pMEcwSU1hVVRwY2N2LWpvQWtvenpZZVBHcnJpRzdzU0F5M1BWc212YWptUEdLWnFURlhaa045cjBVaEVTSEl4YXN5T1lPcEV4eVRhWkhsQ09HZzVPR3dHSnhrQm9oVTVESGZFTTFvbWdiZjV5X2fSAYICQVVfeXFMTVVWY1hqT0RsZEpFc1J5TGVqLTdtcHBRdC1YVDk2Nmp1NmJoTFozRld1SVlmSDBYR0ljdHRmV1lxVHh5MmhEWlI0RzZqT1E3VmREZjZEVEdjMmJUNnhGV3J0YnNfTlpTMUlIb1lSU0JvUjBQbk5TVl9jYktGX0ZnSXVlSFo5aHg5cmpqSmdtWDRqV2U0WlVFcEdhNjNCMlh2ZjJMT3FrMS1XYmdUZU1zVlBoaGVLeUsyYm91cUdDQlZESVBDTFFoSUFwalJ0VTRidy1TdUk0UVM0SUNFSXVFdTRvdEJsS05JU3EzZnA1NWpaZ25DcW5iYVg0RE96MzFEcDdR?oc=5",
+          "publisher": "Hindustan Times"
+        },
+        {
+          "title": "Data centers go ahead in Texas despite election",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1BaRUZFVVd2bzNYd1QwYUV3d0ZRYWxiX1BFeHlLUGQtcllxaXBZbDJhWG9pc3Z0WXdnNUp1ZXFXTzJkODZsMFl1cDB2bmlUOUFaMXJnbWRONUlKb3dJTGtiTnZEenYtTDBySjNhNmo0NGlMOGpGczlhanBROHo2SmtXYmhxOGx5blNjSW5Oc3hLcnI3UVE?oc=5",
+          "publisher": "Northwest Arkansas Democrat-Gazette"
+        },
+        {
+          "title": "[2026 Stock Market Year in Review] November International Edition | Jensen Huang Returned After 11 Days, but the AI Rally Did Not",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmODNSN00yQTNLVk9hV3VHMmIwM09lM0RETzJaanlBalJvdXJCb1ZvTkMxS2tFOFRCc0pUQXR4cVJNSG1PMlVZbGhFa3BFOVNsREVHd0JWR0RwYmZUNFE1Tw?oc=5",
+          "publisher": "www.theconnectmoney.com"
+        },
+        {
+          "title": "Ousted Cofounder Of Data Center Developer Fermi On Why He’s Suing An Oil Tycoon And Alleging Extortion",
+          "url": "https://www.forbes.com/sites/christopherhelman/2026/12/27/ousted-cofounder-of-data-center-developer-fermi-on-why-hes-suing-an-oil-tycoon-and-alleging-extortion/",
+          "publisher": "forbes.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New York",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-28T01:24:31.192069+00:00"
+    },
+    {
+      "id": "disp-2026-12-21069",
+      "slug": "factbox-ai-firms-seek-to-shape-us-rules-before-democrats-tak-1798421069",
+      "title": "Factbox-AI Firms Seek to Shape US Rules Before Democrats Take Control of Congress",
+      "summary": "Senator Adam Schiff wants to require companies to report “critical safety incidents,” including AI models evading human control, within 72 hours. Senators Jim Banks, a Republican, and Andy Kim, a .... Additional coverage confirmed by News From The States.",
+      "implications": "Directly impacts North Carolina regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NC",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Factbox-AI Firms Seek to Shape US Rules Before Democrats Take Control of Congress",
+          "url": "https://www.usnews.com/news/politics/articles/2026-12-22/factbox-ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress",
+          "publisher": "usnews.com"
+        },
+        {
+          "title": "AI strategist steps into Nebraska lawmaker role as cyberthreats step up",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXYxYlZlTHhxR2JvV1FVUWRvWUZHblJrUFhkenJTR1dyRV9mV20ySDBoMGhydkgzTXpWXzJ4THJyZWZYWm5XamlwazYtVG1kelhzWDVFaUlmd2hIcnVUR25mMU5yWjk5UGlQdWpqTkM2MnAtNFYyQ3JzSE5mRG80d0FMWnJiUVlaa2NILWMzcVg2S3dyenRYb2t4NnZiNGozb0xwWA?oc=5",
+          "publisher": "News From The States"
+        },
+        {
+          "title": "Congress approves legislation tightening AI export controls in wake of Nvidia scandal",
+          "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+          "publisher": "cbsnews.com"
+        },
+        {
+          "title": "Voters outline their hopes and fears about AI in new focus groups",
+          "url": "https://www.nbcnews.com/politics/politics-news/voters-outline-hopes-fears-ai-new-focus-groups-rcna615431",
+          "publisher": "nbcnews.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "North Carolina",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-28T01:24:29.340598+00:00"
+    },
+    {
+      "id": "disp-2026-12-21065",
+      "slug": "us-cybersecurity-crisis-deepens-as-ai-powered-attacks-hit-ov-1798421065",
+      "title": "US Cybersecurity Crisis Deepens as AI-Powered Attacks Hit Over 30 States",
+      "summary": "US Cybersecurity Crisis Deepens as AI-Powered Attacks Hit Over 30 States UG Diplomat. Additional coverage confirmed by Johnson County Post.",
+      "implications": "Directly impacts Kansas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "KS",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "US Cybersecurity Crisis Deepens as AI-Powered Attacks Hit Over 30 States",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSlRTZGN3OFZYMVpacHRkWU5QTW42S0xtZjhaQ3g5TFEyZ3BUa3VXUm9IQzR5dUVrX1BTNU1nckZsZGNxbWZCc1QyaC1lcDRUbmtkZWpaTmxIbjVCS2tDQmlkWVo1dW04ZlpONWxGU3h1dVhPbDB3Mmo2UEN6NWJBTFFFbUFoOHdNYUZDbW1yNUdkSl9JdF9RMFBMZ2o?oc=5",
+          "publisher": "UG Diplomat"
+        },
+        {
+          "title": "U.S. Sen.-elect Adam Hamilton says AI, immigration, health care and national debt are priorities for Senate term",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUjdfT2M0RHJQSi1wWW1Wb1hfZjR5dnA5LUVTTVJlYWJnZWRtajNhdnRraV9fd1BvS2xzcy1rUHlNLXlTVE1CTkkwN29SN29sU2I3cVdwWWxCMnRLWW4yNmRNeGk1b1YtRjdpeEtZN05rNWJiRzNXdVpFM2ZGck1WaVNIWVhlUWRnejVpSU5iaFI3ZVV1bE1jMDhkWFpNcVU0?oc=5",
+          "publisher": "Johnson County Post"
+        },
+        {
+          "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbE1UZ2hmbGhrclRNVHdYaHRlM1RLZEE3LVBCbEh3UzJwR0U5NXNBZmlpS0hFdmdfZ3lxZDl4dEtISGRLdFBMeHB2MG1XZnhoMmw2MS1WY1U5TkFrMlNCUW53YVNyTjBGcFllcEl4N3lfMWV4S1REUmFkdkI2dUo1VXYzLXJCUXR6aFNtR0hmMWNaRWd5TUhZUHNldw?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMVBOSzZXTmlkUE9lREgtUUZlWHd4N0lHRHVZbUNMNlFUZUs4NU4yQUg5RkZXRUo2cnVhR21RWHRUNW5KNEk4T050ZHNfWnJqdlZ5eEl2ZVFtWmtrRWFLNlVjaWVzMEkyNk56XzRjWEZDSVVDUVRTcXozV21lZlRTVGdLZ2NMNkRQcHRXcUpscEZtcFFUMHNuZHhQRmpfaFAzSnhEcW91SjZOVEpGczhjOTFwWnA?oc=5",
+          "publisher": "Audacy"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Kansas",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-28T01:24:25.616565+00:00"
+    },
     {
       "id": "disp-2026-12-14709",
       "slug": "ai-employees-get-a-pointed-ask-will-your-company-back-califo-1798414709",
@@ -12139,159 +12302,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-13T04:35:24.380549+00:00"
-    },
-    {
-      "id": "disp-2026-12-36522",
-      "slug": "25000-kaiser-nurses-plan-short-strike-over-ai-1797136522",
-      "title": "25,000 Kaiser nurses plan short strike over AI",
-      "summary": "25,000 Kaiser nurses plan short strike over AI The Mercury News. Additional coverage confirmed by CappersPicks.",
-      "implications": "Directly impacts Hawaii regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "HI",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "25,000 Kaiser nurses plan short strike over AI",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcFZGeUotaWZqbUFYTFFGZHRrbFJqSEcyazRudlBWdjlGS3l1VjlRQTZqejRYSnMtNHhXTTYwVnVlN3RaVDFJUkN0bm4ySUpuM3ZyVWMtV0xoSUVKa0l6SzU1dnJORlVPS0hoamtQLUtCMDJvZUE2WFM1TnJBRGJILW1vTWJzcEhjWW1WTzB3?oc=5",
-          "publisher": "The Mercury News"
-        },
-        {
-          "title": "Southeastern Louisiana Lions at Hawaii Rainbow Warriors AI Computer Pick & NCAA Basketball Prediction 12/12/26",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdE9HTlphV3hyaTU4ZGZpYVB0bXJlWTI0bmt2dVdrejdEOTAyUUxLTnR1ZlI3S1h4WUF3eTRwOXhrSUtzbFFnclQ5WmJmb3c2eTBWdVhHUUIxUDMxYWtxUTlyZE5LNUZsMVhCSmdYMUJwam5UVXJNWFRjTEUzRG84ajk0YzR0aEN6UEU5Rzl6c1JhcWE2SE9ZM0VKOHdrOWctaWs3OGd1SmEzb1JKMVkxYlNXb2dET0VOUUwteEdvWGtybmpESlJxZGtSOC0zM1JIa0NraFZLR1djbjhyS0Ewd0pxdmNaVzdsUE40?oc=5",
-          "publisher": "CappersPicks"
-        },
-        {
-          "title": "Hawaii and PACOM Pilot AI Program to Monitor for Bioweapon Threats",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd1BVYllOYzVITWx2anRuT1RrTnM0Q2ZmX1hFeXVrQnVsNXotdFRibEs3ZXBVMFF2a3UzUjhSeWgwbWsxdzZoT0tOam9GNkRNc3FwTnE3VXdEc3RGM0tlUE05NEdTTF8wVDJQd0o4bGpyUXotVWhFZHdob25rRlEtT1FR?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "Hawaii, PACOM use AI to improve early detection of biological threats",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWTZ2eGNrVzBUQWxoQVdUMWo4c0oxR01qSDFISTZkNG9XZDd5dm1QV2R0Y0J4dExtaHlzR2t2X19PN2R0c0MzdjVjS0pQRG9iRmZYRnhTQkRXaV9BbnhpQWJhNzRjel9nMURDdy1KcGExYnNieTRMT1hwYWpycUF4a0t0dllKSXhWYk9qRDdrMWY1cDQ2VjhnYmtwdFNmdTFvR0dnSFN2b2tXSVJHanJzZVZRcWlCOTZoX0tsNTgtWW8?oc=5",
-          "publisher": "Honolulu Star-Advertiser"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Hawaii",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-13T04:35:22.835134+00:00"
-    },
-    {
-      "id": "disp-2026-12-36515",
-      "slug": "letourneau-president-steven-mason-joins-christian-colleges-a-1797136515",
-      "title": "LeTourneau President Steven Mason Joins Christian Colleges at Anthropic AI Ethics Meeting",
-      "summary": "LeTourneau President Steven Mason Joins Christian Colleges at Anthropic AI Ethics Meeting Wisevoter. Additional coverage confirmed by Gray TV.",
-      "implications": "Directly impacts Connecticut regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "CT",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "LeTourneau President Steven Mason Joins Christian Colleges at Anthropic AI Ethics Meeting",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY3ljd3VMdmhnbjFta0hDRXJob0pwemhJS1lUUnhnVE02NGp1V3VHaDR0WnJQRERhUlNPNTJqZENQMU9BMjZPWlZSb0JBR25EXzBqdHZPek9sSDlkUmZzT0ZiRFdwVTJVdnhIRkJ4N1pBRFhDR1VoNXhJc2lfS1B6c1d6d2RJY0VnVDVTel9sb29oaEtVS3JTUA?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1ZVNWRtNDc0NEhCem5jLWJVWUtrdHhfdEZUSnhkemhmT1FrRDN2S3J4eHJEMFQ1Sm0wTVZnSlV4d05DdUlmUkpDVlJIM3hxd3duTW1IeE90WDZQVU1PU3JyTGhIbGQtZzBsNGJzalB4ZmtqME55aGhoVTkxRFhvSS1URkFhRnhJWF80SjdEdkRlb0MxbjhPZ0hnNWhJQU5YMHRGcw?oc=5",
-          "publisher": "Gray TV"
-        },
-        {
-          "title": "Why lawyer for former Connecticut teacher accused of AI child porn wants case thrown out",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUljX0F4TzQtTHFyM3pla2d4YV9ERF9CQ1pRWi1zM2tGZUxPTU5JUGJXeWxwRTdYQjFPTFZ2VjBQUzFTYkNWSE9VdncxclhUWnJUTnZYMG5KVDdRMTdlcGlzeTFrZ2pVNjlReEFULWVCYkF1cFJwcUw3TXF1a3ZPbXJMVEZfcU1UbUpMNUl1X0l6VjdzbHc?oc=5",
-          "publisher": "Yahoo"
-        },
-        {
-          "title": "These New Laws Take Effect Jan. 1 In Connecticut",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRm5xTnBBd09FRkdfazJXWGl2TTNObW5xdzYwOG9EcVcwOUpXNWhFWGg0MG4zSllSZTVfYnZzZE82Y2NxTGhSajZQbmNYdXlVT0I0allxZ0hOM3RBelVMcDN4Ulh0a3RHamt1eXRSaUZ5SUY1akNibVFZeEhPRU5ZZGhGVVE5R3FkZXhGWg?oc=5",
-          "publisher": "CT News Junkie"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Connecticut",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-13T04:35:15.217412+00:00"
-    },
-    {
-      "id": "disp-2026-12-03923",
-      "slug": "how-the-peoples-republic-of-china-threatens-us-artificial-in-1797103923",
-      "title": "How the People’s Republic of China Threatens U.S. Artificial Intelligence Infrastructure Expansion",
-      "summary": "How the People’s Republic of China Threatens U.S. Artificial Intelligence Infrastructure Expansion Homeland Security Today. Additional coverage confirmed by The Daily Caller.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "foreign_influence_disinfo",
-      "category": "campaigns",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "How the People’s Republic of China Threatens U.S. Artificial Intelligence Infrastructure Expansion",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSi1pOFRBWjNJQzByQUEzS25GRVkzU2tEM0o3UDZYTDYxejdWb05JcTBZaExsOEtXbV9MS3pYM2pxUGJiclpNckw3NlNsemdVYzR4Wl9Pb3V1MHRJbm91VmFuY3lNRHVNU3Bfb3VnTmEtNklfMElxMlRRQkdkbllOdHg4UUwwNjFrUGdKakg1VU1NbWtLMnhYd0dtcWdGMnB3Y2hmbmpMOXFPX2hFLTZWNDM0TVpwMFBnVkRNQXRHRV9rd25ua2RKRkllU1JJS0RkRk1pUG96UV9RQzBUam5JQl9YZXBGaG9xSWNhcnhpeGp4VGst?oc=5",
-          "publisher": "Homeland Security Today"
-        },
-        {
-          "title": "Trump Vowed To Torch Biden’s Disinfo Machine. This Shadowy WH Office Appears To Be Quietly Reviving It",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOGJDUU5qZXpLU19oQzNnQUp4YTVZb3BhYTBoRWhDQk1vWTdtSDVnZ1ZKVmpLZjA2OW9udlhPNFdFNW1kX2M4cW1CTjJ6dkFKaGs1VC13bWk2MG5vb3ZwcXZVSXQxRnJkNGhORS1rRGJNb0dIelBYNXBnRk5fWUFXXzYwV2FTWnhiX2h0N3NEZWFrSnN3VE5XRjRtcUFTYk5yRXc1QVNKamhnR0dYeF96cTA1NmdXVGtzeWVWc1dOdmhSV3czc2tfajlCX1RBdl9fdXI0UWFFWQ?oc=5",
-          "publisher": "The Daily Caller"
-        },
-        {
-          "title": "How Tehran Turned America’s Political Culture into a Weapon",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOVA5ZnI2T2RzVUE1U2E1b08wRUpUM3RQYlhlQ0lMOFdzbVNYRXVhTkg5SjVTUjl2bnNiek1lNk5FMnI2c2psOGVxM21iNl9rcjQzUjRCbjN3cGhrc3hLdlRWX3BaZHVLWkNFNzhkRUdOWGQtU2xOM0RmWnVNcGNkcUtKNVE5VUJz?oc=5",
-          "publisher": "The Jerusalem Strategic Tribune"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "Foreign AI Influence & E"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-12T19:32:03.880853+00:00"
-    },
-    {
-      "id": "disp-2026-12-73975",
-      "slug": "mike-bailey-praises-will-ospreay-criticizes-mjf-1797073975",
-      "title": "Mike Bailey Praises Will Ospreay, Criticizes MJF",
-      "summary": "Mike Bailey Praises Will Ospreay, Criticizes MJF Wisevoter. Additional coverage confirmed by Alaska's News Source.",
-      "implications": "Directly impacts Alaska regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "AK",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Mike Bailey Praises Will Ospreay, Criticizes MJF",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY21mVGU1NjVRdkxscnhqT0FINzgybHN2akstVXlTLWNSUWtUMjVCV3BtcTFaNlR4UGZ1LTlTMmpfSkg2RXppQnVadHktTV9JODZHWHRvOUUzZVRiZVpjcURIc0hGQjVsT2E2RnVaYnZlNnFUNmJkZTM1cDhxUFdNdFlXRGxhd0JBM2ZVdQ?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVEduOEwycUsxR3VVN0RaLU9BT2JfeC1tM2F5NmZTWnM2WXdHdFRGWno3b2hwYjFLdm4zd3NEcm0xMExOVXpEdTVMV2JOWERqUzBhUFR2NGxkcEoxT0NHUDFRbEloRGVXVXhNU2gtUmwwMXlJbTZiWXVaR0M0VlBvaVNQckpaNmhWcV9JaXlNSnlhMV9tdFFNQ3ZxaTgtNU40cFHSAbYBQVVfeXFMTTN6ZjFfaUNTTE5qQkJXeDVmcGlGYnZQV0Q0UEFBM3I0aklOblM2QTVTUi1KbFJaeE1NcU9ya1B4bXp3S2JTU0pqZlAxV2pMckVpY1kzREt5NGl0MERGWkJTYVNRT1lzWk1BRUhHVHN6eGJROGF6SGpIVkdRdnRGZV9peXNfUjZvaDRQOVIya2tIUkdwUFd1NnVMSmhzS2JvRTEtQVpHMnZSZE93MVNLUzZvYV9BX2c?oc=5",
-          "publisher": "Alaska's News Source"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Alaska",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-12T11:12:55.527494+00:00"
     }
   ]
 }
