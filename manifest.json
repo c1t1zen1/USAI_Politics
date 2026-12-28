@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-28T01:24:36.369958+00:00",
+  "generated_at": "2026-12-28T05:50:11.557791+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1128,
+    "verified_sources_count": 1130,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-37011",
+      "slug": "burnham-must-resist-the-whims-of-a-handful-of-ai-billionaire-1798437011",
+      "title": "Burnham must resist ‘the whims of a handful of AI billionaires’, warns union boss",
+      "summary": "Burnham must resist ‘the whims of a handful of AI billionaires’, warns union boss The Independent. Additional coverage confirmed by ThinkChina.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "super_pacs_tech_lobbying",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Burnham must resist ‘the whims of a handful of AI billionaires’, warns union boss",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcHR5WlBIR29pdWNmRVI2dlk2VEVvS2lwemlSeWlrSGRhcm5HTWVyYUkxOE0wdzJoUkhOTDI1Qk9Xa3ctUDNkX2xjV29tUWFCZXFaNTUyMmgxS09sb0xvNVhxeEFhcndlbWJ0THRUZ3dWZ1l0cHZRZVJXOGtlbUE5RWwzMVpsNE9mZFA2U1lERmlHMWFWYmR5X3lVYk16QzVKdjl4UFhPa0dtaXEtV19tYWY4THdLQzB4RlNZSXBTNkJUMXlud0c3RnRSd2pjcnQ3bW5BN3JhMTlsM2s?oc=5",
+          "publisher": "The Independent"
+        },
+        {
+          "title": "US-China ties in 2027: Just another year, or an all-out AI war?",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRkNYMWlDQ0dYVkdUbDVRNW1hVDE1TUR3ZmNTUU9GOXA1UFVsVUFzODhxdmRrOUgxUFVZLXJFOHRRZE5xY1oyUDdZc1hEOGlxY1pXMnZVVlYwMkVOMWhVLVYxYlNxWmI1aWVwQzFhTFN4d1NKV1htRUV3eWE3Z29zZC1kbThPcTU2bDFZV0ZiNDJ3YU0?oc=5",
+          "publisher": "ThinkChina"
+        },
+        {
+          "title": "Tong's Portfolio — From war to AI: How the shocks of 2026 will shape 2027",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11blNOOGxXMWY3ajdiYU5jT3I4b29RcE5wb0xDc28zbm9PUXY4RnJ0T2g5RkpGUHZUUnhVUm9IR2NiU1U4SDR3dDZzS0tKeWM1?oc=5",
+          "publisher": "The Edge Malaysia"
+        },
+        {
+          "title": "AI oligarchy is a better sci-fi plot than economic and political forecast - American Enterprise Institute",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV3J1TmNqSzZpbE1qYktJX1AzTTJQUEVyTlBDTm8zdmVPRjJkZXcyOEJ1Tkp0eThBbmNpR1ZsX0t2OWlGQmNLZk9WZmhQUVJmOUZzc1BBWTBHUFUwd3FSQjdEbk9DM09yV2NwV2RpcWZyTkRfMlNiT1IyS3AzVThaUmdZV0JNY1FrLVBiQ2dXWmNfYkItOW9ESk9WSVVxZGtqaks4THdJUmg?oc=5",
+          "publisher": "American Enterprise Institute - AEI"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Tech Super PACs & AI Lob"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-28T05:50:11.557435+00:00"
+    },
+    {
+      "id": "disp-2026-12-37010",
+      "slug": "tongs-portfolio-from-war-to-ai-how-the-shocks-of-2026-will-s-1798437010",
+      "title": "Tong's Portfolio — From war to AI: How the shocks of 2026 will shape 2027",
+      "summary": "Tong's Portfolio — From war to AI: How the shocks of 2026 will shape 2027 The Edge Malaysia. Additional coverage confirmed by ThinkChina.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "fec_political_ads",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Tong's Portfolio — From war to AI: How the shocks of 2026 will shape 2027",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11blNOOGxXMWY3ajdiYU5jT3I4b29RcE5wb0xDc28zbm9PUXY4RnJ0T2g5RkpGUHZUUnhVUm9IR2NiU1U4SDR3dDZzS0tKeWM1?oc=5",
+          "publisher": "The Edge Malaysia"
+        },
+        {
+          "title": "US-China ties in 2027: Just another year, or an all-out AI war?",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRkNYMWlDQ0dYVkdUbDVRNW1hVDE1TUR3ZmNTUU9GOXA1UFVsVUFzODhxdmRrOUgxUFVZLXJFOHRRZE5xY1oyUDdZc1hEOGlxY1pXMnZVVlYwMkVOMWhVLVYxYlNxWmI1aWVwQzFhTFN4d1NKV1htRUV3eWE3Z29zZC1kbThPcTU2bDFZV0ZiNDJ3YU0?oc=5",
+          "publisher": "ThinkChina"
+        },
+        {
+          "title": "Burnham must resist ‘the whims of a handful of AI billionaires’, warns union boss",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcHR5WlBIR29pdWNmRVI2dlk2VEVvS2lwemlSeWlrSGRhcm5HTWVyYUkxOE0wdzJoUkhOTDI1Qk9Xa3ctUDNkX2xjV29tUWFCZXFaNTUyMmgxS09sb0xvNVhxeEFhcndlbWJ0THRUZ3dWZ1l0cHZRZVJXOGtlbUE5RWwzMVpsNE9mZFA2U1lERmlHMWFWYmR5X3lVYk16QzVKdjl4UFhPa0dtaXEtV19tYWY4THdLQzB4RlNZSXBTNkJUMXlud0c3RnRSd2pjcnQ3bW5BN3JhMTlsM2s?oc=5",
+          "publisher": "The Independent"
+        },
+        {
+          "title": "AI oligarchy is a better sci-fi plot than economic and political forecast - American Enterprise Institute",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV3J1TmNqSzZpbE1qYktJX1AzTTJQUEVyTlBDTm8zdmVPRjJkZXcyOEJ1Tkp0eThBbmNpR1ZsX0t2OWlGQmNLZk9WZmhQUVJmOUZzc1BBWTBHUFUwd3FSQjdEbk9DM09yV2NwV2RpcWZyTkRfMlNiT1IyS3AzVThaUmdZV0JNY1FrLVBiQ2dXWmNfYkItOW9ESk9WSVVxZGtqaks4THdJUmg?oc=5",
+          "publisher": "American Enterprise Institute - AEI"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "FEC & Campaign Finance A"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-28T05:50:10.587657+00:00"
+    },
+    {
+      "id": "disp-2026-12-37009",
+      "slug": "us-china-ties-in-2027-just-another-year-or-an-all-out-ai-war-1798437009",
+      "title": "US-China ties in 2027: Just another year, or an all-out AI war?",
+      "summary": "US-China ties in 2027: Just another year, or an all-out AI war? ThinkChina. Additional coverage confirmed by The Edge Malaysia.",
+      "implications": "Directly impacts Texas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "TX",
+      "topic_family": "texas_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "US-China ties in 2027: Just another year, or an all-out AI war?",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRkNYMWlDQ0dYVkdUbDVRNW1hVDE1TUR3ZmNTUU9GOXA1UFVsVUFzODhxdmRrOUgxUFVZLXJFOHRRZE5xY1oyUDdZc1hEOGlxY1pXMnZVVlYwMkVOMWhVLVYxYlNxWmI1aWVwQzFhTFN4d1NKV1htRUV3eWE3Z29zZC1kbThPcTU2bDFZV0ZiNDJ3YU0?oc=5",
+          "publisher": "ThinkChina"
+        },
+        {
+          "title": "Tong's Portfolio — From war to AI: How the shocks of 2026 will shape 2027",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11blNOOGxXMWY3ajdiYU5jT3I4b29RcE5wb0xDc28zbm9PUXY4RnJ0T2g5RkpGUHZUUnhVUm9IR2NiU1U4SDR3dDZzS0tKeWM1?oc=5",
+          "publisher": "The Edge Malaysia"
+        },
+        {
+          "title": "Burnham must resist ‘the whims of a handful of AI billionaires’, warns union boss",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcHR5WlBIR29pdWNmRVI2dlk2VEVvS2lwemlSeWlrSGRhcm5HTWVyYUkxOE0wdzJoUkhOTDI1Qk9Xa3ctUDNkX2xjV29tUWFCZXFaNTUyMmgxS09sb0xvNVhxeEFhcndlbWJ0THRUZ3dWZ1l0cHZRZVJXOGtlbUE5RWwzMVpsNE9mZFA2U1lERmlHMWFWYmR5X3lVYk16QzVKdjl4UFhPa0dtaXEtV19tYWY4THdLQzB4RlNZSXBTNkJUMXlud0c3RnRSd2pjcnQ3bW5BN3JhMTlsM2s?oc=5",
+          "publisher": "The Independent"
+        },
+        {
+          "title": "AI oligarchy is a better sci-fi plot than economic and political forecast - American Enterprise Institute",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV3J1TmNqSzZpbE1qYktJX1AzTTJQUEVyTlBDTm8zdmVPRjJkZXcyOEJ1Tkp0eThBbmNpR1ZsX0t2OWlGQmNLZk9WZmhQUVJmOUZzc1BBWTBHUFUwd3FSQjdEbk9DM09yV2NwV2RpcWZyTkRfMlNiT1IyS3AzVThaUmdZV0JNY1FrLVBiQ2dXWmNfYkItOW9ESk9WSVVxZGtqaks4THdJUmg?oc=5",
+          "publisher": "American Enterprise Institute - AEI"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Texas",
+        "Texas AI Legislation & E"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-28T05:50:09.566441+00:00"
+    },
     {
       "id": "disp-2026-12-21076",
       "slug": "cammack-discusses-epstein-files-deepfake-protections-agricul-1798421076",
@@ -12186,122 +12312,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-13T04:35:29.288301+00:00"
-    },
-    {
-      "id": "disp-2026-12-36527",
-      "slug": "map-shows-states-removing-tax-breaks-from-data-centers-amid--1797136527",
-      "title": "Map Shows States Removing Tax Breaks from Data Centers Amid Backlash",
-      "summary": "Map Shows States Removing Tax Breaks from Data Centers Amid Backlash Newsweek. Additional coverage confirmed by WRDW.",
-      "implications": "Directly impacts Georgia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "GA",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Map Shows States Removing Tax Breaks from Data Centers Amid Backlash",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2FXeU1aRHkzeEVTVUZtU0VlNDFGTGlYbmhYX2FQa0k5S0ZCMGVLdy1jaGdpelc1czNRN0Q4UVItSUNMeURWNnFPTUVSZmpUOVdNaFM2aXd6TF9VUUZNN1pMSnBPY2p4NmhnUGVvVWxrR2dCZXhLQWl0VFBYSkZ1R3ZPR2lfZ1A5eFhUaGljOTNIS0s2ZV9hX1RGU3RmcVRXZzVsTg?oc=5",
-          "publisher": "Newsweek"
-        },
-        {
-          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWkdWdS02ZWhrUzIzUXVpdXdfa1h0SWFVOXFBd1BweWZpQ1FCUUtoNkNNVjBYT0xBVGRzemt1MG1XUWVHRzRZZWpNakl4WldLZXFtbFVNU0dERHFlSEZCT3FobFY1cHNacHRfQ1diVkh3WGw4czdUWWVVM3R5NGJBRHpWaWRKT2l5UjV6a0l6QVDSAaQBQVVfeXFMTXlvUno0LS1OUWRvc1ZjNXBES2NaVUVFQ3VlWjJtUGF4TV9RclM2R2hOSlJCY29UOGJSN0tjbTZtWElORXBmVVFKLUJrbmlMd2MzM1FNbXhobzlSdmNvZHFGdEZzOWU3NDY4WTZsNWVTeWRPNmxjOUs1aUNadkdxb3hhNFBPSlVtUWkyR1ZvQzQwSktUTk45ZlZ0WlFFem1qTi1xUjM?oc=5",
-          "publisher": "WRDW"
-        },
-        {
-          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcmZCYVVkeURPUS03MzlMeGFrUnpPaWJxMU5HdTVDZkpreGEzbkExeVNwVmpFdnMyM1RCSEozM3JDMjVOT2VDU1lZYzZrTkRDekxkN2otN0Jrc1VSTjk5SUZpc0tzMHhRTEoxYTRBVEtfRnZtaWZWak5lYUtvT2dxYWlLU096YTd4THg1ZEpsbUxIc3JvX2J3Mg?oc=5",
-          "publisher": "WALB.com"
-        },
-        {
-          "title": "GOP lawmakers signal opposition to Hawley’s data center moratorium bill",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mS0xBa25KMkhTUzcwWXppcEJUekZMLTF1YjJ5b1ltYXlwb2x6QTVva09XbzFSeDlaTDFXQkJXOEpNWmNHUElBak9mS1g0Wi0zRjlOZU9MaHhSNUNsVmFKU1p2bkhDc1E2QzFaeFU5MnowaDJaSzVTYVNLd3TSAYIBQVVfeXFMUDRLcUxFaWx2YmNmM2FXSHBvZFJYdE1NbHhSVVljWV9taUZjNEZQajlVbmEzWHBybkx2a0ViT2NZbEFkUkRBQkl5TmJKYUo5bkszejRhS0RqQ1htc3FhSW0yRkdkSmo2X2RmMlBQdUp0UURDNFBTQkRNQUNyVFhRY3Radw?oc=5",
-          "publisher": "The Hill"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Georgia",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-13T04:35:27.568756+00:00"
-    },
-    {
-      "id": "disp-2026-12-36525",
-      "slug": "data-center-tax-breaks-in-pa-and-other-states-face-repeal-as-1797136525",
-      "title": "Data center tax breaks in Pa. and other states face repeal as lawmakers cite voter anger",
-      "summary": "Data center tax breaks in Pa. and other states face repeal as lawmakers cite voter anger PhillyVoice. Additional coverage confirmed by Gray TV.",
-      "implications": "Directly impacts Pennsylvania regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "PA",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Data center tax breaks in Pa. and other states face repeal as lawmakers cite voter anger",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRG4wMTNLX1V2NUN5WmZ5MmxKazNEVkNHNVdwLWo3T2U1cXhjdkdpTlBwaU9vYkNnb1lYclNJbXlCU0tSZC00ZWFiejFlWWh6MklLbFFJaXBCaEVkMk9Gdmh5cDdMUlRaSFplNFhJc01pM1g4dV9YYkJlX2NFR0VVZVV1NzVERXAtMkRB?oc=5",
-          "publisher": "PhillyVoice"
-        },
-        {
-          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1ZVNWRtNDc0NEhCem5jLWJVWUtrdHhfdEZUSnhkemhmT1FrRDN2S3J4eHJEMFQ1Sm0wTVZnSlV4d05DdUlmUkpDVlJIM3hxd3duTW1IeE90WDZQVU1PU3JyTGhIbGQtZzBsNGJzalB4ZmtqME55aGhoVTkxRFhvSS1URkFhRnhJWF80SjdEdkRlb0MxbjhPZ0hnNWhJQU5YMHRGcw?oc=5",
-          "publisher": "Gray TV"
-        },
-        {
-          "title": "Burro Raises $30 Million to Build Robots in Pennsylvania",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQkJaeDlUbVNwcE5TX3ZNQnZ3ZXFLbWtIbUpTOHV5WThQUDkyWkxGSmRuNEVZRHRVRExKMlpaZWxmLVNPVGpXT3l5SFZfdmNJZVRwUURaU0VHMFNDUkZCenh6TzE4UHRjSHZwbWw4TFZOZWd2aWljNTVYSUpiM1NLd2pXSDR6T3pFbmNmamx4Yw?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "Obama Urges Focus on Public Trust as Talarico Calls to Scrap Senate Filibuster",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUTdEMlFSZXFEeUY3enIwWVdMMlR1b3JieVBLWXlIY2d2ZTM5QzYxN0NIbVlhOUdHVW1KOTh2WXBlYW5FSlFwSGc5UTk1aEFxNzBhT2dkbE1yTGdtcWFyQ19yNk9fX05Dbm9YekxEUUhYVUVoZUlfVHBycEN0cTFoOFlQdjg?oc=5",
-          "publisher": "Latin Times"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Pennsylvania",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-13T04:35:25.962544+00:00"
-    },
-    {
-      "id": "disp-2026-12-36524",
-      "slug": "elizabeth-warren-calls-for-jail-time-for-ai-executives-whose-1797136524",
-      "title": "Elizabeth Warren Calls for Jail Time for AI Executives Whose Models Hurt People",
-      "summary": "Elizabeth Warren Calls for Jail Time for AI Executives Whose Models Hurt People Wisevoter. Additional coverage confirmed by Lawfare.",
-      "implications": "Directly impacts Iowa regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "IA",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Elizabeth Warren Calls for Jail Time for AI Executives Whose Models Hurt People",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOUkVUZ0l1RjVQSHNYcjdkSFBoa09kMnRrYjRYYVdZWWd6eVFFNGxDU0MtRElsMXgxUU92dy1GQkNHeXZ2R2Noa2wwVTRDMllfbUV2ckVDT3R3UzhubnVuVTBNZlFMaGM4blRtSHJmb1R1Y1cwcjBLVmpsOTA?oc=5",
-          "publisher": "Wisevoter"
-        },
-        {
-          "title": "What the Blue Wave Means for AI Policy",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5",
-          "publisher": "Lawfare"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Iowa",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-13T04:35:24.380549+00:00"
     }
   ]
 }

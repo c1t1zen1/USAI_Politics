@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-28T05:50:11.581777+00:00",
+      "status": "SUCCESS",
+      "topic_id": "super_pacs_tech_lobbying",
+      "message": "Published dispatch: Burnham must resist ‘the whims of a handful of AI billionaires’, warns union boss",
+      "details": {
+        "slug": "burnham-must-resist-the-whims-of-a-handful-of-ai-billionaire-1798437011",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T05:50:10.611795+00:00",
+      "status": "SUCCESS",
+      "topic_id": "fec_political_ads",
+      "message": "Published dispatch: Tong's Portfolio — From war to AI: How the shocks of 2026 will shape 2027",
+      "details": {
+        "slug": "tongs-portfolio-from-war-to-ai-how-the-shocks-of-2026-will-s-1798437010",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T05:50:09.590942+00:00",
+      "status": "SUCCESS",
+      "topic_id": "texas_ai_politics",
+      "message": "Published dispatch: US-China ties in 2027: Just another year, or an all-out AI war?",
+      "details": {
+        "slug": "us-china-ties-in-2027-just-another-year-or-an-all-out-ai-war-1798437009",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-28T01:24:36.380514+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1906,36 +1936,6 @@
       "message": "Published dispatch: Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
       "details": {
         "slug": "artificial-intelligence-and-the-restructuring-of-news-jr-in--1797983175",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T23:46:14.599711+00:00",
-      "status": "SUCCESS",
-      "topic_id": "social_media_algorithm_politics",
-      "message": "Published dispatch: artificial intelligence glasses AI glasses",
-      "details": {
-        "slug": "artificial-intelligence-glasses-ai-glasses-1797983174",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T23:46:12.798090+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_energy_grid_politics",
-      "message": "Published dispatch: The Nuclear Option: Growing Commercial Insurance Activity in an AI-Adjacent Field",
-      "details": {
-        "slug": "the-nuclear-option-growing-commercial-insurance-activity-in--1797983172",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-22T19:29:20.363598+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: 5 state AI laws to watch in 2027",
-      "details": {
-        "slug": "5-state-ai-laws-to-watch-in-2027-1797967760",
         "model": "Deterministic Multi-Source Engine"
       }
     }
