@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-29T00:54:47.823328+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_ags_antitrust_ai",
+      "message": "Published dispatch: AI Safety Standards Under Fire in OpenAI, Anthropic Lawsuit",
+      "details": {
+        "slug": "ai-safety-standards-under-fire-in-openai-anthropic-lawsuit-1798505687",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T00:54:47.193705+00:00",
+      "status": "SUCCESS",
+      "topic_id": "defense_pentagon_ai",
+      "message": "Published dispatch: The New Arms Race: Measuring the Global Shift Towards Military AI and Autonomous Warfare",
+      "details": {
+        "slug": "the-new-arms-race-measuring-the-global-shift-towards-militar-1798505687",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T00:54:46.616041+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_az",
+      "message": "Published dispatch: New Elon Journal issue explores political communication and artificial intelligence",
+      "details": {
+        "slug": "new-elon-journal-issue-explores-political-communication-and--1798505686",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-28T22:47:17.303198+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1901,36 +1931,6 @@
       "message": "Published dispatch: As AI aids scammers, NJ governments struggle to keep pace",
       "details": {
         "slug": "as-ai-aids-scammers-nj-governments-struggle-to-keep-pace-1798032620",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T13:30:18.856606+00:00",
-      "status": "SUCCESS",
-      "topic_id": "global_elections_ai_democracy",
-      "message": "Published dispatch: Election information and safeguards in 2026",
-      "details": {
-        "slug": "election-information-and-safeguards-in-2026-1798032618",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T13:30:17.768407+00:00",
-      "status": "SUCCESS",
-      "topic_id": "global_un_oecd_governance",
-      "message": "Published dispatch: UN General Assembly adopts resolution on AI governance",
-      "details": {
-        "slug": "un-general-assembly-adopts-resolution-on-ai-governance-1798032617",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T10:31:44.009713+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Rhode Island AG joins 3 other AGs to sue ‘high-risk’ AI companies seeking safeguards",
-      "details": {
-        "slug": "rhode-island-ag-joins-3-other-ags-to-sue-high-risk-ai-compan-1798021904",
         "model": "Deterministic Multi-Source Engine"
       }
     }

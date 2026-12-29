@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-28T22:47:17.291243+00:00",
+  "generated_at": "2026-12-29T00:54:47.798306+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1127,
+    "verified_sources_count": 1128,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-05687",
+      "slug": "ai-safety-standards-under-fire-in-openai-anthropic-lawsuit-1798505687",
+      "title": "AI Safety Standards Under Fire in OpenAI, Anthropic Lawsuit",
+      "summary": "AI Safety Standards Under Fire in OpenAI, Anthropic Lawsuit Global Banking & Finance Review. Additional coverage confirmed by Legal 500.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "state_ags_antitrust_ai",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI Safety Standards Under Fire in OpenAI, Anthropic Lawsuit",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY01Hd2trdHBVOHlPdEFna2VHTmdGN2hTYnVKZTNrM2lDbVpJbXpTLTNkeDI0NWwybk9FUFFsdGRzZXU4NFJDVW5wYmxQbDVnTzNzekFkSDliMjRJbVF5cmZvZlY5bzFzYm9iSnlrQjBxVHk1QlBhc2FtYVgycGxUWDNTYjlEd2pCRjB6djBKcll5X0tsYnZLSnZmbnM?oc=5",
+          "publisher": "Global Banking & Finance Review"
+        },
+        {
+          "title": "New York Governor Vetoes One Fair Price Act, But Surveillance Pricing Remains An Enforcement Priority",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNODA5MFFSbW96aVA5SE1sZTEyOU0wMmFpWHlPRGNrRmhCMmwwQ2hPd05DUFV3TnpTcGkwTElqU3pGRUFGTjFaLTlONHpva09WUURsSEYzMWRpV3lpYUdUTXdDOFZyYjd3WEVzWW1DREZFNDM1Q0ROUHRZdDI5NjJ4TzJtMzd3VjR1cXQ3STVwY3diYzktNHRKOFlfVEpRTWZjYVhKbmJpdkVWQkg1cm9DWVY5MUJ4c3NtUTNfZ0hLODhRT09MNVhwbi1wdkpSMHItZ0RueVhqN0pCS0N4TXV3NnIwQVhoWU9ta2Z0bW5HMEd5ODlTc0MwOUpYZE54amZUdFE?oc=5",
+          "publisher": "Legal 500"
+        },
+        {
+          "title": "Attorneys general secure privacy terms in Character.AI sale",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQXU2aGluVzRJUWdRZ1ZvWVdtT1hhLXh5TU5hYjZqNTk2Zl9JcFRYYmgyd1d5cFhBbTdlMHFJVl9hQ1RvNWVmRmN1Zk45ZXRKbHhRbGc0MUw3VmcxMlFWNVQ3SzBycDFGV3h6WW5Qa1lkZkEzb0J5S1F6aWFGTGtlYk53QWRMV0stZlY0UXpiOWdWRnVTSGpsM3NUVjI5eGVBM2xlbnh0MTg4NnRtYkE?oc=5",
+          "publisher": "Minnesota Lawyer"
+        },
+        {
+          "title": "AG Labrador Secures Major Data Privacy, AI Safety Protections in Character.AI Bankruptcy Sale",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUEtRX3RwVUxFQW9QSHo4Y2E5ZElnU3pEQTEzM3IyR3NwNE1ZOHE1RF9hUU9rNEpNNm9BeUY1aC1WS1YyRjNiR2JlUlJOdzkwaER2TzZKbS1zbUtIRGtjVHotNlhZZ2ZKN29jejRZNFRHcHlmekZNUDdrQVVwQkhPSlV0T3l5SV9ZOWdnakhOSldmcVAwQXhaRjJaWXpqWktKUjZsT2VERUwwUXNMUUxkNTBaeXdvbENldVhZM1FhcW9FcHJGUXc?oc=5",
+          "publisher": "Idaho Office of Attorney General (.gov)"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "State AGs & Tech Antitru"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-29T00:54:47.797963+00:00"
+    },
+    {
+      "id": "disp-2026-12-05687",
+      "slug": "the-new-arms-race-measuring-the-global-shift-towards-militar-1798505687",
+      "title": "The New Arms Race: Measuring the Global Shift Towards Military AI and Autonomous Warfare",
+      "summary": "The New Arms Race: Measuring the Global Shift Towards Military AI and Autonomous Warfare Modern Diplomacy. Additional coverage confirmed by Federal News Network.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "defense_pentagon_ai",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "The New Arms Race: Measuring the Global Shift Towards Military AI and Autonomous Warfare",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3MjhHSkVSR1p0emI1S0QwV0FLZmdQSVVVbXp4RXFhdVJyOVNCMXlCU2J1bzVrRXVYZVFZRnJTMFM4NFNlRjhld0ZxOTZhYW5XU1ZMY0xGcmY0UTBJMWZ5T1l1ZWRmQmViSjRYOFBBZmVjX3ZXOGpLVDJoZFJ4djA?oc=5",
+          "publisher": "Modern Diplomacy"
+        },
+        {
+          "title": "Here’s where Congress can restore effective oversight fastest",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnRDem96R0dxMzdQWE9DMmdMWURCMjR4aklhcDk1RTNHQWo4OXprbGd2TGxkYXRqRWxlbzd4NnI1VWhVcm9mOXkwTDhsbWo4a0FMaXB0VjVTS1ZvMkRZa1g4RGEwT0hLQlB2OGJmMGltWXFPTS1QZTVYeFA1VHAyZkhWWXFBaHI2YnBUNndYOWY5ODlOeWhsZ0E1VUZNTXNNOWFIUHNkY3dFZV9RakE?oc=5",
+          "publisher": "Federal News Network"
+        },
+        {
+          "title": "New Air Force org aims to unify service-wide drone, robotics work",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU2ZzT0I0a25ycFk0Qi1MT3ZDUS0xekZ4WWdZSDF1Mlp2WlZyY1pZUXEwR1JlN2FsQW9Eb3RGY0dTVUQ4M3g1OVF1X3BuUURNUGVPMXZkVXdic2ZUM2xNT1JfdTZXTk9jbnRWSmFmMExJMTBic3lMWGxBMmV6NDNVRU1UWHA2c1VRbDVhZzJYQlpBODB5MGwwWjNGTGJBaUpfVEI0?oc=5",
+          "publisher": "DefenseScoop"
+        },
+        {
+          "title": "Palantir Technologies (NasdaqGS:PLTR) Aktienprognose & Analystenschätzungen",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTUxSVmNVbVFJREZkbnRwU3Brem8yT2dVLU1Pc1I0YXU4MHE4T1JEVTMxRG50cGdTRnBFZEFBWWttekZkQVdJMldlaHBKNEw0Q3BvRHNranpWNy0xS1pNSzhtNmV2NUg4YXBIRE8xNFg4S0hOY0VmN3FzTjZHdDA1Q0VCSHc0UDVMS0ZjYQ?oc=5",
+          "publisher": "Simply Wall St"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Pentagon & National Secu"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-29T00:54:47.167447+00:00"
+    },
+    {
+      "id": "disp-2026-12-05686",
+      "slug": "new-elon-journal-issue-explores-political-communication-and--1798505686",
+      "title": "New Elon Journal issue explores political communication and artificial intelligence",
+      "summary": "New Elon Journal issue explores political communication and artificial intelligence Elon University. Additional coverage confirmed by U.S. News & World Report.",
+      "implications": "Directly impacts Arizona regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "AZ",
+      "topic_family": "state_policy_az",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "New Elon Journal issue explores political communication and artificial intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR2Q2d3ItNzZFeTMwOWN1SzMyOVA4UzlhcG1oZEdia1lRVkQwN2trWVlrb2ZQVEJnU1BfZmFTbmxpYjl6MXdpRWgzTnNZVHhDZUc2akNwTm9WQXVjcHBQZ2ZVVDNJQmdQVTNwbWxndmJrN3FCa1VIOV9IbDA5MDlpZEt5clRTN2VJVE5DbE1WelBSMlhkenNYUWtPd0VyWVVCUXhWRHVGd2Z6VmYyVEF5dkdrNHh1ZjFzcWlPa2Z0SU8?oc=5",
+          "publisher": "Elon University"
+        },
+        {
+          "title": "The Best Political Cartoons on Congress and Artificial Intelligence: The Week in Cartoons Dec. 30-Jan. 4",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ0ZCWEwydGNfOXhrVWNmZ29TZmlwbGxoSFc0aXBBd1JnNl9GNHJmd3pidWNsenZFSUkzWlVjUkVwc3ZyNG1JTXNGRDFfWkNWaU5yVVloNjdORFBYNU1qb1V5dmw0UnVncVhyMU1EVzZsUjRPM0wzYVFBMjVja25GMTlDSmVLMVNZZEtSTktuaWo0LXFYWTVhaGdWRDNfblJGVndobDlCS3NvdUo3Znp0cXJUTk1veUJTLWhjejdxSmU5TjlzeWVteXRSS3NtVWJzX200QXlRa0xKUlg0?oc=5",
+          "publisher": "U.S. News & World Report"
+        },
+        {
+          "title": "New IDF drone and AI branch seeks one million units",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVUJHUHdLdEQwX0R4ejFrSjNYRnJKZmZhRm9zZEV5Nk1yRFJkY3oyQU5uYWc4bTlxMnlCQTFialJrNEFrQzJhbHdfSVB1TVh0a2JnMFJKRUtDNzFsOXdJWHpZNkl1OGgwRkRVUUd4a2VfR2pidWRLbUdSSXd2WXBmU2hqTTU?oc=5",
+          "publisher": "Aurora Israel"
+        },
+        {
+          "title": "AI's potential for good and bad seems endless. Who will control its development?",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxON05pRWVqQW5FYk1tdEllREdfSWxXSlcwbFhUdVBUN2pfR3lJRHROMEtFM19FZXFfRmpaeDgwU3NNekQwZzNJTWh6QUp4THhwcmVGTlVzTFZQSEN3N2VQR1VhZmlmc0FXb1RmUUROYWIwZ3pkQTI3bk5jVmxnUVNxYTIwaVRZR1VaeVY0b1ZySWNPMWg5REpoVDBBX2NXWjZUT1B3VGhMQ2RuRVF0aGZEY054cmZiVlFQbEdNdVEwREV3MXkxOHZsQ1NDNDkyOXFTeWhkUDU4RTB6LUF0d2tDaGZpLVhLWGh3YnBTMHM2anBldw?oc=5",
+          "publisher": "The Joplin Globe"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Arizona",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-29T00:54:46.589633+00:00"
+    },
     {
       "id": "disp-2026-12-98037",
       "slug": "data-centers-nuclear-policy-and-techno-optimism-how-nhs-tech-1798498037",
@@ -12176,127 +12302,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-14T14:20:54.964268+00:00"
-    },
-    {
-      "id": "disp-2026-12-58053",
-      "slug": "let-data-reign-trump-goes-all-in-on-controversial-data-cente-1797258053",
-      "title": "'Let Data Reign': Trump goes all in on controversial data centers - ABC News",
-      "summary": "'Let Data Reign': Trump goes all in on controversial data centers ABC News - Breaking News, Latest News and Videos. Additional coverage confirmed by Politico.",
-      "implications": "Directly impacts Alabama regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "AL",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "'Let Data Reign': Trump goes all in on controversial data centers - ABC News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1VtazEtTTZBendJOWNnaTQ5b2E5Z003aHQ4eC1QYS1hSWNBYndPX2lPcklQZ0NleW9mSzY0U2tKWnNUQTZlS0ZLbVV6bDUtd2ZiZG5KQ0dJOHpWYzI2dnBQM0RfNGpRVmtzLXJBTGVWX3M2N0xwSlBNNTFuWUhCX2JhbDF2R3RGUGY2eS03U25Gd1pYTExUdFV4LVROcm1UWlA5ME9wc3jSAa4BQVVfeXFMTkw1dmlnQjdGa0hPUDVoeEJjWTNrWEQtSVlrbWYxOFNES3ZnVGxDYTdhR1VqNUVXZ080dzhsX1NfMFpjSnQxaFItdUtINjBjM2Fjc0NSazlubE9zYmppbTZHOUpnb0dENlRieVlQQVRpXzdrS3F5TmhiMmNBSkdOYXpCQl9IZXhYZW9GcVhDNTBmZS12YnJNZjdLWjNGMGZBRHduZXYwTXhvWHVIQ2RB?oc=5",
-          "publisher": "ABC News - Breaking News, Latest News and Videos"
-        },
-        {
-          "title": "Year-end bills wait on defense deal",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdHcwZllVRV8yY0NfMm1ZS3lteV9sUU9ONXQwb3pvb3Znb1VSWFo5VFY4bXY5V1B3cklTTF8tbU94ZFdwV2xiZTl2Wm56SzVzb3c2NEw5eERNalE1RXE1WHc1NDZiNVJQYVljZzRvVW1vREoxd19ic1RHUC1fcXdMaTcwNTQwajU4THRYNHVtTDRhN1JINDdUVmY2NUdtTGpOa1VwaktCTWNDUVN3?oc=5",
-          "publisher": "Politico"
-        },
-        {
-          "title": "House blocks a bill aiming to overhaul college sports, most likely dooming the Trump-backed effort",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRWNnRzJ0NUtlMkxjSktNbnNSMlBBS1RTdHZ2MklncE51bFhESlJaMVJGUS1Jbmc1WmR2aDJYZUd1LUdwRUxYT3dJNlgzNV9CQkxob3k1aDZSNTg5ZXBidGhGcF9QdmR5QzcwRzVldjhHRWJ5cW1iRHYzVHRMTUVVWk9GWXlvRmYyaGxiVEdWQTRrNC1YcFE0aEhEdk5fX2NQcU96RUdETmtEQXJFTUwzclZFbWh6UFRoZkNFNlFEUHJ6SG1aY0tsLUloYw?oc=5",
-          "publisher": "CFJC Today Kamloops"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Alabama",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-14T14:20:53.282218+00:00"
-    },
-    {
-      "id": "disp-2026-12-58051",
-      "slug": "new-democratic-leadership-eyes-wisconsin-data-center-regulat-1797258051",
-      "title": "New Democratic leadership eyes Wisconsin data center regulations",
-      "summary": "New Democratic leadership eyes Wisconsin data center regulations The Daily Reporter. Additional coverage confirmed by PhillyVoice.",
-      "implications": "Directly impacts Wisconsin regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "WI",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "New Democratic leadership eyes Wisconsin data center regulations",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZExnNTNQc015MnFlRXZHUFRlTmtoZ2ljdFJXajliLTM0U3JVbXAyWXFyUGU4NjZSbEtfSTluMGRpQnlzc1B6cE5XbDdrbXNUb2VoeUtuOWRPWXhHTHRPYWU5UnZpNlJicmtiTG1maDk3NVRrcEJRTWgxVEU1OFFjVnJ1QUR6bTlXV3U5UlVsUklkTFJsdDlMZQ?oc=5",
-          "publisher": "The Daily Reporter"
-        },
-        {
-          "title": "Data center tax breaks in Pa. and other states face repeal as lawmakers cite voter anger",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRG4wMTNLX1V2NUN5WmZ5MmxKazNEVkNHNVdwLWo3T2U1cXhjdkdpTlBwaU9vYkNnb1lYclNJbXlCU0tSZC00ZWFiejFlWWh6MklLbFFJaXBCaEVkMk9Gdmh5cDdMUlRaSFplNFhJc01pM1g4dV9YYkJlX2NFR0VVZVV1NzVERXAtMkRB?oc=5",
-          "publisher": "PhillyVoice"
-        },
-        {
-          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRE41NGJ0OFFteThvb3JpZ05SVlB6amxCV0V0UFdfT0hQNEU2QVdRbjlqaFo5aC1CbWhnY3pieVJGaXhVZWNSXzNDTmlUNkEyODVlR0xrN1UyUlM0VXlDYWtZd1BrbTZSeG5lRmV2VzBYelNoQnhyN3A4aE9IR1ZsNW96UEsyOGVBWlRPZnRNNGXSAaQBQVVfeXFMTnJmaWVPWThsMXQzRzVCSVVYQlRwbWxMQzBnRl9XZ1ZHRWo3S2E0TWZwamVDSE1zWk9IclB2VC1HNXlZSWdxWEw1STRNaUIzNGxzTlkzWnFwVU5WWUN0MXRMNWpNWjlwMWxLUUZWczdPOExUR3BCRGlIQUtBUEZySVh1MTZkbmxIQWtId29nYlB4N1d4Wi1oUFRXNFhZSURlbDZPVjg?oc=5",
-          "publisher": "WBAY"
-        },
-        {
-          "title": "Senate Democrats vote to create a Joint Select Committee on AI",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMEp0VnhuS0lZamJkdlo0N3RsNV9zVGdjRHY1T2g2c3F4WExhUzhUYzNRdmtJV2tEX2JzN1czYVUzWkdUQnZwRkQ1Z1NTOUVkQ1V1UG5aWmFOdTFIaGlfR2RmWi00QlRpalNNLWJpV0dEN1FRVlhJWTk4aXM1OVZoVkdYdlFhNHJwbFNCVm1JelNKSFprUUZ4Sg?oc=5",
-          "publisher": "WSAW"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Wisconsin",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-14T14:20:51.669043+00:00"
-    },
-    {
-      "id": "disp-2026-12-58048",
-      "slug": "virginia-governor-announces-legislative-proposals-to-safegua-1797258048",
-      "title": "Virginia governor announces legislative proposals to safeguard against AI",
-      "summary": "Virginia governor announces legislative proposals to safeguard against AI Yahoo. Additional coverage confirmed by Newsweek.",
-      "implications": "Directly impacts Virginia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "VA",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Virginia governor announces legislative proposals to safeguard against AI",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWV9lR0QyV1VTVUV0WlJkOHNuSFlTc0FjVU03bG9fQ01Nb2FMZm9CcFc1c1F0dHVva2l2WmRGemtVdk1EYS1GVFEzU0c0NG5jUnpxUEQwcnpGR2E3Q0Y4MjhhQlZRRnEyNE5SZDNlbXZ5aDQzNlRtcmM2c2Z4R3dzbU8taWFWWU1rWXRFYTl6SXFqNUtBZkxPejNUNzdWSmhMYlhqVnpZSW9CMF84eGc?oc=5",
-          "publisher": "Yahoo"
-        },
-        {
-          "title": "Map Shows States Removing Tax Breaks from Data Centers Amid Backlash",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2FXeU1aRHkzeEVTVUZtU0VlNDFGTGlYbmhYX2FQa0k5S0ZCMGVLdy1jaGdpelc1czNRN0Q4UVItSUNMeURWNnFPTUVSZmpUOVdNaFM2aXd6TF9VUUZNN1pMSnBPY2p4NmhnUGVvVWxrR2dCZXhLQWl0VFBYSkZ1R3ZPR2lfZ1A5eFhUaGljOTNIS0s2ZV9hX1RGU3RmcVRXZzVsTg?oc=5",
-          "publisher": "Newsweek"
-        },
-        {
-          "title": "Spanberger announces her AI legislative package in Alexandria",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMkMzVFBRUU1vZ1NwUlpacWxnTUVFOGxfZjNtYllFd3pyblFBSUNZOF8wZ2ZYc1JJWWhoaHkwYW52Z3dya044RVFZRGtkdVNyQUZZUTUzUHlFOVF4WjhZNUJ5dWNqTnZSMUYxb0RGa0tUZzhoSmRYRjdKSHhLSnpBZFM1TU1IYnNnN2Q3bHBfOFQ1blhZNWFQbDln?oc=5",
-          "publisher": "The Alexandria Brief"
-        },
-        {
-          "title": "Spanberger seeks power to restrict dangerous AI models in emergencies",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTEIwbG9SNTU3WFVLb3VxOWM3bHFGYVJIZjNyLWxoZGJXNTczNklrMGFIdnRMMWNrd3pscEVaVXY2VmxvN0p0Wk5MZ2kzLUI1ZUNPemNkQ1k0ZFBCdW5xT19nbTVqR3NRS1FBdHlqTE9zbjBTajRManpVRWZTelp4V2ZJM01fLWZLN09JWl9qb0x1R19KbE5xMkx3cVJzdm84TUZiTjBjZzVEQnkzZGc?oc=5",
-          "publisher": "Virginia Mercury"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Virginia",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-14T14:20:48.433014+00:00"
     }
   ]
 }
