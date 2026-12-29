@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-29T16:23:13.678959+00:00",
+  "generated_at": "2026-12-29T17:26:44.772247+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1126,
@@ -63,6 +63,238 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-65204",
+      "slug": "gordon-declares-state-of-emergency-in-response-to-cyberattac-1798565204",
+      "title": "Gordon declares state of emergency in response to cyberattacks",
+      "summary": "Gordon declares state of emergency in response to cyberattacks WyomingNews.com. Additional coverage confirmed by StateScoop.",
+      "implications": "Directly impacts Wyoming regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WY",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Gordon declares state of emergency in response to cyberattacks",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNnVoZHNLNmdVVTVnakZFSWd2Y2Q0RjgwWlNfMmRyd3gtb2hzSmU2ZGZiM0dHQnFwak9ETzNYRXhtQk9OMlR6R2pUNVdPdDFSSUZHX1g1ZHU1ZVFjZDA2RGJQWkd6aUFNYVBpTjFZNWRSLXpQT0lFbV9aVmpORHd6QW5MOVNEY09EOG0zS1VaSU1oMkl0SGloM2hscEdJQXhQZ2xteDNkX1M4eHJjNHdMcmtBSm1OaGV5aHBpYk9tV1FVMzJlUVFfMUthM0k0TEhyaTBtWTNXV0pKTUEwTkk2eERnVzdWNmQzcm1Reg?oc=5",
+          "publisher": "WyomingNews.com"
+        },
+        {
+          "title": "Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXlucGtUY3U5SUVFaHh5UFIxd2VFQm9LVHZIZzE4Zi11VUZhbTBZMmZLTzZFM2tuaDJNS0MxOWlOVzMwUnF2S2twNUVWcERqYTJsZDZwOTJsMzctUG1nZ1dvcEJxYWlaLXVzX0JpYlRiT0s3ajJudXZDR25hNEJiU2phMVM3Yl9vOU1yeDYtWGFJV0tjT0x1NU91SFJtNWtPNXBCMXhWakFHTG1LNGRqYQ?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "Sherrill says a NJ vote is worth ‘about one-fifth’ of a Wyoming vote",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTW0zSUhTNUxvVU01X2hJeGpMTTk0NGVmUTI3SkZyWTFrbHhfQXBCYnVrbE1jb1ljN2U2eEFfbFV4RkZGQVJMZWRVVGx4a3ozSmZCUDluRFZfSklnM3FlbTdJYnVmRVR4bWgwTWVJMGVlNk81Smo2Yk5fSlRlMWVJamdiOXNNa095RXd4anhiZWZlaXBfUkRKeXdfT1FUQmEzNExaY2d6aEZnbk5ySU9nUDExMXk0WkszOFZhLVFrVQ?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Wyoming",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-29T17:26:44.771927+00:00"
+    },
+    {
+      "id": "disp-2026-12-65203",
+      "slug": "consumer-and-regulatory-battles-in-new-mexico-top-stories-of-1798565203",
+      "title": "Consumer and regulatory battles in New Mexico: top stories of 2026",
+      "summary": "Consumer battles filled headlines all year round in New Mexico. The year included New Mexico's efforts to use state law to rein in social media, utilities and AI.. Additional coverage confirmed by wsfa.com.",
+      "implications": "Directly impacts West Virginia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WV",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Consumer and regulatory battles in New Mexico: top stories of 2026",
+          "url": "https://www.yahoo.com/news/politics/articles/consumer-regulatory-battles-mexico-top-132350015.html",
+          "publisher": "yahoo.com"
+        },
+        {
+          "title": "New Alabama House committee to review AI, data center bills",
+          "url": "https://www.wsfa.com/2026/12/29/new-alabama-house-committee-review-ai-data-center-bills/",
+          "publisher": "wsfa.com"
+        },
+        {
+          "title": "This West Virginia city is close to forcing a vote to block Flock.",
+          "url": "https://www.theverge.com/policy/1059547/this-west-virginia-city-is-close-to-forcing-a-vote-to-block-flock",
+          "publisher": "theverge.com"
+        },
+        {
+          "title": "West Michigan congressman authors two bills; Chip Security Act and BLADE Act",
+          "url": "https://www.wgvunews.org/news/2026-12-23/west-michigan-congressman-authors-two-bills-chip-security-act-and-blade-act",
+          "publisher": "wgvunews.org"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "West Virginia",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-29T17:26:43.154882+00:00"
+    },
+    {
+      "id": "disp-2026-12-65201",
+      "slug": "all-the-latest-updates-on-ai-data-centers-1798565201",
+      "title": "All the latest updates on AI data centers",
+      "summary": "All the latest updates on AI data centers The Verge. Additional coverage confirmed by Yahoo.",
+      "implications": "Directly impacts Utah regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "UT",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "All the latest updates on AI data centers",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb0UxRGMyQ3VLZ1hCY2U3dVVzZnYyX1FZSGJ6OElGOFZ3amc1NnY2Z3Fhb2NIcUp4UFNQNTBQZ3RPa2RiaGEtYWROcHpadFpCV244Nng2VDZuOTBMZDNwdHR3ajl4RXhSSEFjSUZQMVlFd25GSXNZWHZxaVpJYXN0VFJSYUtwcWpOc1huZENJSTRjTlJtTUN3RXh4WFgxRkhOZnBLNVFwSHc?oc=5",
+          "publisher": "The Verge"
+        },
+        {
+          "title": "Utah’s political reset: GOP losses, AI backlash and the race to 2028",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMVBmeTJyTGZBbjRTZzAtdnl3OGNBZXVMYUFMX1hXYldvaEZMODZxRXJvVjJTckc3QkxONlkwWXg0aUgyVXpUUUJvU2FpNXJIcVFiaVQ3Z2s3WGxJc01fdk5IbXNuWU1tSHZvX1dDcllOVlFxLVZBN0FnNDdBRDhWYWtWRFFVV3JPYlE1dnYxQ05meE91RGc?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "AI is not human: Texas bill seeks to deny chatbots legal rights and personhood",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZkdzVzZhYnFJT01RNU1yTlJiSWkzVG5mSTVlbHM1S2xHdTR1OXFvTV9ibUtWay1OYXZFTDllcEhZUVdGR0Z4NnZXR2ZPeHhqb0d5eFV4SUNMNlRyUE9iSkw2cEtHTktkVUFVS1dJa3FfM2dKSW9LckpvS1pvNmVmUGdidnR1Q3lEMUY0THFLZDljRlZoQlNtVnRFNUszUTFud05UU1Z6RzFlNHdjdlNVU0tkblZ6M09SaHpmcVZkY9IBxAFBVV95cUxQRkpNTWdPSlB1UlRiMW9YNzd6OXc0V0lFSGdKSXBKcFo2RXBhdFRwMlF6Mzk3ZWRGOVdnUFFhYzZfNFNVbEhZUkJMLWk2TS11YUZXSlF4TzFyR0d0Mlp1ZWYwbFE2ZGo0cjZ5OGFZaEtuSTJnajNwSTVvZ2RtTER1MzlhdVZPazVMSXVxTXp2enZIa3hfN0lVdHo0TDYtXzk5YkQzNHl3Mk1LRWg4OFlWOE9XLVNjR2dhakJqTG01dGlEeDIw?oc=5",
+          "publisher": "Firstpost"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Utah",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-29T17:26:41.484852+00:00"
+    },
+    {
+      "id": "disp-2026-12-65199",
+      "slug": "wired-maryland-mandee-n-heinl-1798565199",
+      "title": "Wired Maryland: Mandee N. Heinl",
+      "summary": "Wired Maryland: Mandee N. Heinl The Maryland Wire. Additional coverage confirmed by StateScoop.",
+      "implications": "Directly impacts Maryland regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MD",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Wired Maryland: Mandee N. Heinl",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtR0I4TnBlSl9ESkFLRjZTaW5nNEtPSkNwWndLS0pmdlg0V1BVSm1Ea0FCQTlxdndKaGpocjJKdjliOVF3WFBxbU9NV0FITGhIaUZ3MXR3VDhkTXhrakkzYUVTMVZJVEt4dmxWN0IzMmg?oc=5",
+          "publisher": "The Maryland Wire"
+        },
+        {
+          "title": "Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXlucGtUY3U5SUVFaHh5UFIxd2VFQm9LVHZIZzE4Zi11VUZhbTBZMmZLTzZFM2tuaDJNS0MxOWlOVzMwUnF2S2twNUVWcERqYTJsZDZwOTJsMzctUG1nZ1dvcEJxYWlaLXVzX0JpYlRiT0s3ajJudXZDR25hNEJiU2phMVM3Yl9vOU1yeDYtWGFJV0tjT0x1NU91SFJtNWtPNXBCMXhWakFHTG1LNGRqYQ?oc=5",
+          "publisher": "StateScoop"
+        },
+        {
+          "title": "Trump is caught between China and Congress on chip control bill",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN2NhOFdHWjQ3ZDhNVV9wT2xTUGtpbmFKTFF5RlBCcXVvVmNSeElqU25pQVphOFh1NmtzeDJSbVNiTF9sOFJMUmNVS2pKcTNjVmxibzdoTEdfZ3RJVnRHOGx0VGhFRjJ3MmFRY3BNdmN4dnNIT3FNb0tmbGR6clI3T2pFbDZsVXJXbTdRSG90QQ?oc=5",
+          "publisher": "CBC"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Maryland",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-29T17:26:39.903142+00:00"
+    },
+    {
+      "id": "disp-2026-12-65198",
+      "slug": "opinion-corporations-arent-really-people-and-neither-are-ai--1798565198",
+      "title": "Opinion | Corporations aren’t really people, and neither are AI agents",
+      "summary": "Opinion | Corporations aren’t really people, and neither are AI agents The Washington Post. Additional coverage confirmed by AFR.",
+      "implications": "Directly impacts Washington regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Opinion | Corporations aren’t really people, and neither are AI agents",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY2s5QllXTU5HMzFWY0x2b3N5TnZPc0RzbERDSFBHNHcwUzhKYk5LZFNjNU9fZnQ3OEs2cXlHR2NRN2xQTFk5dlpvd2xQaUlhZHl3ZW5SdHY5NE1PV3ozdW1vMFpMR000NHRlc0RUNFZpeUlfelZxYmxlTTRqLWlXdkVLdUdiVGx4ZWYySno0eXBlUEE?oc=5",
+          "publisher": "The Washington Post"
+        },
+        {
+          "title": "Trump between a rock and a hard place on chip export crackdown",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdEdQamxlY09KbW8wT1FETzc2QUhtdHp2ZzdfemFXU3JhMjduWmRwT3JzcWFRZThlOTZUZVdpWWhiTDJNaFFXTkx1aEZrRnRPU2ZCWDhUOUFObWVWbV8wV3ZFTlo5YW5JVlloMFlKSjJ1eUYxMTFRZWF3ZWFBcmFWbUlkbmJKMk1zR2ZxN2NVTV9KMlBNRzE3R0tsa0pBeE1OUjdDSWFGZm1nVmRVRmc?oc=5",
+          "publisher": "AFR"
+        },
+        {
+          "title": "Trump will not sign China AI chip bill but will let it become law",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "Shafaq News..Trump declines to sign tighter AI chip export restrictions",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vT0tCZVcxYjdieEpqRWNpNWtVSnNsZDhZTTRwYWZNMV9WTTduWFJ2eUw5c1R3V2pSMzBmLVNCOEhGZERQaDVqLTl2dGR0RVR4OTZzblU2RnI2ZXF3VDNXWEFGbk9SSzFzUVNHQ3ZYdEJJRVNyZk9LTDZNR29BcXM?oc=5",
+          "publisher": "شفق نيوز"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Washington",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-29T17:26:38.258021+00:00"
+    },
+    {
+      "id": "disp-2026-12-65194",
+      "slug": "ai-data-centers-may-triple-energy-use-oklahoma-should-take-n-1798565194",
+      "title": "AI data centers may triple energy use. Oklahoma should take note | Opinion",
+      "summary": "AI data centers may triple energy use. Oklahoma should take note | Opinion The Oklahoman. Additional coverage confirmed by yahoo.com.",
+      "implications": "Directly impacts Oklahoma regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "OK",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI data centers may triple energy use. Oklahoma should take note | Opinion",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWE9senRsVExtTnR3a2xfb2lrXy1qdzVTbWV1eEo1OFNBckpOaXMzZ1Y0Qk5hR1FpWkpVN2g5UmtHQ3VLWUxKY1psb1ZoZnhfNlpaMmpxOVBGSHdXblhTb1R2ZkhnS29lRjJXOEU1TjNXVF82NFE3Y3RfRVprWmNvOXVidW1FaHo5Q3Q4VWNRQ3BDTTZhYlpKU3VrTEVDS3NFeWlNV0ZNNDVraHp5LXlYUy1Ba0Fzb0NPNTFF?oc=5",
+          "publisher": "The Oklahoman"
+        },
+        {
+          "title": "AI data centers may triple energy use. Oklahoma should take note | Opinion",
+          "url": "https://www.yahoo.com/news/science/articles/ai-data-centers-may-triple-132521840.html",
+          "publisher": "yahoo.com"
+        },
+        {
+          "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
+          "publisher": "WSJ"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Oklahoma",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-29T17:26:34.963652+00:00"
+    },
     {
       "id": "disp-2026-12-61393",
       "slug": "justice-department-drops-challenge-to-colorados-ai-hiring-an-1798561393",
@@ -12060,238 +12292,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-19T11:47:24.945935+00:00"
-    },
-    {
-      "id": "disp-2026-12-80843",
-      "slug": "rep-kim-jae-won-reviewing-the-grounds-for-restricting-the-di-1797680843",
-      "title": "Rep. Kim Jae-won: \"Reviewing the grounds for restricting the distribution of AI-generated music o...",
-      "summary": "Rep. Kim Jae-won: \"Reviewing the grounds for restricting the distribution of AI-generated music on domestic platforms without human contribution\" 뉴스웍스. Additional coverage confirmed by Home ❧ Current Affairs.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "ai_culture_entertainment",
-      "category": "campaigns",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Rep. Kim Jae-won: \"Reviewing the grounds for restricting the distribution of AI-generated music on domestic platforms without human contribution\"",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13aTdmY1Y3NUJ3MHZQUVc5VlZHUnQxZkcyeDlSSlF3QVdvdlp1dUphZVd2bS0yR2IzR0xzZTV5MEtWMUJVMHd0azZFeERmTENCbjk4YTM4NWhRSDJyT190b1k0aHhjamhBdW5VWg?oc=5",
-          "publisher": "뉴스웍스"
-        },
-        {
-          "title": "There Needs to be a Strong Anti-War Candidate in 2028",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNmhQbmZTV012NjU3ZU5lWHJJMFRoZ0VDX0JlbTlkQXh4eFRjS0RmaGotS3ZuNUdzY29XZTlvdVhRUXplWWpzaEt1WHJLWkx2VUNlZzc4OS1KbHRMQlRFeHFBa0IzV0NNbjVtVjlGU1c0Y1NPNzh4OTVQVTZ6dC1Fd3cwYjRGUmtNSk9XYmtCTlZ3NEU?oc=5",
-          "publisher": "Home ❧ Current Affairs"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "AI Culture"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-19T11:47:23.798622+00:00"
-    },
-    {
-      "id": "disp-2026-12-80842",
-      "slug": "district-19-democrats-ai-can-help-but-its-artificial-not-sup-1797680842",
-      "title": "DISTRICT-19 DEMOCRATS: AI can help, but it’s artificial, not super intelligence",
-      "summary": "DISTRICT-19 DEMOCRATS: AI can help, but it’s artificial, not super intelligence Southernminn.com. Additional coverage confirmed by WKMG.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "social_media_algorithm_politics",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "DISTRICT-19 DEMOCRATS: AI can help, but it’s artificial, not super intelligence",
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQS0NKRU9HaEpnbDBESVZuQy0zS21vaXFiS1ZCUUNXVGxOQmk1aXlaMlZQWFJzNmwyMHc1Q25ZNG5GazZ0YjVBaVRyMm84RS10dy14VEtIMF94SVVmaUFNR1M1WmFfZC1BcTdGWGNVSjY1clJnUVh5OVJqSkxUaS1yekItUUNEMWsyOUs1MVdzdVNtRGZvZWI3Y0FaMlBzXzRxVVlMbXV3TnRLX000dEpqQUxnaktJemttbUxZMkhmU0Ixb3lKTDVxajFTQmtvc05CbnUwd1JvekFUTXNvV09ScmQ4b1Q5d0dxTXhqaTEzNkZsZWJQZ2Q5Z3NkLUdEWTNHZDBsWk4tekRRSkRBOXQ3MEhDZkhZME0?oc=5",
-          "publisher": "Southernminn.com"
-        },
-        {
-          "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVlU5YjNwdW9adTVJbk5XZ3hEbnc2X01BZTc0elEwVmdLWnFnNVhHWVJsX1FuQ3ExMElPUjlVS2ZLU29lRVZQU0Fra1FUTm9FaXNZNWtETi1tMmZudUY3YmlhYk1hNlhXVzlCZnlvUGNVd0FqT0ZmV202ZlZCa1JJb1lUS1ZVc3JUWDNncGxHZ1ZVUFhpZHVKczFhNTZ4OXZrMGlPd2FudG5qcEx1a3FEa3ZoUWxtaU9zWk9ST3d6VHhhdmQ5WURGa09BSWQtWHhQTC1ibmhEdw?oc=5",
-          "publisher": "WKMG"
-        },
-        {
-          "title": "FAA officials privately push for AI to take over some air traffic duties",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV0hacU5WLTQta19Jc1h0a2NIekxwS1Uxc1JwbllyZ1lOa05JRWtUYmZ4eG80SjhNUHVISnlnVjFybzJfb2lUdFhfQXpSRkdqbFFzNE1MOFpRbjRDNlV0T2xRbUNnM2pyQ1o5dFZHaVZFYzlTZ2szVE1rdTRYVU9kNktVcElDMHMzS3VTS0RsLTREUWZBUW1xX2ltOUZwcVd1MFRZYUNENm94OU5aS0xZc1RCZ2dpUzVVMzRBdUJYT1BrbndrZENHQk5nMA?oc=5",
-          "publisher": "The Seattle Times"
-        },
-        {
-          "title": "Portland City Council passes temporary moratorium on new AI tools within city government",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNeDNsLWV6VzRiRElVLXpRaFZvcGRfWFpQaGZEQTl2b0lkeV9acTFxU3YtYmF5b29NTnRNZ1JIclB0QzdTQU1mMW5tNFJ2am1WR3JxR1ZRek16X09fdmlFdlZjdi10bkYxb2hCTzI2ZTRWWmtPa01NeG9RWkR3Z180ZGlYQW52ZVQ2NjF0UFUzRThkRW9mcmRwMkN5UFZQQ2RHVERuSGZNS1FpTUZUdnpHWWI3UTVIakZuLVR3NmxodTFnYTRSTmZndVFFZ1NNbXA2WEQ1c2N3VGxLV011QUUtbHJReEdrbkVZcEtUZ2JlN05ZUmRGNFZV?oc=5",
-          "publisher": "KGW"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "Algorithmic Feeds & Sect"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-19T11:47:22.749266+00:00"
-    },
-    {
-      "id": "disp-2026-12-72496",
-      "slug": "whats-going-on-in-cyberspace-what-recent-technology-failures-1797672496",
-      "title": "What’s Going On in Cyberspace? What Recent Technology Failures Reveal About America’s Cyber and D...",
-      "summary": "This fall’s spate of cyberattacks and outages has revealed systemic vulnerabilities in U.S. digital infrastructure. As AI accelerates the frequency at which vulnerabilities can be detected and .... Additional coverage confirmed by npr.org.",
-      "implications": "Directly impacts Montana regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "MT",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "What’s Going On in Cyberspace? What Recent Technology Failures Reveal About America’s Cyber and Digital Vulnerabilities",
-          "url": "https://www.csis.org/analysis/whats-going-cyberspace-what-recent-technology-failures-reveal-about-americas-cyber-and",
-          "publisher": "csis.org"
-        },
-        {
-          "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
-          "publisher": "npr.org"
-        },
-        {
-          "title": "Public sentiment sours on AI as Americans weigh its promise and peril",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWmpuOXd6bEhGMVJvMElxVU9KVUVwczdjWFFaa2hybjRZeHRHMXNTYWRoa1NSS0JOXzVMbHp2TUN5aUFPLWdkMGlMOGs1SlBGcnh6Nnlqbk9lYTg0cmdmeUpZRVFmNlVTNHRwRk1VSERfSThYOWlsak91cGtCSWhrZzYxYnNPUUFHU0wwZy15bk85MVVOakYxM3ZuVUp2bllEbHF5Xzl6TXcwazRfNGRZ?oc=5",
-          "publisher": "NBC Montana"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Montana",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-19T09:28:16.256914+00:00"
-    },
-    {
-      "id": "disp-2026-12-72491",
-      "slug": "second-google-engineer-resigns-publicly-amid-ai-concerns-1797672491",
-      "title": "Second Google engineer resigns publicly amid AI concerns",
-      "summary": "Second Google engineer resigns publicly amid AI concerns WWLTV.com. Additional coverage confirmed by Yahoo.",
-      "implications": "Directly impacts Mississippi regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "MS",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Second Google engineer resigns publicly amid AI concerns",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeHZRemJybnB6YTVJc1gwdFdIeXhyQ0JpWkdwX2t5cWFOcGdURXQ5TnVuVXRCdk9KY1ljUEZ5Z29zT0tOa1BXaEVxMFQ0Q0dxQndoMU9qVWI4bXU2UFVabG5jV2ktQ3lmYjY1eFpxSEtIVG83MEo5VUpHVV9FQ2c3MG9hdzM0ZXdBaF9iN2hFd3lXWnZtQmE1SGFrdnhZM2d5YUdoNTBkRDg3VHZMVmN1aWV2LThoV09MLXVsekt2UklzTThUS0lQWUpKWQ?oc=5",
-          "publisher": "WWLTV.com"
-        },
-        {
-          "title": "Mississippi man says data center power plant noise drove him to vote for the first time",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRlBuSE0xcHBjSS05Rkd3d3pnMnNGNGhaN3REVXpzWG1JNU9wQlQ0YjhRNVhaLUZzZDB5Vm10T0x5Wjd2TXM0TklHZ0lDVTJiWnZteTBmN3dNSHJpNnFqMUliQ01wbllYcDl0TDEyb1Y1Wk9zb0FLWkpRbXJFX3BmZ0VRLVZzTjY2enlBUnN5dw?oc=5",
-          "publisher": "Yahoo"
-        },
-        {
-          "title": "Amazon data center in Mississippi backs $720 million in CMBS",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcFVlX0w1RW1kMWk3NHZxS1gxOVN0bUlEbkhrSXNfc0tjM0tqejg1bFBuXzkzOTE2MDZuZzdob2I4SndVNGZhR1RJZGl1UjZGaUthM29xQ1UwUUNNTmFuNzVGTDFOM0x1MnM4R0ZfQnlCOEFkNVo2UWo0UlF4YkZ4bFdWcndLeDdOOElqT2J0WEptSHlwbHNNTElMZTh5eDhHQ1E?oc=5",
-          "publisher": "Asset Securitization Report"
-        },
-        {
-          "title": "Opinion | States Are Setting Legal Standards to Try and Rein in AI",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQmNFLWN2aE95bU94VEVzME1LX201Sy03T1dhWmppb0VwSFNHanBfak5uNlNQNEdsMmpuYllOMUx1U2IzeUs4ZnV0VW5lQVRlWlhqbGxRQk5CTUtNNWdQRlRFWVJMd1VlWTdWRnhfcTBhNjliUmlTOUNOSG04X1JkWmJ0VFZHRVNyUlNpUUNPWWRUZEhJVkZZTDZRdEVCS3FTUGNwdw?oc=5",
-          "publisher": "Mississippi Free Press"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Mississippi",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-19T09:28:11.620682+00:00"
-    },
-    {
-      "id": "disp-2026-12-72485",
-      "slug": "missouri-lawmaker-proposes-new-data-center-regulations-as-ut-1797672485",
-      "title": "Missouri lawmaker proposes new data center regulations as utility rate concerns grow",
-      "summary": "Missouri lawmaker proposes new data center regulations as utility rate concerns grow KQ2. Additional coverage confirmed by seMissourian.",
-      "implications": "Directly impacts Missouri regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "MO",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Missouri lawmaker proposes new data center regulations as utility rate concerns grow",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSEx4amdGLWYwQ0xrY0JQeWZRTnkyR3VuOVViQ242Nk8xSXd0TDhwR1kyZ0kzUGVfQ2x4SkhtVkxkVjJxenlGcXFYdVpWZWdsOExBWTBCRm9HYmdtMC1MYTBrYjNUTmNGWGktdjZEc1A3Z0twT2FDUWlmOHNLLWRkUzhadlpDWDdBRTFtbk5HejY3SUd6bmlwXzVqQ1BNMnN0eXlxNkhva3d5U1ZMVE9XMUxiNXdwa3FJRTdBNDJaWnQtUUx3ampuXzhOMzBSRHBD?oc=5",
-          "publisher": "KQ2"
-        },
-        {
-          "title": "Congressional votes Dec. 11-17, 2026",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSkM1WmxfWHZacFJRRzRmVUlsS3pJQmo5al8ySHVtOVAtQlB5eENTbi0zYl9lRm5SdFhyV0FwLXRzSlZ6R2tmZUM3QlJkWGowU25pM2JBaVpVQUhUa3RrbnRJRzJ6d2ZISDZFN1dvNVZEYWNvOW5QM0lQN2RWdzJSbENDVQ?oc=5",
-          "publisher": "seMissourian"
-        },
-        {
-          "title": "Missouri GOP Sen. Hawley considering 2028 presidential bid",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVjc2QnJ4RXF5TmdvZGszRjZESk9IQXlRZlVtQjNWRFJvWXVoS3hzUDIxb3FYUFAtMS1LbkZKUktNcVNUaGZoRjI0aTFyaVNvd2tvaGV4Z0tQWE5SMDRWbUJrWjQxSWtEaVZKdU5kaGpObE13cUNBUVR0TmJ0VExXejU1alE0LS1VQWFRXzRPUnp1WXhVX2VPaU9HV3E4bkVfd2RMdzNyV2h4WkdWbGJlcF9fSE11X1EtdVhNTDNONF9kd0lLQ3lOa1RGbUVFN3FWemdn?oc=5",
-          "publisher": "KDNL"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Missouri",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-19T09:28:05.166067+00:00"
-    },
-    {
-      "id": "disp-2026-12-72483",
-      "slug": "minnesota-tech-council-urges-next-administration-to-build-on-1797672483",
-      "title": "Minnesota tech council urges next administration to build on cybersecurity, AI and digital servic...",
-      "summary": "Minnesota tech council urges next administration to build on cybersecurity, AI and digital services progress StateScoop. Additional coverage confirmed by BNamericas.",
-      "implications": "Directly impacts Minnesota regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "MN",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Minnesota tech council urges next administration to build on cybersecurity, AI and digital services progress",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnR4ZlgxdnhJLXV0VkExZ0VjY0lBNkFlTEZYeUkzUjBObU56VUIzdkF5T3lKd2xqNVZHTlZuQzBLcF9xQnVYbWFPQ1BDeU9ZRVhVa2ozMUNvQlBmWXZoX0RyaElqME9LS2ZDcFdOY3ljV0RoMVBrNlVYbWRKeXg2cXhFM0hDa2lsM3NGWEx0T2NGVDBkNTdkbTgyZTV0Y0cwc2t2dUJoZENoR1puLUhNVjBYOHR0ejZyVUlvVUFrQkJQV1VmTVJkRjk3UQ?oc=5",
-          "publisher": "StateScoop"
-        },
-        {
-          "title": "Argentina's Super RIGI: Stable rules seen as key for data centers, MHR says",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVHlBZ25LVFB1eVVLZDY4NUhoTjQzZy1VYnNkNXZJN1ExUnZVSHU4el81WnNjZGM4c0JoMGZXMkVUUnhLQ2swOFE3WVFhN21Od0VYYzQ4WnlDQkM3WDZoNFFHdkMxdGtXaDBQRmhHUDZzN2F4ZDBUTzNiMUNlcGxWWkdNVlNaYUd2b19oSjNzRURjSUcyQno5bnl3cmNacHpMUE81Qk1NY2tHYklTVmtLTg?oc=5",
-          "publisher": "BNamericas"
-        },
-        {
-          "title": "New lawsuit seeks footage of Ilhan Omar home search as court records reveal special search",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcFZpV1BkSEs1RVRYWDNwRHlEWUdsVnhkZzJwcXdWRFJIbDdvT1l5dVk2czVnNFExN1VhTEJPS2FHV2ZGUk9ncnpHcUZvOEdhRE9WQkZQMGljWXJsMk5uZERGczZZUEk1MGN5RGtVV1VTaWRxYU9DY0NsaEQ3dmh0bE9jTFNxVVo1ckE4VFRjRkJaTjc1QTFTN1hGV2JhVWhRQnBoc2tWX0EzWTBfUmRuUklMQm1qaml3azR3M3RwZWhSbkFKYnFwT0I1elluVTZJODNEdjlpZWMyc0ZpRXYzcWt0dnJ2ZkplOE45cVMzaHVWcXp2UHBlQXRGUQ?oc=5",
-          "publisher": "fox23maine.com"
-        },
-        {
-          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLUp6ZEZ4T3c4VWhBbmNoZjYxcXNRQmdHV0dLQmxaWnlvNkthZWgyWndnc1ROVFhhTUpaQndxRk43ejY1SlZ3NTF2UkxuRE5US3M3OXJrTmdBSUIydDZ0RWlNNXFRZ1QteWZaVkdQYzR1WW1WOENQX3psaWRJNGxFU1NoMGxPMmFPMko5dGYzYXYtdEd6bVlZaFpnUW5ZbW5zWi13QU91QmRySzVUV0tLdQ?oc=5",
-          "publisher": "Audacy"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Minnesota",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-19T09:28:03.591306+00:00"
     }
   ]
 }
