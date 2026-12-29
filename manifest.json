@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-29T08:00:48.217234+00:00",
+  "generated_at": "2026-12-29T16:23:13.678959+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1126,
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-61393",
+      "slug": "justice-department-drops-challenge-to-colorados-ai-hiring-an-1798561393",
+      "title": "Justice Department Drops Challenge to Colorado’s AI Hiring and Decision Law",
+      "summary": "Justice Department Drops Challenge to Colorado’s AI Hiring and Decision Law immigration-analytics.com. Additional coverage confirmed by Rocky Mountain Voice.",
+      "implications": "Directly impacts Colorado regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "CO",
+      "topic_family": "colorado_ai_act",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Justice Department Drops Challenge to Colorado’s AI Hiring and Decision Law",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSE11b0lTR3VqRjhIR0M5MlBPWEtzMkdXQ1lVUDBnT3k1VWRNcmZQS0JWQmZCcWVTdVRsM2diZDB1OVVpWEpsMkwyUGszNWV1MkpVWk1OeERxY1R0UDFNMU00SHozTldmVTdIRlJkVHgxbkt1SHZtbVZlbk8yN1hRMl9WWFUwZHJuMzF2REtmYUpVMm83NG5BWnZpQmtxYzI3WVE?oc=5",
+          "publisher": "immigration-analytics.com"
+        },
+        {
+          "title": "Colorado AI law dispute ends as new rules start Jan. 1",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQOWhPdU1pLUpmLWxscVlLaklKbHVIaUtNZlU0dEtQSkpwX0hDUlFVdmJKcmlrM25heGthQzVJaFpvUmZwWHpNZjRtMWVpVTlMTjlyMWtkSW4tc2x1V0pfOGU1RzExb3pwTGpreC1CYU9BWU0wSGNpbDFnaEFVUQ?oc=5",
+          "publisher": "Rocky Mountain Voice"
+        },
+        {
+          "title": "EDITORIAL: A new AI law, a new headache for Colorado",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2t5bGgxaDk3S1g5TFhodjZCb2ZUMzY0TWgzQUI3QV9Bbm93a1l4eWVITE5Cc0VLRlRnNXNUUHFvUmljSWdUT0d4R1RJTTVmMlVJUUFZZGM0RWwxZ1M2NGFldlczRENEeUhLUGNhc1dPYVNEcVdOYmQyemtMQ3YxcjdaQUtPLVR4MUE?oc=5",
+          "publisher": "Colorado Springs Gazette"
+        },
+        {
+          "title": "DOJ drops Colorado AI-law challenge after state replaces contested provisions",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSDQza01lOFBRZDVabFFpT0VkeklEa2dIeXRhSGVyU1RObGxzaUhNaTFIVWV2Mzd0R3BMalJtcDZ1ZlBXWVk3MEp0a2MxZ0JlLXNaMWxkaUd2enp3TVNXNC1selhST0tqSVY1YUk0X29pazV4X1B1Xy0zbzZYLUFCLXZEYVdGMEcxcG02QTY1SHRRME0yX19xWFBENkRZVzcxaUhBVlZodmZ2OGJoTGJ3eA?oc=5",
+          "publisher": "Superpower Daily"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Colorado",
+        "Colorado Landmark Consum"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-29T16:23:13.678641+00:00"
+    },
+    {
+      "id": "disp-2026-12-61392",
+      "slug": "republicans-and-democrats-found-common-ground-on-ai-generate-1798561392",
+      "title": "Republicans and Democrats found common ground on AI-generated political deepfakes, but differed o...",
+      "summary": "Republicans and Democrats found common ground on AI-generated political deepfakes, but differed on where to d Cleveland.com. Additional coverage confirmed by Silk Way TV.",
+      "implications": "Directly impacts Florida regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "FL",
+      "topic_family": "florida_ai_legislation",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Republicans and Democrats found common ground on AI-generated political deepfakes, but differed on where to d",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQ0ZqUjdJMGlMOF9aQkFUUVBhM1d2SkRndkpVdWZDLWNqU214cXZqenFNNFNzSl9JclBUTENDVzI3ZkNBS3JpLUtpODZVOTBhUUI4UWVMWVlibGEzYXBFRVhrTFM2VjBfc1JhaDd0R3NaTlFGWDluM0N4MXFBR2hnV3F1bzF0bjVRSmRsZmk5NUE4WWNsa2xzanBVd2VSMG5jZVpLR1NDMTZJWk8tS1JZZjJKTjFMMkRtUFVyRjJxcEJmWmJiMmpzSVhvWjg0OEFRLWNUWjBCQWZuQ0NKT1ZzclFRUmR6MGFUS0pYMXdLZ2tCTEtyN09v0gGLAkFVX3lxTE5PMnZVUzRvXzFTNUVqMkZFcGxVX3lnWEhDdmdXOURQLXF4d2FTZ25qSWdsOGZUVGtwamlJWHV6N3htLThJVkQ5UnVKakpCM0pLZ2lTc29DZ0Jic0l0a0F4M19GM3dtYTlQVWgyWFktVjdKaWEza2xuTFlKVU1DV1o4V2ZZZDlRbXdRTGQxOTlVMW5xSFNJR0Jpci1nZlJwa0hBODZ3U2p6ZEg3eUEyOUV0dk5qS2hhcTB4ajBPSENyS1VoMUpTV3hRb1NJbzdlSmVMeWxWczA4bG9JdW5Nb1d5cDJjRnU0TzRPbXZpUGUxbnJsQVJCVTJ0NE1Eci1OZkttNTN2NlNRVzZucw?oc=5",
+          "publisher": "Cleveland.com"
+        },
+        {
+          "title": "Government sums up Year of Digitalization and Artificial Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaEhmQ0JxaXQ5U1NvaGJYVDVFbXZwMVdKZEhiTWZGOHRiQ05rQ2xkVjBQX3dycVhFbW9Pa09uTnNDY1dMTEEwZVFKSDVSc1oxNWwxM1h4aUEzM3BEbzlmc1JvWG43alZWeEM3YXNQYkM3dkExeTJBREp0MXFNTHVablVxNEVxbWJDYUpodWJkSTRERk9td05fejExYTJ1blhK?oc=5",
+          "publisher": "Silk Way TV"
+        },
+        {
+          "title": "People’s Construction program to be monitored digitally: How AI will be used",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JRGh1bUc1THRrRmlQVDVfNHZoWkJ5YUk2NF9lUm12RDQyQm9xcHNkNk1TSGJUNDQwdnBFRVRQWm9SdnB6ZjNDazIyeXlGMW11Szlkb3UtMm5NNXhoam0yeDNaTTBhbVY1QkJoMkdtNHRGbE9idWQ0YUJQa3NKUQ?oc=5",
+          "publisher": "jiji press"
+        },
+        {
+          "title": "2026 In Review: Politics, AI And Nigeria’s Economy",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZcWR1aDI4UUZ0allQTjB1NVpyVnhIOUV6S2gyNUVBaDF6Y2M0d0liTVp5SV9SQ0laSWNUT0F1cGxMUmNoczRrZ2lsRmJsYmE5QUZrRFlVQ3NLZGp3cGtreU82eXZNakkwZW1QSEhxQmNFaFM0WFZ4VWRpZw?oc=5",
+          "publisher": "Independent Newspaper Nigeria"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Florida",
+        "Florida AI Laws & Campai"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-29T16:23:12.716028+00:00"
+    },
+    {
+      "id": "disp-2026-12-61390",
+      "slug": "ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill-1798561390",
+      "title": "NY Gov. Hochul cuts deal to sign data center moratorium bill",
+      "summary": "The governor signed the bill just minutes before a midnight deadline, while legislative leaders agreed to take up major changes next year.. Additional coverage confirmed by NEWS10 ABC.",
+      "implications": "Directly impacts New York regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NY",
+      "topic_family": "new_york_state_ai",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "NY Gov. Hochul cuts deal to sign data center moratorium bill",
+          "url": "https://www.wxxinews.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
+          "publisher": "wxxinews.org"
+        },
+        {
+          "title": "Hochul signs laws requiring disclosures on AI-generated content and training data",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqcjhaVVJGcUxNOG5mblcwZ3Z5ZnVHUjJiWGo1YUZNYzFtV1VodTdnZEJfN0QtSExlZUQ3YUIwX01FYW52YzZLaW40eEJsc2plR0tLU1htWUwwSlpFYTRpZU1INk5sQjRHY1FoY2VlQzNTMDjSAXhBVV95cUxOaVJzUUpaODVwcjFaMkNLVEJrRHBlX1hNSXk5UWhsRjlwMFpTazRMLURmVTV0aDNDQkNWTFI2OG9CR0ZBQnZVU1JVQ0lpT2U2eXZLNUQxMnRKZE5Yb3RSQmJKM1ozU2QxNVpMa0ZSYWYzRDJLMENOdEM?oc=5",
+          "publisher": "NEWS10 ABC"
+        },
+        {
+          "title": "New Year, New Laws: From A.I. Safety to Caps on Legislators’ Pay",
+          "url": "https://www.nytimes.com/2026/12/29/nyregion/new-york-laws-2027-ai-health-insurance.html",
+          "publisher": "nytimes.com"
+        },
+        {
+          "title": "New laws taking effect in New York in 2027",
+          "url": "https://www.timesunion.com/capitol/article/ring-2027-n-y-taking-big-tech-utilities-22595371.php",
+          "publisher": "timesunion.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New York",
+        "New York State AI Policy"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-29T16:23:10.534051+00:00"
+    },
     {
       "id": "disp-2026-12-31248",
       "slug": "new-georgia-and-south-carolina-laws-taking-effect-in-2027-wh-1798531248",
@@ -12166,132 +12292,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-19T09:28:03.591306+00:00"
-    },
-    {
-      "id": "disp-2026-12-72482",
-      "slug": "from-ai-to-affordability-state-attorneys-general-set-to-tack-1797672482",
-      "title": "From AI to affordability, state attorneys general set to tackle top voter concerns",
-      "summary": "From AI to affordability, state attorneys general set to tackle top voter concerns Stateline. Additional coverage confirmed by The Washington Post.",
-      "implications": "Directly impacts Michigan regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "MI",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "From AI to affordability, state attorneys general set to tackle top voter concerns",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPODJZOWhLcDlmNzg0Tjh6UDFJVW9ISzRsa3dXbDJkbnVSTHBWQ2prSUhMSnFOblNGNmQ2VDNjQUhZRGFuMEpheDllLVVlQTBTekVBaUlYS1JldXdDVGhXRmZXdmp3TXVIVGxkVXJNc21oYlF4alRxMFdTcGV0cHN6ZXY1OE50VnFONnVyb2J2emdNMmtob2R2ekQwRXRCTTIxZUJnbUJ5X1lxRW5YMHI4YWVHWmpqdw?oc=5",
-          "publisher": "Stateline"
-        },
-        {
-          "title": "House Democrats unveil an ‘AI Bill of Rights’",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQelZ5cXNFbDlCRWFVbXBOY3hFSzdDMm5WTDRvUkswSGwxdUVRa2JpdFl0ZWh1ZkpBNVh6OEM2YlhSSk9HeTBVaC1IMnE1WXJKYXQ5ZWs2LWN0RlF1bWltc2xnUzN3MC1JVXFIT0lhSVZDZkxRVTBXTzJiT3hIRlVKOFZEV0wzMzNIOG1vME5PRDUtbEV3cDBB?oc=5",
-          "publisher": "The Washington Post"
-        },
-        {
-          "title": "Slotkin nets support for joint congressional AI committee in the next Democratic-controlled session",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU3VteXQtYTdBaFhPM3l4OW5rU2Z5SnNTb2hDYUdSTk5lUWdBdERPaG1uekFyM0hobXc3bnFhNUtpRkVCeWk2N0daMnFaaVp2dVJaTnJYc3l6elhQdmpMSFh1YTFaT2NiLU5mR050Sl8wY0RRWF9xZjluc3JwSHB4a2dPdzRZYy1MWk4zaF80SS1RM3B1cTBIUm5zamx3dUxiZlBhZ05pbDc1dk1zZm1pYThKTzlQclV2bHFkanQ0MmVRMzIwUkstYlRFcXhuMGlCVHJ1NnFB?oc=5",
-          "publisher": "Michigan Advance"
-        },
-        {
-          "title": "AG Dana Nessel says lawmakers should enact data center moratorium",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRFBfUVgzZ3V6TDlwdk1WaTZrc2k1YW5Ec0tnTlNfbmY0bHFwTEdrNnRJQTNLbDJiVlJyQk8tdVB1UVdUTnctY2w0WHV4SEUwX19CLTZDQnFfOHJhTDBaTE9mLWtnWnRSakx0dzZvVDh6aFZBWERVVnJKLXpKVVJQYkUyLTlTOC11U1ZSY2xzMEhxYy1vb3RETDZ3VHd2c2ZOOUYzVXRqcGdiTFZMbkZVNDR5TkhzY00wVlJBcmJORU5LUFpLekVPSUw4VjE?oc=5",
-          "publisher": "The Detroit News"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Michigan",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-19T09:28:02.013651+00:00"
-    },
-    {
-      "id": "disp-2026-12-72480",
-      "slug": "the-great-ai-divide-1797672480",
-      "title": "The Great AI Divide",
-      "summary": "The Great AI Divide RealClearPolicy. Additional coverage confirmed by PBS.",
-      "implications": "Directly impacts Massachusetts regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "MA",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "The Great AI Divide",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWjVCMEZXdGw4d0RrR1VuRUo3S29URFFqTFpHRTM0OGo3NHFLUVl4dGJ4bS1KMkdMejJOWTNyS0hSaEpsOEE4ZURuWVEteTJIMDJzRDhiOUFPc0xxM3dfdXA4MHEyU3V2cnNNVG4tN1Rwd0NHbnVzNlRVc2dldFpqR3pvRzI4WUVLVnlYRUdjV21GMWJzSjctNTJ4QjRXZ0dyNFBTUjBSYXRzcnNlMUdfVkFqSW1KTXJibHoyekZpVlhWR2djYV94TWxEb285N1lPM2lJVzMwcmU?oc=5",
-          "publisher": "RealClearPolicy"
-        },
-        {
-          "title": "House Democratic Leader Jeffries unveils agenda for first 100 hours of the new Congress",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONVY4U2hxOHQzZFRqSUFYZ3BXWjYxLWg5dkFNLW5na01nVXliRkhNMDF2clZsVnFkaTNoY0F6Z1BZNVU2UUd1VDFfRnBmT3hiRS1QWFZEQUR0dGlSOFFXbUpqQlNtbGZtekoxbC00R0F0djdpbXU2MzU4bGZyZGFuWF9iWXFlLUxwNGk2MDZwdkc3N2RlRUhlcE9MUExjTGRnV3pXbXI1SWx6ck9kblg3UVZzRGJnbUc2ZFRmeXZ0eDhTLTQ?oc=5",
-          "publisher": "PBS"
-        },
-        {
-          "title": "Delegation for 12.18.26: Water works — Scott — sextortion — Star power — robocalls",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONU8xcXpVNmg1amNyakgyOHZHc1BxSWVOWnhjbG1XSktoNjIxM3FRV2tLbHNQSG13YWRvT0FTc2l3TUN6dl8wTk1Uay1kUTU5cG9Yay1oTl9ZSHFVVzM4dUdvQlNDcVljUTR1TEd2dVZMRk5PbmU3NWVqZjgzT3A5X1N5bHRLaEFVeERZVmg4V3FHQVhiOUIwb3BmRmk4WHBNa205YlNqd0VGSXMyQ3VDd29XMzBQcEt3aUE?oc=5",
-          "publisher": "Florida Politics"
-        },
-        {
-          "title": "Sherrod Brown to Oversee Crypto Regulator After $100M Fight",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbUdvS0Z2YWRUNUwzODViTkthYWVSV3gwT085SXI5OW42M0NGaWVPZWh0R2w0c0NGU2dOR1JNUW5HZVBUX1VqZkVENnNuUC1tT2FVNENSZUt2azFTeVJIMWt0aTVnd1FnZHIxVVFSRHhlbU5LOHk2NW42TzZqS0ljNDd0NXl6X0wyMnVyNzRBUVA4V3RJUnNBNjZWNENjX0ViSTE0TlZidldFNW5MZTAyb3JVdkxMZlgzLUlXSjBR?oc=5",
-          "publisher": "Gizmodo"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Massachusetts",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-19T09:28:00.433255+00:00"
-    },
-    {
-      "id": "disp-2026-12-72478",
-      "slug": "schumer-says-putting-guardrails-on-ai-will-top-democrats-age-1797672478",
-      "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
-      "summary": "Incoming Senate Majority Leader Chuck Schumer said on Friday that putting guardrails on AI ​must be the \"highest priority\" for the new Democratic-controlled ‌Congress that will assume power in January .... Additional coverage confirmed by Stateline.",
-      "implications": "Directly impacts District of Columbia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "DC",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
-          "url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
-          "publisher": "reuters.com"
-        },
-        {
-          "title": "From AI to affordability, state attorneys general set to tackle top voter concerns",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPODJZOWhLcDlmNzg0Tjh6UDFJVW9ISzRsa3dXbDJkbnVSTHBWQ2prSUhMSnFOblNGNmQ2VDNjQUhZRGFuMEpheDllLVVlQTBTekVBaUlYS1JldXdDVGhXRmZXdmp3TXVIVGxkVXJNc21oYlF4alRxMFdTcGV0cHN6ZXY1OE50VnFONnVyb2J2emdNMmtob2R2ekQwRXRCTTIxZUJnbUJ5X1lxRW5YMHI4YWVHWmpqdw?oc=5",
-          "publisher": "Stateline"
-        },
-        {
-          "title": "The Next Congress Must Confront AI’s Hidden Health Costs",
-          "url": "https://time.com/article/2026/12/18/the-next-congress-must-confront-ai-s-hidden-health-costs/",
-          "publisher": "time.com"
-        },
-        {
-          "title": "House Democrats Target AI With New Taxes and Regulations",
-          "url": "https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250",
-          "publisher": "wsj.com"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "District of Columbia",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-19T09:27:58.728736+00:00"
     }
   ]
 }
