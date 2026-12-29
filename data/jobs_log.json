@@ -2,6 +2,84 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-29T17:26:44.783664+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Gordon declares state of emergency in response to cyberattacks",
+      "details": {
+        "slug": "gordon-declares-state-of-emergency-in-response-to-cyberattac-1798565204",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T17:26:43.167271+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Consumer and regulatory battles in New Mexico: top stories of 2026",
+      "details": {
+        "slug": "consumer-and-regulatory-battles-in-new-mexico-top-stories-of-1798565203",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T17:26:41.496897+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: All the latest updates on AI data centers",
+      "details": {
+        "slug": "all-the-latest-updates-on-ai-data-centers-1798565201",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T17:26:39.914713+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Wired Maryland: Mandee N. Heinl",
+      "details": {
+        "slug": "wired-maryland-mandee-n-heinl-1798565199",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T17:26:38.269820+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Opinion | Corporations aren’t really people, and neither are AI agents",
+      "details": {
+        "slug": "opinion-corporations-arent-really-people-and-neither-are-ai--1798565198",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T17:26:36.611399+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: NM sources not AI-politics related",
+      "details": {
+        "state": "NM"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T17:26:34.975056+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI data centers may triple energy use. Oklahoma should take note | Opinion",
+      "details": {
+        "slug": "ai-data-centers-may-triple-energy-use-oklahoma-should-take-n-1798565194",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T17:26:30.082664+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "IN"
+      }
+    },
+    {
       "timestamp": "2026-12-29T16:23:13.696517+00:00",
       "status": "SUCCESS",
       "topic_id": "colorado_ai_act",
@@ -1849,85 +1927,6 @@
       "message": "Published dispatch: Texas wants to prohibit artificial intelligence from marrying, owning properties, running compani...",
       "details": {
         "slug": "texas-wants-to-prohibit-artificial-intelligence-from-marryin-1798076225",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T01:37:04.240791+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: New AI safety group launches holiday ads to pressure lawmakers on strengthening guardrails",
-      "details": {
-        "slug": "new-ai-safety-group-launches-holiday-ads-to-pressure-lawmake-1798076224",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T01:37:02.483536+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Hochul signs AI bill; vetoes surveillance pricing ban",
-      "details": {
-        "slug": "hochul-signs-ai-bill-vetoes-surveillance-pricing-ban-1798076222",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T01:37:00.975591+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: AI Regulatory Roundup: Recent Developments In Colorado, Connecticut, And California",
-      "details": {
-        "slug": "ai-regulatory-roundup-recent-developments-in-colorado-connec-1798076220",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T01:36:57.910944+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Trump judges refuse to wipe his DOJ's embarrassing election loss off the books",
-      "details": {
-        "slug": "trump-judges-refuse-to-wipe-his-dojs-embarrassing-election-l-1798076217",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T01:36:56.190231+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Vermont Voters Support Fairer Elections",
-      "details": {
-        "slug": "vermont-voters-support-fairer-elections-1798076216",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T01:36:54.625943+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: New Faces, Familiar Momentum: State Antitrust Enforcement Following The 2026 Midterm Elections",
-      "details": {
-        "slug": "new-faces-familiar-momentum-state-antitrust-enforcement-foll-1798076214",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T01:36:53.008203+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: ID sources not AI-politics related",
-      "details": {
-        "state": "ID"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T00:07:22.157267+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_policy_pa",
-      "message": "Published dispatch: From school funding to AI: What Pennsylvania lawmakers could prioritize in 2027",
-      "details": {
-        "slug": "from-school-funding-to-ai-what-pennsylvania-lawmakers-could--1798070842",
         "model": "Deterministic Multi-Source Engine"
       }
     }
