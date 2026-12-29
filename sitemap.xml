@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://usaipolitics.com/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -10,6 +10,24 @@
     <loc>https://usaipolitics.com/sponsor.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/ai-safety-standards-under-fire-in-openai-anthropic-lawsuit-1798505687.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/the-new-arms-race-measuring-the-global-shift-towards-militar-1798505687.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/new-elon-journal-issue-explores-political-communication-and--1798505686.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://usaipolitics.com/html/data-centers-nuclear-policy-and-techno-optimism-how-nhs-tech-1798498037.html</loc>
@@ -1789,24 +1807,6 @@
   </url>
   <url>
     <loc>https://usaipolitics.com/html/york-public-library-to-host-programs-on-ai-data-centers-in-m-1797258054.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://usaipolitics.com/html/let-data-reign-trump-goes-all-in-on-controversial-data-cente-1797258053.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://usaipolitics.com/html/new-democratic-leadership-eyes-wisconsin-data-center-regulat-1797258051.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://usaipolitics.com/html/virginia-governor-announces-legislative-proposals-to-safegua-1797258048.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
