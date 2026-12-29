@@ -2,6 +2,84 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-29T23:48:28.836614+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Trump will not sign China AI chip bill but will let it become law",
+      "details": {
+        "slug": "trump-will-not-sign-china-ai-chip-bill-but-will-let-it-becom-1798588108",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T23:48:27.226528+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Lead story already in manifest",
+      "details": {
+        "state": "CT"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T23:48:25.670075+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: AK sources not AI-politics related",
+      "details": {
+        "state": "AK"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T23:48:24.109145+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Musk, Altman among AI bosses to face US Congress",
+      "details": {
+        "slug": "musk-altman-among-ai-bosses-to-face-us-congress-1798588104",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T23:48:17.897062+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Modi's big 2026: BJP's Bengal sweep, women's quota law, AI summit and $60 tn trade deals mark a l...",
+      "details": {
+        "slug": "modis-big-2026-bjps-bengal-sweep-womens-quota-law-ai-summit--1798588097",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T23:48:16.271063+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Mark Zuckerberg, Elon Musk, Sam Altman and other A.I. company executives have been summoned to te...",
+      "details": {
+        "slug": "mark-zuckerberg-elon-musk-sam-altman-and-other-ai-company-ex-1798588096",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T23:48:14.638647+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: California Democrats blame Trump for high prices, then approve a new tax on software and AI",
+      "details": {
+        "slug": "california-democrats-blame-trump-for-high-prices-then-approv-1798588094",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T23:48:13.030989+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: New AI laws take effect in 2027",
+      "details": {
+        "slug": "new-ai-laws-take-effect-in-2027-1798588093",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-29T22:39:19.014543+00:00",
       "status": "SUCCESS",
       "topic_id": "global_eu_ai_act_transatlantic",
@@ -1850,83 +1928,6 @@
       "message": "Published dispatch: Testing the Discourse on S1 Requirement for Legislative Candidates: Enhancing Quality or Eroding ...",
       "details": {
         "slug": "testing-the-discourse-on-s1-requirement-for-legislative-cand-1798109030",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T10:43:48.909305+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: U.S. Sen.-elect Adam Hamilton says AI, immigration, health care and national debt are priorities ...",
-      "details": {
-        "slug": "us-sen-elect-adam-hamilton-says-ai-immigration-health-care-a-1798109028",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T10:43:47.263117+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "IN"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T10:43:45.523234+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "DE"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T10:43:43.759286+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Congress passes legislation to increase restrictions on exports to China",
-      "details": {
-        "slug": "congress-passes-legislation-to-increase-restrictions-on-expo-1798109023",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T10:43:42.054413+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive ...",
-      "details": {
-        "slug": "exclusive-trump-says-bill-restricting-chip-exports-to-china--1798109022",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T10:43:40.251619+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Illinois Re-Proposes AI-in-Employment Notice Rules",
-      "details": {
-        "slug": "illinois-re-proposes-ai-in-employment-notice-rules-1798109020",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T10:43:38.597457+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: ID sources not AI-politics related",
-      "details": {
-        "state": "ID"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T07:15:47.145241+00:00",
-      "status": "SUCCESS",
-      "topic_id": "texas_ai_politics",
-      "message": "Published dispatch: Texas' Angela Paxton seeks to bar AI from marriage, leadership",
-      "details": {
-        "slug": "texas-angela-paxton-seeks-to-bar-ai-from-marriage-leadership-1798096547",
         "model": "Deterministic Multi-Source Engine"
       }
     }
