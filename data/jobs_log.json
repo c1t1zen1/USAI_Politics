@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-29T08:00:48.243867+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_nc",
+      "message": "Published dispatch: New Georgia and South Carolina laws taking effect in 2027: What to know",
+      "details": {
+        "slug": "new-georgia-and-south-carolina-laws-taking-effect-in-2027-wh-1798531248",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T08:00:47.742771+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_nv",
+      "message": "Published dispatch: Voters who wanted change will get it in 2027",
+      "details": {
+        "slug": "voters-who-wanted-change-will-get-it-in-2027-1798531247",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-29T08:00:47.267400+00:00",
+      "status": "SUCCESS",
+      "topic_id": "voter_targeting_llms",
+      "message": "Published dispatch: 2026 In Review: Politics, AI And Nigeria’s Economy",
+      "details": {
+        "slug": "2026-in-review-politics-ai-and-nigerias-economy-1798531247",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-29T07:28:40.577536+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1898,36 +1928,6 @@
       "message": "Published dispatch: Burnham Leaves UK AI Skeptics Waiting for a Political Champion",
       "details": {
         "slug": "burnham-leaves-uk-ai-skeptics-waiting-for-a-political-champi-1798055535",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T19:52:14.497066+00:00",
-      "status": "SUCCESS",
-      "topic_id": "campaign_deepfakes_audio",
-      "message": "Published dispatch: Hillary Clinton Calls Trump’s Lack of AI Regulation ‘Maddening,’ Says US Should Work With China",
-      "details": {
-        "slug": "hillary-clinton-calls-trumps-lack-of-ai-regulation-maddening-1798055534",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T19:52:12.956840+00:00",
-      "status": "SUCCESS",
-      "topic_id": "white_house_exec_orders",
-      "message": "Published dispatch: White House tells agencies to enforce existing laws on AI",
-      "details": {
-        "slug": "white-house-tells-agencies-to-enforce-existing-laws-on-ai-1798055532",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-23T19:11:29.015728+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Pennsylvania’s AI ad disclosure law is here. Here’s what businesses and marketing agencies need t...",
-      "details": {
-        "slug": "pennsylvanias-ai-ad-disclosure-law-is-here-heres-what-busine-1798053089",
         "model": "Deterministic Multi-Source Engine"
       }
     }

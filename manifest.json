@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-29T07:28:40.563272+00:00",
+  "generated_at": "2026-12-29T08:00:48.217234+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1126,
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-31248",
+      "slug": "new-georgia-and-south-carolina-laws-taking-effect-in-2027-wh-1798531248",
+      "title": "New Georgia and South Carolina laws taking effect in 2027: What to know",
+      "summary": "New Georgia and South Carolina laws taking effect in 2027: What to know WTOC. Additional coverage confirmed by About Chromebooks.",
+      "implications": "Directly impacts North Carolina regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NC",
+      "topic_family": "state_policy_nc",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "New Georgia and South Carolina laws taking effect in 2027: What to know",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQblVLb2RTUVpwYlZldWpzSnFCRm1WRWVrM2NrcUE0RFVzOS1zRlVfdXpKaEEzSnRCaU5GY2x2S2k5QlBBVEt2dWFJcF95ejZ6Mll2SWlQMFE2WnpTWXZFT3owTmNZNVA1UUdWN20ydE1OTG9uZjZtdUNiSTNYNHU2MzNoTXhNcUZlQzY4MlNUdEloR0hZTnZoUdIBrAFBVV95cUxNWFc2cUw0T1lrcVB5ZlY2MjkwUS00azdlcER6ek1LaEJPaHpJd1RPdThjTFY5azNRX2ZXN3p4by1heDZYcjNLUWdBcE9JbXZJNVNvTnVLcVRDSS1CQUdacmV6aTROZVNqcGJrTVRGSmVLS0hyUDcxamxZRDUzRl9OVDd4aVp2SDlQcTk0NzY3MFhTcVU4cExNazJGdDJCbm1KQTFNT1M5b0d5Y3Fq?oc=5",
+          "publisher": "WTOC"
+        },
+        {
+          "title": "South Carolina Lawmakers Prepare To Debate AI Rules For School Classrooms In January",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaVVRc3ZvQmlTOS1IQWFRQk1LUkMzeENITEE5aS0tdnZqMlI4YllhTFdaQUpMTmx6OWtJakMzQUFvajdPYWs0azFtX0FZWTFmeGRpZzFmY3M1UDR4Rk50U2V6eGdmUFJNeXdZUEYzbksxY2ZxMUZSR3c4LUFfVEoxdVJsTk44LTE0SnJKcTZEX3RrTWJ1RklENC1kVHc1Q0hDbnhmRVVxNnZ4NWhRR2x2SVpJR0I3ZVJYZ2c?oc=5",
+          "publisher": "About Chromebooks"
+        },
+        {
+          "title": "NC governor vetoed 18 bills this session. How many did the legislature override?",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZF9NbXo2b0w1OGxVcUhmNC0yWkloLWlWRk5qdzNrQTZHRnJUSHZsU0ZtZVY4SzFNM2xJWnhkdS1BNDd3WlhHSUdveHh6cVA1aXh2U3NjYjZzNHlYcFdxU1FMajBwdVJGZzB3aVNtOFRqenJVQ19YQ1RPRFZNSXhDWlJtOWNGR05RSGpVNFo3UU1wVFNWUExKSnliSUR2WnczOUNKS2xxbGc5Y0tWYU9GUEhxQUVpUG1zM2djUlZ6bkF2R05nQnMyc3dzd3ZvaGFyOHltSDF0eEoxMU9oV3pvZ0dB?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlpIaENOUE9XLVVMYnZDQ0taQVkyREdmUXV5ZzYzZkQxTGhzbkdMMGhCU0JSeDFWWFUtdnc3M3FoS1QtMkdrbHpCZVFtdGdrb3JGLWFsV2t2blZIa0JLMk9TLWtUTE5tUEE?oc=5",
+          "publisher": "Britannica"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "North Carolina",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-29T08:00:48.216887+00:00"
+    },
+    {
+      "id": "disp-2026-12-31247",
+      "slug": "voters-who-wanted-change-will-get-it-in-2027-1798531247",
+      "title": "Voters who wanted change will get it in 2027",
+      "summary": "Voters who wanted change will get it in 2027 KOLO | 8 News Now. Additional coverage confirmed by Nevada Current.",
+      "implications": "Directly impacts Nevada regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NV",
+      "topic_family": "state_policy_nv",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Voters who wanted change will get it in 2027",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU3NGMkc2LTVsczIzV2ZqVm9oOEdMVFJPVUhoR2NHR0FRSVpidWw4bG5iZVFyQzdsWWJrdEwtRmNvVVAzTkRhRkNGemxUQzNrTTFHaFZFcGhxdmxXd01kaEFxeGNMNHFFcDZhdmZEVWpYOXRuNDFGVjZCbllPTmxrcEFR0gGWAUFVX3lxTE1KZGtHR19NZVhZcVpsLTBkSlpfYWZZNWFPXzFBencxeFVod1RtZWIwUUpfQ3NndEtxUHBrMDk5MkIzQmRwUmZyZ1hHVnRNejZPU0NpYnprNkFVWHBoTlF5b3pDeWtHOFhCLXNhM0F4d080UTM1bjRpSGtJbEtJOTNqS3VjSDVnSGRwUnIzYjNpUnNhR2Yydw?oc=5",
+          "publisher": "KOLO | 8 News Now"
+        },
+        {
+          "title": "‘Racing to get these things built’: Data center gas plant clears hurdle, continues to draw pushback",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUDBQdW5BSHd2azZuQzZuUUZJNnVfWVlLdDJoX1FhRkNVNjFyLWxzWW5RMzlJSkJ4S0JoQ3liSmQxM3pWOFBrTlplVm8wV0JzcmhjUWJVc3NESjZIZUE3c18wV1Y5Qk1xdThMZnZTOVlzOHkyQ3hfVGVUeGM2N1BuTXpvMHZRQW1rTl94RVNNWjVJLVRmU2MtUzFyN2tIMkJSM3FjNFhqa3ZuUnBzZDlUdUFlY1VoeHQ1c1hzb0lkTlpZdzliNm1fcWJSeDRuZw?oc=5",
+          "publisher": "Nevada Current"
+        },
+        {
+          "title": "Meet Nevada’s New Attorney General: Nicole Cannizzaro",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc1Jrb0NCT1YxWTdwN215ZGkzLVZSNVRtVEN2RGlFb1B4anhUNHYtc0h2V1VqcDk5cHpnVmJLQ1FBVnlERW51UXNxMlgybHpPel9TYnhpeTJFaDN0STdHNHpGVWpselF5bEc1RHJLZXJsZEtncXIwRkQtcEVyYzlCcFM4bzEwVld5RU1lM25lblFYbHN6WFk5anlVa3p3dVVDX05yaTJGRG5Zc2ZfUGZFeGNEejhxU3pGTnA2aXpJMkVLalN3?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "Georgia judge overturns a Democrat’s state House victory, narrowing the party’s majority",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2R4NG5CeVRoOXBxZTNFd0NPNDRfYUZxTDBnMENPTXZ5S0ZLNnpydlFTZWZOQ1J6NTZlUkdtZEZENFpnNkZKODYwazRMNm1heVdpUHo0ZU1ublJjYXVzTFFTTVdYUXlBbUNTOGRtU3M1MmJwQl9RQjlzUjE2RjVOS1hoek1QV3dnT19RMGdtQzRmaDJmcVdkdG9pcE94S2dDQnp6WTNfanc3WVJWd0pCZEVYNkxBUHRnZHplM3B6U1NKaVJndlE?oc=5",
+          "publisher": "NBC News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Nevada",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-29T08:00:47.716759+00:00"
+    },
+    {
+      "id": "disp-2026-12-31247",
+      "slug": "2026-in-review-politics-ai-and-nigerias-economy-1798531247",
+      "title": "2026 In Review: Politics, AI And Nigeria’s Economy",
+      "summary": "2026 In Review: Politics, AI And Nigeria’s Economy Independent Newspaper Nigeria. Additional coverage confirmed by Elon University.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "voter_targeting_llms",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "2026 In Review: Politics, AI And Nigeria’s Economy",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZcWR1aDI4UUZ0allQTjB1NVpyVnhIOUV6S2gyNUVBaDF6Y2M0d0liTVp5SV9SQ0laSWNUT0F1cGxMUmNoczRrZ2lsRmJsYmE5QUZrRFlVQ3NLZGp3cGtreU82eXZNakkwZW1QSEhxQmNFaFM0WFZ4VWRpZw?oc=5",
+          "publisher": "Independent Newspaper Nigeria"
+        },
+        {
+          "title": "New Elon Journal issue explores political communication and artificial intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR2Q2d3ItNzZFeTMwOWN1SzMyOVA4UzlhcG1oZEdia1lRVkQwN2trWVlrb2ZQVEJnU1BfZmFTbmxpYjl6MXdpRWgzTnNZVHhDZUc2akNwTm9WQXVjcHBQZ2ZVVDNJQmdQVTNwbWxndmJrN3FCa1VIOV9IbDA5MDlpZEt5clRTN2VJVE5DbE1WelBSMlhkenNYUWtPd0VyWVVCUXhWRHVGd2Z6VmYyVEF5dkdrNHh1ZjFzcWlPa2Z0SU8?oc=5",
+          "publisher": "Elon University"
+        },
+        {
+          "title": "The Best Political Cartoons on Congress and Artificial Intelligence: The Week in Cartoons Dec. 30-Jan. 4",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ0ZCWEwydGNfOXhrVWNmZ29TZmlwbGxoSFc0aXBBd1JnNl9GNHJmd3pidWNsenZFSUkzWlVjUkVwc3ZyNG1JTXNGRDFfWkNWaU5yVVloNjdORFBYNU1qb1V5dmw0UnVncVhyMU1EVzZsUjRPM0wzYVFBMjVja25GMTlDSmVLMVNZZEtSTktuaWo0LXFYWTVhaGdWRDNfblJGVndobDlCS3NvdUo3Znp0cXJUTk1veUJTLWhjejdxSmU5TjlzeWVteXRSS3NtVWJzX200QXlRa0xKUlg0?oc=5",
+          "publisher": "U.S. News & World Report"
+        },
+        {
+          "title": "2027 declared Year of Artificial Intelligence in Tajikistan",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kS2FQRVR1SUVVaGVYQTBGNEpmNGdIQjZSclVyR1AzSk5nMW5zUW9kSl9wc19FQ0V1T2JZQ2Q5QXN1LWU1dldoSmY0RzEwZ3hhUTF6LVkxU2Rzc0hoU3N1X2ZHeWRYekN2cEU3d3hOalhCQV9zLWtlZ2hjblk0Zw?oc=5",
+          "publisher": "jiji press"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "LLM Voter Microtargeting"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-29T08:00:47.240209+00:00"
+    },
     {
       "id": "disp-2026-12-29320",
       "slug": "ai-regulations-consumer-measures-among-new-2027-laws-1798529320",
@@ -12166,132 +12292,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-19T09:27:58.728736+00:00"
-    },
-    {
-      "id": "disp-2026-12-72477",
-      "slug": "arkansas-survey-reveals-widespread-gaps-in-ai-policies-as-go-1797672477",
-      "title": "Arkansas survey reveals widespread gaps in AI policies as government employees adopt new technology",
-      "summary": "Arkansas survey reveals widespread gaps in AI policies as government employees adopt new technology Yahoo. Additional coverage confirmed by NY Carib News.",
-      "implications": "Directly impacts Arkansas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "AR",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Arkansas survey reveals widespread gaps in AI policies as government employees adopt new technology",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb29sd0l5Xy1vZXRIdHgzM1FjUTZJOGl5MFNiN1BVZV96dnJ1bDl4S2VRMGRsYzJjTmxwRzlfNXpJWmlqb0kxUU9JaXJrLUNhSFNiYUNQcDRVUnBtWUZfTjJnWWRPTmlvaVAyMkk0N1Z0QkplanZmeWVTX1VKWGczSF9Pemh2ZDBlVlpjU2I3TTdNcXdZMHlMWg?oc=5",
-          "publisher": "Yahoo"
-        },
-        {
-          "title": "AI Bill of Rights Released by House Democratic Commission and the Innovation Economy",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZjBoSS1fMDFYeHAzQjQ1TU5lal9Ic3JNRjUxWEJ1MzNocDVFWUxIdkhwd3hINVhHSGZXdjhURnlMMWh2RFhBWWFsczA2ZWh2MVpIdHdNTTRSVWhTX3MwbkJ4RjdKM0ZvMl9VNUs3VjlONEx4MGR3UnFsdE9FNTRLa2dHR1BmajM1TVhLU2UtSEFqemlJZkhZdmFYWkJTazg1R3VXQ0JUVjNJb2d4S3c?oc=5",
-          "publisher": "NY Carib News"
-        },
-        {
-          "title": "Arkansas Sen. Tom Cotton Warns Of Narrow U.S. Lead Over China In AI Race, Blasts Democrats Over FISA Vote",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdGZUSjh6Z2EzcnhFVDJqQl9QTlBPYjNPSFdNalk3Yi1qa3dEeERXVVYyWHp3UDRCSHhhVWV4WF9LQVFtOElxRjlzSXlTRW1tblg1emtSbXp0TllRV2s3NUFDakhTODUzYmthT0ttTWxveGUzY1Y5TkdEUGxpTm01SjNaY0QwdXNCVEtKSi1sMUF0RlQzZkJ0RGNmMEVVdzdvWVVjb2x5THJMVlJnZ1d1WE01dHd4dERQUGszaVo5MTFCX0tGUTI2akhoR3ZYQi1vb2tpdF9yTVB1VERsVVNkMTBncERlY3EwYVpqbEtKVXZGZmN4UTJiWGxfT3VFVEU?oc=5",
-          "publisher": "NewsBreak: Local News & Alerts"
-        },
-        {
-          "title": "AI, license-plate readers, open meetings among topics for state attorney general’s 2027 legislation",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcWJBRXlPcnQxVUhEd1VneUp6QTBhdTdnOXU5NlFZdV83N0hFTWNURUE2T3ZLLXQ4Q0JaVHUwWkVPWXZnZlhZdGlxeElMa1hrRDctUEREZlJGTDJCS2V4U2dWdGdXSURkOWsteGtva1RuN1NzNDBwZ2k4S3VjRjRGQXB3MVZfdDNZT0tERFBMLUpzVWM3aGVCME5uV0hwa2J2cmg4dC10VDhwVDUya3FMWXkyRjZpYkNKMnpsbG1ETQ?oc=5",
-          "publisher": "News From The States"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Arkansas",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-19T09:27:57.102344+00:00"
-    },
-    {
-      "id": "disp-2026-12-60134",
-      "slug": "alberta-tightened-its-ai-data-centre-rules-your-power-bill-c-1797660134",
-      "title": "Alberta tightened its AI data centre rules. Your power bill could still take a hit",
-      "summary": "Alberta tightened its AI data centre rules. Your power bill could still take a hit CBC. Additional coverage confirmed by The Center Square.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "ai_energy_grid_politics",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Alberta tightened its AI data centre rules. Your power bill could still take a hit",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1NJRjU0WlRRQnhLRHk3eEpqSFVodng2bURza1pSbjEwaUJTNnBBMUZPaEFmcXl6azNldFo1cVF0THZEVTIyUDBiN1ZpQzdtQnZQcHZhekl5OVRPTTNuXzlwakRmUmcydmxSQms1Zi1FdlNkdTJWVmt4c3NqVS1zUUhzUnNwenM0eFVoNDFXYlJ0b3RiU3lSWF80NnU2bnRYNEtB?oc=5",
-          "publisher": "CBC"
-        },
-        {
-          "title": "Texas approves data center grid cost rules in 5-0 vote",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFZDSlctNGxoaVI3ZGFMNExpNTlpSXNMSWpXZWxLdWVYYktKYlViZnFGYzMyaXVlMjlpbTRwN2kyVGJXa1BOZ0lKNkZSNGxLRHA4VEtRYTBRSEkyM1gxMFdhcmpVVXgzaVA0THA5LW1adnlYaG5OZ0hlTWFmVFJZTkwxSnBWX2pfbExZaHRLLUdnOW1f0gGaAUFVX3lxTE1XR0Z6OGM5UUlLSHdLTTNJQXpOcE8xNGZ4OF9CRWRaWWNEWWZuczBZWFlxdTVDNUdoMWFKSWdGTGo0TlBXbVhpZDkzeWtUeGZRU3RRNEZWeXgyYzNfdnNkUjJzWmo4aS1QMWJoNFNEYUo3WVc3MHp0T2FZdi1oRW5feXFnbGF3WFgtX3gzaTlhMzcyNllOVVdVb2c?oc=5",
-          "publisher": "The Center Square"
-        },
-        {
-          "title": "US Grid Operators Eye Cutting Power to Data Centers Amid Blackout Fears—Map",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeTdyMkJKb05LNGFvSE5CY28wXy1KSTAyUnlSa0xzOTdrR1c4UktXXy1BdlJJRjNkUmFpVTJ2bVM4NTY0NFBQa0M3TjRUS2gzQkxGWGRtbTIxcks1aEpCOXVHbzNSQ2ZySThGTjd0WmVkeS15cEhKSlV6eVYyMkRabnNvRzhFWEk?oc=5",
-          "publisher": "Newsweek"
-        },
-        {
-          "title": "Gas Plants Planned for US AI Data Centers Could Match Germany’s Annual Emissions",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yYTJvOHJvMUVaSE9LN3R3TTJmdXBsZE4wTFcyLTkzSThUR293M2JFcFBqV0NhWjNPa3hTOUJIb19yQi1hTE5nWl93WVA1ZnM0Q2VabVV0NFUzeEsyaWhCQXpEOTFqOWM?oc=5",
-          "publisher": "International Business Times"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "AI Energy Demand & Natio"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-19T06:02:14.927332+00:00"
-    },
-    {
-      "id": "disp-2026-12-60134",
-      "slug": "trump-gets-power-to-pick-the-us-copyright-office-chief-what--1797660134",
-      "title": "Trump gets power to pick the US Copyright Office chief: what it means for AI",
-      "summary": "Trump gets power to pick the US Copyright Office chief: what it means for AI The Financial Express. Additional coverage confirmed by hoodline.com.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "ai_copyright_culture",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Trump gets power to pick the US Copyright Office chief: what it means for AI",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTS10REdLTy1UU3RMMDByRkRTNGl3X2FEamhWcDNaRkJyRnRtckdCYTdzLS13MDd0MHEyeUw1eW10UWJGejJpYklRVFIxV01OUTRRQ2Qzd3hKTHpZTVVyTWNudWt5ZkFHa25mcUxaOHFsQXNsWUJxcG9ncWtLU1JOUVlkNlhQUTA4aHVFRDNlYjBMSFVxZ2ZqYXhvRW9yNVptRnZmRzBLS3dRS05MTzZKSE45TW9ZS1h0c3oxN2JTTTU4QWxINWltcjk4RVNsX3FFS2fSAdgBQVVfeXFMTjViVDFBZkFGZGszdVdlM1ZFZFdnTVNIWm11TkhXRzZObmV6QlR6aTFKTnRQazB4TmNXbEdodTM3ak1ieTMxZ1FObHJWU2ViVG4zMWpnU19tZm5WX2RVUHJxTC1FQWpleEZKSll4b2lqYnN1Q0FLWmRidGNFWU82U3lfLXBHZ0FvenZUc3Uzb1ZmandKOEs2RFJuWmtXcm5oc0pENHltRDk0SklPMjBPcnNvV283Q25iRVo1WnpGZzhFT2x1R0tFVU1uQ01PZnlCVVFnZGRBOFhK?oc=5",
-          "publisher": "The Financial Express"
-        },
-        {
-          "title": "Congress Hands Trump Power Over Copyright Office, Igniting AI Fight",
-          "url": "https://hoodline.com/2026/12/congress-hands-trump-power-over-copyright-office-igniting-ai-fight/",
-          "publisher": "hoodline.com"
-        },
-        {
-          "title": "What does Trump's new power over the Copyright Office mean for AI?",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3JqbVBCZWlxLUlVcm9iMjZqaV82dXZ3ZlRKRUVzZzdueHpnQnpTWldsanltWklKRGVLNktTQ1pkTVl0UHQzN3lLVGVSc214emc2UzhTNlR0Q1BlTGxKQUFhbjg1RjhyWVVJU3lkWGwzcXJxb2dtc212SmlUa0xTRlF2TFFUOGg1TW9TcUd3UHBWLTRGakt4bVByZFh0NFNrMVBFdnN5NW5jVUhQbWc?oc=5",
-          "publisher": "Reuters"
-        },
-        {
-          "title": "Pentagon Asks Congress for $50 Billion to Power Military AI",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeWo0bnF4NFIyMG9LVFpCUzNTbXFUTTBiQ3M2dDdISGVOaU9vZ1BPYi1pXzRsRk8tZjZWclg1QV9TWFVrS1pYTEgtZHBtcTBlQkwwQXcxUGQzaFF3eThPSGFsM0U5QzZ3TDZOdTVFYWVpQ0lfREdHb0ZqbXFNWmJSNlhCOGI?oc=5",
-          "publisher": "Law Commentary"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "AI Copyright, Music & Cu"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-19T06:02:14.272689+00:00"
     }
   ]
 }
