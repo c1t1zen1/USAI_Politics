@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-30T17:11:25.145570+00:00",
+  "generated_at": "2026-12-30T19:19:42.534127+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1122,
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-58382",
+      "slug": "datameds-ai-signs-definitive-agreement-to-acquire-tbia-cance-1798658382",
+      "title": "DataMEDS AI Signs Definitive Agreement to Acquire TBIA Cancer AI Blood Test and LymPro Alzheimer'...",
+      "summary": "DataMEDS AI Signs Definitive Agreement to Acquire TBIA Cancer AI Blood Test and LymPro Alzheimer's Blood Test from Estate of Todos Medical Newswire. Additional coverage confirmed by Legal 500.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_healthcare_biopolitics",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "DataMEDS AI Signs Definitive Agreement to Acquire TBIA Cancer AI Blood Test and LymPro Alzheimer's Blood Test from Estate of Todos Medical",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWUM5Tk5jVnFKY1B2VEE4UTh5cndMcEFCRXRVUjVLdUM0eTdqc0tGZmx6bVJKVjRpU3FRV1Boek1jblJGM29KbTZkWGd2SGFyMWlMTFY5VWFFQlRRMXBNOHVoQzJDcmdnbC1LU1h6Tnlya2lBdEVmWkgtYUlfYkdhMTJWMDdCMDNBYTBBSHFySHV3RWQxTV9XX2hEZ0JGY3VyU3hlM2RfbDU3WU9QaVVJOEtWQXVLT3ZRS0VnYmN6RjVvY3BYY05oaGVQOXBUc0hmSFhsc2Iyb0hOQVBBcE02bEd6SU8?oc=5",
+          "publisher": "Newswire"
+        },
+        {
+          "title": "Strategies To Unlock AI's Potential In Health Care, Part 2: FDA's Approach To Protecting Patients & Promoting Innovation",
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOTXQ0YTNTc08tYm9lUXFFQmdGWXBtenB0VXIxazJILW5VOWpET0RZTGJDSHJyYWh1Ql9OR2Q3VThNOHZETU5uYWhOS3VKN1hPSmVMWG4wZGUzMzh4dGdKYXdvdVp3bFdWMFE4LVRENVRDdjJFUTFZV0owOE9jbnV5MUJSejU4RWpoRlo1TEtzODR5dTRWcVV5LVNFSExOdllYdVhxQlZaUzM5MVFJaVhOYnVDMTBTaXNBNjBmX0dDc2luYTlVcjZhb1R2c3JnRGk1OXZGM2ExQ2oxSDU4T19QRHN2LWVpNjg5OWRBU2hNWUtwU29kNjJHbkRIdnBRQmN6UDNMSzI0SzY4cDYtOWdkTXlGN1VSdG9RNWtlWkhUcF9GOXE1UWhFWC1vbVd4Vms?oc=5",
+          "publisher": "Legal 500"
+        },
+        {
+          "title": "OpenAI Investor Vinod Khosla Sounds Alarm on AI in Healthcare, Wants FDA Safety Checks Before Wider Adopt",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNXVpSE4zb3RjYjM1TFBsbXFUeTd5eTBpZWg0amR0MGw4WG5QWGpsbWY1QVNGQjE2SzNZY3Qwa2hNSlo1VUhVOFFXOUMzVEx2YzBoNEROUHVuUFZfa0g3NHQyem5YRVJqWGlRVlZuQW9SMm9BRk1xUXc5UkR3ZFowY0xUUlQyUndTTjc1WHc5MkRmVTZlc1pCU2RZUk1YVV95eGpRQjZOeGxIaV82ZjNXUm4wS3pndGlJWHZaby1Paw?oc=5",
+          "publisher": "Benzinga"
+        },
+        {
+          "title": "New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, AI safety, healthcare, insurance",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVDN2aFZfRVVVNGFubzFuM0tjbW56aEFxRFc2UnZYWkx4OFJLZWc1NFhPRDM1bVdnRjNUSW12NHJYRHUtbkxxdTZkNi1ISkRBdGJRTlhITGl3RmVJZ0RYUlcyZVMwTVdVYmZmQi0xdG44dllDY3daUnRQUDRQZWhBdU96V2g2b3dZamlpSm1NWVF3UEU3TUxvZklwWk5wYjNlcWUxT1RVenloMFQ1bjB6RUlySHZ3S0ZaQm5vc2N5M1p3ZngzWThFWEIxUk1sZkdpaWZ6ZXNZcVh1N2pJR2xCZHBYSE1kQUJTU1pIa2h6Q2IteTTSAfgBQVVfeXFMTjBwSGdPZ0N0M1AtS2VzbVI5MHhmQVdKR2Q1UG94Y1lpMU1KYVJQTmVrbjJlWXRNSTRxZGpXTE9YOXA2enJqMFZHaFh1TF8zSHVEVTJRY3ZjYWV0SnlJNmpDR3A4VXQtUHVIS0FGdmQ1S2pzUEtqTy1WRUozOXlMbWxGX3ZzRzA5VFcyMTdROWI1SmZzLTNIMFRPWUNZRlpWZTVXZktfSTVxb0Y5d2d0ZHN2M01IWHhOSmJCYm1rMm1ibjdZRDdoNUZXUGFQdzB4QURfRVE2NnotSmJuclozSmJVcUh0VDJ0YW1wWERPT2VzU250bWRqWW0?oc=5",
+          "publisher": "ABC7 Chicago"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Healthcare Policy & B"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-30T19:19:42.533785+00:00"
+    },
+    {
+      "id": "disp-2026-12-58381",
+      "slug": "federal-judge-upholds-vermonts-ai-political-media-regulation-1798658381",
+      "title": "Federal judge upholds Vermont’s AI political media regulation law",
+      "summary": "Federal judge upholds Vermont’s AI political media regulation law VTDigger. Additional coverage confirmed by USA Today.",
+      "implications": "Directly impacts Tennessee regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "TN",
+      "topic_family": "tennessee_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Federal judge upholds Vermont’s AI political media regulation law",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbVF5RGFLN19rTmNuOFp1WmlGTXVDcjE0VzY0YmNsTGFaZVBUYjg0Y1FqTnp6UVVadk1EWkF0bzFWVno0R2JJdG5TWXJrV2FGb0x4MnoyNkgwSWxQSXA1amlRV3djWGhnakRZY1A4UW5JM29GcFZuWDNUOC1VVjhSQi1Xa0JHSmVpdGM5dzJBMXdTWS16YlE2VndrTTYwZw?oc=5",
+          "publisher": "VTDigger"
+        },
+        {
+          "title": "Musk, Altman, Zuckerberg called before Congress on AI",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXU0azI4aVUyUDRxTUlDcEFJNUhPSFFUU1EyZTY3T3RkZnVONVNhWG9XTFJMRTNsdG56ZWJ1b1JUN2hNYnVkMDZjcHFBaGxHUXdqMTVndTdISV9EamdLZ1V3czRhRmdPSk1vUU9RUW9nN25SWmxfelJvdWpSbmZGRnhoN2ZBSFVTN3Vtcjg2ZjdWVHFIVEVMQjZuSzJoVFI0ZTZXeUtVeFJwMVVUN3c?oc=5",
+          "publisher": "USA Today"
+        },
+        {
+          "title": "What Does 2027 Have in Store for Us? Elections, Wars, Artificial Intelligence, and Other Unknowns",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDZzZ1Q1QzBpRUQyU2FGN0Rybko4dVFUSTVrcGMta2JhZVByNmhYY1JXQ3VuYXlHQ0VuMkFsbTNmQ2V6NHZqbDNYaFVqUUo3di11Sk1HVjhnRmV2OWVCa3E3R21WdFlIT1FXUzh1YV9OSVBkLWFRWTRET2hYRTEzcXVBQWM?oc=5",
+          "publisher": "jiji press"
+        },
+        {
+          "title": "Big Tech CEOs will testify before House in February on artificial intelligence",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2NrWEgzVlJRclhRWTlIWENIX2ZyakExZkduWXVyOVBIQmNSME9RVC1uVTRUdUxVYzl3TTQxUkVEMlhoN1dIcTAxa1RzUnpaUDJvX3FVSkVSU285MkxWWktZcFU5MVB4elZmRS1HcHdrVEt3bnp4TklPemE3cGlBekpfeEJzNk90UkwzYld5V3M?oc=5",
+          "publisher": "Yahoo"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Tennessee",
+        "Tennessee ELVIS Act & Me"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-30T19:19:41.993083+00:00"
+    },
+    {
+      "id": "disp-2026-12-58380",
+      "slug": "state-ai-laws-in-the-absence-of-a-federal-standard-1798658380",
+      "title": "State AI Laws In The Absence Of A Federal Standard",
+      "summary": "State AI Laws In The Absence Of A Federal Standard Legal 500. Additional coverage confirmed by Inside Global Tech.",
+      "implications": "Directly impacts Utah regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "UT",
+      "topic_family": "utah_ai_policy",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "State AI Laws In The Absence Of A Federal Standard",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQTQtR3JSZXN6cHJVZHFSU2hxU2h0TGR4aTRpT2lUbWxCUnRSdzJMRERubWV6Q054TVZQMktHQ1NJSFQ3Y2cwRVZFcHRLWmg3cEVvT2RBTkxHZVYyd2NTSjZyX1pCSFJ3TjZHQmlRbll5T200M2U2M0h0MGVMbldJRTdtb19tOG1MODMyX0dteE8zYVVMZEl0MEZNcUZrUE9HdE9rTzhVYTV0ZW11TkZqdjlXVlZPdS0yVUxVTURFX3NJRzRZZ2c?oc=5",
+          "publisher": "Legal 500"
+        },
+        {
+          "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM1o1Wm1DcXlzZGMzMWt6dnlhV0xGUTlVWF9zZnl4RzM1Q0ppX00yLTB1dHd3MVZ4Q3dVSkpfSE5qNTFRaUp1LUhwa3ZQZmk3cDJPY2RkTUFOa0t0cFBSdnExUzVOZGxISThkaEdBZDZGWEJvZnpUWmJDeG83RXFkWW5WdWt6WWFPSU9VQ3dCT3ptUFA0NXpVTEt0eHZZTkVKSGlMemY1b3I4MUx2MmlWR2NTVE0xdw?oc=5",
+          "publisher": "Inside Global Tech"
+        },
+        {
+          "title": "Musk, Altman and Zuckerberg to Testify Before Congress on AI Safety",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcUhtTGsxa2YyZjdQVy1kNk96UWF0MXktQ0tLeUhfMFJBeE9DNHFBaWlEU2l4WGdTUkJKUEp2M0JYZ1BxbVZ0bVJFZVhSeV91OVFTVTBMOXJLaFF2b0JtOV9ZaUdMUEF5NGdfSW9Rb1NOV29xLTZEMlYyeG9xTGYycEMxdjBzWXl4SEVVVURvT3prZw?oc=5",
+          "publisher": "Law Commentary"
+        },
+        {
+          "title": "Trump says he won’t sign AI chips export control bill but it will become law without him",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFIxNjR0U0syT2w3UFlmVUxEenBnR0w5dnVIUWs1MU9GX2p5M0RTcUo4SF9LalFfR1ZiSDNwNDNwRFhDeEwwTnMxZXlwcVdYWGJ4SlBLTHZveG9NVW1ZVzFSMEk2dHk4a2doYzQtc0o1eWFvcFEzRVdtU1pycm9GN2JlaVAwUnlhMjFmNVEwZUtzQ2hOVWM0T3NfUFF1Ym5MUVFCaXVWVk5fMmNBYjFZbmZSVThtMlpxS0twMURkTHh3QQ?oc=5",
+          "publisher": "PBS"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Utah",
+        "Utah AI Policy Act & Gov"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-30T19:19:40.441417+00:00"
+    },
     {
       "id": "disp-2026-12-50685",
       "slug": "data-centers-loomed-large-over-the-2026-midterms-did-their-p-1798650685",
@@ -12146,132 +12272,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-20T05:23:09.811674+00:00"
-    },
-    {
-      "id": "disp-2026-12-44188",
-      "slug": "democrats-retake-congress-us-ai-regulation-shifts-the-end-of-1797744188",
-      "title": "Democrats Retake Congress, US AI Regulation Shifts: The End of Big Tech's Self-Regulation Era",
-      "summary": "Democrats Retake Congress, US AI Regulation Shifts: The End of Big Tech's Self-Regulation Era BigGo Finance. Additional coverage confirmed by Miami New Times.",
-      "implications": "Directly impacts Florida regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "FL",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Democrats Retake Congress, US AI Regulation Shifts: The End of Big Tech's Self-Regulation Era",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84M2FyaHVrMlJ1aC1SLUpONl96TVp3eVM0Q2gxNTU4dGhpS21IVWhhUDZjbUpGS1pPbXBEQlBZcDB4Q1RCUkZBTGdRa0E3eHJfODhOU3JfM3hjN1ZtT19xSDNBTzItb2Q3bHpERGhpTjhMWUlROGc?oc=5",
-          "publisher": "BigGo Finance"
-        },
-        {
-          "title": "Is Florida’s next environmental protection leader an AI ally?",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMFU2UkZQTk1mM296MUp5enhDWU1IOXpSNGJXdVpqTHhTM25wVXpZeGh5TlRUOFJZLUZ1d3RwMmgxQ3lqMlN5VUR0aVFiYVRqb3lxTGgyM0FXUHM0YWI0WVNJS1NTOVJlYnJiQkZyOHFvaUVraHdzeDdJVFRBR2NZTkNpNmJzREZ2WUJSVkZRQWF5S29WeFgwcFhyMUtXVEp5RkhSZ0hDMA?oc=5",
-          "publisher": "Miami New Times"
-        },
-        {
-          "title": "The Latest: Trump administration begins tracking how AI is transforming the US economy",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZlpCTVo5b3h6bmJ4TExrMTVzclUyY3o4aEJXQVVRUHQ4X2I3YmZaTWpxbmV0a1pYbWJ6U0g3bWMzU3ZaRkRXdlBmUWI5UzhDTjBrNlM1RFZkZkw0R0trVDQyTXZyTkttZ2ZIWEtvZU1qbnhvQmxjQXp1b1I1YmNxRUEtcWVqajZvZ211eWJyWGVwbUY1azdWMGFlZ2p3bm9pTzhLSWlsREFXRnFkcmJEeW9aYmo4aTVkZXNPTVBGMEY4Tm83aklweGZ6aHItXzY4NXVvZnFSQnJFRmUtVVgtQmQxOGlDQmJKM0JLUmN5TdIB9AFBVV95cUxNTGxpOGdDMnlYMEZkaDMyY05HM2xkdnBKS0tkVEd6dFl1QzFTMEtHcm9SM0ozNGpoXzJDZEN4VkIwYXpiRVVlVmlkZVJWTm52dmhLMjhId1dVM2NHN2NNbzB0V2F4Z2pQMGU5QnhaWFota3ROVXJkQlZDZmRoZjJTWElBalVseXVHVVNOS2dFMExjcnRIdlNqRTVHMmVxVjFYOE91V0U4R1ZjTVBIYmI5VXByMGRBZ2Y3M1ZuOXBrajFIeVZLQVltVW8yT1FRLTR1TGFIaEFMVG9vUWdSc0IyUVNpTlB3SzAwWUwzVkpiNDM1YVlY?oc=5",
-          "publisher": "FOX 5 San Diego & KUSI News"
-        },
-        {
-          "title": "Nassau County forges ahead on potential data center regulations",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2ekVZTWE4cm90YTlCNVo0bThwY0hyWXNrc0JIQVN0bU1GTWktWjdVZWZsUWlhVHlKRjhXcUxJYWwtc1A5Tm9nZUI3M29DeFg1Y0dxdWhDdFZ5V1NoX1NPVVh4QWdQTUVidDdRcnBGUjJkYVdvenFKT2p3?oc=5",
-          "publisher": "JaxToday"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Florida",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-20T05:23:08.204488+00:00"
-    },
-    {
-      "id": "disp-2026-12-44186",
-      "slug": "ny-governor-to-veto-nations-strictest-ban-on-algorithmic-pri-1797744186",
-      "title": "NY governor to veto nation's strictest ban on algorithmic pricing",
-      "summary": "The bill aimed to ban companies from charging users different prices based on their shopping history or personal characteristics.. Additional coverage confirmed by Quiver Quantitative.",
-      "implications": "Directly impacts New York regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "NY",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "NY governor to veto nation's strictest ban on algorithmic pricing",
-          "url": "https://www.msn.com/en-us/news/other/ny-governor-to-veto-nation-s-strictest-ban-on-algorithmic-pricing/ar-AA2jWRBP",
-          "publisher": "msn.com"
-        },
-        {
-          "title": "Press Release: Langworthy and Gallego Introduce AI Data Center Energy and Water Transparency Bill",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbmJkUXFjVS13R050c3k3Ui02c20yNVpLckhpQWhFdTdONUhYODBFcUFBQTE1WmdwQlZtbkt5YmtVcGRuNkxwUlhxTGJwS0JaVFpVWHFRQ0QzYVBOYzk2Ul9BZW9xcnN5VVRYZ1V6TnJPaWFPU1BTZUcySHdiMkNJNjUtMWF5RnNOdXp6dzNWSkstMGF6THJGZEc4MUpIRTFoR3NwQ0VDODdsaVp5NWRkM3Q2X1BZYXhrcjZvSi0zc3pzWng1TjRYeHhici0?oc=5",
-          "publisher": "Quiver Quantitative"
-        },
-        {
-          "title": "Data center tax breaks face repeal as lawmakers cite voter anger",
-          "url": "https://www.thedailynewsonline.com/news/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/article_7e3cef18-12dd-428b-9448-777f93c68f50.html",
-          "publisher": "thedailynewsonline.com"
-        },
-        {
-          "title": "Congress Is Poised to Take the Lead on AI Regulation in 2027",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGlQVlVPa2JEd0RpeFMyOHREYWJRWGlhZGZTWU1iQ21fY2NLWkdwWHZOOFNNQ0xBTWNGcklaaWRMTzczaTdvSWNiY0tVcDZNY3M1TXhzSFlRMlNTVnM5RU1LUGp6RTU3bVQzanZZWDRtZElnM0NTcG9lcEFzRTZ5ZVF2U0NlaDJtQW9zZDVFMFlmaGFHTVZrYWFFTkE5T1dacFBEMVpOQnVkOGZkUFJXblU2QV8?oc=5",
-          "publisher": "Bloomberg.com"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "New York",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-20T05:23:06.519300+00:00"
-    },
-    {
-      "id": "disp-2026-12-41432",
-      "slug": "north-georgia-lawmaker-is-fined-after-blaming-ai-tool-for-er-1797741432",
-      "title": "North Georgia lawmaker is fined after blaming AI tool for errors on campaign finance filings",
-      "summary": "North Georgia lawmaker is fined after blaming AI tool for errors on campaign finance filings Georgia Recorder. Additional coverage confirmed by FOX 5 Atlanta.",
-      "implications": "Directly impacts Georgia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "GA",
-      "topic_family": "state_policy_ga",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "North Georgia lawmaker is fined after blaming AI tool for errors on campaign finance filings",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMEJwQzQ3Um5PeWdsc21YT1NHNTlucGhaMk93cVFBY2xRLXpLM1ZkZzhndUtwSXpEVEdPVzdFX3gzN2Z1NHp0dHk4OUVfeHlMVXRncWlhRTlEendhNmdxRG5fWTI1S2Q5WF9NbmlINVc3bnh2czNEdHNEcWljOWNScFRHVVluanJaNG44WXBleXhONXlpMm83QUhyTHBrV2JkSVNWM1pIV0pzd0JSdmlMMjdWRGY1dldsY25ON3lUVU1MWFJlZEtfYkFGZnc?oc=5",
-          "publisher": "Georgia Recorder"
-        },
-        {
-          "title": "Georgia hemp ban showdown, GOP leadership clash & AI debate",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DYkFaYmlnTVF3MGpUQnVpTTVRMlNKOE1TSExjNF9pMTA4bXhvWmN6dFJONnFmRTkzMzQ4clF6Rk5IMmdvN3pkb0pqbE9JNG5MZ1BXanY4S1lsaFc1dkNRVG8zRkvSAWpBVV95cUxOTE8wUUgwVXJwUzJSdzYwT01YaVJfTEpKTThUY3d4aWZTV3ZSUHF6TVZEeko3Zzg2aW02UnZzdllWSy1RbUZhbnd3Q29QUWFUME4yakxDVHJvYUNlYllZMV9vTGM4WV9rM1lB?oc=5",
-          "publisher": "FOX 5 Atlanta"
-        },
-        {
-          "title": "State AGs say they don’t need new laws to rein in frontier AI",
-          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-          "publisher": "techcrunch.com"
-        },
-        {
-          "title": "Georgia State Senator Donzella James Joins Wake Up With Dee to Address AI Safeguards and Identity Theft Ahead of Today’s Community Forum",
-          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQVzQ0bXVzb3RVdlAyMXhGQXQtb0xYckV5N3U2ZUlrNDh2Wi1PeWZkSTFLQkdpUVVMS2d3dmJDRXE1Q2xpWlFvVUV4UDI5blNOUW12YjF0cWxPZEFfNGlZZHJ2U193WG1GWktuSVlYazdCNWpWbzZMajVPT21uSTVLX2dtMC1ZYXdsNmQ3T2VKOVpNTzU2Z2dyWDlMZG5OakhmemxOekd2VzEyamNyQXdUSWxIMjRhbVp1WDY0LTBtWEUtUjNhdC1HUWpJU3ZqRlBuczNPcjM2enVnUTJtNEZFTHViYUM2SEctZjVIUTN3dFp6SkU0eWx1MWRBdUE0ZlNQWEZ3OW83LWJjb2NxNXRUd3hvRUU5TXBZNVNwWkwyRnBWbUNB?oc=5",
-          "publisher": "NewsBreak: Local News & Alerts"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Georgia",
-        "State Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-20T04:37:12.506404+00:00"
     }
   ]
 }
