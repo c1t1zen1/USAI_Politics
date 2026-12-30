@@ -2,6 +2,85 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-30T23:50:38.546923+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: The Metabolic Rift of AI Capital and the Chinese Alternative: An Assessment of Foster’s Critique",
+      "details": {
+        "slug": "the-metabolic-rift-of-ai-capital-and-the-chinese-alternative-1798674638",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T23:50:32.416958+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI companies step up lobbying as state weighs new rules",
+      "details": {
+        "slug": "ai-companies-step-up-lobbying-as-state-weighs-new-rules-1798674632",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T23:50:30.824537+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: What are some new Idaho laws taking effect in 2027? Here's what residents need to know",
+      "details": {
+        "slug": "what-are-some-new-idaho-laws-taking-effect-in-2027-heres-wha-1798674630",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T23:50:29.250912+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Texas data center boom faces a test as Gina Hinojosa pledges tougher rules",
+      "details": {
+        "slug": "texas-data-center-boom-faces-a-test-as-gina-hinojosa-pledges-1798674629",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T23:50:27.634019+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Students Seek Changes Regarding Use of Generative AI; District Works on AI Plan and Future AI Course",
+      "details": {
+        "slug": "students-seek-changes-regarding-use-of-generative-ai-distric-1798674627",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T23:50:21.589928+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI raced ahead in 2026 despite doomsday warnings, data center backlash",
+      "details": {
+        "slug": "ai-raced-ahead-in-2026-despite-doomsday-warnings-data-center-1798674621",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T23:50:19.925417+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: New AI Regulations Are Coming to California",
+      "details": {
+        "slug": "new-ai-regulations-are-coming-to-california-1798674619",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T23:50:18.157934+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: AK sources not AI-politics related",
+      "details": {
+        "state": "AK"
+      }
+    },
+    {
       "timestamp": "2026-12-30T19:19:42.559884+00:00",
       "status": "SUCCESS",
       "topic_id": "ai_healthcare_biopolitics",
@@ -1856,83 +1935,6 @@
       "message": "Published dispatch: Sam Altman calls for creation of new federal agency for artificial intelligence",
       "details": {
         "slug": "sam-altman-calls-for-creation-of-new-federal-agency-for-arti-1798195960",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T10:52:33.834637+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: TN sources not AI-politics related",
-      "details": {
-        "state": "TN"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T10:52:32.306707+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "IN"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T10:52:30.714138+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "DE"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T10:52:29.091444+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Idaho’s school AI framework should cover agents that choose their own goals",
-      "details": {
-        "slug": "idahos-school-ai-framework-should-cover-agents-that-choose-t-1798195949",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T10:08:01.379685+00:00",
-      "status": "SUCCESS",
-      "topic_id": "new_york_state_ai",
-      "message": "Published dispatch: Hochul cuts deal to expand NY’s AI data center ban — and extends it 6 more months",
-      "details": {
-        "slug": "hochul-cuts-deal-to-expand-nys-ai-data-center-ban-and-extend-1798193281",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T10:08:00.870897+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_policy_nc",
-      "message": "Published dispatch: South Carolina Lawmakers Prepare To Debate AI Rules For School Classrooms In January",
-      "details": {
-        "slug": "south-carolina-lawmakers-prepare-to-debate-ai-rules-for-scho-1798193280",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T10:08:00.352031+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_policy_nv",
-      "message": "Published dispatch: ‘Racing to get these things built’: Data center gas plant clears hurdle, continues to draw pushback",
-      "details": {
-        "slug": "racing-to-get-these-things-built-data-center-gas-plant-clear-1798193280",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T02:20:23.032398+00:00",
-      "status": "SUCCESS",
-      "topic_id": "voter_targeting_llms",
-      "message": "Published dispatch: Trump says he will sign bill curbing China’s access to U.S. AI computing chips",
-      "details": {
-        "slug": "trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai--1798165223",
         "model": "Deterministic Multi-Source Engine"
       }
     }
