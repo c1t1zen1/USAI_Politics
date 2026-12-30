@@ -2,6 +2,84 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-30T06:54:47.994298+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: PR Maven Nancy Marshall Explores Why Human Connection Matters More Than Ever in the Age of AI",
+      "details": {
+        "slug": "pr-maven-nancy-marshall-explores-why-human-connection-matter-1798613687",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T06:54:41.769034+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Nate Gustafson Named Ranking Republican on AI Committee",
+      "details": {
+        "slug": "nate-gustafson-named-ranking-republican-on-ai-committee-1798613681",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T06:54:40.196181+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "details": {
+        "slug": "asml-plans-lobbying-push-against-us-ai-chip-bill-that-target-1798613680",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T06:54:38.532300+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Kentucky GOP leader to push ‘more robust’ bill for data center guardrails",
+      "details": {
+        "slug": "kentucky-gop-leader-to-push-more-robust-bill-for-data-center-1798613678",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T06:54:36.885008+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Google AI Code Stolen By Hacker",
+      "details": {
+        "slug": "google-ai-code-stolen-by-hacker-1798613676",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T06:54:30.766481+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
+      "details": {
+        "slug": "meta-ai-chief-apologizes-after-using-a-slur-to-describe-stup-1798613670",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T06:54:24.271340+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Lead story already in manifest",
+      "details": {
+        "state": "CT"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T06:54:22.707257+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: AK sources not AI-politics related",
+      "details": {
+        "state": "AK"
+      }
+    },
+    {
       "timestamp": "2026-12-30T03:23:39.528605+00:00",
       "status": "ABORTED_OFF_TOPIC",
       "topic_id": "federal_procurement_gov",
@@ -1852,81 +1930,6 @@
       "message": "Sweep: TN sources not AI-politics related",
       "details": {
         "state": "TN"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T19:00:04.046577+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Utah’s political reset: GOP losses, AI backlash and the race to 2028",
-      "details": {
-        "slug": "utahs-political-reset-gop-losses-ai-backlash-and-the-race-to-1798138804",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T19:00:02.394980+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Lead story already in manifest",
-      "details": {
-        "state": "MD"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T19:00:00.467938+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "MI"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T18:59:58.782228+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Trump signals growing willingness to veto AI chip export controls to China",
-      "details": {
-        "slug": "trump-signals-growing-willingness-to-veto-ai-chip-export-con-1798138798",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T18:59:57.168896+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "IN"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T18:59:55.550839+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "DE"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T18:59:53.934137+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: ID sources not AI-politics related",
-      "details": {
-        "state": "ID"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T15:36:20.376370+00:00",
-      "status": "SUCCESS",
-      "topic_id": "data_center_energy_politics",
-      "message": "Published dispatch: Donald Trump Singles Out Three States for Data Center Development",
-      "details": {
-        "slug": "donald-trump-singles-out-three-states-for-data-center-develo-1798126580",
-        "model": "Deterministic Multi-Source Engine"
       }
     }
   ]
