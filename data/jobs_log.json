@@ -2,6 +2,85 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-30T17:11:25.154625+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Data centers loomed large over the 2026 midterms. Did their presence make a difference in how vot...",
+      "details": {
+        "slug": "data-centers-loomed-large-over-the-2026-midterms-did-their-p-1798650685",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T17:11:23.489066+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Pa.’s biggest stories in 2026 (and what happens next): Booming data centers, ICE detention, a Dem...",
+      "details": {
+        "slug": "pas-biggest-stories-in-2026-and-what-happens-next-booming-da-1798650683",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T17:11:21.910949+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: House panel summons AI chiefs",
+      "details": {
+        "slug": "house-panel-summons-ai-chiefs-1798650681",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T17:11:20.364980+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: New Alabama House committee to review AI, data center bills",
+      "details": {
+        "slug": "new-alabama-house-committee-to-review-ai-data-center-bills-1798650680",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T17:11:18.722642+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: 9 States Face New AI Compliance Pressures as 2027 Approaches: Krystylle Richardson Sounds the Ala...",
+      "details": {
+        "slug": "9-states-face-new-ai-compliance-pressures-as-2027-approaches-1798650678",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T17:11:13.922549+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+      "details": {
+        "slug": "hacker-stole-gemini-4-ai-code-in-christmas-intrusion-google--1798650673",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T17:11:07.520448+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI, a Supreme Court case and more: 10 Connecticut stories to watch in 2027",
+      "details": {
+        "slug": "ai-a-supreme-court-case-and-more-10-connecticut-stories-to-w-1798650667",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T17:11:05.867051+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: AK sources not AI-politics related",
+      "details": {
+        "state": "AK"
+      }
+    },
+    {
       "timestamp": "2026-12-30T11:42:23.378440+00:00",
       "status": "SUCCESS",
       "topic_id": "maryland_ai_politics",
@@ -1854,82 +1933,6 @@
       "message": "Published dispatch: House sends crackdown on AI chip smuggling to Trump’s desk",
       "details": {
         "slug": "house-sends-crackdown-on-ai-chip-smuggling-to-trumps-desk-1798162149",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T01:29:07.582118+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: US AI regulations, from principles to (a lack of) actions",
-      "details": {
-        "slug": "us-ai-regulations-from-principles-to-a-lack-of-actions-1798162147",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T01:29:05.882007+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Waterville students protest AI amid education concerns",
-      "details": {
-        "slug": "waterville-students-protest-ai-amid-education-concerns-1798162145",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T01:29:04.195958+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: TN sources not AI-politics related",
-      "details": {
-        "state": "TN"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T01:29:02.607323+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: 2027 Issue Preview: Artificial Intelligence",
-      "details": {
-        "slug": "2027-issue-preview-artificial-intelligence-1798162142",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T01:29:00.800904+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "IN"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T01:28:59.155214+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "DE"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T01:28:57.434428+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: ID sources not AI-politics related",
-      "details": {
-        "state": "ID"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T21:13:05.969243+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_policy_az",
-      "message": "Published dispatch: More US lawmakers seek new AI rules after Anthropic researchers warn of human extinction",
-      "details": {
-        "slug": "more-us-lawmakers-seek-new-ai-rules-after-anthropic-research-1798146785",
         "model": "Deterministic Multi-Source Engine"
       }
     }
