@@ -2,6 +2,33 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-30T03:23:39.528605+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "federal_procurement_gov",
+      "message": "Sources not AI-politics related",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-30T03:23:39.059249+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_nato_defense_ai_doctrine",
+      "message": "Published dispatch: AI CEOs to testify before Congress in February",
+      "details": {
+        "slug": "ai-ceos-to-testify-before-congress-in-february-1798601019",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T03:23:37.435017+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_us_china_ai_competition",
+      "message": "Published dispatch: Congress Tightens AI Chip Export Controls on China",
+      "details": {
+        "slug": "congress-tightens-ai-chip-export-controls-on-china-1798601017",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-29T23:48:28.836614+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1899,35 +1926,6 @@
       "message": "Published dispatch: Donald Trump Singles Out Three States for Data Center Development",
       "details": {
         "slug": "donald-trump-singles-out-three-states-for-data-center-develo-1798126580",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T15:36:19.765369+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "super_pacs_tech_lobbying",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "US"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T15:36:18.614355+00:00",
-      "status": "SUCCESS",
-      "topic_id": "fec_political_ads",
-      "message": "Published dispatch: ‘This is an urgent moment for AI’: Sam Altman warns ‘smarter than people in some important ways’ ...",
-      "details": {
-        "slug": "this-is-an-urgent-moment-for-ai-sam-altman-warns-smarter-tha-1798126578",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T10:43:50.532187+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Testing the Discourse on S1 Requirement for Legislative Candidates: Enhancing Quality or Eroding ...",
-      "details": {
-        "slug": "testing-the-discourse-on-s1-requirement-for-legislative-cand-1798109030",
         "model": "Deterministic Multi-Source Engine"
       }
     }
