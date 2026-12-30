@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-30T11:42:23.378440+00:00",
+      "status": "SUCCESS",
+      "topic_id": "maryland_ai_politics",
+      "message": "Published dispatch: California revises AI oversight rules as agencies prepare for emerging technologies",
+      "details": {
+        "slug": "california-revises-ai-oversight-rules-as-agencies-prepare-fo-1798630943",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T11:42:22.320846+00:00",
+      "status": "SUCCESS",
+      "topic_id": "washington_ai_politics",
+      "message": "Published dispatch: Federal AI Preemption Fight: Where It Stands",
+      "details": {
+        "slug": "federal-ai-preemption-fight-where-it-stands-1798630942",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T11:42:21.677940+00:00",
+      "status": "SUCCESS",
+      "topic_id": "illinois_ai_politics",
+      "message": "Published dispatch: Illinois AI Safety Law Starts Friday: Injury-Free Hacks May Go Unreported",
+      "details": {
+        "slug": "illinois-ai-safety-law-starts-friday-injury-free-hacks-may-g-1798630941",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-30T06:54:47.994298+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1901,35 +1931,6 @@
       "details": {
         "slug": "more-us-lawmakers-seek-new-ai-rules-after-anthropic-research-1798146785",
         "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T21:13:05.198854+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_policy_wi",
-      "message": "Published dispatch: Wisconsin Democrats say they’ll act on school meals, AI restrictions during first days in office",
-      "details": {
-        "slug": "wisconsin-democrats-say-theyll-act-on-school-meals-ai-restri-1798146785",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T21:13:04.602406+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_policy_mi",
-      "message": "Published dispatch: ‘Should be a bipartisan slam dunk’: Michigan AFL-CIO seeks AI rules ahead of new legislative session",
-      "details": {
-        "slug": "should-be-a-bipartisan-slam-dunk-michigan-afl-cio-seeks-ai-r-1798146784",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-24T19:00:05.722908+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: TN sources not AI-politics related",
-      "details": {
-        "state": "TN"
       }
     }
   ]
