@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-30T19:19:42.559884+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_healthcare_biopolitics",
+      "message": "Published dispatch: DataMEDS AI Signs Definitive Agreement to Acquire TBIA Cancer AI Blood Test and LymPro Alzheimer'...",
+      "details": {
+        "slug": "datameds-ai-signs-definitive-agreement-to-acquire-tbia-cance-1798658382",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T19:19:42.019865+00:00",
+      "status": "SUCCESS",
+      "topic_id": "tennessee_ai_politics",
+      "message": "Published dispatch: Federal judge upholds Vermont’s AI political media regulation law",
+      "details": {
+        "slug": "federal-judge-upholds-vermonts-ai-political-media-regulation-1798658381",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T19:19:40.561855+00:00",
+      "status": "SUCCESS",
+      "topic_id": "utah_ai_policy",
+      "message": "Published dispatch: State AI Laws In The Absence Of A Federal Standard",
+      "details": {
+        "slug": "state-ai-laws-in-the-absence-of-a-federal-standard-1798658380",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-30T17:11:25.154625+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1903,36 +1933,6 @@
       "message": "Published dispatch: Trump says he will sign bill curbing China’s access to U.S. AI computing chips",
       "details": {
         "slug": "trump-says-he-will-sign-bill-curbing-chinas-access-to-us-ai--1798165223",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T02:20:21.292018+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_ags_antitrust_ai",
-      "message": "Published dispatch: Attorneys general secure privacy terms in Character.AI sale",
-      "details": {
-        "slug": "attorneys-general-secure-privacy-terms-in-characterai-sale-1798165221",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T02:20:20.647865+00:00",
-      "status": "SUCCESS",
-      "topic_id": "defense_pentagon_ai",
-      "message": "Published dispatch: AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review",
-      "details": {
-        "slug": "ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-i-1798165220",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T01:29:09.180036+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: House sends crackdown on AI chip smuggling to Trump’s desk",
-      "details": {
-        "slug": "house-sends-crackdown-on-ai-chip-smuggling-to-trumps-desk-1798162149",
         "model": "Deterministic Multi-Source Engine"
       }
     }
