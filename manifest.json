@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-31T22:35:15.206741+00:00",
+  "generated_at": "2026-12-31T23:46:13.043384+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1122,
@@ -63,6 +63,258 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-60773",
+      "slug": "ai-assisted-hacks-make-cybersecurity-more-challenging-1798760773",
+      "title": "AI-assisted hacks make cybersecurity more challenging",
+      "summary": "AI-assisted hacks make cybersecurity more challenging WyomingNews.com. Additional coverage confirmed by The Hill.",
+      "implications": "Directly impacts Wyoming regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WY",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "AI-assisted hacks make cybersecurity more challenging",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSlA1UkJSbi0tRXhtWnBhOFlucmtSRmY1T1ZwWTRvQU9ncjR6Mk1rOEtCLWRuNnctV1gyeGJpZG12Y0xVMDg4U0NhbEI2VFh5S010Q1pyVzBGUW00bkgxeU8yYWp6V2V4Y3lDcmh4dnRFd3RvcFlDdGtBcVV0bEhPbW5hTGxWb1g5S1cyWEFqMkQ5YjlpUVNHbkhqeEUtNmR1dGppUXM0ME9wWng4ZEZud3M3c2loTm1QbDdCR1ZuSzM3MWlYUW5DS3pSMnFsVTJYaVphekR0OE5mYzZWeGlpcw?oc=5",
+          "publisher": "WyomingNews.com"
+        },
+        {
+          "title": "These 5 states have declared emergencies over AI-driven cyberattacks",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGpnSzlhd2ducDd3bzV0Tkk3UDRHUzdGcGg3dUtiYTh2YklUZmdBV3I4NmhXT3ltSVVMWUljV0xHZnlOU1RsYl9WV1lOWWtMbGswOVVTX2NBX2FwSG12bENUNmRtYTh5b3J5cW1CYVdfcnV5cTRRVTdSWWJtUms5cU1peUN1Z2JMekJGeWtEVnJYTWp2ZkwtS3RVclo4eV9JS1BQdEV4TE0xQdIBrwFBVV95cUxQZ3ZXb3ZKNTNEeXBha29jSjZVTVlwRDBPLWpYSkhSMDFzVXc5ZXNYeXdTc2E0Z1dsRUxaSVk1X1hwSFR5c013WkRreHlIeW43X21Cc1J6QlJoVXdoYzA4d3YyblJ4WHZ3RXNNVGMxLWVWSGZJclhMcGFuUERQZHFCSUpvLUtDOEhNOGZQRzVIa0F3RHZwaTdJY2pzZ2EyZ2xLdXZRWEVLRUplVHZzeW8w?oc=5",
+          "publisher": "The Hill"
+        },
+        {
+          "title": "MacFarlane Says Senators Cannot Spell AI as Wyoming Fights AI-Assisted Hacking",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1ZUnVFRVZkeUVFTUVvSGRpb19feTRscTd6QTR2T0VOc2tkd1lnNkk0WW81aG1BQ2djdFln?oc=5",
+          "publisher": "Howl.Link"
+        },
+        {
+          "title": "AI gets people into trouble in the backcountry",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV1N4WU41cHdMdFIxalNnNDNnM3NyeFZqWDVDTVQyd3NlVXVTR2pQNXlPcEJHUFUzdnptWV9laXhYTTdtWkRHUkVEV01Wa0J1NG1iSWNHRGxjdXBBQThXYVNmY1FOSmQySktXR0QxMjNYWEJ3Y2JFeVRBLW11R28xQy04ZGtFU3NWOHVUN3p0M2d4UGhtY2lTd1NUNXVFLUNWTWpkOWlvS1prYmY2c0ltYmpaUUc0SXJq?oc=5",
+          "publisher": "Wyoming Public Media"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Wyoming",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-31T23:46:13.043024+00:00"
+    },
+    {
+      "id": "disp-2026-12-60766",
+      "slug": "school-funding-cellphone-bans-and-ai-what-ct-lawmakers-could-1798760766",
+      "title": "School funding, cellphone bans and AI: What CT lawmakers could take up in 2027",
+      "summary": "House Speaker Matt Ritter, D-Hartford, addresses legislators on the opening day of the Connecticut General Assembly, in Hartford, Conn., on Jan. 8, 2025. When state lawmakers meet on Jan. 6 for the .... Additional coverage confirmed by yahoo.com.",
+      "implications": "Directly impacts West Virginia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WV",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "School funding, cellphone bans and AI: What CT lawmakers could take up in 2027",
+          "url": "https://www.ctinsider.com/news/education/article/legislative-session-2027-education-top-priorities-22579991.php",
+          "publisher": "ctinsider.com"
+        },
+        {
+          "title": "Consumer and regulatory battles in New Mexico: top stories of 2026",
+          "url": "https://www.yahoo.com/news/politics/articles/consumer-regulatory-battles-mexico-top-132350015.html",
+          "publisher": "yahoo.com"
+        },
+        {
+          "title": "New Alabama House committee to review AI, data center bills",
+          "url": "https://www.wsfa.com/2026/12/29/new-alabama-house-committee-review-ai-data-center-bills/",
+          "publisher": "wsfa.com"
+        },
+        {
+          "title": "U.S. Senate Passes Energy Permitting Acceleration Bill to Meet AI Power Demand; Heads to House",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90c3BHZm05SHJwU0JoMzZRM3czTWhXTU9tbmpIN09lWXlDY3FycHl6dUk1el9NcllnUF9uOEEzVkE1cWEyYldVbTNxUlI3UW0yLVppeGduNWYtek9qQzFNVGp5WUQ2bFNQNkRvV2trQlVUY0MwOVE?oc=5",
+          "publisher": "BigGo Finance"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "West Virginia",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-31T23:46:06.845586+00:00"
+    },
+    {
+      "id": "disp-2026-12-60760",
+      "slug": "the-7-moments-that-defined-arizona-politics-in-2026-1798760760",
+      "title": "The 7 moments that defined Arizona politics in 2026",
+      "summary": "The 7 moments that defined Arizona politics in 2026 azcentral.com and The Arizona Republic. Additional coverage confirmed by Rocky Mountain Voice.",
+      "implications": "Directly impacts Colorado regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "CO",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "The 7 moments that defined Arizona politics in 2026",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRHNkWHRkZ2NYaldhdng2cUl6dDMxLUJ4RTNOaFFfV3NBLWt0YlVOY0F4S2lxcTAwb2hfZmQzbkVoSkw2RnRvbndfcllBTlhHSFlaSmdnVXhKVXZNdk90VnotcFJ6MlN0Y0p6MFlTTUNjb3Frc0hrd2N1eExJWFdfVDU3RkwxSEhGbEhESEFOQWJoaXZCNUpaMTVlMl9CbG8tMFhTRkZubWlTLS1zUWlqRk5yTTJSOGRjejZLMXBONE1paVYzZlExc0hfMDc?oc=5",
+          "publisher": "azcentral.com and The Arizona Republic"
+        },
+        {
+          "title": "AI regulation will weigh more in 2028 after GOP midterm losses, report predicts",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHaUVQOEN1aWplM2t0QzBITnIxaU5LalowQW5yOW5mZG5Sb3FEc1g1NDdqMVNveW5WRWNuemp0ejZIV05PUjhUTHdZVGR4N2pib0MyRS1TekphWmhQZGhHVmZETXBYREo5ZkdBbGJtbDVnVE9scEN4VA?oc=5",
+          "publisher": "Rocky Mountain Voice"
+        },
+        {
+          "title": "California Democrats blame Trump for high prices, then approve a new tax on software and AI",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeUJnalBiU3hubExDUXg2SUVsZDZqX0pibTdtUjR2NFl0VFFXQnVlNU9wVzMyakd2QkFFeGlVZ2Q1SVV5UFQ4U0ZCaWcwbDNWUTFUOVg1YjdGbXZTY1pyYXBzMGVyclhWc1M4dGFFbmQzT0NtQloyNDNySndoYjZ4Vk1IbE9EZGEzWHUxVjlLaHBva2djaVR1am5EYTA2NHlfTXNfTU9YaDdiNk9XTnBKSFVJMnd6QQ?oc=5",
+          "publisher": "New Santa Ana"
+        },
+        {
+          "title": "Republican hits Trump for snubbing water project his team cheered: 'Deeply disappointed'",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBINWprbHg0VXVxZ0Q0YS13Q084ZjlCTTNnbDdMZTRnUGI4WXRjbHVtUjZjRExPVHMyMDVESHFBdWtNMmNLcXZ2SEVTV3gwRGI1blk40gFmQVVfeXFMUDh2X0RPaU1Kc25CM21GUDhFbUZJbUxyYURRbF80azhiWkZVNkJzSjFrWHNrT1B5SmNxYTB1MGJfby1zM0VHUTJ6QXB4bk5UNDdBRlBPc01ZdWJlMTJPSkFwOFB4RlpB?oc=5",
+          "publisher": "Raw Story"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Colorado",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-31T23:46:00.308432+00:00"
+    },
+    {
+      "id": "disp-2026-12-60758",
+      "slug": "after-amendment-3-boosters-sell-data-centers-as-a-silver-bul-1798760758",
+      "title": "After Amendment 3, boosters sell data centers as a silver bullet for cash-strapped communities",
+      "summary": "After Amendment 3, boosters sell data centers as a silver bullet for cash-strapped communities Seeking Rents | Jason Garcia. Additional coverage confirmed by Florida Politics.",
+      "implications": "Directly impacts Florida regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "FL",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "After Amendment 3, boosters sell data centers as a silver bullet for cash-strapped communities",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MejBvOTZCeHNCQk9paUc3eERVNWxiQnl1eVE3WnhIbGtaWmJLOHFrU3BEV2drbENVRUt5LUp5ckhDRm1EZmtxWTQ3YTdrTVI5b3lQSEtQY1g0ZU1TYTJ0VkpPU3B1SnM5VHVTX3R2OWhIOHRKTExwVjNFOA?oc=5",
+          "publisher": "Seeking Rents | Jason Garcia"
+        },
+        {
+          "title": "Here are the Top 10 political stories from Tampa Bay in 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcjlqUzFfemc0cG4zbDJodS1kNkhhZU1ZYlIyYjBoZ2NSRmJWZFZSNFNQUmRoZjUzYVdaTFV0VFA1MG5PNkFFaDh5MVhRNmN2YzloRUduY3h2Z0JqNTdlYVowckU0VDlGWkJRSW14ZDZ0MURscXpDVzVqdGFDQlZJQzh4cjRTMUNXUW1vdnEydWNSQ0l2dmc1a2NhUWlNMjBvY0haVHN6Y0U?oc=5",
+          "publisher": "Florida Politics"
+        },
+        {
+          "title": "New FL laws take effect Jan 1 favoring developers, restricting local governments",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnl4UDdCSzFNX3hWQnJCay1VTjd4dllDUVJ1dzdxaVU0ZmxuclFEQTEtdjZDb0dNTEJqeFBaSXNmOGliUmVKX01pSjNVQXFqcHQzRU9tcHdrdkE0Ti14Q29GT0REX2RSTU0ySU05WnNqZWhzcU9NcVFaNzdPZFctbW1pQ1JTVmFZSGNYZHNUNjBBbXPSAZMBQVVfeXFMT0Vvam5BWkI3bHlRWUhZZ1NLUWJ5aGNuMXdERHhxTGxaZzRVaC1SaThjYlpXcDBKcEd4NzFFUVQwVGxxWVNieno0TTNPQXo4SzY0WXI4emtFLS1QelFYR0luTXVDMWNUalVaQU9QRm1YSEU1SGZMY2FkcDZ3dzhGYnRQVENNOExjLURIcXA1TTlZSzFj?oc=5",
+          "publisher": "Miami Herald"
+        },
+        {
+          "title": "3 free speech issues to watch in Florida going into 2027",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVGhyRFgwcFhsMXJ5NWRvMy15dm9GUHkwN096QmJtQ0VjVXBqeEc1b3lHWjJQYklZTnA0S3k5d1FnRmc1c2tZLTR3ZkNEUm55akNwRnhyRXpqMHBXandxbUJ6a3MzVFJWRGxDWXRCQ25rS3ZKcU1BN191VVZEX2ZzNFFURnVMQWxYYUVsSDFCU2RfZ3hXbmQtNHhzMUxJWTJEN0o2Sml0Rml2Y0Mzdi1od1Z4WU9WTHRQeThLYjFZRVFYMU1oME85dndkZkg?oc=5",
+          "publisher": "Tallahassee Democrat"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Florida",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-31T23:45:58.510878+00:00"
+    },
+    {
+      "id": "disp-2026-12-60756",
+      "slug": "fifty-referees-one-game-data-privacy-and-artificial-intellig-1798760756",
+      "title": "FIFTY REFEREES, ONE GAME – Data Privacy and Artificial Intelligence Law in the United States and ...",
+      "summary": "FIFTY REFEREES, ONE GAME – Data Privacy and Artificial Intelligence Law in the United States and Projections for 2027 The National Law Review. Additional coverage confirmed by WAMC.",
+      "implications": "Directly impacts New York regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NY",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "FIFTY REFEREES, ONE GAME – Data Privacy and Artificial Intelligence Law in the United States and Projections for 2027",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVVpSc2hlanRLQklmRmxmMlBzUW5JWHU4dDlBa0pFcjRFazNlYmRQTC1WWXgzQXVtTGlnWWFzU2FLZkduZjZGNFoxU0JlUXlVRzB6TXFsalFGYklkQlBBbzlKSUdhMVRFSDlNVjJFd0FQWXRXR0xWUWhCZXRteWxDc3hlUFl3ZlF0SDl1bUszV2tfbl90U1ppbTRlNzl0d1BWVUdmbl9vTDdCa3FkUzlsWFNfbUVjUdIBuwFBVV95cUxQZnNXSUFQU1VsckhQNGJsUm9iZjcyXzNfeGNIQWRtY0xNaVlSazRTWENfbDJqWi1IdVZnMmdmT1JKWWJNdzVjSFZaZUd4MktEcElNSnFOR19tZnNTR3dVZlJwTmJXTTFUTEdjUFMxUGxpcVdEU3Z0cm9PQTZkSkdPTDJob1Q3amJVR3BmeU9ZNmFZWURweVFtVDZ3X2hlN3VybnlGcnBqcHlCa21aS3AwdGVJYm1oUWUyU05B?oc=5",
+          "publisher": "The National Law Review"
+        },
+        {
+          "title": "Taxes, more housing and AI: The issues topping Albany’s agenda in 2027",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQTJnOVl3aXhRbVNCbmhDdHZGX014SkdxOUxhRFhwZTBzT0lyTUo3WlljSHlXem9WSjJ0T3p6WmRab0R3V3hFZlQ3SlBncW5rcmhLTDd4Q29lM2JMYllqdjFCdnY0MFVUWnJHWXFjVHBKc1RXWmZCdmNDaVhOV0hzSkhGRGc2WHl5em0tZzA3VGRBOG9fS1JDNktQdnoxb0dX?oc=5",
+          "publisher": "WAMC"
+        },
+        {
+          "title": "States expand AI chatbot regulations heading into 2027",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMVFsN2M1OUFJZXMyYlRCZjhzUW5xcFN6czk5WjlmT3N5UzIxb2VFazBkaGF3bVo1ZnVrY1VuQW5CZjBEelVOeV9GMEk5NklPUUZ6SXF6TDQxSkdUZWVSSDY0WnFVVWpXeTlFY01kU3hubzkwcUR6RUNUOEdUNkFwazN2WkdIOVBLYWRRUkY1ZWJRWTJ30gGaAUFVX3lxTFB2c2lRMGpteUk1NHdRd1VuUGlzbHl2ZmptVi11SUkyQ1MwWEVNSVVIeHNuYmpWZWV4T0tiN19lQ00yZ3o2LWFmSWFiLUEzbHZDYXNqUmlOMFJQekpPRE9uMXFMOE9NMXNNMkd2NnZDUGhhUmtYdk9NMFFGX1M2SWlNNUd5TDRIQmVBSFU0YnF3NTZaTlVPVUw2bEE?oc=5",
+          "publisher": "The Center Square"
+        },
+        {
+          "title": "Taxes, more housing and AI: The issues topping Albany’s agenda in 2027",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTzVSZTBNbUtmR1RwY0lzMFlqZnNWY3BDRDhsUzZDdUlXVUtTNk1LV2dndi1TRG5HZVl0dEtFc21ZYVpSM19BeDZlYUdxMk5jQ1dvemtOQVFkWmhOTllLV1QwQnRDaWFwV3RHTWJmQ2FweFV0UlNkWHZLRDNLSTk4UnBwOUgwdXVtbXloUmpoZ3h6ajVqWDBxUGZB?oc=5",
+          "publisher": "Gothamist"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "New York",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-31T23:45:56.806125+00:00"
+    },
+    {
+      "id": "disp-2026-12-60754",
+      "slug": "find-out-what-issues-will-likely-dominate-north-carolinas-he-1798760754",
+      "title": "Find out what issues will likely dominate North Carolina’s health care landscape in 2027",
+      "summary": "Issues likely to come up range from AI to Medicaid work requirements and rising health care costs to poor maternal health outcomes.. Additional coverage confirmed by Rocky Mountain Voice.",
+      "implications": "Directly impacts North Carolina regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NC",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Find out what issues will likely dominate North Carolina’s health care landscape in 2027",
+          "url": "https://www.northcarolinahealthnews.org/2026/12/31/health-care-issues-2027-medicaid-general-assembly-nc/",
+          "publisher": "northcarolinahealthnews.org"
+        },
+        {
+          "title": "AI regulation will weigh more in 2028 after GOP midterm losses, report predicts",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHaUVQOEN1aWplM2t0QzBITnIxaU5LalowQW5yOW5mZG5Sb3FEc1g1NDdqMVNveW5WRWNuemp0ejZIV05PUjhUTHdZVGR4N2pib0MyRS1TekphWmhQZGhHVmZETXBYREo5ZkdBbGJtbDVnVE9scEN4VA?oc=5",
+          "publisher": "Rocky Mountain Voice"
+        },
+        {
+          "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeGNrQjBKdC16OEt3cHo3RVlqVG9TdTk1UU9weG5YbkFDVFJZSndCSERaR0dRRXlldkY3cnZSMTAySVRpcEZsLUdVMm1BVjh1LWlUa1d2Qi1YNmxOUG5WYnJHckNkRHc5S3ZGbXdVZTJhNUFmWldUOGduR1l0UWlGTXhNeEx1UUdRQlFfekZOVGxZT19kMExqanlJUDZnYkhVVmdlakwxVnFKMHlTY254MlBzdEhtY0NjYmNzcExoQVpPX1JCbUFhS0w0ZnE4YVhGWWJnUE81anV4YTjSAeABQVVfeXFMTkp1cVpjMGZZRVJORXd1b2dtYVVUUDZmZjdJZHZUcXZmNG1OczltUUQ5UUtpTDB3WmhSb2VFNnloNXpWWmxaV3hRS3ZFOU1jZ1c4d0otTEo3cFZWaFc2aGlVc1Bhc014YVJWQ083X1BhdFJ0R1FfUUJ6SHZFT2hEZ3hFOWRiS3ptR3BiNS02ZlJyWklScTFmaEw4dlctekR2Y2ZhcGhGX01WcUhScFJPaVBzX3FBT0F4YXBydWk5N0N0N25Yak9kaGNjd0IzZlctYWx2N0NoVFlnTENIYm9EWHU?oc=5",
+          "publisher": "WCBD News 2"
+        },
+        {
+          "title": "Democrats' promises to get tough on data centers face a big test in booming Texas",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObFBKWmF6ZFY4elN0U2dQQXJQTWVhMWtRYXQ0alVnQmlGX3RHN2lCQ05IRllFeDZKWGdwdHNCUklBSVpWZlVKY1JGMEtIT2hIVHNONXJWZFREQ1FIMHJwc3FvVUZfRmtIUlltaDVMWjBSQTBRdHVYVVg2Q2hZMmFGU05xSTdNTzFVSWRz0gGfAUFVX3lxTE5tRWR1ekc1Y1huYi1fRVNMektRVXk4VTNrdHhUSzFhOTd5aXFMamE3dVEzX010QUYxb1N6MS16aG9RNlR1MzRnYkh5X1Bwc2tnalg2Q0dFLTNnRlFrNWltelJvaUVqVWQ2NTI0ZXNHcUxpUHpKSjN5TVFsVFk1RGRUdnc1WGF3anBqX0QtdVZHTjBGNWh1LTZweF9PQVc2SQ?oc=5",
+          "publisher": "WSOC TV"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "North Carolina",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-31T23:45:54.773869+00:00"
+    },
     {
       "id": "disp-2026-12-56515",
       "slug": "the-world-awaits-2027-amid-wars-political-changes-and-artifi-1798756515",
@@ -12020,258 +12272,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-21T05:03:13.711689+00:00"
-    },
-    {
-      "id": "disp-2026-12-13128",
-      "slug": "states-sue-openai-google-meta-to-stop-high-risk-ai-models-1797813128",
-      "title": "States sue OpenAI, Google, Meta to stop high risk AI models",
-      "summary": "The attorneys general of Kentucky, New Hampshire, New Mexico and Rhode Island sued multiple U.S. and Chinese AI companies to force oversight of AI.. Additional coverage confirmed by reason.com.",
-      "implications": "Directly impacts Montana regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "MT",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "States sue OpenAI, Google, Meta to stop high risk AI models",
-          "url": "https://www.usatoday.com/story/tech/2026/12/16/attorneys-general-sue-ai-companies/93259977007/",
-          "publisher": "usatoday.com"
-        },
-        {
-          "title": "4 State Attorneys General Want a Federal Judge In Rhode Island To Set America's AI Policy",
-          "url": "https://reason.com/2026/12/17/4-state-attorneys-general-want-a-federal-judge-in-rhode-island-to-set-americas-ai-policy/",
-          "publisher": "reason.com"
-        },
-        {
-          "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models",
-          "url": "https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252",
-          "publisher": "apnews.com"
-        },
-        {
-          "title": "State AGs say they don’t need new laws to rein in frontier AI",
-          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-          "publisher": "techcrunch.com"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Montana",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-21T00:32:08.964757+00:00"
-    },
-    {
-      "id": "disp-2026-12-13125",
-      "slug": "senate-passes-college-sports-overhaul-and-key-surveillance-b-1797813125",
-      "title": "Senate passes college sports overhaul and key surveillance bill, but fails to pass defense policy...",
-      "summary": "Senate passes college sports overhaul and key surveillance bill, but fails to pass defense policy package KAKE. Additional coverage confirmed by Newsweek.",
-      "implications": "Directly impacts Mississippi regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "MS",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Senate passes college sports overhaul and key surveillance bill, but fails to pass defense policy package",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPTXZXQ1hiUVJHTXdwUkZNVmgyRFNocFVqOEdzZzFsVmdJeHJiZnVuRGpKdjBrZHQtV3ZUX1J4QWJaVnlMeXVEWXdZMGxpQ3NLaWJmQThhNEx4SjNreUxJZS1LVUxQSVN5OUxIVk5nLVViZ1NXZEk0dy1RejVJZ0NiTEtJYjJVZnVVQXc3MzBCNS1veHJ2WmJ4TmRTODRONVVZVXlqMFBBQnRnSUpIdzdiTEFiSkIzdk1ha2Rib0JHSmZMcW9MTjVXencyaEVHTHA2QXBpejVWajBEWVhXME1yUFZWOVJiUmxOcHVWd0lfaW1JN0Rwc0MxSzlzb2FyODZ3UFFOa1Rnb3RoTmtEa1ExUks1LVA?oc=5",
-          "publisher": "KAKE"
-        },
-        {
-          "title": "Senate's marathon final session brings major wins and setbacks for Trump",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZzZrRXZOeFdBYnlfUEJYcnQ3UktRWHZGcENIR2dqVDMya3VIbDBxQms4RE4tbWU2dVgwZ2xpQnVPQkNnT2twVEItTHNWTms5c1ZiUVQ3TnhZc3g3Q04wU1htSWNHeENsckdBQWhzLV9ROHp5eGJhUXRTNE8xSGk1TGJrZG9Rb1hkdUxodA?oc=5",
-          "publisher": "Newsweek"
-        },
-        {
-          "title": "Defense bill fails to advance in Susan Collins’ final Senate vote",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVnNac3RyUFFscDBqc2hnc1kydE5vcVc4YzRVTWJCYnRqR2tlMGhFUkFuSnIyNFVxSWpRdUhTLWVrTjFyWFFaUk9tRDM1OEs0SmJVUmRLRlRjRld0OHpJRU9Bc3BJbTAxQnJaYU15OEpIQkZJZVlHVUt3UmZ4OGhxNktobkREQmduSmozQ25mTzdRaWZOQ01tZ1Bja1hTeUlNQnZ5SjhERXpmaGdkblB6U3lMQ082Mkt4Q3owWTV3YUZOZEhFeVhHM2ln?oc=5",
-          "publisher": "NewsBreak: Local News & Alerts"
-        },
-        {
-          "title": "Court Dismisses Harrisburg Chapter 9 Petition - Rules Harrisburg Not Authorized To File",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdmZwalUzc0F2MXhHY0ZOdENEWkd2a214T2tNWTg5aHpORzhwc09zRnFoMDNMNVVaYXYyaVpGbDNIRHVNcUFNYk1CNEVGU3JzbmJHUzdxV3RjX3VjZE5DX1RuNjdHNnNCajJtR2VFZ1hjMkVPUnQ1WGJtOHpWZDhaUnRPek1TUk1YWGFHNFBuOGpRSDJFZ0x5M3Rhei1sRDhHRk04bFFyczFqaG1YVFdMVEVaX1p1dVlpTWl5WTR2M3J6QUlSLWRTa2hNUEVINUlaNWQ4bV9VdHFXM2pvalI0?oc=5",
-          "publisher": "Legal 500"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Mississippi",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-21T00:32:05.716446+00:00"
-    },
-    {
-      "id": "disp-2026-12-13124",
-      "slug": "sen-josh-hawley-moves-to-stop-american-ai-tech-from-being-ex-1797813124",
-      "title": "Sen. Josh Hawley moves to stop American AI tech from being exported, diverted to China",
-      "summary": "Republican Sen. Josh Hawley of Missouri is introducing the No AI Chips to China Act on Monday to prevent the export or diversion of AI technology.. Additional coverage confirmed by Newsweek.",
-      "implications": "Directly impacts Missouri regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "MO",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Sen. Josh Hawley moves to stop American AI tech from being exported, diverted to China",
-          "url": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/",
-          "publisher": "cbsnews.com"
-        },
-        {
-          "title": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUZHVk5nUktVUWZ0QWpyWV82cFphUEJZbldKM3lXUTVjakl4RFJKSnhiRHBVaHRvZ1llQVhZTzVPelhGWTlPSGRqbkdGTXdFRjdvdFJ3ZU92NHlFcWNETy1pcnZvd05LSGh3NVc0azUwSFB6QkxDVnpKek5QVTI0dEhGZlRJbjRz?oc=5",
-          "publisher": "Newsweek"
-        },
-        {
-          "title": "Missouri lawmaker proposes new data center regulations as utility rate concerns grow",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMHREamMwNEphbUh2TFAzZVVKTEVZb3lNV2JGWWtURG1oZmY1WVVXbE1rVG1jT2dxUnBqck5lbnJoOWdpV1R1SzVpQnlkTmwzQUh2OWREZzk1aWdHWHlodVB4dWllMlZwMDdDZ1ByQmloMkpiUmk4TVBjci1zZlRFNEZ3c2l6X2pxc2wyWndQTnhKVU5nUS1oc0prYUVlZmliNy1YNGQyTEM3ZFJJd3FFcUZkY01EcUUxRFhaX0paZklxRFJxNnEwbF9PMWg?oc=5",
-          "publisher": "ABC17NEWS"
-        },
-        {
-          "title": "Defense bill fails to advance in Susan Collins’ final Senate vote",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVnNac3RyUFFscDBqc2hnc1kydE5vcVc4YzRVTWJCYnRqR2tlMGhFUkFuSnIyNFVxSWpRdUhTLWVrTjFyWFFaUk9tRDM1OEs0SmJVUmRLRlRjRld0OHpJRU9Bc3BJbTAxQnJaYU15OEpIQkZJZVlHVUt3UmZ4OGhxNktobkREQmduSmozQ25mTzdRaWZOQ01tZ1Bja1hTeUlNQnZ5SjhERXpmaGdkblB6U3lMQ082Mkt4Q3owWTV3YUZOZEhFeVhHM2ln?oc=5",
-          "publisher": "NewsBreak: Local News & Alerts"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Missouri",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-21T00:32:04.015245+00:00"
-    },
-    {
-      "id": "disp-2026-12-13122",
-      "slug": "house-democrats-plan-early-vote-on-ai-bill-of-rights-to-guid-1797813122",
-      "title": "House Democrats plan early vote on 'AI Bill of Rights' to guide regulatory policies",
-      "summary": "House Democrats plan early vote on 'AI Bill of Rights' to guide regulatory policies Washington Times. Additional coverage confirmed by StateScoop.",
-      "implications": "Directly impacts Minnesota regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "MN",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "House Democrats plan early vote on 'AI Bill of Rights' to guide regulatory policies",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTHF5eGctcWpBbXd6RkFyRTkxVHlMd19XZG1lZzAwMkZxdDdvWWtlTXoxcHhZaXF6bUY1Y0FvUlNTbW9HX3lJSkJQbk5WLV9vdHBwSmhvUkpfTG9zblZkRVNMdFpTemZpVGpXMkI1SHM2YmlYTVZDT1NWdG9oOVQ3dDFyWlVMeVlua29UMmQwQUc4SHlneDZEb0tGSFRleWF0Vkw4c3lHblI3b196aGxlRmNqWQ?oc=5",
-          "publisher": "Washington Times"
-        },
-        {
-          "title": "Minnesota tech council urges next administration to build on cybersecurity, AI and digital services progress",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnR4ZlgxdnhJLXV0VkExZ0VjY0lBNkFlTEZYeUkzUjBObU56VUIzdkF5T3lKd2xqNVZHTlZuQzBLcF9xQnVYbWFPQ1BDeU9ZRVhVa2ozMUNvQlBmWXZoX0RyaElqME9LS2ZDcFdOY3ljV0RoMVBrNlVYbWRKeXg2cXhFM0hDa2lsM3NGWEx0T2NGVDBkNTdkbTgyZTV0Y0cwc2t2dUJoZENoR1puLUhNVjBYOHR0ejZyVUlvVUFrQkJQV1VmTVJkRjk3UQ?oc=5",
-          "publisher": "StateScoop"
-        },
-        {
-          "title": "New lawsuit seeks footage of Ilhan Omar home search as court records reveal special search",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNHkwc0lSSFNENlctb0ptMGYxcmpwc19NM0xUUG5FdHMzQ2RwZHBXekQtRnUwTTdLRzlzSEdwR3dsaEJKdkEwQ3Y2TkxoUlNqZjR4M1FQNlhvU2pINURQb3BZYjVOVHo3dHVUSUhKUWdjdXFFazJaNk5aV212RURoRDNRREZCTXlmaW5yeTkxTnoxT2JuTG5pMjFVZ3c3YWR1eXZUSDRsUXZuY3pkTm5zcmNaRUh4Q0cyaUtHcWw5TUtTcDhhX29McUNlYzE1YWtjMjdkVmZR?oc=5",
-          "publisher": "KATU"
-        },
-        {
-          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLUp6ZEZ4T3c4VWhBbmNoZjYxcXNRQmdHV0dLQmxaWnlvNkthZWgyWndnc1ROVFhhTUpaQndxRk43ejY1SlZ3NTF2UkxuRE5US3M3OXJrTmdBSUIydDZ0RWlNNXFRZ1QteWZaVkdQYzR1WW1WOENQX3psaWRJNGxFU1NoMGxPMmFPMko5dGYzYXYtdEd6bVlZaFpnUW5ZbW5zWi13QU91QmRySzVUV0tLdQ?oc=5",
-          "publisher": "Audacy"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Minnesota",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-21T00:32:02.217619+00:00"
-    },
-    {
-      "id": "disp-2026-12-13120",
-      "slug": "what-we-know-about-the-senates-ai-chip-export-controls-on-ch-1797813120",
-      "title": "What We Know About the Senate's AI Chip Export Controls on China",
-      "summary": "What We Know About the Senate's AI Chip Export Controls on China Around Prague. Additional coverage confirmed by Newsweek.",
-      "implications": "Directly impacts Massachusetts regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "MA",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "What We Know About the Senate's AI Chip Export Controls on China",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb21NSDhBd01JNDZoVVFqNm1yRGFYTllMNTJFa2JmWERqQ0RrWFNQa29KWURlaXQ4enVVLUZhbVlNMnhSWS10V1VPdlNyeERFMEU2UTBRdGdRUE1BbjZhS1Y3Z2NNNDJ3ci1wS3VWMk5qMTJIY2NFNnZHejAxMjFMSmpGQVNTTFBqeHRQUUhKZTNLbHBxSzBVd0lhODRqUW9i?oc=5",
-          "publisher": "Around Prague"
-        },
-        {
-          "title": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUZHVk5nUktVUWZ0QWpyWV82cFphUEJZbldKM3lXUTVjakl4RFJKSnhiRHBVaHRvZ1llQVhZTzVPelhGWTlPSGRqbkdGTXdFRjdvdFJ3ZU92NHlFcWNETy1pcnZvd05LSGh3NVc0azUwSFB6QkxDVnpKek5QVTI0dEhGZlRJbjRz?oc=5",
-          "publisher": "Newsweek"
-        },
-        {
-          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "Senate passes college sports overhaul and key surveillance bill, but fails to pass defense policy package",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPTXZXQ1hiUVJHTXdwUkZNVmgyRFNocFVqOEdzZzFsVmdJeHJiZnVuRGpKdjBrZHQtV3ZUX1J4QWJaVnlMeXVEWXdZMGxpQ3NLaWJmQThhNEx4SjNreUxJZS1LVUxQSVN5OUxIVk5nLVViZ1NXZEk0dy1RejVJZ0NiTEtJYjJVZnVVQXc3MzBCNS1veHJ2WmJ4TmRTODRONVVZVXlqMFBBQnRnSUpIdzdiTEFiSkIzdk1ha2Rib0JHSmZMcW9MTjVXencyaEVHTHA2QXBpejVWajBEWVhXME1yUFZWOVJiUmxOcHVWd0lfaW1JN0Rwc0MxSzlzb2FyODZ3UFFOa1Rnb3RoTmtEa1ExUks1LVA?oc=5",
-          "publisher": "KAKE"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Massachusetts",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-21T00:32:00.539905+00:00"
-    },
-    {
-      "id": "disp-2026-12-13118",
-      "slug": "pjm-warns-of-rolling-blackouts-in-washington-dc-as-data-cent-1797813118",
-      "title": "PJM Warns of Rolling Blackouts in Washington DC as Data Center Demand Surges",
-      "summary": "PJM Warns of Rolling Blackouts in Washington DC as Data Center Demand Surges Aktualita.co. Additional coverage confirmed by Global South Opportunities.",
-      "implications": "Directly impacts District of Columbia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "DC",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "PJM Warns of Rolling Blackouts in Washington DC as Data Center Demand Surges",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTHRDNnRsTXJpdmlqU2RYNHB2YllySVhJeVNlZ0VVamRzRXVIVEFQNldoM1ZKci1ocDlaUlYwQlBONGRiZEtXTzg5cmw1ME5iWG9VbWF0ZkprcXpndC0tWHUwV1Q2cFFUNjg5eHRCUThtMzU2eEF2cHZhcjBEMkxtSA?oc=5",
-          "publisher": "Aktualita.co"
-        },
-        {
-          "title": "Public AI Policy Fellowship 2027: $1,000 Honorarium for Policy Professionals in Washington, DC",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16YkV4LVBKaUwyelRMZ2pJcTVxRFZqeEJDYzFQWkVnT3VsR3g4TlU1Vl9XckhlcHFwT3NvM2NIOS1CNW05UWF6a3ZaYnc5RktMUlV4WElpdHBvWjBJYnZUTGpNVDh4dTdVTUdzSEdQSktfUmF1RHc?oc=5",
-          "publisher": "Global South Opportunities"
-        },
-        {
-          "title": "NJ attorney general secures privacy, AI safety protections in Character.​AI bankruptcy sale",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb3VUSjFadHo0VVBBMW5Kb1AyYzU4X2RDYk4xMFQ0c3BOTFcwU0ZFNE9MbjhDNFcwRGprQVBnb2pMeXJfc3RsZEhMRXJzNFBOMHVpbWhtMXVMNEJqT01taDBOSFBqdjc3cXBad0dsdFpOLVhxQ3FfUWZ6RERFWXdQdUVZYjZ5T2tNSW4tOUxZSHhZRUVJZ09sdWFVX244Njd3TjhBci1fQ2ZpQkU3bE5RTGxR?oc=5",
-          "publisher": "WRNJ Radio"
-        },
-        {
-          "title": "Second Google engineer resigns publicly amid AI concerns",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTW4xdFRUeGtuM2dNRUVSYWJoMHhEWEg4X2hGME92VVRFZGxsTGtXa3k0bEo5TWlUWDdUT3puOHp3UFcyamYwbkZZSmVfajBhd0N6SGF6WFlqdW00bGltODFoMnhpcUxUUjhtek4xV0lNQk9oZGoxX1dZajVRSXVlODB1TVM1T1hkaHJTamgxbjdZUzhNamowYWxkWVJOc3BmSjZTY1YwM3paR3FIa2JlMW9B0gG3AUFVX3lxTE8wdzJaRjF1RGktRUxrcWljU3JueGlZX0FtNDFwUXdYaHJzYUxhaDJ0Y1p3cHlacGpnclRWeUFhd1dLOEQyOVh4WWhkMlVELWlkdzdhSjBkZEgtbVNsbWpjY2k3TTNucHEyWEpwckZ2U3BZR1VzNDY0NFFqaEl4alBXb1lRZndFbVZoMk5MVWF4Tkg0bFFyOFVQZlVsalc2REVZMDIwUXZwZ2lFbDZJZjFEYnBrOHJ6SQ?oc=5",
-          "publisher": "DC News Now"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "District of Columbia",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-21T00:31:58.888968+00:00"
     }
   ]
 }
