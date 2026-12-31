@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-31T07:50:09.706166+00:00",
+  "generated_at": "2026-12-31T16:13:11.885077+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1122,
+    "verified_sources_count": 1124,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-33591",
+      "slug": "fm-spokeswoman-on-ai-governance-global-cooperation-1798733591",
+      "title": "FM spokeswoman on AI governance, global cooperation",
+      "summary": "FM spokeswoman on AI governance, global cooperation 巴士的報. Additional coverage confirmed by KBC Digital.",
+      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "topic_family": "global_un_oecd_governance",
+      "category": "global",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "FM spokeswoman on AI governance, global cooperation",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbms0MDk5Z01ONkl2RjRob2l4MWtsdFJKY2hQOV9OME5GN1ZRQ0dFcXZQSXVHbmpwWkF6NS1fdGpzU3ZkMV90T1otNHcwWjRNMFZpbnpBVTFHTmhMVl8xeF9UWWxOVEZIUl9ENUlKSWJGTEI3WmRvS2pXYm1DX21mYWp1NEdqWHRQTkpSenhlbWN1VzFxbExKZEV0Um1WMXhvRXVEUg?oc=5",
+          "publisher": "巴士的報"
+        },
+        {
+          "title": "World Youth Festival Directorate showcases youth-driven AI innovation at UN Internet Governance Forum in Nairobi",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT3JIUU1SODVmLVlEWDBVZENiQzA0aVJyeHJ4aXp6UzlMM1dReXhOTVRDWjRBbURkSE85aHIyWi1seEp4aDExWGd3Y1dRWXc3aTYwalZMOGRzSWsxWG00aXRuZVozd2syY0RteEd0OGtnTzBxb1VyWl9jbU16d0VLV1ZJSTRsQXk5cmlBOEk5LW40d1NBSGZWSVY3bVBuNHhiQmh4M1huc0lrNjZFRHFOYkNYZnk4cVFJWHpvYWt0ejhRZ1FveFprd3hHTGFSd2FZ?oc=5",
+          "publisher": "KBC Digital"
+        },
+        {
+          "title": "Vietnam's multilateral foreign policy at the UN: Steadfast, confident, and responsible.",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVNqbUdCdGtZVHpVVGhXTDlMejI3aVdOZ1JWMlJhUmk0eDdfejZIVEVnXzlBazRvOV9mejZRd3Z5SVJQbVEyWnlDb00wSVkyXzlkSlVOS2NSa0FmaVpsQ3BkNjdVTWRyU2NGWWxybHRrVjhIRmZHcVJfZXN1MHNlRERHRnV1ei1xN3BNWC04MXlxVnNzenhPWGlR?oc=5",
+          "publisher": "Vietnam.vn"
+        },
+        {
+          "title": "Guterres leaves UN after decade marked by climate advocacy, diplomacy, reform",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkxvaTczVmhzZkVteFhCRWdCcFE3WmdCdWl5cEZnS2x6d0lObFFQTGdCRnNva0JabnVrUEZ2RE1sMXNVdmxqNkhDYUFOV3ExT19rUTFVdnVkLVQwcFZWNFVSZk96SnZ5SE85ZG5iNzdSSDdSSFVjOFFWYTFEaGFjdzFRV3ROVzVDOEtvT3RpY0xEZk5ocGdTYThRYk1OXzdnM3BaZ3NyTEs?oc=5",
+          "publisher": "MorungExpress"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Global",
+        "UN & OECD Global AI Gove"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-31T16:13:11.884748+00:00"
+    },
+    {
+      "id": "disp-2026-12-33591",
+      "slug": "armenia-expands-ai-education-and-university-research-through-1798733591",
+      "title": "Armenia Expands AI Education and University Research through New Investment Programs",
+      "summary": "Armenia Expands AI Education and University Research through New Investment Programs Georgia Today. Additional coverage confirmed by ABC7 Chicago.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_education_curriculum_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Armenia Expands AI Education and University Research through New Investment Programs",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeDlSbmtaYmNzWWsyclZaa3BkUWc0NXdnbTVMM0VzTURpUjRDem43QUtSY3l1UXA1TEVCT21LaG1VTHVRNXIzZVBHeVhqbFAyTFJLeVhLMmlFRFJqdElGVnhIQUg5MElObkJKZ2ozOU04bTY5WUZkazNUVWdrdFYxWldjWUFBaVhVSkxtOGZGRVlONG9LeVhwX0duMlNoaEZaQzh1NG5IYnBOVGhaNWc?oc=5",
+          "publisher": "Georgia Today"
+        },
+        {
+          "title": "New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, AI safety, healthcare, insurance",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVDN2aFZfRVVVNGFubzFuM0tjbW56aEFxRFc2UnZYWkx4OFJLZWc1NFhPRDM1bVdnRjNUSW12NHJYRHUtbkxxdTZkNi1ISkRBdGJRTlhITGl3RmVJZ0RYUlcyZVMwTVdVYmZmQi0xdG44dllDY3daUnRQUDRQZWhBdU96V2g2b3dZamlpSm1NWVF3UEU3TUxvZklwWk5wYjNlcWUxT1RVenloMFQ1bjB6RUlySHZ3S0ZaQm5vc2N5M1p3ZngzWThFWEIxUk1sZkdpaWZ6ZXNZcVh1N2pJR2xCZHBYSE1kQUJTU1pIa2h6Q2IteTTSAfgBQVVfeXFMTjBwSGdPZ0N0M1AtS2VzbVI5MHhmQVdKR2Q1UG94Y1lpMU1KYVJQTmVrbjJlWXRNSTRxZGpXTE9YOXA2enJqMFZHaFh1TF8zSHVEVTJRY3ZjYWV0SnlJNmpDR3A4VXQtUHVIS0FGdmQ1S2pzUEtqTy1WRUozOXlMbWxGX3ZzRzA5VFcyMTdROWI1SmZzLTNIMFRPWUNZRlpWZTVXZktfSTVxb0Y5d2d0ZHN2M01IWHhOSmJCYm1rMm1ibjdZRDdoNUZXUGFQdzB4QURfRVE2NnotSmJuclozSmJVcUh0VDJ0YW1wWERPT2VzU250bWRqWW0?oc=5",
+          "publisher": "ABC7 Chicago"
+        },
+        {
+          "title": "Artificial Intelligence | Pros, Cons, Debate, Arguments, Computer Science, & Technology",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLOFRoZ3JOQjhkUWhpMGQ1RmRWT0tPRWd3TEpmN2kzV1A0b3N5NmpNTGs2eVR3QXVZNEhBMkZnU2xPd3RwZU43Z2dVVkdEUUJfVklHQ2Q1eUFEU3VCMm5OVEJlWDdvTEFIeDMzN29nSmJlbnhfM3c?oc=5",
+          "publisher": "Britannica"
+        },
+        {
+          "title": "CBSE Year Ender 2026: From a Third Language in Class 6 to AI Lessons in Class 3, CBSE Changes Students Carry Into 2027",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX2tuNEhvX0p6d01TaF9Za29nd19NTzlybkpTUXJ3azBqUml3ZEZZUDZCR3ppeFBJX1NuanRHVEVPOEIxc2wxYUgzUFJOVnZSTDRLSHpVUnBZMW9DT2hTMjZTRml3QUs4ajZ6VmxfbDdJS1RYQTRoUTJRY3l5cWxSUGZUT3lGVXE5S0NGelo4Xzh3OGF6a2YyNnpTbWVSc0ZXQ2MwVnJKbGF4cHRNTXh6RG5BSmlqcmVQTGpSTURTeDJSU0ZJN0HSAcwBQVVfeXFMT0gxaDg3Q1ZUUGg0MC1vRUlNRVBvZFZrQVVsNUctQ2J2bTRyRUF0MzJnTnEwbTl6dmRDbEJYUk5qemJNdDFlS1dOcHRFRm1FRUtCbF8tUnNBakxEdmJ6ZVBHcDJKNG5CUzN0bjNxUEZVQlBOMGs4ZnlhU2g1eWU4bk5sMS0ydHk5dXVud1FhYWFEOFcyZF93YnowYTZkZ19URWpFRmxoTzJUZ3VycVUtMnBVMXlwVnFiWDR2XzVXSVdEZG41dnB2VGJMdm5X?oc=5",
+          "publisher": "Jagran Josh"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI in Schools & Curricul"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-31T16:13:11.271511+00:00"
+    },
+    {
+      "id": "disp-2026-12-33590",
+      "slug": "data-center-bans-will-face-a-political-test-in-2027-1798733590",
+      "title": "Data Center Bans Will Face a Political Test in 2027",
+      "summary": "Data Center Bans Will Face a Political Test in 2027 Gizmodo. Additional coverage confirmed by NBC News.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_labor_automation_politics",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Data Center Bans Will Face a Political Test in 2027",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT1JBM1A1SExKVTlPZFY4Vk4yTzRUOUg5dE9nbVlDZVJOS0IxeFB0c1FwT2ZQUkMzV2hpd0pUUEotUUJpX2ZyT0RIZExMZ1hObi0yR2hGUkMtcWNzNmVrUy1aSmZtR3JCdld2WjVfUU9weFRiMDczYllFLUZJeEtRTHlYQWtJcVd2T0N6T1hBSm5fSnl0WjlCc0pjdlF2QXRsdm5pcFQ0MkNja1dYS3c?oc=5",
+          "publisher": "Gizmodo"
+        },
+        {
+          "title": "World rings in 2027 after a year of new wars, political upheaval and AI threats",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV0lvOW1Ldk13ZHRXMnFkSURDQkdFMjI3WDNvbjNfVDZBRHNmd3l0T1dYTzk5Z2pFRDcyVHpwSjdReUFGUHJKSkljNFltWFY0cElPdVhtcjVvQ2J1ZUhqVjFCUVJoQWFfZkRqYXM4cUJYUHplc2JvQ0poc3ctTGFXUTVCNFhWMHJFVnBreFNVQ0h6TWZWeDBuVkJFbDBOS19HWEkyTEM3amRKQUNiS1ZZckZMSXJCYnNISlVqU0FOTHE?oc=5",
+          "publisher": "NBC News"
+        },
+        {
+          "title": "2026 in Review: Politics, AI and Nigeria’s Economic Challenges",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYW1QQ3Z1bE93Tm1Ea1RiLWxQS1BXU3JIcTBpTk9fQmxFRXREVU1FLU9KanhxSVJDejJMQnFISjRKckRwdlgtMzFuY0FjV1V2X09rMldFNXBwb2VvbWFkQTluR0Q2UXk5dVRfSEtFbXNUY3Z6alc4SHdrcWRPMUo4VkJrbWN5LWZETWc?oc=5",
+          "publisher": "Techeconomy"
+        },
+        {
+          "title": "Government Reviews Outcomes of the Year of Digitalization and Artificial Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9uNXgtMDJabk5FRUVwOWdBb0ZBMVZLMV8zQ0t3UTRXTU9pV3FWNVdjTlAzRXN5ZS1GRnU0djZGOGhqV2FnYnVZ?oc=5",
+          "publisher": "Ак Жайык"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Labor & Automation Po"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-31T16:13:10.574108+00:00"
+    },
     {
       "id": "disp-2026-12-03409",
       "slug": "did-janet-mills-issue-an-executive-order-barring-state-emplo-1798703409",
@@ -12156,122 +12282,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-20T19:25:47.599014+00:00"
-    },
-    {
-      "id": "disp-2026-12-94745",
-      "slug": "king-bill-seeks-to-hold-ai-developers-liable-if-models-used--1797794745",
-      "title": "King bill seeks to hold AI developers liable if models used in cyberattacks",
-      "summary": "King bill seeks to hold AI developers liable if models used in cyberattacks Maine Public. Additional coverage confirmed by Bangor Daily News.",
-      "implications": "Directly impacts Maine regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "ME",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "King bill seeks to hold AI developers liable if models used in cyberattacks",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcjFZcjJoelozSjJjNnp4bE10QVZ5UVpmcE9mT0hKUXo5VXVHQjRjZ1JIeGo1Y25MZnVzU3M4TnFRM1NZR1RucFowcHRrR0dpSHBfQlJmRGRTZTE0QzNnaGpfMnZFTlpGcjc5M0dQWnZ0bmFUbmtjVm1WdERwQ0JBaHMtV2w3ZWdOcXoxOTFlc0M5UG9SUUs2UUdlMnFqRjRTcENJYWZ2Nk9PNDBVSVNPWUt5RldiMUVtZW5JS0hydE0?oc=5",
-          "publisher": "Maine Public"
-        },
-        {
-          "title": "Maine lawmakers race to rein in AI before it pulls further ahead of government",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZTNQci1Pc1didWlKZDd0WHM3aTFKNHh4dGFWOXJDNGljTU1lWEpNYUdWTURJbXB4STdJWWtmRjhVZEU0SmpPSENtcW0yem1pNkJoRVBqM3d4UXozckhqYllDblg4aVEtbmlfYkVwQXJxZnhqMjVWemhTZ2UySUN6SDY0dS1YcmR3bFJPZ0ZxTEtuQ1ltb2wwNVc0TmZZOHBTLWJONmpBSHNxN1A1M3dvLTJsaV9ERF9FekE?oc=5",
-          "publisher": "Bangor Daily News"
-        },
-        {
-          "title": "How Angus King plans to chip away at AI cyberattacks",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOUZDaXBSTFhodWcwRzJzc2YxTEVibXVtWjVpcWx5QTNFMEVQQUx4OG03MVh3TkpQejBxLXIzbmV6YzdSd0YtcURVaEZQSzJsUlVpa1VmU1lPUU4xWmRoOUwxRUJ6TDZObktSSW9tZ2dpVmh4U3dGMUpGd25vVlZ5VDVOYzZKSzdoS1dzVWh3bjUwSDdHbTNV?oc=5",
-          "publisher": "The Portland Press Herald"
-        },
-        {
-          "title": "AI, license-plate readers, open meetings among topics for state attorney general’s 2027 legislation",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcWJBRXlPcnQxVUhEd1VneUp6QTBhdTdnOXU5NlFZdV83N0hFTWNURUE2T3ZLLXQ4Q0JaVHUwWkVPWXZnZlhZdGlxeElMa1hrRDctUEREZlJGTDJCS2V4U2dWdGdXSURkOWsteGtva1RuN1NzNDBwZ2k4S3VjRjRGQXB3MVZfdDNZT0tERFBMLUpzVWM3aGVCME5uV0hwa2J2cmg4dC10VDhwVDUya3FMWXkyRjZpYkNKMnpsbG1ETQ?oc=5",
-          "publisher": "News From The States"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Maine",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-20T19:25:45.959110+00:00"
-    },
-    {
-      "id": "disp-2026-12-94742",
-      "slug": "wisconsin-gov-elect-crowley-says-regulating-ai-will-be-a-top-1797794742",
-      "title": "Wisconsin Gov.-elect Crowley says regulating AI will be a top priority",
-      "summary": "Wisconsin Gov.-elect Crowley says regulating AI will be a top priority Up North News. Additional coverage confirmed by Gulf News.",
-      "implications": "Directly impacts Wisconsin regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "WI",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Wisconsin Gov.-elect Crowley says regulating AI will be a top priority",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRElKOEJFMExrVDJSdENxTlJDbzk1UXQ1Nm9pY2c1SlN6My10dGlmZzdOX09YUlJxRTY4Qi02eUROdUhyUEViQi1uaTZqMEUwTXdoWXVWSzRlU0hYSGdlNnN0aEF6Tl9temRlY1Q5cENTWkxJN1BxeG81WVQwbFo0TEpQWVFySFVzanBiVWtwRQ?oc=5",
-          "publisher": "Up North News"
-        },
-        {
-          "title": "Who will govern AI in the Philippines? Inside the proposed National AI Governance Act",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaDZQLWJhSGVZYmpZZHh4dF95VUR5cjBUeHg4Z0ZIVmktbHJPTUF5TV9uMVBtZ2NkZGtYdG1HbFJ3b3JSZEIyY3RSNHZtM2hsbkhIcUExX25fMWRTRWNsZzdBczE2VTVDMUdRYko1V19Qa19MMDhDaFRVRmxMOFVnT1daNGtXdFY2cFI5YjZzVFc5S0ZnUmQzWE9hMlpGZXBPcXcyeHVxUU8xRTlIVFB0R1RaaEZQb2ZNS1pkajNTZWszQ03SAdMBQVVfeXFMTWFrdmkwQVlfbmlpTHRVdzJLaUgwWHk5THYwdHh1RWh1MEplSTNkSnV0U2lKTk5mSVBCd0ROYUE1Q0VwUi1USGNJZkpYVGsxUzBhY2dRdFcyMHZaMlNfV043cngtUmVqcmttQnVNUHB5ZjZTb3hmLUZQcXF1NHBWNHRJa0gySHQydTNabm82TkdyNjAxNlhEbTBrMWdiT0pydzNlRURVZjZPZUtLRmpFVVkzWmRkaHlDMEYwd2E3S0JBdDNTMXg0bzRPdXJycGctczg2aw?oc=5",
-          "publisher": "Gulf News"
-        },
-        {
-          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSEtwbGJqTW84eGdVcU42QWdIXzBfZTl4X2NCbDZOWG16TDZUVmJfQVpZOVRSYUJmZ2ZsdjBPNUgwRUxKX0ZYV1ZGNFVTQVo1Y21YN0FNZ2ltRTR0SFp2Y25KVXpONHFZckxBdkl0eTNlcFltRGExN0U5Q2VhV1NjM2RveE5HV2c0N2JoVHhrTllyeWRrX1liaGpiOHNNbzVTN3NTd2xfd2s0dzh4OWtwbF9waU00ZnNFNUhYbV9YdG51Wkl6Sl83bERVb9IB0AFBVV95cUxNZkJaaXRIX3dnNWlYN3B5RDdqZVUxWWV0LUtvVjNWS3JWVDlkckpueEJZcFVRbVFQcmN6elNfWnV2WV9DSTNfeGZpeDFFUXVXVy03Q040T0pETmxCMHJFMVZwOVFBQlJibV9RRzlVT2p1cGFrTDVwUTh5Rmx5MFJPODNkcnhwT2pscHlxZzNHVkxOaU94T2NCcUExT3RndHZTMzBFSmk5dnhyWXlxcVdudzdfTUYzS0hma01mYU5MSndkYVUtUllLblRhR3g1cHRv?oc=5",
-          "publisher": "WFRV Local 5"
-        },
-        {
-          "title": "Neubauer Committee Roster Lists Assembly Democrats for 2027-28",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVGlXdDJ2RGdJNGtjQkZrbTdwejNQaHJidzg5Yk1mMVdHRmVJbWd1OE9wM2VZVGtuZ2l1c1BtOEljQXBIV2FBWXJsd28xNkNSNHBDUTJMS2RPOUF4azJDOEdTSkhsNkluMXlJUncxQmEyWWc5d2R2NVJUVkdkb2FGbHlKRVNNQQ?oc=5",
-          "publisher": "Wisconsin Right Now"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Wisconsin",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-20T19:25:42.567350+00:00"
-    },
-    {
-      "id": "disp-2026-12-94740",
-      "slug": "maryland-declares-state-of-emergency-following-ai-driven-cyb-1797794740",
-      "title": "Maryland Declares State of Emergency Following AI-Driven Cyberattacks on State Systems",
-      "summary": "Maryland has declared a state of emergency following a series of artificial intelligence (AI)-driven cybersecurity incidents that have disrupted state government operations, highlighting the growing .... Additional coverage confirmed by shattered.io.",
-      "implications": "Directly impacts Maryland regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "MD",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Maryland Declares State of Emergency Following AI-Driven Cyberattacks on State Systems",
-          "url": "https://www.hstoday.us/subject-matter-areas/cybersecurity/maryland-declares-state-of-emergency-following-ai-driven-cyberattacks-on-state-systems/",
-          "publisher": "hstoday.us"
-        },
-        {
-          "title": "31 States Regulate Election AI, 19 Don’t: What’s Next",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmROdlhaYzBJa1kyQ3F5RlhQd1dWS2lsaVpIQkUyT2FUazlmbjNxOGJoM3c5anlrWndTSVBQcFZ2ekZaTkg2eEs5bHVlQ280NEUwNGFsX01rcWJnckNWMS1tbzZUN2hYaURIMUlSdUhnMGpYdEZwTlFUSHNkTXRQZXZ6ZFhFM0NOZmd4VEhB?oc=5",
-          "publisher": "shattered.io"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Maryland",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-20T19:25:40.799339+00:00"
     }
   ]
 }

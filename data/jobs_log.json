@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-31T16:13:11.910718+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_un_oecd_governance",
+      "message": "Published dispatch: FM spokeswoman on AI governance, global cooperation",
+      "details": {
+        "slug": "fm-spokeswoman-on-ai-governance-global-cooperation-1798733591",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T16:13:11.297553+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_education_curriculum_politics",
+      "message": "Published dispatch: Armenia Expands AI Education and University Research through New Investment Programs",
+      "details": {
+        "slug": "armenia-expands-ai-education-and-university-research-through-1798733591",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T16:13:10.600690+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_labor_automation_politics",
+      "message": "Published dispatch: Data Center Bans Will Face a Political Test in 2027",
+      "details": {
+        "slug": "data-center-bans-will-face-a-political-test-in-2027-1798733590",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-31T07:50:09.731590+00:00",
       "status": "SUCCESS",
       "topic_id": "ai_journalism_media_trust",
@@ -1908,33 +1938,6 @@
       "message": "Published dispatch: Congress Passes Tighter Chip Export Controls in Final Hours of 119th Congress",
       "details": {
         "slug": "congress-passes-tighter-chip-export-controls-in-final-hours--1798238450",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T22:40:49.571939+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "global_eu_ai_act_transatlantic",
-      "message": "Sources not AI-politics related",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-25T22:40:49.041275+00:00",
-      "status": "SUCCESS",
-      "topic_id": "foreign_influence_disinfo",
-      "message": "Published dispatch: Microsoft: AI political video network with 7m followers chased ad money",
-      "details": {
-        "slug": "microsoft-ai-political-video-network-with-7m-followers-chase-1798238449",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T18:52:47.502019+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: AI companies would be legally responsible for chatbot harm under bill advancing in NJ Assembly",
-      "details": {
-        "slug": "ai-companies-would-be-legally-responsible-for-chatbot-harm-u-1798224767",
         "model": "Deterministic Multi-Source Engine"
       }
     }
