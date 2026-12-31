@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-31T00:57:53.027582+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_energy_grid_politics",
+      "message": "Published dispatch: New York utility wants data centers to pay for quitting early",
+      "details": {
+        "slug": "new-york-utility-wants-data-centers-to-pay-for-quitting-earl-1798678673",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T00:57:52.368708+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_copyright_culture",
+      "message": "Published dispatch: Sony Changed PlayStation’s AI Data Policy Three Months Before Notifying Users",
+      "details": {
+        "slug": "sony-changed-playstations-ai-data-policy-three-months-before-1798678672",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T00:57:51.740809+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_antitrust_market_power",
+      "message": "Published dispatch: Book review: James Grippando’s ‘Shadow Jury’ tackles AI, privacy issues, Venezuelan politics",
+      "details": {
+        "slug": "book-review-james-grippandos-shadow-jury-tackles-ai-privacy--1798678671",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-30T23:50:38.546923+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1905,36 +1935,6 @@
       "message": "Published dispatch: Senate passes sweeping AI chip export controls targeting China",
       "details": {
         "slug": "senate-passes-sweeping-ai-chip-export-controls-targeting-chi-1798195964",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T10:52:43.374261+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Marc Elias built AI election database before 2026 midterms",
-      "details": {
-        "slug": "marc-elias-built-ai-election-database-before-2026-midterms-1798195963",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T10:52:41.684983+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: New California law requires transparency when AI replaces workers",
-      "details": {
-        "slug": "new-california-law-requires-transparency-when-ai-replaces-wo-1798195961",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T10:52:40.033660+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Sam Altman calls for creation of new federal agency for artificial intelligence",
-      "details": {
-        "slug": "sam-altman-calls-for-creation-of-new-federal-agency-for-arti-1798195960",
         "model": "Deterministic Multi-Source Engine"
       }
     }
