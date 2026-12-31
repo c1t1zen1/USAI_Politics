@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-31T22:35:15.224988+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_authoritarian_ai_surveillance",
+      "message": "Published dispatch: The world awaits 2027 amid wars, political changes and artificial intelligence threats",
+      "details": {
+        "slug": "the-world-awaits-2027-amid-wars-political-changes-and-artifi-1798756515",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T22:35:14.191694+00:00",
+      "status": "SUCCESS",
+      "topic_id": "white_house_exec_orders",
+      "message": "Published dispatch: Pentagon Demotes AI Office in Leadership Restructuring",
+      "details": {
+        "slug": "pentagon-demotes-ai-office-in-leadership-restructuring-1798756514",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T22:35:13.668029+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_elections_ai_democracy",
+      "message": "Published dispatch: Governor Spanberger declares state of emergency as cyber threats and AI-powered attacks escalate",
+      "details": {
+        "slug": "governor-spanberger-declares-state-of-emergency-as-cyber-thr-1798756513",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-31T17:24:25.352300+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1914,33 +1944,6 @@
       "message": "Published dispatch: New Illinois laws 2027: AI accountability, junk fee bans, price-gouging protection and more laws ...",
       "details": {
         "slug": "new-illinois-laws-2027-ai-accountability-junk-fee-bans-price-1798253475",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T02:51:15.065059+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "federal_procurement_gov",
-      "message": "Sources not AI-politics related",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-26T02:51:14.598930+00:00",
-      "status": "SUCCESS",
-      "topic_id": "global_nato_defense_ai_doctrine",
-      "message": "Published dispatch: Texas Sen. Angela Paxton wants ban on AI marriage as OpenAI bots stage wedding",
-      "details": {
-        "slug": "texas-sen-angela-paxton-wants-ban-on-ai-marriage-as-openai-b-1798253474",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T01:25:23.469107+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Voters outline their hopes and fears about AI in new focus groups",
-      "details": {
-        "slug": "voters-outline-their-hopes-and-fears-about-ai-in-new-focus-g-1798248323",
         "model": "Deterministic Multi-Source Engine"
       }
     }
