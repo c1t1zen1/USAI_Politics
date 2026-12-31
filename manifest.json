@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-30T23:50:38.533127+00:00",
+  "generated_at": "2026-12-31T00:57:53.007375+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1123,
+    "verified_sources_count": 1121,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,122 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-78673",
+      "slug": "new-york-utility-wants-data-centers-to-pay-for-quitting-earl-1798678673",
+      "title": "New York utility wants data centers to pay for quitting early",
+      "summary": "New York utility wants data centers to pay for quitting early BizPac Review. Additional coverage confirmed by Newsweek.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_energy_grid_politics",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "New York utility wants data centers to pay for quitting early",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbm1HU3dWR2U1RVJZSlk4SnF1Tzdadk5OYy1TaUpTSHQ5MTV6bjA0LUw0WkF1MkQ4VE01QlduU1FFQXJIUTJNbVNLQlo5OGY3VUhlVXdSajZ2UVpMM01ZYy1tNlJmTHVLYlMtaW5rMXpQdWhRM09xSVRwVERaS3R4ZEQwdUFzT3VhcFRwTWM1YXJmaFVOS29BSlFUeExwMXNJa3JKMm1JTXBTOVpIZnhZ?oc=5",
+          "publisher": "BizPac Review"
+        },
+        {
+          "title": "America’s 2027 Data Center Boom—Map Shows Major Projects Starting Across US",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTUNYQmsxN1A2b3ZBY2pEbEx4cEt2MGFlUEkxakJ6NzRLZDRaNTJxVG5RVGVILWNmRjhscDFUZG9VMmJTWnlJSXdQS2JmVXA3T3hhRFYxRG41a1E2WThLZU0yUS1zc1g0by1KRU5vYlhQNmQ1dkdEcmUtUHlMOEtiNDJ4WV84d3Bza1ByUnVOMklKN2lhRDI1TnlFYk1Sb3gxbm1EcHhUdm1DRWdG?oc=5",
+          "publisher": "Newsweek"
+        },
+        {
+          "title": "OPINION: The new year could be bright for renewable energy in Ohio",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUzdhTHkzODJXR0tRMUh4cTNRbWFUbzR5MlFJNTY3MExwZFc4U3BMalY5VGJVZTJwRllKT2cwcmdxVGp1aFJ3eWxnVTlwLTN5cmRVVFpjdVJkUUNya0FWc0ZlcTQtWUZzd3N2TnRrb3AwbnVCWlVBZmtKWlNyejNwWGswR2VmMWE4R3Q2SDBqZ0lMNmtxekxtMFhDRFhVYTdBT0JVZG5zZjVYaHpXaWxCcGx2M2VqTDRUVzNlOGMtNWljWUJ6eGhlaHlKNHNJa0dndTFLbkVaeVRlNmhFWFc0MG5JSE5ld0xUdWQyWXZXSHZHWXRDVW1F?oc=5",
+          "publisher": "Springfield News-Sun"
+        },
+        {
+          "title": "The Trump administration has taken 6 actions on the U.S. power grid",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMzQzdXZJWEpGZmxzN0RRcWpEa0Znczd2WnhqQjBNOHd1ZjBTOV9fNG5RUzlOeFZRYmV0S1oxSDBUZl9EeURyWlVFR2pHMVk2RktERTdQcnhHRkJhSk5IUUhOaXQ2Zlc4MVhHSVJwN3FpWWlKS1FHVDktNGFLNmVMYg?oc=5",
+          "publisher": "qz.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Energy Demand & Natio"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-31T00:57:53.007079+00:00"
+    },
+    {
+      "id": "disp-2026-12-78672",
+      "slug": "sony-changed-playstations-ai-data-policy-three-months-before-1798678672",
+      "title": "Sony Changed PlayStation’s AI Data Policy Three Months Before Notifying Users",
+      "summary": "Sony Changed PlayStation’s AI Data Policy Three Months Before Notifying Users Law Commentary. Additional coverage confirmed by IPWatchdog.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_copyright_culture",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Sony Changed PlayStation’s AI Data Policy Three Months Before Notifying Users",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObzhXT2ZPSDRRZmlCN25uNVZpbXM2MjBYM2NPRmlLR2xYNno3Sm9xQy16MzcxN29EdUZOY2N6MlhYdlZOa2ZKRkNLTG1ZVUV1OXByVkczSllRX2hjbVJpTDBHaTRoR2J3WE42RkEzS19LeURmaWdKdVlGWmlHSzNtSHdZbUVkZjBtNzQ2NlZuRE4?oc=5",
+          "publisher": "Law Commentary"
+        },
+        {
+          "title": "What the Copyright Office’s 2026 Agenda Means for Rights Owners in the New Year",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONEc2QXVscU02aGRXRlVKcDZTTGw5cE1VVlRlUVJub2M1RWFRRk1pUUlRWFJQV1FmdGJYZTJhWHBoQjhsTnM1dDNVcEQ3eVVRS2FRYk1iUWlTbkFrcTlsWGNNVkNhR21BcllxY2dmd0JCcWVyOUlqQUQ4ZEcxTFhpZXZCZld6VGFoYkFWWFk0UXNCVjFCUTRDT3FYMHBiaFpvaFVyUTFxcWZ5aXFqVUZ1cEgwRQ?oc=5",
+          "publisher": "IPWatchdog"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Copyright, Music & Cu"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-31T00:57:52.352859+00:00"
+    },
+    {
+      "id": "disp-2026-12-78671",
+      "slug": "book-review-james-grippandos-shadow-jury-tackles-ai-privacy--1798678671",
+      "title": "Book review: James Grippando’s ‘Shadow Jury’ tackles AI, privacy issues, Venezuelan politics",
+      "summary": "Book review: James Grippando’s ‘Shadow Jury’ tackles AI, privacy issues, Venezuelan politics Sun Sentinel. Additional coverage confirmed by Fox Business.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_antitrust_market_power",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Book review: James Grippando’s ‘Shadow Jury’ tackles AI, privacy issues, Venezuelan politics",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcXMyN1E1bEVFSklhTHdZWVkxVWZOdFJZemUtNFo4bEJ5d2h1OVIxUkJWTndnRVdDbzc4OFYzU0p0SF9fX1F3U1kxZGhfdTVtWHh0RExiQ2xLU3pKWVFHdTlXT0IySnFva0JHM0liNG91V0hCVlN6THdJRjlDMEFBX1FSSnh1dnJJYlpDeGZxaW0yZWRXbUFONTVMM3lzVFdFRFZuUi14aE9rVnNEUUxHUk9pdjR0SDM3cDYtZGthVVlvcE5iTmc?oc=5",
+          "publisher": "Sun Sentinel"
+        },
+        {
+          "title": "AI regulation push by Bernie Sanders is a government power grab, Kevin Roberts warns",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xZWU3bmYwb2U3ajZndkRCcE54MzlLZ0FJM01yd2VDcUtkQUtqNGFiZDN6ZkhUbURWTmVCd3FLdVMzQ3RIM2JTbjI2bHVtM3pxd3Jxb2hCVE1lVGM?oc=5",
+          "publisher": "Fox Business"
+        },
+        {
+          "title": "South Carolina bill proposes artificial intelligence restrictions on medical coverage claims",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWC1vVHZ6cGxyc28tNkUzc2xoYVdzQTg2WGoyanNEQjdSNXIzRlF6b19Eck1yMnItQTFKcU9NSnNqMndyNGpLZVpnbWdreWxvTEdGOXRsREpuelZaYXBYRjVRcG9mLTNwbmMxWmdvbktwUFNOcWs2WFR6NV91Vm14YXIwM1N0QkV0M3hFWnlGZHk1MnNiZjdVWEh3LU1Ld1I3?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Federal judge upholds Vermont’s AI political media regulation law",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbVF5RGFLN19rTmNuOFp1WmlGTXVDcjE0VzY0YmNsTGFaZVBUYjg0Y1FqTnp6UVVadk1EWkF0bzFWVno0R2JJdG5TWXJrV2FGb0x4MnoyNkgwSWxQSXA1amlRV3djWGhnakRZY1A4UW5JM29GcFZuWDNUOC1VVjhSQi1Xa0JHSmVpdGM5dzJBMXdTWS16YlE2VndrTTYwZw?oc=5",
+          "publisher": "VTDigger"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Antitrust & Market Po"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-31T00:57:51.725432+00:00"
+    },
     {
       "id": "disp-2026-12-74638",
       "slug": "the-metabolic-rift-of-ai-capital-and-the-chinese-alternative-1798674638",
@@ -12151,132 +12267,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-20T12:41:40.987459+00:00"
-    },
-    {
-      "id": "disp-2026-12-70499",
-      "slug": "brazils-congress-approves-a-22-member-committee-for-ai-and-d-1797770499",
-      "title": "Brazil's Congress approves a 22-member committee for AI and data protection",
-      "summary": "Brazil's Congress approves a 22-member committee for AI and data protection PPC Land. Additional coverage confirmed by NY Carib News.",
-      "implications": "Directly impacts Delaware regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "DE",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Brazil's Congress approves a 22-member committee for AI and data protection",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkE5Z19Uc3BDR1FENUkyVVVSNHMxZkIxZmxZZkR1eVVaX2FSRjZTd0E5aFhWRGNJQ3RlbHlkY2VFamJJTVg5Y1BaVF81bldNOWUwZzhQdEM2TXJjNVBOTnRkU1ZxV3lIanduV0N0bkplWUpSUFhWVS05OWRoYlluY081Z3duWU1DTC1sYjFiOUZ2OURqVUsw?oc=5",
-          "publisher": "PPC Land"
-        },
-        {
-          "title": "AI Bill of Rights Released by House Democratic Commission and the Innovation Economy",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZjBoSS1fMDFYeHAzQjQ1TU5lal9Ic3JNRjUxWEJ1MzNocDVFWUxIdkhwd3hINVhHSGZXdjhURnlMMWh2RFhBWWFsczA2ZWh2MVpIdHdNTTRSVWhTX3MwbkJ4RjdKM0ZvMl9VNUs3VjlONEx4MGR3UnFsdE9FNTRLa2dHR1BmajM1TVhLU2UtSEFqemlJZkhZdmFYWkJTazg1R3VXQ0JUVjNJb2d4S3c?oc=5",
-          "publisher": "NY Carib News"
-        },
-        {
-          "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IalJ2RmNXeFdyR3JKRzJHZmxRSk80YVJCVi1DWnJ1allJZXpBam9sd2c3WWVBQzVWOFQtaHRmQmxmdHlhcDJRUUNROW9yUFkwVWpWbFdzVnRGQTZaWGo3YnNJOHVuNUhoN05PeU5WNklhZGtnbW51MzJB0gF_QVVfeXFMT1lpV1FxaVdZQ0MwWW5pUUhMcllxOEgyOXp5THV2emwyaGR4T0drRnYwQTcwYjFDSENSSkJ2WWhoVFFjOGpXbVBjdmxGNjktX0FFWTMwZ2pEd2ROSTNwdU9jamY5NV9iT0JBSjlMQ0FCYXVrbndrb2xuRVNOOUd5Yw?oc=5",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "Upcoming AI Legislative Framework In Delaware",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdjlSS1JXUEEwLWhQdjJmbHFtVVYwbjFSeVEycG92UjhQUXl6YkNJNXBtYmV6TktsaWZvM3ZNZXRvS2NwRlRIU3dpRmktZ2lrV0lKZ3lZU0YzVFNQd3k3Q2VTdjlmQWVRaGJhSHVLNGJ5MDRqUEFXZU5HWEdMQlBBdmhzbw?oc=5",
-          "publisher": "townsquaredelaware.com"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Delaware",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-20T12:41:39.301655+00:00"
-    },
-    {
-      "id": "disp-2026-12-70497",
-      "slug": "iowas-sunshine-board-reaches-for-its-window-shades-iowa-publ-1797770497",
-      "title": "Iowa's Sunshine Board Reaches for Its Window Shades: Iowa Public Information Board's Staff Enacte...",
-      "summary": "Iowa's Sunshine Board Reaches for Its Window Shades: Iowa Public Information Board's Staff Enacted an Undisclosed Policy to Replace Public Employee's Full Names with Initials, Due to AI Searches … a Year Ago River Cities' Reader. Additional coverage confirmed by Florida Politics.",
-      "implications": "Directly impacts Iowa regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "IA",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Iowa's Sunshine Board Reaches for Its Window Shades: Iowa Public Information Board's Staff Enacted an Undisclosed Policy to Replace Public Employee's Full Names with Initials, Due to AI Searches … a Year Ago",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb1BOV0FhSEQ5WTVWT2FUd1FWMFdvbHZvRkNhSEdBOFUzb1ZmTkp6UG1ZWlg2ZVR3MVNOV3hwRDUzTEV4Z1lGc0ZOdGdmeDBQMUZCUERxWGx1R2hSeTEtRDdSeGFZNGJReDdFZjdMU0ZVNEwzQjFfLTFMS0N1ZzJIR2NpNHZLeS1oU3V4RDVSVQ?oc=5",
-          "publisher": "River Cities' Reader"
-        },
-        {
-          "title": "Delegation for 12.18.26: Water works — Scott — sextortion — Star power — robocalls",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONU8xcXpVNmg1amNyakgyOHZHc1BxSWVOWnhjbG1XSktoNjIxM3FRV2tLbHNQSG13YWRvT0FTc2l3TUN6dl8wTk1Uay1kUTU5cG9Yay1oTl9ZSHFVVzM4dUdvQlNDcVljUTR1TEd2dVZMRk5PbmU3NWVqZjgzT3A5X1N5bHRLaEFVeERZVmg4V3FHQVhiOUIwb3BmRmk4WHBNa205YlNqd0VGSXMyQ3VDd29XMzBQcEt3aUE?oc=5",
-          "publisher": "Florida Politics"
-        },
-        {
-          "title": "CBIA Adds Technology Policy Advocate",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjljSl9hR1VQQkpfVTBkbnhQUVBPbFdYU0U4bWNaSkNWRzdmaUhEa19HRk13TjMybjdzcU5paU0tbTdUVXJ0ajB0S2xjNjV3VGp1cDA1ODZaNzdZTjFOZmgyYzBhWXJJOE1ZaTZrYXFTTlRIYVRkOXc2c1pLMVFWYQ?oc=5",
-          "publisher": "CBIA"
-        },
-        {
-          "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdlpob2xYT1V4dE5DWjN6Y21SaktrdHZzZDdBMFIxUEZ4Wm96U2UxUkV5WlZLR1NUX1daMHM3QTJUTEpDSlRsN1dCajI0cGRfeFZ0SG5nWkx2bUZKZ1hZSjk4cTFUOWhVN2pEWXg5Wm1GU2lybnJqQXh0WHhfRndPdWdOOTBJOTZic05pYklWR2NlUElSclYwaUhYZDllS2pRM2ZOYjdhdlVQTnV5RzE0bXFTaFZSLW9lQnI3aTNuc0xaYTJYMWRjeDRrTGE4Zw?oc=5",
-          "publisher": "Iowa Public Radio"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Iowa",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-20T12:41:37.546828+00:00"
-    },
-    {
-      "id": "disp-2026-12-63308",
-      "slug": "artificial-intelligence-and-the-climate-challenge-1797763308",
-      "title": "Artificial intelligence and the climate challenge",
-      "summary": "Artificial intelligence and the climate challenge Jamaica Gleaner. Additional coverage confirmed by ABC News - Breaking News, Latest News and Videos.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "fec_political_ads",
-      "category": "campaigns",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Artificial intelligence and the climate challenge",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWUVjRGxGTVBtcW90NWQxWS1RT0dWdzhfM1JQSFJBeFNBMXhtVWt3OHBydWlkM2dGT0Y4T3F5WU9iRHhBM0RyVF9SUVJfSlBtWFFiU3lDU0x5S1IyaDZEZngtWlhrRko5RnRtZmN5aHlTSjBHY1NFc3hqbS1jNWxNTmNVWmF1bzN2YWl0dlRNVVFMUXhDQjc1RjVZNA?oc=5",
-          "publisher": "Jamaica Gleaner"
-        },
-        {
-          "title": "President Donald Trump announces creation of 'Super Intelligence Force' AI task force - ABC News",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3dJODJ0VnUzb3h1TEFnMjNya292VzlNODgyUzZHYkR1eVJ1VE9QdHRmM1A5VGhNcjR4ZUw5bnBCQzdOaXRfd0FEbEYwNVJmU2NlbjRFVnVLZGJQYkpVRUYxSENsT0lKQVhtMUZ1TkVhaWI5MXRSSmFSQTM5dFo4NDdYaFVtb0V2X3QtcmxwaXhTaUtRT2pXUVRaZUI0a0xObnhmdlB5Q0hNTVViMDEzWWJBSEfSAboBQVVfeXFMTWNUMjlJXzBRWF9MbENnMkFVWVV2dS1ld2Y4ZV9hXzRCTFNaM0Zhdk5uZWt3ekMxMDZpTTdMazl6WEF6LW1IYzhDLTU5MkJWX29GRHVqS0xYVlhjTmFrVE9JYmx1OFBrUlBnVW1TS3UtMk1GLU9mY1c1NnlnZHRNLUhNUVdobzNBckRLVTF0ZHlBdk9LVmJXWUY4Y1BaUWpTb3B1OGNQdlRJb2ZhMGlyaXc0YkVGSlduaDN3?oc=5",
-          "publisher": "ABC News - Breaking News, Latest News and Videos"
-        },
-        {
-          "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWtWWXlhRGNLNUkzWDREbnpoYWtnQVZBX3dod1BoZ01ZNExWbVk3RERRU01nMnUtMmNkV2M2NktTcFBKZWF1cFh4OHczZ3YwdkFyY1BrbnIxNmIzMEl5NWs2dkFwWVZkMkNYVTJPeHRBV0lwV0FCY013a2FxSVdSYS10TTg0SU1QWGRKN1pxeTM3dUJJa2wyUzJqbkpjUFZuZkNpVjJFVk12MVVoV3J3aA?oc=5",
-          "publisher": "Bloomberg"
-        },
-        {
-          "title": "Opinion - Will the AI companion era make us better or worse people?",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVG5xM1o5VDc5azdEZDlFdXIzUUU2NWZfVWR5eEhpWXRhMUZiN0sxRklkTlRCaUNDVmFXQmZGLXNtNUM1UURGeFVxRG9VdUE2ZF90OVFBSTA5aW4wOWxSb3NINFZoWmtaaDJUS3RfZm1fUE1rYTA1MXJmM2EyNF9DX3R0b19IQmtUdjVHdGFYbVA?oc=5",
-          "publisher": "Yahoo"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "FEC & Campaign Finance A"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-20T10:41:48.055740+00:00"
     }
   ]
 }

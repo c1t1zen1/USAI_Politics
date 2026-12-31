@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://usaipolitics.com/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -10,6 +10,24 @@
     <loc>https://usaipolitics.com/sponsor.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/new-york-utility-wants-data-centers-to-pay-for-quitting-earl-1798678673.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/sony-changed-playstations-ai-data-policy-three-months-before-1798678672.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://usaipolitics.com/html/book-review-james-grippandos-shadow-jury-tackles-ai-privacy--1798678671.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://usaipolitics.com/html/the-metabolic-rift-of-ai-capital-and-the-chinese-alternative-1798674638.html</loc>
@@ -1789,24 +1807,6 @@
   </url>
   <url>
     <loc>https://usaipolitics.com/html/indiana-lawmakers-know-data-centers-are-unpopular-but-dont-e-1797770500.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://usaipolitics.com/html/brazils-congress-approves-a-22-member-committee-for-ai-and-d-1797770499.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://usaipolitics.com/html/iowas-sunshine-board-reaches-for-its-window-shades-iowa-publ-1797770497.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://usaipolitics.com/html/artificial-intelligence-and-the-climate-challenge-1797763308.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
