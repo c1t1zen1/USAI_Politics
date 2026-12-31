@@ -2,6 +2,84 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-31T06:57:05.191038+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Risks versus benefits: How advanced AI could weaken or strengthen democracy",
+      "details": {
+        "slug": "risks-versus-benefits-how-advanced-ai-could-weaken-or-streng-1798700225",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T06:57:03.585054+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI guardrails and pet-custody disputes top list of new laws taking effect in states",
+      "details": {
+        "slug": "ai-guardrails-and-pet-custody-disputes-top-list-of-new-laws--1798700223",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T06:57:01.957247+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: State GOP board scolds moderate Republicans, seeks control",
+      "details": {
+        "slug": "state-gop-board-scolds-moderate-republicans-seeks-control-1798700221",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T06:57:00.359856+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: MS sources not AI-politics related",
+      "details": {
+        "state": "MS"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T06:56:58.765605+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: An OpenAI model took it upon itself to write poems and plan a wedding. Here’s what to know",
+      "details": {
+        "slug": "an-openai-model-took-it-upon-itself-to-write-poems-and-plan--1798700218",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T06:56:57.117456+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI Backlash Hits Home in Virginia’s ‘Data Center Alley’",
+      "details": {
+        "slug": "ai-backlash-hits-home-in-virginias-data-center-alley-1798700217",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T06:56:54.003679+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Hospitals Using AI to put Profits Over Patient Care",
+      "details": {
+        "slug": "hospitals-using-ai-to-put-profits-over-patient-care-1798700213",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T06:56:47.692126+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: AK sources not AI-politics related",
+      "details": {
+        "state": "AK"
+      }
+    },
+    {
       "timestamp": "2026-12-31T00:57:53.027582+00:00",
       "status": "SUCCESS",
       "topic_id": "ai_energy_grid_politics",
@@ -1857,84 +1935,6 @@
       "message": "Published dispatch: Protect College Sports Act passes in overnight Senate vote, setting up Trump signing",
       "details": {
         "slug": "protect-college-sports-act-passes-in-overnight-senate-vote-s-1798224762",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T18:52:37.675843+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Congress cracks down on chip exports to China in final votes of the year",
-      "details": {
-        "slug": "congress-cracks-down-on-chip-exports-to-china-in-final-votes-1798224757",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T18:52:36.012674+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: A year of deception: The AI fakes that shaped 2026",
-      "details": {
-        "slug": "a-year-of-deception-the-ai-fakes-that-shaped-2026-1798224756",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T18:52:32.810468+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "IN"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T18:52:31.067299+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "DE"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T17:34:54.535089+00:00",
-      "status": "SUCCESS",
-      "topic_id": "court_challenges_precedents",
-      "message": "Published dispatch: Knudsen abandons enforcing Montana Plan",
-      "details": {
-        "slug": "knudsen-abandons-enforcing-montana-plan-1798220094",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T17:34:53.173418+00:00",
-      "status": "SUCCESS",
-      "topic_id": "colorado_ai_act",
-      "message": "Published dispatch: Colorado's New AI Law: What to Do Before January 1, 2027",
-      "details": {
-        "slug": "colorados-new-ai-law-what-to-do-before-january-1-2027-1798220093",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T17:34:52.648392+00:00",
-      "status": "SUCCESS",
-      "topic_id": "florida_ai_legislation",
-      "message": "Published dispatch: Stephanie Ruhle on the impact of AI in 2026",
-      "details": {
-        "slug": "stephanie-ruhle-on-the-impact-of-ai-in-2026-1798220092",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T10:52:44.974962+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Senate passes sweeping AI chip export controls targeting China",
-      "details": {
-        "slug": "senate-passes-sweeping-ai-chip-export-controls-targeting-chi-1798195964",
         "model": "Deterministic Multi-Source Engine"
       }
     }
