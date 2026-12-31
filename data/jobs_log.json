@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-31T07:50:09.731590+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_journalism_media_trust",
+      "message": "Published dispatch: Did Janet Mills issue an executive order barring state employees from using AI? | Fact brief",
+      "details": {
+        "slug": "did-janet-mills-issue-an-executive-order-barring-state-emplo-1798703409",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T07:50:08.543895+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ai_culture_entertainment",
+      "message": "Published dispatch: Algorithmic Domination and the Crisis of Digital Sovereignty: Self-Improving Artificial Intelligence",
+      "details": {
+        "slug": "algorithmic-domination-and-the-crisis-of-digital-sovereignty-1798703408",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T07:50:07.238229+00:00",
+      "status": "SUCCESS",
+      "topic_id": "social_media_algorithm_politics",
+      "message": "Published dispatch: 2027: A Pivotal Year for Global Power Rivalries, Regional Conflicts, and Artificial Intelligence",
+      "details": {
+        "slug": "2027-a-pivotal-year-for-global-power-rivalries-regional-conf-1798703407",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-31T06:57:05.191038+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1905,36 +1935,6 @@
       "message": "Published dispatch: AI companies would be legally responsible for chatbot harm under bill advancing in NJ Assembly",
       "details": {
         "slug": "ai-companies-would-be-legally-responsible-for-chatbot-harm-u-1798224767",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T18:52:45.724887+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: AI firms seek to shape US rules before Democrats take control of Congress",
-      "details": {
-        "slug": "ai-firms-seek-to-shape-us-rules-before-democrats-take-contro-1798224765",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T18:52:44.058890+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Local South Dakota governments debate data centers",
-      "details": {
-        "slug": "local-south-dakota-governments-debate-data-centers-1798224764",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T18:52:42.405438+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Protect College Sports Act passes in overnight Senate vote, setting up Trump signing",
-      "details": {
-        "slug": "protect-college-sports-act-passes-in-overnight-senate-vote-s-1798224762",
         "model": "Deterministic Multi-Source Engine"
       }
     }

@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-31T06:57:05.177112+00:00",
+  "generated_at": "2026-12-31T07:50:09.706166+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1120,
+    "verified_sources_count": 1122,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2026-12-03409",
+      "slug": "did-janet-mills-issue-an-executive-order-barring-state-emplo-1798703409",
+      "title": "Did Janet Mills issue an executive order barring state employees from using AI? | Fact brief",
+      "summary": "Did Janet Mills issue an executive order barring state employees from using AI? | Fact brief The Portland Press Herald. Additional coverage confirmed by Vietnam.vn.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_journalism_media_trust",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Did Janet Mills issue an executive order barring state employees from using AI? | Fact brief",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxU1o4a2JQMTZ0blNMa1BZakJyYlhTNDN2QktNZ044MWVyWG5JYmkyQUlLSVF6UjRNbXVnY3RhT2Y4SnVIbHI3SFZLbUFoSTg?oc=5",
+          "publisher": "The Portland Press Herald"
+        },
+        {
+          "title": "AI aggregates news from newspapers, but who pays reporters to 'find the truth'?",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSXFVeDhtd1hvdmJoQ3k3V1E4UUtfQ0NHQ1hlcmZXTWgxUHZtaUVhVFBvckdSN01ELWpVUTlLb2RjM2g1d0h2MV8zd2RabHdvS0ZpWERzeGo4c211WGk0QjV4ODhBOXNMYXRuTnpXNFBQdkZKMjN1QU54bUZVSGRkbjFhVHRZaDJ3bGY3MUdUQS1yRzNWcnRqRUJHdGZadw?oc=5",
+          "publisher": "Vietnam.vn"
+        },
+        {
+          "title": "Gov. Pritzker: AI is dangerous ‘on the level of nuclear weapons’ - ABC News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS0hwVjR0Nllvb1k1RVpOTGlSS3g3SFNKQkdlb09HdWZYc3JsTl9vMzFsYVoyV2tjSHJUZEcxZ01nR01YQ1daeHJ4Z0E0VmY5VUd3WXVUS1FLSzM2SThpQjZ4dHU5VldxcFYydlBDbTM4bktZbHBUd1VxMmR1SXZVYldxT0cxeUdOd01wQkx2WVRJSEpXRzExTGtLQdIBoAFBVV95cUxNNW52TGRXVjJvX2gyUllyTjA0d2o0WjdYZDlnTnVCeFRZRGxRVTN6ckx5T2dKSG1jdnVBeHk3cVlsN3NSZnhzQkxWbTBWX08wQXZEVmNJXy01aW5QVUZJd1FCU1A0UHlDNG1TeXk1RDJaM1h1cXhHbXAycjd2ckdBcTRJU2xkVlJMT3NXSkJqNjJ3dkRpZ2ZKRm1weXJwM0Nk?oc=5",
+          "publisher": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "Mass media | Newspapers, Television, Radio, Cable, Social Media, & Artificial Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qOVlBS2pCZGhPZmU5eDA5cE1xMDk1aHROWXdOT0F5d2NUTGxNZUY3YTYzY0lqbzJDN24yRDcwRmE3Q0ZuSkprT3ktV0VlU1pZb3lSUWxB?oc=5",
+          "publisher": "Britannica"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI, Journalism & Media T"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-31T07:50:09.705813+00:00"
+    },
+    {
+      "id": "disp-2026-12-03408",
+      "slug": "algorithmic-domination-and-the-crisis-of-digital-sovereignty-1798703408",
+      "title": "Algorithmic Domination and the Crisis of Digital Sovereignty: Self-Improving Artificial Intelligence",
+      "summary": "Algorithmic Domination and the Crisis of Digital Sovereignty: Self-Improving Artificial Intelligence politicstoday.org. Additional coverage confirmed by Atalayar.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "ai_culture_entertainment",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Algorithmic Domination and the Crisis of Digital Sovereignty: Self-Improving Artificial Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUliN25majdYVWFSeHVXMUE1TEtVMGIxcm1jdmhId2hzYmxTUzZaRzU5N0o2b0VsVTFzYW5nVXBiWHpkaUZoNjR6N19rZHdwQTY4a2hrS01zdm9UTERDLXFiT3drbFlGcHczMmxsYmRZdkRYNkNCNDFaRGJRSHcwQ0YxbDEzQUdCeDA2NUhWQVd5ZmM2dzg5VlRKTW9QUk03bV9HN3doXzA5b0ctWVpGZ3NGTWRPQzJ2bEtMdlhPMUpZbXM?oc=5",
+          "publisher": "politicstoday.org"
+        },
+        {
+          "title": "2027: A Pivotal Year for Global Power Rivalries, Regional Conflicts, and Artificial Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORVh1LWZaLXRsXy1aNkhCQ2xKeS1YTGF5SkJ0Nzk4VzFyQVV1bE1VQjBaX3FOVkd4ZzZMQTFLOTNWeGdJaEw0a2RvTmtqUl9SODB4cl9iQ1BpY1ZlTTFRd3RQNjdHMTItS05MbzdyYktUbmJSeVMxSEVYbUd3ZFZNLWo1QndvZ3FjVDFNdzNrRmVIdEtRZE1RcDdfOERGM1dOaEZxNHF0S3U2SmFVZVBvaW8ycmx0WHduSlBGclhqQ2dxVEwtSkhPcGZQd2R6eXFxQ2xINENkTzlVWVZGRzdnZzU2NzdLdG1GVHc?oc=5",
+          "publisher": "Atalayar"
+        },
+        {
+          "title": "Prime Minister Carney Proposes Technology Stability Board For Artificial Intelligence Safety",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQW52VXFvNUpva3pJUWlvMVdnalRIZ2trRnIwcWpOMkxfVEFLeTlKcGJ6TVU4YWktRE8wRWd4YjJyS0R3c2tTeXN0TFpsbmU0T1c5bjNzcWpONUJJWmxiYS1MLUJZYzdhNnJtVEpQNDBqNmdiQWhCc0ZPQnI4czFlX1ZueHY2RWotekUyb1QzRkRHS2NJZFZmRjlBQW9WNnBkOFdxY1VLRElVZkI1WDNLZk1UampFbm1kcG1DcHd4TnI0MXVxcmc?oc=5",
+          "publisher": "The Daily Scrum News"
+        },
+        {
+          "title": "What will 2027 bring? Far more AI crises and far less Farage",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYjkwRDBERnpDVFo0eGV5ZWJNcW4tX1U2UWFMcUhRbklBa0tmVzcyWnRCWnVFNHloMVY2cmcxeTJnRUg2RTV0ZHp1aEwyMmF4YXVSTFE0UUFWLTRBWEVVdHFsTjAxaThNZ2tiem5na3cwcGZILVIwMDl3c3JJZEVkeUlYdmlISkk2Z2JsY2U0Q1B2cTdDaGp2Y3l3LWw1WHpGVk9SbUU0VQ?oc=5",
+          "publisher": "The Observer"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "AI Culture"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-31T07:50:08.517255+00:00"
+    },
+    {
+      "id": "disp-2026-12-03407",
+      "slug": "2027-a-pivotal-year-for-global-power-rivalries-regional-conf-1798703407",
+      "title": "2027: A Pivotal Year for Global Power Rivalries, Regional Conflicts, and Artificial Intelligence",
+      "summary": "2027: A Pivotal Year for Global Power Rivalries, Regional Conflicts, and Artificial Intelligence Atalayar. Additional coverage confirmed by politicstoday.org.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "social_media_algorithm_politics",
+      "category": "federal",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "2027: A Pivotal Year for Global Power Rivalries, Regional Conflicts, and Artificial Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORVh1LWZaLXRsXy1aNkhCQ2xKeS1YTGF5SkJ0Nzk4VzFyQVV1bE1VQjBaX3FOVkd4ZzZMQTFLOTNWeGdJaEw0a2RvTmtqUl9SODB4cl9iQ1BpY1ZlTTFRd3RQNjdHMTItS05MbzdyYktUbmJSeVMxSEVYbUd3ZFZNLWo1QndvZ3FjVDFNdzNrRmVIdEtRZE1RcDdfOERGM1dOaEZxNHF0S3U2SmFVZVBvaW8ycmx0WHduSlBGclhqQ2dxVEwtSkhPcGZQd2R6eXFxQ2xINENkTzlVWVZGRzdnZzU2NzdLdG1GVHc?oc=5",
+          "publisher": "Atalayar"
+        },
+        {
+          "title": "Algorithmic Domination and the Crisis of Digital Sovereignty: Self-Improving Artificial Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUliN25majdYVWFSeHVXMUE1TEtVMGIxcm1jdmhId2hzYmxTUzZaRzU5N0o2b0VsVTFzYW5nVXBiWHpkaUZoNjR6N19rZHdwQTY4a2hrS01zdm9UTERDLXFiT3drbFlGcHczMmxsYmRZdkRYNkNCNDFaRGJRSHcwQ0YxbDEzQUdCeDA2NUhWQVd5ZmM2dzg5VlRKTW9QUk03bV9HN3doXzA5b0ctWVpGZ3NGTWRPQzJ2bEtMdlhPMUpZbXM?oc=5",
+          "publisher": "politicstoday.org"
+        },
+        {
+          "title": "Prime Minister Carney Proposes Technology Stability Board For Artificial Intelligence Safety",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQW52VXFvNUpva3pJUWlvMVdnalRIZ2trRnIwcWpOMkxfVEFLeTlKcGJ6TVU4YWktRE8wRWd4YjJyS0R3c2tTeXN0TFpsbmU0T1c5bjNzcWpONUJJWmxiYS1MLUJZYzdhNnJtVEpQNDBqNmdiQWhCc0ZPQnI4czFlX1ZueHY2RWotekUyb1QzRkRHS2NJZFZmRjlBQW9WNnBkOFdxY1VLRElVZkI1WDNLZk1UampFbm1kcG1DcHd4TnI0MXVxcmc?oc=5",
+          "publisher": "The Daily Scrum News"
+        },
+        {
+          "title": "What will 2027 bring? Far more AI crises and far less Farage",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYjkwRDBERnpDVFo0eGV5ZWJNcW4tX1U2UWFMcUhRbklBa0tmVzcyWnRCWnVFNHloMVY2cmcxeTJnRUg2RTV0ZHp1aEwyMmF4YXVSTFE0UUFWLTRBWEVVdHFsTjAxaThNZ2tiem5na3cwcGZILVIwMDl3c3JJZEVkeUlYdmlISkk2Z2JsY2U0Q1B2cTdDaGp2Y3l3LWw1WHpGVk9SbUU0VQ?oc=5",
+          "publisher": "The Observer"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Algorithmic Feeds & Sect"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2026-12-31T07:50:07.079687+00:00"
+    },
     {
       "id": "disp-2026-12-00225",
       "slug": "risks-versus-benefits-how-advanced-ai-could-weaken-or-streng-1798700225",
@@ -12146,122 +12272,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-20T19:25:40.799339+00:00"
-    },
-    {
-      "id": "disp-2026-12-94736",
-      "slug": "senate-passes-sweeping-ai-chip-export-controls-house-vote-ne-1797794736",
-      "title": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
-      "summary": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next Newsweek. Additional coverage confirmed by qz.com.",
-      "implications": "Directly impacts Washington regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "WA",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUZHVk5nUktVUWZ0QWpyWV82cFphUEJZbldKM3lXUTVjakl4RFJKSnhiRHBVaHRvZ1llQVhZTzVPelhGWTlPSGRqbkdGTXdFRjdvdFJ3ZU92NHlFcWNETy1pcnZvd05LSGh3NVc0azUwSFB6QkxDVnpKek5QVTI0dEhGZlRJbjRz?oc=5",
-          "publisher": "Newsweek"
-        },
-        {
-          "title": "OpenAI's Sam Altman has pushed Washington for AI rules since 2023",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZG5vcnRVSmM3T2Q5VFhDU2xxRkZOM1JpYm5CemhJN0lhUlBOa29mNEVwYjl6WkZaLVNBXzdHRlB6S0t4Xy1LelJWNmwzaVIzVlVOd3FwVjB5b2lUV1ZZeUJDWV9nQk02MGhmaG5KcWZuaElnUjJLTkNka0FXSlliRTNxeXdvdw?oc=5",
-          "publisher": "qz.com"
-        },
-        {
-          "title": "Cassidy, Shaheen issue final warning to Trump on AI: Confront China from position of strength",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNWpUUEpISVJHdDZVdi1PMGs4UTRvcjJUUzZOMV8wS3VmdWlGc3ZPN1BNVW4xcjhtdGlqNDItRE9oQUU3WnVnYTZxSVBrelpoWHloVXRzN3JVSXc4ZkFOcGU1QTFsTDM5VFFiV1RyZ25CcHdqU21sUlZ1RzVJdTB0M2w4dGNBWU1rVjFvOXk5TVdaZ9IBlwFBVV95cUxPWUctQ2FKZUVtQmF3T2dZWkx5bEVELTNpUUZzZlZXbmxTYU1WQlpVWmRaMGNyWXJJMnh2REpER1Q4MDNJX3hsRU9OR1hyMWNTcXFGb3RySFY1UVhLUmxoTDA3dE1JMEV2bzVKdDVDYUpvdHd0NE9LMXJmRVV1dW9yQ0J3aUpwT3JpS3JaalpwUXl5ZkdBYk5j?oc=5",
-          "publisher": "The Hill"
-        },
-        {
-          "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ21lOUNlclhqdUJubUF2UUxHWkxNbmFhdHFPTXlDQXFWQ29ieFBFLXlzSHRHNEc2QVdYU0F6bTJoR01RZnd2VW10ZXB6dzBNX3FBWXVucHZlUXFFdlRXbktUOEpnVnVISWRYckRLT1cyMDg3eV9FWkFyb1g3ck5ZaDA2V18xZw?oc=5",
-          "publisher": "Boston Herald"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Washington",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-20T19:25:36.140616+00:00"
-    },
-    {
-      "id": "disp-2026-12-82515",
-      "slug": "congress-is-poised-to-take-the-lead-on-ai-regulation-in-2027-1797782515",
-      "title": "Congress Is Poised to Take the Lead on AI Regulation in 2027",
-      "summary": "Congress Is Poised to Take the Lead on AI Regulation in 2027 Bloomberg. Additional coverage confirmed by StateScoop.",
-      "implications": "Directly impacts Michigan regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "MI",
-      "topic_family": "state_policy_mi",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Congress Is Poised to Take the Lead on AI Regulation in 2027",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGlQVlVPa2JEd0RpeFMyOHREYWJRWGlhZGZTWU1iQ21fY2NLWkdwWHZOOFNNQ0xBTWNGcklaaWRMTzczaTdvSWNiY0tVcDZNY3M1TXhzSFlRMlNTVnM5RU1LUGp6RTU3bVQzanZZWDRtZElnM0NTcG9lcEFzRTZ5ZVF2U0NlaDJtQW9zZDVFMFlmaGFHTVZrYWFFTkE5T1dacFBEMVpOQnVkOGZkUFJXblU2QV8?oc=5",
-          "publisher": "Bloomberg"
-        },
-        {
-          "title": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVXNKNy1RRWtReldZczdXRHJUZkxSU2dCdmwyN3dtSWtkOEhFWXBaRlhWa1VMN3kwa2pzdkQwc3VuSk4zNTdTTlFWUERQTUlhUU9hcHYtcnREWS03YmUzMzBFQmNNY1E3Z28zT3VoSlVMOWNvM3E2eVlsSGttZThDU0tSN1RJaGZ5QnlETFVGM1FFd3JfeEZIcFYwdGFjb21ZMkhmUjQtaGEzWDRGT1QwdjJTYjloTnJCbU9fVg?oc=5",
-          "publisher": "StateScoop"
-        },
-        {
-          "title": "Western Lawmakers to Advance Data Center Regs",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaThoVTlZMDFJdFZyMnVCUENoS0luSjNsVnh3Y20yb0NGSFNWMmhUS1JhWWxXbmRLakVMZ180TVFFZDcxTTlXNUhBQ0Ffa0pfUGppNkE1YnoyUGFXM2kxaFprcGhocGVFV0tlazVZMURGLWlHUmRmTF9vSFp5Q0NIUVdxeVpaTVE?oc=5",
-          "publisher": "RTO Insider"
-        },
-        {
-          "title": "AG Dana Nessel says lawmakers should enact data center moratorium",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRFBfUVgzZ3V6TDlwdk1WaTZrc2k1YW5Ec0tnTlNfbmY0bHFwTEdrNnRJQTNLbDJiVlJyQk8tdVB1UVdUTnctY2w0WHV4SEUwX19CLTZDQnFfOHJhTDBaTE9mLWtnWnRSakx0dzZvVDh6aFZBWERVVnJKLXpKVVJQYkUyLTlTOC11U1ZSY2xzMEhxYy1vb3RETDZ3VHd2c2ZOOUYzVXRqcGdiTFZMbkZVNDR5TkhzY00wVlJBcmJORU5LUFpLekVPSUw4VjE?oc=5",
-          "publisher": "The Detroit News"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Michigan",
-        "State Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-20T16:01:55.617474+00:00"
-    },
-    {
-      "id": "disp-2026-12-82515",
-      "slug": "data-center-moratoriums-2026-which-states-are-restricting-da-1797782515",
-      "title": "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers?",
-      "summary": "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers? Electric Choice. Additional coverage confirmed by Americans for Prosperity.",
-      "implications": "Directly impacts Virginia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "VA",
-      "topic_family": "data_center_energy_politics",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers?",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50QXY4N21nUVZ3TEZKY0tSNVhvOGpGNkpyelNfNnl1S0pFNEVkNTVxTlpJMzZNYUp6REwzalNmOFo1RzQ5THVVRVJ4dDBaSVU3Znd2ejhsd2lnOGQwVWF0UlVmaXExdw?oc=5",
-          "publisher": "Electric Choice"
-        },
-        {
-          "title": "AI, Energy and Emerging Tech State Policy Playbook",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdjNwLW1sYzdPUWRNZlVNck5OU2JpUU5PLWdnbEJXTTdvTjF2U2ZOY0pldUVJV2JDZ3gyR0hzSVpkYXc4ZHNxeTBLN2ktajhMMFhsS3pfZm1hV3dmclNQMXFTTERpQjVGbGhZTW93NktZakhsX2dHbm5IaDRnbXBaOXV4ZzdHdlUxMmhIa0RJSi1tR3BLeXRORmZIR05GNkxS?oc=5",
-          "publisher": "Americans for Prosperity"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Virginia",
-        "Data Center Politics & G"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-20T16:01:55.040341+00:00"
     }
   ]
 }
