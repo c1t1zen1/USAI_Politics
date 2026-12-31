@@ -2,6 +2,84 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-31T23:46:13.056865+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI-assisted hacks make cybersecurity more challenging",
+      "details": {
+        "slug": "ai-assisted-hacks-make-cybersecurity-more-challenging-1798760773",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T23:46:06.859224+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: School funding, cellphone bans and AI: What CT lawmakers could take up in 2027",
+      "details": {
+        "slug": "school-funding-cellphone-bans-and-ai-what-ct-lawmakers-could-1798760766",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T23:46:05.188185+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Lead story already in manifest",
+      "details": {
+        "state": "OK"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T23:46:00.321942+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: The 7 moments that defined Arizona politics in 2026",
+      "details": {
+        "slug": "the-7-moments-that-defined-arizona-politics-in-2026-1798760760",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T23:45:58.524597+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: After Amendment 3, boosters sell data centers as a silver bullet for cash-strapped communities",
+      "details": {
+        "slug": "after-amendment-3-boosters-sell-data-centers-as-a-silver-bul-1798760758",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T23:45:56.820064+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: FIFTY REFEREES, ONE GAME – Data Privacy and Artificial Intelligence Law in the United States and ...",
+      "details": {
+        "slug": "fifty-referees-one-game-data-privacy-and-artificial-intellig-1798760756",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T23:45:54.786665+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Find out what issues will likely dominate North Carolina’s health care landscape in 2027",
+      "details": {
+        "slug": "find-out-what-issues-will-likely-dominate-north-carolinas-he-1798760754",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T23:45:53.025509+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: AK sources not AI-politics related",
+      "details": {
+        "state": "AK"
+      }
+    },
+    {
       "timestamp": "2026-12-31T22:35:15.224988+00:00",
       "status": "SUCCESS",
       "topic_id": "global_authoritarian_ai_surveillance",
@@ -1868,82 +1946,6 @@
       "message": "Published dispatch: Abbott departs as W.Va. chief information officer as state grapples with A.I., cyber-attacks",
       "details": {
         "slug": "abbott-departs-as-wva-chief-information-officer-as-state-gra-1798280609",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T10:23:27.865148+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: RI sources not AI-politics related",
-      "details": {
-        "state": "RI"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T10:23:26.223393+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "OK"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T10:23:24.669308+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "IN"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T10:23:23.021443+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "DE"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T09:40:02.632122+00:00",
-      "status": "SUCCESS",
-      "topic_id": "utah_ai_policy",
-      "message": "Published dispatch: Parents would never say this to kids. AI chatbots did",
-      "details": {
-        "slug": "parents-would-never-say-this-to-kids-ai-chatbots-did-1798278002",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T09:40:02.012867+00:00",
-      "status": "SUCCESS",
-      "topic_id": "maryland_ai_politics",
-      "message": "Published dispatch: Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities",
-      "details": {
-        "slug": "wyoming-links-weekend-cyberattack-to-ai-assisted-exploitatio-1798278001",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T09:40:00.958730+00:00",
-      "status": "SUCCESS",
-      "topic_id": "washington_ai_politics",
-      "message": "Published dispatch: Altman calls for federal AI regulator that could cap model intelligence",
-      "details": {
-        "slug": "altman-calls-for-federal-ai-regulator-that-could-cap-model-i-1798278000",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T02:51:15.636400+00:00",
-      "status": "SUCCESS",
-      "topic_id": "illinois_ai_politics",
-      "message": "Published dispatch: New Illinois laws 2027: AI accountability, junk fee bans, price-gouging protection and more laws ...",
-      "details": {
-        "slug": "new-illinois-laws-2027-ai-accountability-junk-fee-bans-price-1798253475",
         "model": "Deterministic Multi-Source Engine"
       }
     }
