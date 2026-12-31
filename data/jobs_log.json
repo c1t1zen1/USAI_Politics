@@ -2,6 +2,85 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2026-12-31T17:24:25.352300+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: OPINION: Nevada made AI rules for schools in 2025. We already need to update them.",
+      "details": {
+        "slug": "opinion-nevada-made-ai-rules-for-schools-in-2025-we-already--1798737865",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T17:24:23.701663+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: State attorneys general target AI, affordability and voter issues",
+      "details": {
+        "slug": "state-attorneys-general-target-ai-affordability-and-voter-is-1798737863",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T17:24:21.986394+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Google says AI code for models was stolen by hacker on Christmas Day",
+      "details": {
+        "slug": "google-says-ai-code-for-models-was-stolen-by-hacker-on-chris-1798737861",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T17:24:15.988781+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: What's changing in Oregon on Jan. 1? These 10 new laws might surprise you",
+      "details": {
+        "slug": "whats-changing-in-oregon-on-jan-1-these-10-new-laws-might-su-1798737855",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T17:24:14.401054+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: States expand AI chatbot regulations heading into 2027",
+      "details": {
+        "slug": "states-expand-ai-chatbot-regulations-heading-into-2027-1798737854",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T17:24:12.725864+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Arizona HB 2021 Would Protect AI-Assisted Speech",
+      "details": {
+        "slug": "arizona-hb-2021-would-protect-ai-assisted-speech-1798737852",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T17:24:11.130976+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: AI regulation will weigh more in 2028 after GOP midterm losses, report predicts",
+      "details": {
+        "slug": "ai-regulation-will-weigh-more-in-2028-after-gop-midterm-loss-1798737851",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T17:24:09.518905+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: AK sources not AI-politics related",
+      "details": {
+        "state": "AK"
+      }
+    },
+    {
       "timestamp": "2026-12-31T16:13:11.910718+00:00",
       "status": "SUCCESS",
       "topic_id": "global_un_oecd_governance",
@@ -1862,82 +1941,6 @@
       "message": "Published dispatch: Voters outline their hopes and fears about AI in new focus groups",
       "details": {
         "slug": "voters-outline-their-hopes-and-fears-about-ai-in-new-focus-g-1798248323",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T01:25:21.858599+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: AI strategist steps into Nebraska lawmaker role as cyberthreats step up",
-      "details": {
-        "slug": "ai-strategist-steps-into-nebraska-lawmaker-role-as-cyberthre-1798248321",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T01:25:20.238724+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: RI sources not AI-politics related",
-      "details": {
-        "state": "RI"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T01:25:18.652089+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: US Senate passes export-control bill amid Nvidia concerns",
-      "details": {
-        "slug": "us-senate-passes-export-control-bill-amid-nvidia-concerns-1798248318",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T01:25:17.007092+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "OK"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T01:25:15.377978+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Hochul Endorses Ocasio-Cortez for New York Senate Seat",
-      "details": {
-        "slug": "hochul-endorses-ocasio-cortez-for-new-york-senate-seat-1798248315",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T01:25:13.802825+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "IN"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T01:25:12.071333+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "DE"
-      }
-    },
-    {
-      "timestamp": "2026-12-25T22:40:50.235013+00:00",
-      "status": "SUCCESS",
-      "topic_id": "global_us_china_ai_competition",
-      "message": "Published dispatch: Congress Passes Tighter Chip Export Controls in Final Hours of 119th Congress",
-      "details": {
-        "slug": "congress-passes-tighter-chip-export-controls-in-final-hours--1798238450",
         "model": "Deterministic Multi-Source Engine"
       }
     }
