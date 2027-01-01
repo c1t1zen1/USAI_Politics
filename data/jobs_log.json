@@ -2,6 +2,27 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2027-01-01T12:30:56.731679+00:00",
+      "status": "ABORTED_UNDER_SOURCED",
+      "topic_id": "state_policy_ga",
+      "message": "Under-sourced (0/2 sources)",
+      "details": {}
+    },
+    {
+      "timestamp": "2027-01-01T12:30:21.075627+00:00",
+      "status": "ABORTED_UNDER_SOURCED",
+      "topic_id": "state_policy_pa",
+      "message": "Under-sourced (0/2 sources)",
+      "details": {}
+    },
+    {
+      "timestamp": "2027-01-01T12:29:49.605725+00:00",
+      "status": "ABORTED_UNDER_SOURCED",
+      "topic_id": "congressional_ai_bills",
+      "message": "Under-sourced (0/2 sources)",
+      "details": {}
+    },
+    {
       "timestamp": "2027-01-01T07:20:15.033150+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1918,36 +1939,6 @@
       "message": "Published dispatch: CT lawmakers say they must confront data center issues in 2027",
       "details": {
         "slug": "ct-lawmakers-say-they-must-confront-data-center-issues-in-20-1798307163",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T17:46:01.453217+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: 2026: The year in numbers that defined the US",
-      "details": {
-        "slug": "2026-the-year-in-numbers-that-defined-the-us-1798307161",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T17:45:59.772512+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: \"No more military aid to Israel\": Bernie Sanders vows to force Senate vote to block USD 2.8 billi...",
-      "details": {
-        "slug": "no-more-military-aid-to-israel-bernie-sanders-vows-to-force--1798307159",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T17:45:58.077388+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: 2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave",
-      "details": {
-        "slug": "2026-us-midterm-elections-key-races-historic-precedents-resu-1798307158",
         "model": "Deterministic Multi-Source Engine"
       }
     }
