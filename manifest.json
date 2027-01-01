@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2026-12-31T23:46:13.043384+00:00",
+  "generated_at": "2027-01-01T03:41:20.373281+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1122,
+    "verified_sources_count": 1121,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,127 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2027-01-74880",
+      "slug": "dewine-signs-data-center-law-requiring-operators-to-cover-th-1798774880",
+      "title": "DeWine Signs Data Center Law Requiring Operators to Cover Their Own Power Costs",
+      "summary": "DeWine Signs Data Center Law Requiring Operators to Cover Their Own Power Costs NewsBreak: Local News & Alerts. Additional coverage confirmed by The Business Journals.",
+      "implications": "Directly impacts Ohio regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "OH",
+      "topic_family": "ohio_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "DeWine Signs Data Center Law Requiring Operators to Cover Their Own Power Costs",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTXpraE14alc3WFVVNW52UE5jZ3Bhc0Q5WUVvMzZoeEg4N2FWWHVxQk9RSmhyU1RHUVFfazdkMEo0NVNHTDR6VjVycWxIYlR4WkZOSFkyTWtHTlBuNFJJTDRLOEJjbzNiV3VqWklEaXdKMllkRDFZdmNTVDZ6VXlxdnFCSjFoZ1NNT24zUUY2VlpoTFotUFc0R19RNW9xRXlDSkxhZUhYSnZMWmxUZUNYMkxEckkzckltOHZRczNvd2oyUWJ0ZVZHRU95R2NXSkVHQVZCemJKWkx1bTh5?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "Everything you need to know about the 'world’s largest' AI data center coming to Ohio",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONC1HXzRmSjFVZnJZMzBjcU5nWDRjVEstekRHWGNMd3hLZXRfc0h2SS1faUpjaVFpUDMwVG5FdGtQak5kMUVMeDlWaUtHRmdCMVZKZUNpODZQWlE1bXJnaGFMWTNtSVZmQ1pmNjhKWVk5b2pmSnZCQW9CZE0yUXpSTHJST1JNOWgzdkUtN3RlTlVVSG9NSkNLMmhuUQ?oc=5",
+          "publisher": "The Business Journals"
+        },
+        {
+          "title": "Who Pays for the AI Power Build?",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQklRTGlWWjRQQ2lBSmRaSk15bXlpVFJTNmVROTVRalZ3V1IyMGNpakl4c2pLeEs0RnhkZzFkUzJjQ2JDU0dLaE1VenA3T0tUTy1Ia3ZkTVNKMWVUNmY4Rk8wX2QwWXZsR2VtTzFvZG83RFlNNHNBM2lpSEFQUDJQQTdNZEpDekZ0dUVnSg?oc=5",
+          "publisher": "The Well News"
+        },
+        {
+          "title": "Opinion - China is deploying a Sun Tzu-style campaign against American AI — and it’s working",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa2dDZkN3NktlZ0xmb3JlWk14MjRpcGFRRUlUM1loV3VON21Ub0lsZHZnbW5MLTJUbjBJa1hqQ2NRbnd5TjdTY1R5bVpzZHFVcE41cVRSWjBMNTZveXpfR29TTjRmS1NpMFZkRzV0dXdpa0hWNHJHMXNYUWJtUkUyQTFBdjVDSDRhNjZHUnlsWmxiTXpwNFE?oc=5",
+          "publisher": "Yahoo"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Ohio",
+        "Ohio AI Legislation & Gr"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-01T03:41:20.372868+00:00"
+    },
+    {
+      "id": "disp-2027-01-74879",
+      "slug": "uk-ai-in-2026-five-moments-that-showed-who-holds-the-switch-1798774879",
+      "title": "UK AI in 2026: five moments that showed who holds the switch",
+      "summary": "UK AI in 2026: five moments that showed who holds the switch Resultsense. Additional coverage confirmed by Time Magazine.",
+      "implications": "Directly impacts Global regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "global",
+      "state_code": "GLOBAL",
+      "topic_family": "global_uk_ai_policy",
+      "category": "global",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "UK AI in 2026: five moments that showed who holds the switch",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWXBLTktoLTNJeEtHR3ltWGFHTDlSekdBa1FJekxKNkdzSGhSVVZSNDd6OUQtS0I1dHpkZWdsYUk5UmJVUUoyY25XM1hNWUFCM1FQS1daTlllLUQ5eXc3d2ppMlNSbzRGcWRhVVgxRlBmdjVzLWR0cklnZ2ExSUtBLXZVWjlnNjdjQVFyYlhUX3JNaDZuYWdqQQ?oc=5",
+          "publisher": "Resultsense"
+        },
+        {
+          "title": "Think 2026 Was Chaotic for AI? Just Wait",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FdGRkeUdidzJ3TlBHOE9xVVRQQk9QbEZ5V3lSM0ZFUTRLODU3Vk5zVDlaTDJHZVp0SWVCVWJSNGJWTm9FWW9zWWlfNEh0YkhqZzRWbkUxbllZNmNubkcxMWN4dDV3ekk?oc=5",
+          "publisher": "Time Magazine"
+        },
+        {
+          "title": "Nine Months Of Progress – President Biden's Landmark AI Executive Order",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN2IxVTFJbHBVZkFYWW5WMFU1Rm5rZGlBckEyYUNPREFMazRadFZ4dm5jMGZoY3JITzhGYVN2MVRxNFRtRXpPUFFLNHZ4ZnQ2M0FsQzFVdlJrUWY1RUdBRXRlaHJOQmFpZzk4bUVCTkJXZ1p4ZFhDRzB6clU3RG5IdWdPM09qcE5BVVNCal9DdHpDaHZYUjdQRzAxbmVoY3dEU2ZmM2tfQWhzcUFNeTR1MXotbzV2aE9pUE5odlBjYng2Qm1QdWtKaWpIMlRhVkxmUWhNV2ZJTG1RUQ?oc=5",
+          "publisher": "Legal 500"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Global",
+        "UK AI Safety Policy & US"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-01T03:41:19.235811+00:00"
+    },
+    {
+      "id": "disp-2027-01-74878",
+      "slug": "top-cyber-spy-agency-issues-rare-ai-threat-warning-to-busine-1798774878",
+      "title": "Top cyber spy agency issues rare AI threat warning to business over vulnerable algorithms",
+      "summary": "Top cyber spy agency issues rare AI threat warning to business over vulnerable algorithms AFR. Additional coverage confirmed by The Strategist | ASPI's analysis and commentary site.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "campaign_deepfakes_audio",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Top cyber spy agency issues rare AI threat warning to business over vulnerable algorithms",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZEFTV0NpdXQzd2lmSjhsdm9MRmlWRm9jTVRkSFI0OE8zMGdoOXUtcVh4MGNNekxuWXVCSzdtVmpQTzJZNEtvRWY3OUxKMW9GbTMzXzlLRmFEUnZBSk9pR2RHWTQwWEFEWEw2ak5vWDRRY05LVXlZemFyUUhLN0pNZGpvZm0tQ0ZLdzI0OWFuSGM4NmNMVXNNVndHRXYtOUo4ZE5aZVdDaFhOcmFsckpFVFVxbElxdw?oc=5",
+          "publisher": "AFR"
+        },
+        {
+          "title": "Editors' picks for 2026: 'The Chinese Communist Party’s politics are seeping into US AI models'",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeVAyakxxaWJmNThDeTFhNzhqcVphbXl3SVc3MlI2Q0ZuZzBIem9ZYkk1aUwxZW5jNTR4VHdHOHZVWGFkTms5R0pIQ1I4bHd2RDF1ZDJjaG9vWTRydHlQeEpzWDQ1ZWQ5Ykw1ZVpNYkYyOTFPNXdqNlljNW1BMmJqTDRrNzBtQ2FDWGFUYXRmRWZIdGV2X3Y4RVpUYjQ3ZnpiclRTUDZKdWFsTGgwcm1XeXdHWmZjdnhaZjdGTUFxaml6Zmc?oc=5",
+          "publisher": "The Strategist | ASPI's analysis and commentary site"
+        },
+        {
+          "title": "Matt Towery’s 2027 predictions: AI crisis, summer interest rate cut and growing risks in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM3hKQlVnR2s2bUREY3ZNNXhPb051TnhnU01IV2d4aEEzMXpSV2VsYkk1SGtuRzhaN1phQWpraGJOMmZGWGdZR1M3VWEyV0NxbmNmUW1MVzRTREhWUGpTNEhSd2czb2QxUlhpbGU1bS0wSEJ5RkJXOW1Na2FVeEh1YVNKWm00S1g2TUhKMExtMWpqNTZSbFhWNGNlTnhxVnRucDVRLXJUOFVmOG04UE9WYWFqMmpJOEw10gG-AUFVX3lxTFBKeElkRy1hYmNxT2xwQ2FjZzYwS08yQkhjWEZOdFdLRlZhYjBDN1pzanFKZHhvdmx6UzBMNTkxTEdVWDN2am9Vd1ZPMHVqY1FHRFFSLWlJal9ETGxreG1mLWkxU0ZkeFhPTDlFd2x6RmZGbC1iVzFteUpMOE9hRnF3a1Y3VmlmUVE1aTVoMkdTM1VScVJKclZZVHF3Q0YtZWlZNERqbWlwWng3TGVHcjluNU5sNVlWbXdvWHpmY2c?oc=5",
+          "publisher": "FOX 13 Tampa Bay"
+        },
+        {
+          "title": "The world awaits 2027 amid wars, political changes and artificial intelligence threats",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUHd1OGFBVkRxbzY1cmxXQUhxRi1faVNQWU11NjMtMXk0UUV2RURXdFYwVW5oT0FXSzYwRDZCWVdFaUpWSEltMEs1bmpVVm42THNoenNtY1l6d2xKaFhSOGFjanJGeTFDRHkxMEdhb0NjYjdMWHZuVEtDNTNLS0huUEZHNTBIS2tId3ZqOUw3X05nYzFYc1VJTmM3SnBfei1kRktfcVlCeUlPdXV3UXlVWm9CdS1nUExxdm1KZUxwU2hLQThIRmNFb2Vtbw?oc=5",
+          "publisher": "KOHA JONË"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Campaign Deepfakes & Syn"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-01T03:41:18.504139+00:00"
+    },
     {
       "id": "disp-2026-12-60773",
       "slug": "ai-assisted-hacks-make-cybersecurity-more-challenging-1798760773",
@@ -12146,132 +12267,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-21T10:56:12.398525+00:00"
-    },
-    {
-      "id": "disp-2026-12-29396",
-      "slug": "business-demands-answers-on-cheap-chinese-ai-models-1797829396",
-      "title": "Business demands answers on cheap Chinese AI models",
-      "summary": "Business demands answers on cheap Chinese AI models AFR. Additional coverage confirmed by NBC News.",
-      "implications": "Directly impacts Florida regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "FL",
-      "topic_family": "florida_ai_legislation",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Business demands answers on cheap Chinese AI models",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUG10TXJma2JVejhEZktROTI5U29kdUFPRTZHN1JUYlVEdDdpU3VqVk5YTXB5bC1fSWV3UW96bDRQTjBGcTNFSHF1WmNwVE9qNEVpQUkxUzByNFA2a1R4bDRUMlNmV194RHE3eVBvZzFHYUt6TjBmcFlZUnhXRjhvUVZ0TzVaZGZXOFZ6MEdRT1gzNXF5NjN3Sk5xQXdSZVFwT3g0U3BQdw?oc=5",
-          "publisher": "AFR"
-        },
-        {
-          "title": "Democrats praise Timothée Chalamet’s plea for AI guardrails on ‘SNL’",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbzM5RnQyblVKOEpUenJkeE1DUjZBVC12QjBweXpKdHAyTUVjeTNpX0hfS3lLVzFHeHhvMTR4UWc4UFRYSU93aU84YXdYN3plY1FmZmNXQmM0V040UzJHSE53ZFFPd3hWWTRFZDlxRXZsU0F0MW1fckdIWWxBU25DSG1JWUVGU1ZEdzdMeURlYUdkV3ZRdmF2YUVmUGxtS0t1WWZ2dU1ZNDdtUXNzMTVvMg?oc=5",
-          "publisher": "NBC News"
-        },
-        {
-          "title": "Not even AI can tell us how fortunes will move for Albanese, Taylor and Hanson in 2027",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTNjYXJvQnhBeTFqVE9TZzNiQWNIQ1ZWUy14T3c3YzV6VTBwZGphNzY2bTVmM3o1ejdtc1Y0Y3I0YTBNb2dweGJDaGJmZUY0NnYyLXZPYlpLR01wV09yY1VEeEpTZUZTQjM2OFpRQ25RcnpoejhRQ3haenEzaGhfYVBhNXdNUlFVV3hWdDMyMjItS0hiOEIyY1ItM1VBVHA0d3pVa1U5d0ZQcXNVWUE?oc=5",
-          "publisher": "Switzer.com.au"
-        },
-        {
-          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGZMNGM4VmtfTmtQM1R1czlwUzNfZlJNSjNWMm5nOWZvRk5HMGszcHBscVdVdUE0X0J5cjNpZC1xVWNYN1doLXZ0Q0V4LXpyLVlfaXpUOVpKZFpoSDgzUUJuNThaNnN6eHlEZGpEQlR5R0FScThUZTFCUldPaXlKMHlIRWZibWtpREc0UHVFcl9MM2paRDU2c1lDc05xTmwwdUxPYkdsbnlXUEl0enRnRjF5c3RwaHRVQ3V3Q0hn?oc=5",
-          "publisher": "PBS"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Florida",
-        "Florida AI Laws & Campai"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-21T05:03:16.180265+00:00"
-    },
-    {
-      "id": "disp-2026-12-29394",
-      "slug": "hochul-vetoes-ny-bill-to-ban-replacing-journalists-with-ai-t-1797829394",
-      "title": "Hochul Vetoes NY Bill to Ban Replacing Journalists With AI Tools",
-      "summary": "Gov. Kathy Hochul (D) vetoed a bill to regulate news media companies’ use of generative AI and ban them from displacing human journalists with the technology.. Additional coverage confirmed by prospect.org.",
-      "implications": "Directly impacts New York regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "NY",
-      "topic_family": "new_york_state_ai",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Hochul Vetoes NY Bill to Ban Replacing Journalists With AI Tools",
-          "url": "https://news.bloomberglaw.com/daily-labor-report/hochul-vetoes-ny-bill-to-ban-replacing-journalists-with-ai-tools",
-          "publisher": "news.bloomberglaw.com"
-        },
-        {
-          "title": "Hochul Vetoes Surveillance Pricing Bill in New York",
-          "url": "https://prospect.org/2026/12/19/hochul-vetoes-surveillance-pricing-bill-new-york-lobbyists/",
-          "publisher": "prospect.org"
-        },
-        {
-          "title": "Hochul Vetos Bill to Ban Surveillance Pricing in New York",
-          "url": "https://www.nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html",
-          "publisher": "nytimes.com"
-        },
-        {
-          "title": "Hochul Moves To Water Down New York's Stop Deepfakes Act Before Signing",
-          "url": "https://hoodline.com/2026/12/hochul-moves-to-water-down-new-york-s-stop-deepfakes-act-before-signing/",
-          "publisher": "hoodline.com"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "New York",
-        "New York State AI Policy"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-21T05:03:14.307669+00:00"
-    },
-    {
-      "id": "disp-2026-12-29393",
-      "slug": "press-release-hakeem-jeffries-house-democrats-release-ai-bil-1797829393",
-      "title": "Press Release: Hakeem Jeffries, House Democrats Release AI Bill of Rights",
-      "summary": "Press Release: Hakeem Jeffries, House Democrats Release AI Bill of Rights Quiver Quantitative. Additional coverage confirmed by RealClearPolicy.",
-      "implications": "Directly impacts North Carolina regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "NC",
-      "topic_family": "state_policy_nc",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Press Release: Hakeem Jeffries, House Democrats Release AI Bill of Rights",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR0o4dzRPeWVJR1JpSGNyNWFJX3lQcXB2X1lidmRQZ3BWT0E3eDRwa2NsTmw1SGxtcE9DRWVKYWZnSVdXVHJWTFN2QmhRY0taZy1xSWppUU9xMzdtTklqdEpQQUh2YnYwQ21hVU8xVVBkNUZyMklROXdjcXZOOUkyNjhoNnFuck1CbGgxUmp6bmtPTXExbGk1WE1pOUZjT0tfWFdhbm1nMzRVWlVPdHhJ?oc=5",
-          "publisher": "Quiver Quantitative"
-        },
-        {
-          "title": "The Great AI Divide",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWjVCMEZXdGw4d0RrR1VuRUo3S29URFFqTFpHRTM0OGo3NHFLUVl4dGJ4bS1KMkdMejJOWTNyS0hSaEpsOEE4ZURuWVEteTJIMDJzRDhiOUFPc0xxM3dfdXA4MHEyU3V2cnNNVG4tN1Rwd0NHbnVzNlRVc2dldFpqR3pvRzI4WUVLVnlYRUdjV21GMWJzSjctNTJ4QjRXZ0dyNFBTUjBSYXRzcnNlMUdfVkFqSW1KTXJibHoyekZpVlhWR2djYV94TWxEb285N1lPM2lJVzMwcmU?oc=5",
-          "publisher": "RealClearPolicy"
-        },
-        {
-          "title": "Minnesota Gov.-elect Klobuchar vows to work with the Trump administration",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRDhoWnJVOVBSWC1Wb0xVUmlaUm1KWUN3a1BPNmFVR0hneGtickY5ckFsc1pJWlVQVGI2T3o0V1htem4tNVA1YkpjYzZnaVBqbVJoSmNRRGNSQ0QxUklONFh3bFRkdE54N1ZnV2R0U0R0MV9KMW1GWDBEbXNHSGRWOExZYXFMaEQ5SWhIclc5VlhRNUxWY3FpazFzNXNwQldJRUgzbkVzWUk1ZENHU01hM0cySHNzZEIzbmRvdGJVMlJ6V0tOczFN?oc=5",
-          "publisher": "NewsBreak: Local News & Alerts"
-        },
-        {
-          "title": "2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlpIaENOUE9XLVVMYnZDQ0taQVkyREdmUXV5ZzYzZkQxTGhzbkdMMGhCU0JSeDFWWFUtdnc3M3FoS1QtMkdrbHpCZVFtdGdrb3JGLWFsV2t2blZIa0JLMk9TLWtUTE5tUEE?oc=5",
-          "publisher": "Britannica"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "North Carolina",
-        "State Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-21T05:03:13.711689+00:00"
     }
   ]
 }

@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2027-01-01T03:41:20.399007+00:00",
+      "status": "SUCCESS",
+      "topic_id": "ohio_ai_politics",
+      "message": "Published dispatch: DeWine Signs Data Center Law Requiring Operators to Cover Their Own Power Costs",
+      "details": {
+        "slug": "dewine-signs-data-center-law-requiring-operators-to-cover-th-1798774880",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T03:41:19.262305+00:00",
+      "status": "SUCCESS",
+      "topic_id": "global_uk_ai_policy",
+      "message": "Published dispatch: UK AI in 2026: five moments that showed who holds the switch",
+      "details": {
+        "slug": "uk-ai-in-2026-five-moments-that-showed-who-holds-the-switch-1798774879",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T03:41:18.530912+00:00",
+      "status": "SUCCESS",
+      "topic_id": "campaign_deepfakes_audio",
+      "message": "Published dispatch: Top cyber spy agency issues rare AI threat warning to business over vulnerable algorithms",
+      "details": {
+        "slug": "top-cyber-spy-agency-issues-rare-ai-threat-warning-to-busine-1798774878",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2026-12-31T23:46:13.056865+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1916,36 +1946,6 @@
       "message": "Published dispatch: Van Hollen on Huang, economic risks from AI, his case to lead Democrats",
       "details": {
         "slug": "van-hollen-on-huang-economic-risks-from-ai-his-case-to-lead--1798280619",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T10:23:37.476362+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Senator Mike Rounds introduces S. 5894: Artificial Intelligence Security and Threat Information S...",
-      "details": {
-        "slug": "senator-mike-rounds-introduces-s-5894-artificial-intelligenc-1798280617",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T10:23:35.855255+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: AI-driven cyberattacks disrupt state unemployment systems; SSA cuts state data access",
-      "details": {
-        "slug": "ai-driven-cyberattacks-disrupt-state-unemployment-systems-ss-1798280615",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T10:23:29.607932+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Abbott departs as W.Va. chief information officer as state grapples with A.I., cyber-attacks",
-      "details": {
-        "slug": "abbott-departs-as-wva-chief-information-officer-as-state-gra-1798280609",
         "model": "Deterministic Multi-Source Engine"
       }
     }
