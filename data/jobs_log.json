@@ -2,6 +2,83 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2027-01-01T23:54:10.708317+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Developers across four states, Texas, Ohio, Alabama and Georgia, are racing for datacentre permit...",
+      "details": {
+        "slug": "developers-across-four-states-texas-ohio-alabama-and-georgia-1798847650",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T23:54:09.090187+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Former OpenAI, Anthropic Researchers Reveal How AI Safety Rules Were Allegedly Weakened",
+      "details": {
+        "slug": "former-openai-anthropic-researchers-reveal-how-ai-safety-rul-1798847649",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T23:54:06.143464+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: These New Laws Take Effect Jan. 1 In Connecticut",
+      "details": {
+        "slug": "these-new-laws-take-effect-jan-1-in-connecticut-1798847646",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T23:54:04.552692+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Proposals for data center regulation in Maryland set to take center stage",
+      "details": {
+        "slug": "proposals-for-data-center-regulation-in-maryland-set-to-take-1798847644",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T23:54:03.004088+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: China looks to tighten government control over AI with new draft law",
+      "details": {
+        "slug": "china-looks-to-tighten-government-control-over-ai-with-new-d-1798847642",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T23:54:01.363753+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: WI sources not AI-politics related",
+      "details": {
+        "state": "WI"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T23:53:59.764477+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: IA sources not AI-politics related",
+      "details": {
+        "state": "IA"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T23:53:58.173416+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: AK sources not AI-politics related",
+      "details": {
+        "state": "AK"
+      }
+    },
+    {
       "timestamp": "2027-01-01T20:45:37.019656+00:00",
       "status": "SUCCESS",
       "topic_id": "fec_political_ads",
@@ -1863,83 +1940,6 @@
       "message": "Synthesized title already in manifest",
       "details": {
         "state": "KS"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T06:06:51.658745+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Businesses brace for more AG oversight after Democratic wins",
-      "details": {
-        "slug": "businesses-brace-for-more-ag-oversight-after-democratic-wins-1798351611",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T06:06:49.998662+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: RI sources not AI-politics related",
-      "details": {
-        "state": "RI"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T06:06:48.394557+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "OK"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T06:06:46.686585+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "IN"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T00:30:33.478426+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_labor_automation_politics",
-      "message": "Published dispatch: AI's potential for good and bad seems endless. Who will control its development?",
-      "details": {
-        "slug": "ais-potential-for-good-and-bad-seems-endless-who-will-contro-1798331433",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T00:30:32.434389+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_journalism_media_trust",
-      "message": "Published dispatch: AI ‘newsroom’ coming to your town in Colorado?",
-      "details": {
-        "slug": "ai-newsroom-coming-to-your-town-in-colorado-1798331432",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T00:30:31.410638+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_culture_entertainment",
-      "message": "Published dispatch: As more firms adopt AI, more will look to the Government to ensure workers land jobs",
-      "details": {
-        "slug": "as-more-firms-adopt-ai-more-will-look-to-the-government-to-e-1798331431",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T22:09:28.701707+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Texas state Sen. Angela Paxton seeks to bar AI from marriage, leadership",
-      "details": {
-        "slug": "texas-state-sen-angela-paxton-seeks-to-bar-ai-from-marriage--1798322968",
-        "model": "Deterministic Multi-Source Engine"
       }
     }
   ]
