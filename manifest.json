@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2027-01-01T07:20:15.025537+00:00",
+  "generated_at": "2027-01-01T17:37:38.287731+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1117,
+    "verified_sources_count": 1116,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,211 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2027-01-25058",
+      "slug": "us-states-enact-new-laws-on-wages-and-ai-in-2027-1798825058",
+      "title": "US States Enact New Laws on Wages and AI in 2027",
+      "summary": "US States Enact New Laws on Wages and AI in 2027 bsinews.id. Additional coverage confirmed by Shaw Local.",
+      "implications": "Directly impacts Illinois regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "IL",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "US States Enact New Laws on Wages and AI in 2027",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84alJ3ZUN6WElnQndobzBpOTJRdkFXRFFYQWRaTnpXM2VpeE9QU3R1WG82cE8xaDkzYlRsdkN5ekR0QmRRcDBmV1RURzdaX01lMWEzNGh0SHQ?oc=5",
+          "publisher": "bsinews.id"
+        },
+        {
+          "title": "AI regulations, consumer measures among new 2027 laws",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc1Vxcm5WYXNrc2hkbWNwSS1wZlRwdFJ3UzR6RDlzazc4cllBM3lJRFBoekcwM01xVmlTWXlPZU1DWkxPRjFoZGNWRGNpTGhiRmFMa29KMjlZTF9YNWFPc0szUU96ZGpKZ2tGMGZkaFBVNEZmMERRT2F1WURXRXo1VGNTQzRfNnFPSTVaZUloTi0zQkl4VmZ3ZDdidw?oc=5",
+          "publisher": "Shaw Local"
+        },
+        {
+          "title": "2026 in review: A look back at the year in AI through op-eds",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRW5XeHh6YTcxSEYwUHpaRW51THNvMzlaNmlKZ3VWT1RKZG9xVVB0ZmE0Z2pNcXpJNGU0ZGE0cHYxTURTUFdhRWVrcmdEaTZuRjltbi1tRGEzTXlSMTdTUkwtRzBzRkNHaGJORFUtUmxiX0RiaEZUY0o2bF8xQ1VlMzI1ZjZtTnc?oc=5",
+          "publisher": "Chicago Tribune"
+        },
+        {
+          "title": "On cusp of congressional control, Dems ready early action on Cuba, health, oversight",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdlduWHZrQlNwWEh5STh1M1V2a05yRy0tZDBkYWpnb1NaZEQ3cWgtaFBOdlJxNVhMaFNzbHJ6WXVwdGh0M0RzaVA4dzBIajRSdkFyY2tvOW5UdUZVUHg0NjhSWnF4LTVnZHZiTXIxOWJDaDlFWWJpNC11b094UEdFYjVSY0hHV2ZCSENhdmNVdVlyTFM3ZG41dnJxN1NKNUJ2WUdDR05QNHVlV2RxVHRBSnozMlM?oc=5",
+          "publisher": "News From The States"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Illinois",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-01T17:37:38.287396+00:00"
+    },
+    {
+      "id": "disp-2027-01-25056",
+      "slug": "did-janet-mills-issue-an-executive-order-barring-state-emplo-1798825056",
+      "title": "Did Janet Mills issue an executive order barring state employees from using AI? | Fact brief - Po...",
+      "summary": "Did Janet Mills issue an executive order barring state employees from using AI? | Fact brief Portland Press Herald - Maine Sunday Telegram. Additional coverage confirmed by News From The States.",
+      "implications": "Directly impacts Maine regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "ME",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Did Janet Mills issue an executive order barring state employees from using AI? | Fact brief - Portland Press Herald",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxU1o4a2JQMTZ0blNMa1BZakJyYlhTNDN2QktNZ044MWVyWG5JYmkyQUlLSVF6UjRNbXVnY3RhT2Y4SnVIbHI3SFZLbUFoSTg?oc=5",
+          "publisher": "Portland Press Herald - Maine Sunday Telegram"
+        },
+        {
+          "title": "On cusp of congressional control, Dems ready early action on Cuba, health, oversight",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdlduWHZrQlNwWEh5STh1M1V2a05yRy0tZDBkYWpnb1NaZEQ3cWgtaFBOdlJxNVhMaFNzbHJ6WXVwdGh0M0RzaVA4dzBIajRSdkFyY2tvOW5UdUZVUHg0NjhSWnF4LTVnZHZiTXIxOWJDaDlFWWJpNC11b094UEdFYjVSY0hHV2ZCSENhdmNVdVlyTFM3ZG41dnJxN1NKNUJ2WUdDR05QNHVlV2RxVHRBSnozMlM?oc=5",
+          "publisher": "News From The States"
+        },
+        {
+          "title": "The top issues lawmakers are expected to tackle this session",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTVlEQXA5dmN4QW9CSGVRV2lsZUtMUkVsWW1pN3k1SmxzbkY3YkVFWS1ZUHRxaHZET1QzT09TemFoVFFVZVJYUFBYcGJtZ1VhanZVWjYyZmJnakJWTkhoak5xZ2hjVENPTURDU3ptb1ZIM25uMHdtb1VUYTE4ZWpsM2JjdEZJTnV0TjhhbkZ2eTVLVVlDdzhuRC1NUFZUb1Y5MjVMd3FLaw?oc=5",
+          "publisher": "Maine Morning Star"
+        },
+        {
+          "title": "Biggest Names In Big Tech To Testify Together In Front Of Congress",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbi1OTmVwTVk1NVBaUDFQMEJ6M2lwRkJqNUpmcHhmdk5QRnY0bmZpZWlJRFFQWWVNR3pJVzk0VG84clJjd2kzVkFPbGVoMEtPT0R3Um5qNXVyN3dFdUxZRllkOFYzbnYwWm55NklweFpJVm0zR0pDVmRJUG1LWjRZbFZKMk5sRE5hZkwyMEo3WFhkY05kZDFuQ3pwWFdYT01nMjRZX3p4OA?oc=5",
+          "publisher": "The Maine Wire"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Maine",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-01T17:37:36.257770+00:00"
+    },
+    {
+      "id": "disp-2027-01-25052",
+      "slug": "report-louisiana-ranks-fourth-for-policies-welcoming-ai-inve-1798825052",
+      "title": "Report: Louisiana ranks fourth for policies welcoming AI investment",
+      "summary": "Report: Louisiana ranks fourth for policies welcoming AI investment The Center Square. Additional coverage confirmed by msn.com.",
+      "implications": "Directly impacts Louisiana regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "LA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Report: Louisiana ranks fourth for policies welcoming AI investment",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWDRrQUpZVGZfOGFITVcxNDZQTXhLSDVXZld4ZnJoblprOXRFYkgybXZEYjliRm1ndExHTzlyOU5yS0N3UGhGQjV1TWhnZ0hQcG1kcVJxQzhyanFXUkluNDRZd0tOSEw0R2hpQlBsdUtsYmxzQVByMm9Va2p1TG5GeXpGRUxJRExrc2Z6MjNnTmROS3YxSURPNS1HRdIBmwFBVV95cUxNWDRrQUpZVGZfOGFITVcxNDZQTXhLSDVXZld4ZnJoblprOXRFYkgybXZEYjliRm1ndExHTzlyOU5yS0N3UGhGQjV1TWhnZ0hQcG1kcVJxQzhyanFXUkluNDRZd0tOSEw0R2hpQlBsdUtsYmxzQVByMm9Va2p1TG5GeXpGRUxJRExrc2Z6MjNnTmROS3YxSURPNS1HRQ?oc=5",
+          "publisher": "The Center Square"
+        },
+        {
+          "title": "Report: Louisiana ranks fourth for policies welcoming AI investment",
+          "url": "https://www.msn.com/en-us/news/other/report-louisiana-ranks-fourth-for-policies-welcoming-ai-investment/ar-AA2kJWV9",
+          "publisher": "msn.com"
+        },
+        {
+          "title": "States expand AI chatbot regulations heading into 2027",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRXNlWmNWeW9STzFlQ2hCYmRvcml3X0VSaU9RQzdpbld3SGZiNVFVTHFvaldqLXo1S2F2WlkwSFhJaHBWX1ZyUTh3YVFKd2E5aUlfVWF3NDlvRGtObzhJaExiVERCWWhXQ0kyc25sanVkTjRCMHhvRF9US203em1HTTBhMXNxRzdFLU02RG9WZ2hoYjBEZGh0NW9MRGJJeUpZeUZWWC1yN1RXY2JGLTktLW1NRmtKaWNneVhr?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "Consumer and regulatory battles in New Mexico: top stories of 2026",
+          "url": "https://www.yahoo.com/news/politics/articles/consumer-regulatory-battles-mexico-top-132350015.html",
+          "publisher": "yahoo.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Louisiana",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-01T17:37:32.607933+00:00"
+    },
+    {
+      "id": "disp-2027-01-25050",
+      "slug": "kentucky-lawmakers-plan-to-tackle-data-center-regulation-nex-1798825050",
+      "title": "Kentucky lawmakers plan to tackle data center regulation next year. How far will they go?",
+      "summary": "Kentucky lawmakers plan to tackle data center regulation next year. How far will they go? Kentucky Lantern. Additional coverage confirmed by Louisville Public Media.",
+      "implications": "Directly impacts Kentucky regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "KY",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Kentucky lawmakers plan to tackle data center regulation next year. How far will they go?",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb0ZQcGQ1LXN5VGRMTjA3NjhLVGxCeUR0SUhlSjNYaUdGcnFMTVpmX21CRmN4Mkwtb001ZUNRRENCTGNpV0JlLVhNcHZkZHVRazV6SlY1NEkxTVMtMTkxUUo3WXZmNXR6RnkzQlJqV1lZdTBncWl6QkdJdDVDbDRMWFluLXVoSFhmUW0xeFJyT3lsZ3RRVndlbjRmNWNJOXM2dkwxU0FMelNNNzdkdmdjSGhLMW5vNGFNVXJ2N1J2WXZQWE5uaXc?oc=5",
+          "publisher": "Kentucky Lantern"
+        },
+        {
+          "title": "Kentucky GOP leader to push ‘more robust’ bill for data center guardrails",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjdTV3FTUHpZdi1Da2hwM1lGZTRIWDNsbjhGcVhHbkV5bS1vYk85OThodTdnMnR1dDZidi1kbE1WLUFKUzRtWTNONWVzLWJtNHFKYVNZRzJsV2pndnBMQ0VabnBGa1lWQS12LXhld2tKVGx4SzVzbVdUejZnNmtNbUhYeGZTV2R3Nm5JLTlTeXNwMFVURTlod3IyMjZmVFoyejR3NHhSNzNNM00?oc=5",
+          "publisher": "Louisville Public Media"
+        },
+        {
+          "title": "Kentucky's Independent Voters Face a December 31 Deadline to Vote in 2027 Primaries",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NTzBOZllNZXZaVEZfYlRGQU56Nm02VUJYUzlXSWhSeWdZaEZYTnI5cFg1ejZqQmFBcWZFZGxBclVleS1ieWVyQTU2OWNZOUxzcE1DLXhQbGhHelNfU2FfVC05ZnpLdGlON1I4S3RZM3R3WUk?oc=5",
+          "publisher": "Independent Voter News"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Kentucky",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-01T17:37:30.142102+00:00"
+    },
+    {
+      "id": "disp-2027-01-25045",
+      "slug": "new-laws-in-2027-minimum-wage-hikes-social-media-rules-ai-di-1798825045",
+      "title": "New laws in 2027: Minimum wage hikes, social media rules, AI disclosures and more",
+      "summary": "New laws in 2027: Minimum wage hikes, social media rules, AI disclosures and more WWAYTV3. Additional coverage confirmed by Facebook.",
+      "implications": "Directly impacts South Dakota regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "SD",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "New laws in 2027: Minimum wage hikes, social media rules, AI disclosures and more",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUThwVDRPV0JxTkhKeHptMU9RVUtYTzNQWnBQMFluVHdHaHhfTy1BNmliblItSE9YMnlGNjB1bzF5a0ZOd2YzaHdiZ2lMRkRCZ0hraFRuRlhSa2Y2TVBwSndzUDBZcExfaVg5ODFrUS0zb0s5YnZhNFI3OVlhd3dVOVJJQ19zZjlSaFh2SVlSY1JiNGgwaGlJRXpkcl9KSXlibGpUSDJR?oc=5",
+          "publisher": "WWAYTV3"
+        },
+        {
+          "title": "Mark Zuckerberg, Elon Musk, Sam Altman and other A.I. company executives have been summoned to testify in February in one of the first hearings before the new Democratic-led Congress. Lawmakers are set to grill the CEOs on A.I. safety as anxiety mounts over their technology. https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html?utm_source=facebook&utm_medium=social&utm_campaign=dhfacebook&utm_content=app.dashsocial.com%2Fnytimes%2Flibrary%2Fmedia%2F767381000&smid=fb-nytimes",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOFFWcThpaHNOa0ZpcmNra1BiM1lqU2FLV2lmUTNSQkhud25tWE5uQmZlVkczaWVPUTNjU0dWZV93SzVNMV94Q2ZmVnc3V2Y2bVVCNkNlRFR1WlNXZ3otVHVoSHRlaTl6SXFzUHJQa0k4QnNGMndUbC1JbTBhT1Jabko4eW4yb2tQZ1BFaDUwTHY4LWI0MlgzYTVwTmY5TDF2WmV4VnprbmdwbURmYW5SWFNuVE9hUjd3QnVRREJvSHJYa3lVWHdLazNvako3MlZoZlJLRg?oc=5",
+          "publisher": "Facebook"
+        },
+        {
+          "title": "U.S. Senate Passes Energy Permitting Acceleration Bill to Meet AI Power Demand; Heads to House",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90c3BHZm05SHJwU0JoMzZRM3czTWhXTU9tbmpIN09lWXlDY3FycHl6dUk1el9NcllnUF9uOEEzVkE1cWEyYldVbTNxUlI3UW0yLVppeGduNWYtek9qQzFNVGp5WUQ2bFNQNkRvV2trQlVUY0MwOVE?oc=5",
+          "publisher": "BigGo Finance"
+        },
+        {
+          "title": "AI Can Open the Door to Civic Life. We Still Have to Welcome People In.",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdTU4VG9ZVjZpTXhOSTQ1cEtmX1IzSE1qRUF3MWN4Z2NyRk9zMDNxanVFeFlNTmNRWnVNejNtazJFWDlDczBzQmZSSkxUdnVHWFlpcWZYMjhINHFnaGdZVk0zekwtcV9wSEJHamZXdXRya1FHOW5TVEFMeHNUMTZRdS1qbnM1dkFEVFVZNVFSRGczTkpk?oc=5",
+          "publisher": "The Fulcrum"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "South Dakota",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-01T17:37:25.036359+00:00"
+    },
     {
       "id": "disp-2027-01-88015",
       "slug": "senate-approves-schatz-led-measures-to-improve-fire-ai-and-f-1798788015",
@@ -12037,216 +12242,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-21T21:11:48.421724+00:00"
-    },
-    {
-      "id": "disp-2026-12-87506",
-      "slug": "new-jersey-assembly-passes-ai-bills-on-chatbot-liability-dat-1797887506",
-      "title": "New Jersey Assembly passes AI bills on chatbot liability, data privacy",
-      "summary": "New Jersey Assembly passes AI bills on chatbot liability, data privacy NJBIZ. Additional coverage confirmed by News From The States.",
-      "implications": "Directly impacts South Carolina regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "SC",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "New Jersey Assembly passes AI bills on chatbot liability, data privacy",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZTXJjSEMzclpPQnVMRm5JeUV3WUJONUphUXYwaFI1bG9BRlZ6OXFlUVVfb3BiV1ZqYjRRZmxCRDFtQ2tyVXVjOUJNQVFXVkZpMmFGTXFURG9kZ1dCVl9KdDUweGhPdGVxNkFFR1hQcjF6d19DdUhQQ3h3?oc=5",
-          "publisher": "NJBIZ"
-        },
-        {
-          "title": "AI regulations, consumer measures among new 2027 laws",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdmpSS0xLbE9mUzVqcEowRjdLV2pCTVZkb1lhMDlSclhDa3VmdE9IWE14UU4zR3RZMUl4dVd4Sm1wUE9wWHA2UmQ4UEZUMzROaU5YRGZLUGZzNEZqeFdqb3NVdUhkckplTi1qbjdHVlNVZzBzOEc4bkJKNnJDQ1YyRGN6TnRtbWc2YjV3THlDell5Ti1Pd2xRM3BR?oc=5",
-          "publisher": "News From The States"
-        },
-        {
-          "title": "Press Release: Pat Harrigan Co-Leads Bipartisan Bill on AI Security Funding",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOekN6RUN0NnpUNlJXSnVOaWdfN3FySFNpTmxLSzVOMXp5dWNhY2NDTlBGTmtlbFVOV3lIR3lPN3kxRFdJMHd3RTVoWTFWclR5VTl1eXg5OTNVenBwUGhLQWt3d1lJcEV0eDJZeFZMUFlSM0xobTZJSlItd1p5QUFsTkxzanJISHpxYkZDYlNMaEtvSGhXZENMMnJHQm5keE4tVnRxaXVPQnNaOUFIM2Jv?oc=5",
-          "publisher": "Quiver Quantitative"
-        },
-        {
-          "title": "From AI to affordability, state attorneys general set to tackle top voter concerns",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPODJZOWhLcDlmNzg0Tjh6UDFJVW9ISzRsa3dXbDJkbnVSTHBWQ2prSUhMSnFOblNGNmQ2VDNjQUhZRGFuMEpheDllLVVlQTBTekVBaUlYS1JldXdDVGhXRmZXdmp3TXVIVGxkVXJNc21oYlF4alRxMFdTcGV0cHN6ZXY1OE50VnFONnVyb2J2emdNMmtob2R2ekQwRXRCTTIxZUJnbUJ5X1lxRW5YMHI4YWVHWmpqdw?oc=5",
-          "publisher": "Stateline"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "South Carolina",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-21T21:11:46.599623+00:00"
-    },
-    {
-      "id": "disp-2026-12-87504",
-      "slug": "house-to-take-up-bills-aimed-at-tightening-ai-export-control-1797887504",
-      "title": "House to take up bills aimed at tightening AI export controls in wake of Nvidia investigations",
-      "summary": "A trio of bills had wide bipartisan support and passed without objection early Sunday during an overnight session as senators wrapped up their work for the year.. Additional coverage confirmed by newsweek.com.",
-      "implications": "Directly impacts Nebraska regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "NE",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "House to take up bills aimed at tightening AI export controls in wake of Nvidia investigations",
-          "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
-          "publisher": "cbsnews.com"
-        },
-        {
-          "title": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next",
-          "url": "https://www.newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240",
-          "publisher": "newsweek.com"
-        },
-        {
-          "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-          "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-          "publisher": "cnbc.com"
-        },
-        {
-          "title": "From Medicaid Work Requirements to a Possible Government Shutdown: 10 Battles Awaiting the New Congress",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUW5tclBubU1pdDhJZ005ZFZyd3BjbmRJclF5Z2xUTVM2aWd0aE9yRUd4dnV5SDVUWVdBQUZCcjVTZ2tRWDYyT29pdmttUlAtRmdwLUxJaFFVU3ZmeE4zejh2Sk1STk1aMk5adDkxRHZmR1ZISXUwOUJKU1JKRVROQXFTMDdpOTcyWVlKX285ZnVDcHpxd0RwSVpNZmJPZE9EcF9sV1B0UTRaelNyc01YMWh6UGRXdUM2WjNzbE5JaEl0YUVvNjdR?oc=5",
-          "publisher": "inkl"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Nebraska",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-21T21:11:44.936701+00:00"
-    },
-    {
-      "id": "disp-2026-12-57488",
-      "slug": "did-ai-generated-attack-ads-backfire-on-candidates-using-the-1797857488",
-      "title": "Did AI-generated attack ads backfire on candidates using them in the 2026 midterms?",
-      "summary": "Did AI-generated attack ads backfire on candidates using them in the 2026 midterms? FIRE | Foundation for Individual Rights and Expression. Additional coverage confirmed by shattered.io.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "court_challenges_precedents",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Did AI-generated attack ads backfire on candidates using them in the 2026 midterms?",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX3pMRE1hckdvNGRMOW81dk5FOTlyTTU2SHlhbUdWaEVMbG9lNktna2owYWdZNGdoOFdNaW1KeXQ5akdVa29jMFVFTmYyMjZJZFpPNENyQThfQWQ4Z1lqWjgzeEdhSkdrY3FBd3dQa1pVTkRVc1dEUEdrSUhtRlpNN0NWZkpVcHRnb2RReUIzSExuWFZIZ1JkbklLdm1vLUk?oc=5",
-          "publisher": "FIRE | Foundation for Individual Rights and Expression"
-        },
-        {
-          "title": "31 States Regulate Election AI, 19 Don’t: What’s Next",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmROdlhaYzBJa1kyQ3F5RlhQd1dWS2lsaVpIQkUyT2FUazlmbjNxOGJoM3c5anlrWndTSVBQcFZ2ekZaTkg2eEs5bHVlQ280NEUwNGFsX01rcWJnckNWMS1tbzZUN2hYaURIMUlSdUhnMGpYdEZwTlFUSHNkTXRQZXZ6ZFhFM0NOZmd4VEhB?oc=5",
-          "publisher": "shattered.io"
-        },
-        {
-          "title": "Third Circuit Affirms Dismissal Of Defamation Claim By \"Trump's Mini-Me\"",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbDZ3UFlvSndCc3VyV2FZV1dhTkx6LTd3NWw0VF9mNTI0X3V3dUZESzVVcUZNaG5KUDJFV25fWHBmdW5WVUJxWUx0NGJ5VDU2TW96WjBPcnZwMkNaNDJNS0FUYTNLTndDTFJ5YXNnMWpKUFBGZm1GTkdmOGMtcVp3dmMxNHltOVIzSEV5QUpIbzV2ajVZWTFNUlBYb2RDQk52YmxHTkxOV21ZOWlrelBnajU1a05STnEzLW5ZM05sOGJUdHh6d2JkUnY3T2ZQZFA1MGhnZGpPUi1XeHRpaUFFMk0zbFNadGdoQUJB?oc=5",
-          "publisher": "Legal 500"
-        },
-        {
-          "title": "When video stops being evidence",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Kc0lSVlNENm9KNkNLaS1HamtZV0xoUDdpckFCOUh1WTl6QURMTDNNRlpGbkxIVVBRYVIw?oc=5",
-          "publisher": "Howl.Link"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "Courts & Judicial AI Pre"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-21T12:51:28.195189+00:00"
-    },
-    {
-      "id": "disp-2026-12-57487",
-      "slug": "colorados-ai-anti-discrimination-law-1797857487",
-      "title": "Colorado's AI Anti-Discrimination Law",
-      "summary": "Colorado's AI Anti-Discrimination Law Legal 500. Additional coverage confirmed by Snell & Wilmer.",
-      "implications": "Directly impacts Colorado regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "CO",
-      "topic_family": "colorado_ai_act",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Colorado's AI Anti-Discrimination Law",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQm9sYm9kSHk2OXp4dDUybURYLTFvdnFnYzFkUHRIXzZ1RDFJblVmUkFfZkc3MjYwU2xiMFBSbVVROXUxcWhkUVpOR2dHekVuS2M4a3NOcVVfVE9fYUZLUV9zMVp2YTI0YVBuVE9pMW5UY1ZGelhHUC0tRnltSnVrX3E1MUtpMDV1ZFRJMzBQbWR4dG51ZmVnY0JGOGR4QlRCRHc?oc=5",
-          "publisher": "Legal 500"
-        },
-        {
-          "title": "The AI/SI Patchwork: What Employers Need to Know About Emerging State Laws Governing Artificial Intelligence and Super Intelligence in the Workplace",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNVmNBeWIwRTNNMnhhelk0R2MwTlh6bXBqMlA2dmYtRFFNMG9yck5xTlNRZEM0MHlURGhxUkhxVWpZVUp2c0lvaVIyUDBDazZpamNLTG9Hb1VMVE1nTjlRSXlOUldkU3QzRFk0RUtXWHd2eE9va1ktN1N0bTZZNmZfeHNId1hBUUlLVEFsaVM1MjMycXNNOVBJdFdqZGo0WXVqUmt0VlVpLUpOamJfdjRlbHlzbEdMQ2RrWVUwWnhPaUpsZGVOZkxWdXBlRU5xNGw0U24wLWpUNlJ2T3ExTnQtTlNjbTZ6V190Q1ZvdE9QTHNuT3g3MEx5OXZacjBpejdwT2RmZ3dPeEpSeDRaSnJV?oc=5",
-          "publisher": "Snell & Wilmer"
-        },
-        {
-          "title": "Who’s Minding the AI Store? What Washington Can Learn From the States",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWtzQnN2Q0RXbjVHeDI0c0NMRF9vWUZWVHN4alZ5MnRRNGdQN2NZRDltcjg0VDFqU1VuYWQ2OFgyWmNadU9zSmdNREtRX0ZHaWxRTHZNSUVyQkRzMGVHeFEzRWtmdUQ5b0pWRXkxQU5QbXJpRFphMTFlUDhYdmczNEpHS2Z5eE1WdXd2SC04bkhhTXI5eG51SHJ5UHUyUU9nZ2NUanBB?oc=5",
-          "publisher": "Better Markets"
-        },
-        {
-          "title": "Set for January enactment, new AI rules still creating questions for employers",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWExEWWI5M2syWTM1bGFzZGEtUldXdTlEOHdqRUw5ZEZtbFEzengwT2xGZ0VrZUd5UWpsenV5NVh3eFVDeGR1ME44Y0pvLWpTZjMxYXJCSDhCSFZoeUZIYXhaOEZMMHZyT1lmMkt2ZmNvSDVuRkRBdFdWOXhoLS1vMFRiQ3E3MWFROThnSE81Vnk3X1FOYnVfa1F0Z0RvZmZOT25TdA?oc=5",
-          "publisher": "The Sum and Substance"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Colorado",
-        "Colorado Landmark Consum"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-21T12:51:27.607427+00:00"
-    },
-    {
-      "id": "disp-2026-12-50584",
-      "slug": "four-states-sue-anthropic-openai-and-others-to-halt-high-ris-1797850584",
-      "title": "Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case",
-      "summary": "Kentucky, New Hampshire, New Mexico and Rhode Island say AI developers are building dangerous systems without independent checks. The companies dispute the claims.. Additional coverage confirmed by cbsnews.com.",
-      "implications": "Directly impacts Rhode Island regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "RI",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case",
-          "url": "https://www.forbes.com/sites/anishasircar/2026/12/19/four-states-sue-anthropic-openai-and-others-to-halt-high-risk-ai-heres-the-legal-case/",
-          "publisher": "forbes.com"
-        },
-        {
-          "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety",
-          "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
-          "publisher": "cbsnews.com"
-        },
-        {
-          "title": "Sherrill proposes AI safety regulations as other states move to rein in tech companies",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV3I4aE5lNnBMbmtGT0J1ZlF5a1kwQmpndVl2MnZiWF8tRjMyaFdiRmoyVFU3MzRCZFhSMi0tek90MndsR1VjcXdGNVk2SVBCaTVSYnRrWXAzUFB2a3pNaVZmMzhKb0dEdkIxcUdKSzh0QlJpajZpVUtuNm9aWmhueUhtU3g5QlJwQXNtbDZlTWVHd2pVNEdGR1JfVWRQVWw3WjdhV2xndnFNUXRxcElkbUpGQlZvY29Na3NEUFIwWHJraE4wT2c?oc=5",
-          "publisher": "The Jersey Vindicator"
-        },
-        {
-          "title": "Google, Anthropic, OpenAI sued by Republican, Democrat AGs",
-          "url": "https://thehill.com/opinion/lindseys-lens/6288581-attorneys-general-ai-safety-lawsuit/",
-          "publisher": "thehill.com"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Rhode Island",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-21T10:56:24.020914+00:00"
     }
   ]
 }
