@@ -2,6 +2,84 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2027-01-01T07:20:15.033150+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Senate approves Schatz-led measures to improve fire, AI, and flood forecasting",
+      "details": {
+        "slug": "senate-approves-schatz-led-measures-to-improve-fire-ai-and-f-1798788015",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T07:20:08.831603+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: 5 new laws change how California will regulate artificial intelligence in 2027",
+      "details": {
+        "slug": "5-new-laws-change-how-california-will-regulate-artificial-in-1798788008",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T07:20:06.245918+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: US Democrats Call Musk, Altman and Zuckerberg to Testify on AI Rules",
+      "details": {
+        "slug": "us-democrats-call-musk-altman-and-zuckerberg-to-testify-on-a-1798788006",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T07:20:04.625707+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "SD"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T07:20:03.021664+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: New Mexico’s top education stories of 2026",
+      "details": {
+        "slug": "new-mexicos-top-education-stories-of-2026-1798788003",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T07:20:01.352819+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: List of Major New AI Laws Going Into Effect in 2027",
+      "details": {
+        "slug": "list-of-major-new-ai-laws-going-into-effect-in-2027-1798788001",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T07:19:59.644574+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: What should democracy look like in the age of AI? Austin Sarat on keeping self-government in huma...",
+      "details": {
+        "slug": "what-should-democracy-look-like-in-the-age-of-ai-austin-sara-1798787999",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T07:19:56.527147+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: AK sources not AI-politics related",
+      "details": {
+        "state": "AK"
+      }
+    },
+    {
       "timestamp": "2027-01-01T03:41:20.399007+00:00",
       "status": "SUCCESS",
       "topic_id": "ohio_ai_politics",
@@ -1870,82 +1948,6 @@
       "message": "Published dispatch: 2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave",
       "details": {
         "slug": "2026-us-midterm-elections-key-races-historic-precedents-resu-1798307158",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T17:45:56.459114+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: RI sources not AI-politics related",
-      "details": {
-        "state": "RI"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T17:45:54.883565+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "OK"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T17:45:53.348472+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "IN"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T17:45:51.744632+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "DE"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T16:10:58.468369+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_antitrust_market_power",
-      "message": "Published dispatch: City of Bettendorf officials eyeing uses for artificial intelligence",
-      "details": {
-        "slug": "city-of-bettendorf-officials-eyeing-uses-for-artificial-inte-1798301458",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T16:10:57.223657+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_healthcare_biopolitics",
-      "message": "Published dispatch: Top medtech AI stories of 2026",
-      "details": {
-        "slug": "top-medtech-ai-stories-of-2026-1798301457",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T16:10:56.627069+00:00",
-      "status": "SUCCESS",
-      "topic_id": "tennessee_ai_politics",
-      "message": "Published dispatch: How Artificial Intelligence Is Exposing The NPP's Political Falsehoods & Governance Failures",
-      "details": {
-        "slug": "how-artificial-intelligence-is-exposing-the-npps-political-f-1798301456",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T10:23:39.149521+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Van Hollen on Huang, economic risks from AI, his case to lead Democrats",
-      "details": {
-        "slug": "van-hollen-on-huang-economic-risks-from-ai-his-case-to-lead--1798280619",
         "model": "Deterministic Multi-Source Engine"
       }
     }
