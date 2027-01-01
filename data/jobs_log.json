@@ -2,6 +2,83 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2027-01-01T17:37:38.301259+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: US States Enact New Laws on Wages and AI in 2027",
+      "details": {
+        "slug": "us-states-enact-new-laws-on-wages-and-ai-in-2027-1798825058",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T17:37:36.271902+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Did Janet Mills issue an executive order barring state employees from using AI? | Fact brief - Po...",
+      "details": {
+        "slug": "did-janet-mills-issue-an-executive-order-barring-state-emplo-1798825056",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T17:37:34.621429+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: WI sources not AI-politics related",
+      "details": {
+        "state": "WI"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T17:37:32.622474+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Report: Louisiana ranks fourth for policies welcoming AI investment",
+      "details": {
+        "slug": "report-louisiana-ranks-fourth-for-policies-welcoming-ai-inve-1798825052",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T17:37:30.155884+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Kentucky lawmakers plan to tackle data center regulation next year. How far will they go?",
+      "details": {
+        "slug": "kentucky-lawmakers-plan-to-tackle-data-center-regulation-nex-1798825050",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T17:37:26.897611+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: IA sources not AI-politics related",
+      "details": {
+        "state": "IA"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T17:37:25.049949+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: New laws in 2027: Minimum wage hikes, social media rules, AI disclosures and more",
+      "details": {
+        "slug": "new-laws-in-2027-minimum-wage-hikes-social-media-rules-ai-di-1798825045",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T17:37:21.097763+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: AK sources not AI-politics related",
+      "details": {
+        "state": "AK"
+      }
+    },
+    {
       "timestamp": "2027-01-01T12:30:56.731679+00:00",
       "status": "ABORTED_UNDER_SOURCED",
       "topic_id": "state_policy_ga",
@@ -1862,83 +1939,6 @@
       "message": "Published dispatch: [Global Focus] Preparing Society for AI's Potential Threat to Humanity",
       "details": {
         "slug": "global-focus-preparing-society-for-ais-potential-threat-to-h-1798322963",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T22:09:20.625530+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: RI sources not AI-politics related",
-      "details": {
-        "state": "RI"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T22:09:18.938752+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "OK"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T22:09:17.161249+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "IN"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T22:09:15.558820+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Delaware is puzzling over rules for AI autonomous corporations",
-      "details": {
-        "slug": "delaware-is-puzzling-over-rules-for-ai-autonomous-corporatio-1798322955",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T20:43:35.325300+00:00",
-      "status": "SUCCESS",
-      "topic_id": "social_media_algorithm_politics",
-      "message": "Published dispatch: AI Bill 'Explosion' Has Congress Scrambling to Hire Lawyers",
-      "details": {
-        "slug": "ai-bill-explosion-has-congress-scrambling-to-hire-lawyers-1798317815",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T20:43:33.333492+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_energy_grid_politics",
-      "message": "Published dispatch: Data centers are straining the grid toward blackouts, nation's top operator warns",
-      "details": {
-        "slug": "data-centers-are-straining-the-grid-toward-blackouts-nations-1798317813",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T20:43:32.717252+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_copyright_culture",
-      "message": "Published dispatch: Congress Unanimously Passes Bill to Restrict AI Chip Sales to China",
-      "details": {
-        "slug": "congress-unanimously-passes-bill-to-restrict-ai-chip-sales-t-1798317812",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T17:46:03.071399+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: CT lawmakers say they must confront data center issues in 2027",
-      "details": {
-        "slug": "ct-lawmakers-say-they-must-confront-data-center-issues-in-20-1798307163",
         "model": "Deterministic Multi-Source Engine"
       }
     }
