@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2027-01-01T17:37:38.287731+00:00",
+  "generated_at": "2027-01-01T20:45:36.997547+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1116,
+    "verified_sources_count": 1118,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2027-01-36336",
+      "slug": "incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-1798836336",
+      "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+      "summary": "Incoming US House speaker Jeffries urges AI pause, FT reports Yahoo. Additional coverage confirmed by DW.com.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "fec_political_ads",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQnBxWUw2VTh1R2RNR2hSUjNpOTZENXZYdkU3a0V1bFdFSEctel8zTEFXZ2FtdVc5cjFfTk9PWjZkTXBOYlV5Y2pJa2hkNDlFODNrRFBRVjJReVhqTm9OSFVBZjNZUXlORjlHVWZhNE5oTHFyRDVsdzVyRzlfNThPQV90bXBRbi1ldXowbnVBb2ZqMUx2MXo3R2Zn?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Why America's AI data center boom is facing growing resistance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUNtMGtsR3RPbVVHMHZiSWFVSEFVUnF5TVZJZGZ3RDlEaXZBMHRoUHdXRFdidVZSQ21VQWpnXzh0alJCT3BRaWhUNE5lSVU3bDB2ZFduSXNNZ3hpT0VKWnlLOFlPRUJzRTlJQ1owaUJXM1hlUmplUU5QYWhPQmx6S0tJZGN3LVUxTEZuT3hHV2NiQUdTc21qb3h6WF9oU0E?oc=5",
+          "publisher": "DW.com"
+        },
+        {
+          "title": "POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTlLdWRYOXdyajFNYXBUbVV2S01yQUQwcDB3WjhkTWFCZU9QOFZxTlBMQ2REMFFSaF9HczdNcFZIbjFMejV1RFRyRkNselNWX0wwV2gzaTRPSUtRTlFCZ2c0X1ZQTXk3QmpFLWg3amVTSHNIcENpSC1qYVRORkN1anlVUFBUd29LaEJfaHlqOVVqSGlYTFY0alcxWWdGdGtUSnpKbktqcUc5T2M?oc=5",
+          "publisher": "NH Journal"
+        },
+        {
+          "title": "Beware the AI Slop : Why Israel's Most Absurd Propaganda Still Works on You",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOMkpTczN6YWlYdEJhemRuQzhaQWNyb0wxSEpWNF9HS05PQVB3X3psWVdBLXM3WFAxWVNEd0JYRi1DaGd0dVM4NlFzWkhuNVNKemF3MjFfMklaaGV5Q09nYXhTcTlOdjBnR1dEQ1lZUy1fLVJQZ0hpZlNlT29tRGRKMU5XSTZDQ3FtZHA0N0dvMHlhYnoxZHJLUE5CSmhSV1Fsa2FhLTZaRTJkZng2ZmFwekpob290ZlQyVGlSWGpvdTBvenhIaGJrNHktdTFFZU0ybDZxblZwZ0Q2dlpFd01iN1d1MzZkNWNacjJwRTNjUDZzc2xtcHFzTXIxd0VQdEJmVi03UjFoZEJYUVlidUoxbkFpSnpWN0lWOUdhSTlHMUs0VDJiaVVzZQ?oc=5",
+          "publisher": "Haaretz"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "FEC & Campaign Finance A"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-01T20:45:36.997230+00:00"
+    },
+    {
+      "id": "disp-2027-01-36335",
+      "slug": "why-americas-ai-data-center-boom-is-facing-growing-resistanc-1798836335",
+      "title": "Why America's AI data center boom is facing growing resistance",
+      "summary": "Why America's AI data center boom is facing growing resistance DW.com. Additional coverage confirmed by Yahoo.",
+      "implications": "Directly impacts Texas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "TX",
+      "topic_family": "texas_ai_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Why America's AI data center boom is facing growing resistance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUNtMGtsR3RPbVVHMHZiSWFVSEFVUnF5TVZJZGZ3RDlEaXZBMHRoUHdXRFdidVZSQ21VQWpnXzh0alJCT3BRaWhUNE5lSVU3bDB2ZFduSXNNZ3hpT0VKWnlLOFlPRUJzRTlJQ1owaUJXM1hlUmplUU5QYWhPQmx6S0tJZGN3LVUxTEZuT3hHV2NiQUdTc21qb3h6WF9oU0E?oc=5",
+          "publisher": "DW.com"
+        },
+        {
+          "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQnBxWUw2VTh1R2RNR2hSUjNpOTZENXZYdkU3a0V1bFdFSEctel8zTEFXZ2FtdVc5cjFfTk9PWjZkTXBOYlV5Y2pJa2hkNDlFODNrRFBRVjJReVhqTm9OSFVBZjNZUXlORjlHVWZhNE5oTHFyRDVsdzVyRzlfNThPQV90bXBRbi1ldXowbnVBb2ZqMUx2MXo3R2Zn?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTlLdWRYOXdyajFNYXBUbVV2S01yQUQwcDB3WjhkTWFCZU9QOFZxTlBMQ2REMFFSaF9HczdNcFZIbjFMejV1RFRyRkNselNWX0wwV2gzaTRPSUtRTlFCZ2c0X1ZQTXk3QmpFLWg3amVTSHNIcENpSC1qYVRORkN1anlVUFBUd29LaEJfaHlqOVVqSGlYTFY0alcxWWdGdGtUSnpKbktqcUc5T2M?oc=5",
+          "publisher": "NH Journal"
+        },
+        {
+          "title": "Beware the AI Slop : Why Israel's Most Absurd Propaganda Still Works on You",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOMkpTczN6YWlYdEJhemRuQzhaQWNyb0wxSEpWNF9HS05PQVB3X3psWVdBLXM3WFAxWVNEd0JYRi1DaGd0dVM4NlFzWkhuNVNKemF3MjFfMklaaGV5Q09nYXhTcTlOdjBnR1dEQ1lZUy1fLVJQZ0hpZlNlT29tRGRKMU5XSTZDQ3FtZHA0N0dvMHlhYnoxZHJLUE5CSmhSV1Fsa2FhLTZaRTJkZng2ZmFwekpob290ZlQyVGlSWGpvdTBvenhIaGJrNHktdTFFZU0ybDZxblZwZ0Q2dlpFd01iN1d1MzZkNWNacjJwRTNjUDZzc2xtcHFzTXIxd0VQdEJmVi03UjFoZEJYUVlidUoxbkFpSnpWN0lWOUdhSTlHMUs0VDJiaVVzZQ?oc=5",
+          "publisher": "Haaretz"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Texas",
+        "Texas AI Legislation & E"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-01T20:45:35.670830+00:00"
+    },
+    {
+      "id": "disp-2027-01-36334",
+      "slug": "inside-the-lobbying-war-over-the-us-ai-laws-1798836334",
+      "title": "Inside the lobbying war over the US AI laws",
+      "summary": "Inside the lobbying war over the US AI laws The Guardian. Additional coverage confirmed by SSBCrack.",
+      "implications": "Directly impacts California regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "CA",
+      "topic_family": "california_state_ai_acts",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Inside the lobbying war over the US AI laws",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQeE14YkpQTmxwbDZVQmdxUHdFUTFUY1Q5SUFYNERWbDhzQXNfT2ZPYUZVbmtzOFl3UVB0cHZ6X05IRmN2cDJydjZwY21wMVczUVZlczl2SFdOZTU0T0VJd0lxUmR4Wlc4d2Vvd3VDWmhRRHNaUUE?oc=5",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "California AI Chatbot Toy Ban and AI Layoff Laws Take Effect in 2027",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaE55dExhRzN4SkNnZVplU1R1YTQzaWtXa3I4dTJDRlhEaXZ5NFZhalc4TUZ0TVQwek05MG9KdFdKSjg1bG1nR1FrV3F5cXR0OWZQNGJnamVwQmU5UlB1cWNPZ1FvMUgxdVZ3X2ROTlIxRWFaMllhWktoSWRfY0hDRU5VVWFBaWM?oc=5",
+          "publisher": "SSBCrack"
+        },
+        {
+          "title": "AI crackdowns and controversial car seat restrictions: Here are California’s new laws",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbm1LTU84ZjdObTRXMXJtVjdfcDNpT1JQYWJfcnQ1OVBsMnVrU0RJWFFDblZteVRxMVhwRFcxc1BLR3NfTWIzOU1RNDBqWFFwZEwxME1rMlhyY1ZOTHRZVnlPQWl6cnZXT0Q5Nk4tbGNiR0xZUG9pMEh6ZGRZdnc1b25DQ0oxOUhmUGU1YUNndU5heXFHb3VLc2psYlJPSWZGZktzTV9GbjBJSWN6MHE3OFFXNWVtZw?oc=5",
+          "publisher": "Los Angeles Times"
+        },
+        {
+          "title": "California's New Campaign Laws Target AI Fakes and Paid Social Media Influencers in 2027",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSzd6cXc2UWdBNUl5THQ3VUduUm5feGNsZ3QwOW0yUzdCRGVJRzMyV0xjcUZFVTlsYnY3cTM4RER5eDl1S0dUbWFFTHozdkdYcll0MUh1S3NTdVlNM29SZWxCbXRYRkp3YlRsZ3VDMGhaUnpMMENKTkRvVDhRa0hLZDlwanNXVVdZVkVkVS1tTFR0SmZrN2pwMVZhOUxBOWtYNVhsYzBjMDNvelBMR3g4VVBKQmczbUdNMXc?oc=5",
+          "publisher": "Hoodline"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "California",
+        "California AI Regulation"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-01T20:45:34.104113+00:00"
+    },
     {
       "id": "disp-2027-01-25058",
       "slug": "us-states-enact-new-laws-on-wages-and-ai-in-2027-1798825058",
@@ -12126,122 +12252,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-21T21:11:53.743737+00:00"
-    },
-    {
-      "id": "disp-2026-12-87512",
-      "slug": "anthropic-employees-gave-12-million-to-19-senators-who-quest-1797887512",
-      "title": "Anthropic employees gave $1.2 million to 19 senators who questioned Nvidia CEO Jensen Huang | Hin...",
-      "summary": "Anthropic employees gave $1.2 million to 19 senators who questioned Nvidia CEO Jensen Huang | Hindustan Times Hindustan Times. Additional coverage confirmed by South Dakota Searchlight.",
-      "implications": "Directly impacts South Dakota regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "SD",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Anthropic employees gave $1.2 million to 19 senators who questioned Nvidia CEO Jensen Huang | Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQanYyeVV0azA1Szh0QlJuaklvQ3ZCMG5YNldCY0tGc29jbUtKSlAxVTZzbjN5VDRzay0wR2VocVRZQmgweG80M1JfZERGVmxqZVVwdmhOWHdYNFNWV3ZmbG0xT0k5VC1YTmNtNFRUdGtCUGNTZkdmM0g4bzlqWTFFMDRuYnJJTURYM3hfSXJtLUFfak9FeDNPUEJWNlEwNC1wMkhTXzFzaExDdGt6ampoaG1mZm9ZOVgwaUtDbmlGYk5FQUJ5WS1jSlc3UHpMVThwaDNiTU1ralpqTUVNWWZhM2hCZ05IOWwxRW03SzJYOXpfV2vSAfgBQVVfeXFMT250QlZhOVFEUmZKOVYtNlFQNlA2R1pQeUlQOEs4bFZ4T0Nvbk1pMVktc3o5LXpiZ3JCN0FoT04zQzB5dzk0S1JTeTJkcHA0cmZBbEN3NmIzRDUwUklXd29hbVdDT3VjQjJpWjE4a2E5cHdwNzBENUhKaUVwc3FiMjd1NnFJaHdqWmY2NlJzVkQ3YWo0cFZBRUdPclpBZGZ0NGFWM1JwYkhCRWR2enpYeDNfRlItUl9RdDJiTndydGZod1FEOTRvY3ozWDVjOG1iRUt4ZjJSN0poR3pJdmZMc3hYNzl4NDA0QTJqMmVkazlYTGRnQmlWS2U?oc=5",
-          "publisher": "Hindustan Times"
-        },
-        {
-          "title": "AI, license-plate readers, open meetings among topics for state attorney general’s 2027 legislation",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRERfTnVzMWFzNVVmZHZPWEUyWE45bzl5RGpjdTl0b3VpdTZIaEU0Qm5tclFHR3RQZEc3SGNCZXJiZlpLOG5xMDI0ZThMd0RWVS1yWllUampxTjNXQkhJMDhZT2lrd3Eta3JHLXppTlNrN3BzaFlZanRhREN5ckRDTFo5WDRlYW5odmlHVmNrZjFRQXZkWG1YbjRRN3JuVFpILVVJcTgyQ1pSQWxFMkpaVEQ5czZsNk1GcnV0eGRRcW1KcU95Q1YyWnZlQ21aOG0xTnduX1RKQkJyMXc?oc=5",
-          "publisher": "South Dakota Searchlight"
-        },
-        {
-          "title": "AI, License-Plate Readers, Open Meetings Among Topics For South Dakota AG’s 2027 Legislation",
-          "url": "https://www.yankton.net/community/article_c2b55503-f8f3-4784-8bcf-c38b1391f00b.html",
-          "publisher": "yankton.net"
-        },
-        {
-          "title": "Jackley announces five-bill legislative package before leaving Attorney General’s Office",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTGZiM2d2LWVqTXRsam0yOHpIQkpHWkZRTWJuTGd0LVFDekstRjgxVGx2cHM5UzNvLTY5OG8wTzYxdEphUl9nQXRlanVZWXFHQmZRenNSSmp0bU5jYjI2dVVsaWVjRkRqcUI2N0VxWXpBT1hVX2puYURGb1VCSlhOTUJFTms4ZFpQc2pYSlVZcFZLbHZCNGl1YW5lNjJsTlpoN25oTDRKaTI2QmtzY3hUQnl0VEVhQ3I5Y0lUUlRCSdIB0wFBVV95cUxNYzNZY21abVNoOWxKeUNPS2VLYWhCZml2T012SVM2R2N3WUNHaWdxSkFNal9iMjRMU1M2c1E2Q3lPT0Z3OG1HU0NMUkxRLS1udTQ5V2xMaFRhWlNxVHg4T0thWUZ0OXlvY3FBUEgzbmFNX05tUUFINk9rRnY5aEFqcFgwT1MzZzYyVnJmU2ZuWmVNR3VNZFhjN2dTSzN1SF9jUjFDbFBCR1BDTl9sNUtGWURITGRXMko2YU5hNnBxSlAzc0Q4dTZMRzBsaHZiSFFMM0NF?oc=5",
-          "publisher": "KOTA Territory News"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "South Dakota",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-21T21:11:52.033443+00:00"
-    },
-    {
-      "id": "disp-2026-12-87510",
-      "slug": "data-center-tax-breaks-face-repeal-amid-voter-anger-1797887510",
-      "title": "Data Center Tax Breaks Face Repeal Amid Voter Anger",
-      "summary": "In Republican and Democratic states alike, lawmakers are saying that tax breaks for data centers could be eliminated when they begin their legislative sessions in 2027.. Additional coverage confirmed by NewsBreak: Local News & Alerts.",
-      "implications": "Directly impacts Wyoming regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "WY",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Data Center Tax Breaks Face Repeal Amid Voter Anger",
-          "url": "https://www.govtech.com/policy/data-center-tax-breaks-face-repeal-amid-voter-anger",
-          "publisher": "govtech.com"
-        },
-        {
-          "title": "Defense bill fails to advance in Susan Collins’ final Senate vote",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVnNac3RyUFFscDBqc2hnc1kydE5vcVc4YzRVTWJCYnRqR2tlMGhFUkFuSnIyNFVxSWpRdUhTLWVrTjFyWFFaUk9tRDM1OEs0SmJVUmRLRlRjRld0OHpJRU9Bc3BJbTAxQnJaYU15OEpIQkZJZVlHVUt3UmZ4OGhxNktobkREQmduSmozQ25mTzdRaWZOQ01tZ1Bja1hTeUlNQnZ5SjhERXpmaGdkblB6U3lMQ082Mkt4Q3owWTV3YUZOZEhFeVhHM2ln?oc=5",
-          "publisher": "NewsBreak: Local News & Alerts"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Wyoming",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-21T21:11:50.197694+00:00"
-    },
-    {
-      "id": "disp-2026-12-87508",
-      "slug": "is-america-becoming-a-country-risk-for-data-centers-commenda-1797887508",
-      "title": "Is America Becoming a Country Risk for Data Centers? | Commenda Media",
-      "summary": "Is America Becoming a Country Risk for Data Centers? | Commenda Media Howl.link. Additional coverage confirmed by Myrtle Beach Sun News.",
-      "implications": "Directly impacts West Virginia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "WV",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Is America Becoming a Country Risk for Data Centers? | Commenda Media",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1oS1NJV3Z0MHFOQ0EyakYzeHV2X3liSGdFTjcwQVoyQlJzM2FxTUs4NWVMU1Z3TThici1j?oc=5",
-          "publisher": "Howl.link"
-        },
-        {
-          "title": "Trump singles out 3 states for data center development. See where",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XckFzOFpqLTdRaXRkM2NfSE9kME8xRklVNnMwbVZ5VlhISFlPV0ZqM2diOU10ZnlKS1I5NmVvcjYwa0JMVHJHYkNLVVVybXgzem9lVUxhTUxJalk1ZDhmbDl1T29aV0VUYWFhSE40SElQdTJ6d3VDMg?oc=5",
-          "publisher": "Myrtle Beach Sun News"
-        },
-        {
-          "title": "Trump Suggests Building Data Centers in Few Remaining Red States",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xSkpzYkpQeC1iNDJjbDNpdlRfYTh0SjFBdjVabWNwSElpWEdkMWpGVGVZQ1BiRXBHaHI5NXFYR0tRdTRYRFRNRVVWZkRQelRXTDZ6NUo3QXl2UW04UkV3?oc=5",
-          "publisher": "The New Republic"
-        },
-        {
-          "title": "House to take up bills aimed at tightening AI export controls in wake of Nvidia investigations",
-          "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
-          "publisher": "cbsnews.com"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "West Virginia",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-21T21:11:48.421724+00:00"
     }
   ]
 }

@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2027-01-01T20:45:37.019656+00:00",
+      "status": "SUCCESS",
+      "topic_id": "fec_political_ads",
+      "message": "Published dispatch: Incoming US House speaker Jeffries urges AI pause, FT reports",
+      "details": {
+        "slug": "incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-1798836336",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T20:45:35.694621+00:00",
+      "status": "SUCCESS",
+      "topic_id": "texas_ai_politics",
+      "message": "Published dispatch: Why America's AI data center boom is facing growing resistance",
+      "details": {
+        "slug": "why-americas-ai-data-center-boom-is-facing-growing-resistanc-1798836335",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-01T20:45:34.127345+00:00",
+      "status": "SUCCESS",
+      "topic_id": "california_state_ai_acts",
+      "message": "Published dispatch: Inside the lobbying war over the US AI laws",
+      "details": {
+        "slug": "inside-the-lobbying-war-over-the-us-ai-laws-1798836334",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2027-01-01T17:37:38.301259+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1909,36 +1939,6 @@
       "message": "Published dispatch: Texas state Sen. Angela Paxton seeks to bar AI from marriage, leadership",
       "details": {
         "slug": "texas-state-sen-angela-paxton-seeks-to-bar-ai-from-marriage--1798322968",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T22:09:27.029683+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: A coalition of labor, environmental, and civil rights groups plans to ask presidential candidates...",
-      "details": {
-        "slug": "a-coalition-of-labor-environmental-and-civil-rights-groups-p-1798322967",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T22:09:25.369407+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: New Georgia laws in 2027 target ambulance bills, HOA oversight and artificial intelligence",
-      "details": {
-        "slug": "new-georgia-laws-in-2027-target-ambulance-bills-hoa-oversigh-1798322965",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-26T22:09:23.714089+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: [Global Focus] Preparing Society for AI's Potential Threat to Humanity",
-      "details": {
-        "slug": "global-focus-preparing-society-for-ais-potential-threat-to-h-1798322963",
         "model": "Deterministic Multi-Source Engine"
       }
     }
