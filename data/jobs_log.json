@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2027-01-02T16:05:11.895038+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_nv",
+      "message": "Published dispatch: Gov.-elect Becerra faces pressure to prioritize AI safety as he prepares to take office",
+      "details": {
+        "slug": "gov-elect-becerra-faces-pressure-to-prioritize-ai-safety-as--1798905911",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T16:05:11.471497+00:00",
+      "status": "SUCCESS",
+      "topic_id": "voter_targeting_llms",
+      "message": "Published dispatch: This year, artificial intelligence is coming for you",
+      "details": {
+        "slug": "this-year-artificial-intelligence-is-coming-for-you-1798905911",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T16:05:09.848364+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_ags_antitrust_ai",
+      "message": "Published dispatch: Debt buyer PRA to pay $5.5M in 37-state consumer refund settlement",
+      "details": {
+        "slug": "debt-buyer-pra-to-pay-55m-in-37-state-consumer-refund-settle-1798905909",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2027-01-02T08:57:37.502405+00:00",
       "status": "ABORTED_OFF_TOPIC",
       "topic_id": "defense_pentagon_ai",
@@ -1911,36 +1941,6 @@
       "message": "Published dispatch: Washington failed on AI safety all year. How Californians in Congress want to change that",
       "details": {
         "slug": "washington-failed-on-ai-safety-all-year-how-californians-in--1798381306",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T14:21:44.904866+00:00",
-      "status": "SUCCESS",
-      "topic_id": "white_house_exec_orders",
-      "message": "Published dispatch: The Blogs: AI Is Arming Familiar Adversaries",
-      "details": {
-        "slug": "the-blogs-ai-is-arming-familiar-adversaries-1798381304",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T14:21:44.338846+00:00",
-      "status": "SUCCESS",
-      "topic_id": "global_authoritarian_ai_surveillance",
-      "message": "Published dispatch: Inflation, AI and political pressure will test central bankers’ mettle in 2027",
-      "details": {
-        "slug": "inflation-ai-and-political-pressure-will-test-central-banker-1798381304",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T13:42:49.392261+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Senate Dems Outline Plans For Majority — But Are Light On Specifics",
-      "details": {
-        "slug": "senate-dems-outline-plans-for-majority-but-are-light-on-spec-1798378969",
         "model": "Deterministic Multi-Source Engine"
       }
     }
