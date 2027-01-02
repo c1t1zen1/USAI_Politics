@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2027-01-02T20:40:36.841384+00:00",
+      "status": "SUCCESS",
+      "topic_id": "florida_ai_legislation",
+      "message": "Published dispatch: From AI to affordability, state attorneys general set to tackle top voter concerns",
+      "details": {
+        "slug": "from-ai-to-affordability-state-attorneys-general-set-to-tack-1798922436",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T20:40:34.848152+00:00",
+      "status": "SUCCESS",
+      "topic_id": "new_york_state_ai",
+      "message": "Published dispatch: Major AI companies register with New York under new state law",
+      "details": {
+        "slug": "major-ai-companies-register-with-new-york-under-new-state-la-1798922434",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T20:40:33.324008+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_nc",
+      "message": "Published dispatch: Data center moratoriums tick up again",
+      "details": {
+        "slug": "data-center-moratoriums-tick-up-again-1798922433",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2027-01-02T16:27:40.223605+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1912,35 +1942,6 @@
       "details": {
         "slug": "inside-the-democrats-ai-powered-election-protection-operatio-1798401246",
         "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T19:54:04.511686+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Data centers go ahead in Texas despite election",
-      "details": {
-        "slug": "data-centers-go-ahead-in-texas-despite-election-1798401244",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T19:54:02.822292+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: AI Data Centers: US Exits Still Allowed",
-      "details": {
-        "slug": "ai-data-centers-us-exits-still-allowed-1798401242",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T19:54:01.187571+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "AZ"
       }
     }
   ]
