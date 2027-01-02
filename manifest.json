@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2027-01-02T08:57:36.890163+00:00",
+  "generated_at": "2027-01-02T16:05:11.876828+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1115,
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2027-01-05911",
+      "slug": "gov-elect-becerra-faces-pressure-to-prioritize-ai-safety-as--1798905911",
+      "title": "Gov.-elect Becerra faces pressure to prioritize AI safety as he prepares to take office",
+      "summary": "Gov.-elect Becerra faces pressure to prioritize AI safety as he prepares to take office CBS News. Additional coverage confirmed by PBS.",
+      "implications": "Directly impacts Nevada regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "NV",
+      "topic_family": "state_policy_nv",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Gov.-elect Becerra faces pressure to prioritize AI safety as he prepares to take office",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS2wxV0ZWRjRYZU1KS0s3ZWxZeGJSQTBCR3lzbzBTRzA2LTNVd2ktMG9EZ29rQlh6R3liT3BMck41cEg1TW5zUVBwN1hyMWp3bkVNdDFBcmZQTlM3T1NIcDl5MF9sdDN4U0hjdmxnQVV2dTBQczNoQmNqeU5DcDhSeHc4UQ?oc=5",
+          "publisher": "CBS News"
+        },
+        {
+          "title": "Democrats' promises to get tough on data centers face a big test in booming Texas",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTFNXWjc1blJxSXhxR2lPZXI4RUpOQUJhMWF5bEJaVzZMdlBlLTFjVVVoLVRVT0o2ZWpxbmVrY0JtY3Z1eDYtX0M0OENuX2dpSnN5b1M1dURwd1FyaXFSX2lESU1JYWZLQ25lVk8zNm1EOGVlNmNoaVRoSWg4X2IwWWVHbkJiU0ZKS2NXbnJsd3FDZ3h5OVY0RllrbFdNaFRDMTZrQk56OEhpd0xEQzRZSFBSeWxWQS11TXc?oc=5",
+          "publisher": "PBS"
+        },
+        {
+          "title": "California Democrats blame Trump for high prices, then approve a new tax on software and AI",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeUJnalBiU3hubExDUXg2SUVsZDZqX0pibTdtUjR2NFl0VFFXQnVlNU9wVzMyakd2QkFFeGlVZ2Q1SVV5UFQ4U0ZCaWcwbDNWUTFUOVg1YjdGbXZTY1pyYXBzMGVyclhWc1M4dGFFbmQzT0NtQloyNDNySndoYjZ4Vk1IbE9EZGEzWHUxVjlLaHBva2djaVR1am5EYTA2NHlfTXNfTU9YaDdiNk9XTnBKSFVJMnd6QQ?oc=5",
+          "publisher": "New Santa Ana"
+        },
+        {
+          "title": "OPINION: Nevada made AI rules for schools in 2025. We already need to update them.",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdXFIOGdxdlNLNWJpZDZQdmdiZnZTZWhWLWNXN3pHQjlfOFZTS2E2NVo4ZHJBSzlja0RwNjRlNlFxNzkxR2QzM3VhSEVuemtSWWgzaXVjbVpsbWtDemloQ0V4bDNXTkx0b2VTY1UzQy04R09KUmJRZTlmdFZLckpTaGs2VTNtSnlGc0N1aTh3ZGxFTzBXWlRhaEJaaDBLWmRXdmRaYUZlYk5ySHZYeWJVSkNPSC1FNHh2bUo2Zg?oc=5",
+          "publisher": "The Nevada Independent"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Nevada",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-02T16:05:11.876523+00:00"
+    },
+    {
+      "id": "disp-2027-01-05911",
+      "slug": "this-year-artificial-intelligence-is-coming-for-you-1798905911",
+      "title": "This year, artificial intelligence is coming for you",
+      "summary": "This year, artificial intelligence is coming for you New Statesman. Additional coverage confirmed by The Cumberland Times-News.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "voter_targeting_llms",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "This year, artificial intelligence is coming for you",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUzNVYWpVbjB1bGtWdnFmUENfVTNqdEF1YXQycllJcVBoWmJIN3hWRV90NW4tdGtrNHZhejBWRnBkV09TZERSTWZWWlBlZGl0Tzk3UFF3QjRJdms0b1dVVzdWU1MyYk5kbUVycXk1LThOUTlGVkV4QXVQMUJwc2gxRm9VdE1GcnV0elVXMFBGMXlRdmtVTDZYV1Fn?oc=5",
+          "publisher": "New Statesman"
+        },
+        {
+          "title": "AI's potential for good and bad seems endless. Who will control its development?",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNb0tuZERkSjhUbzM1anNvNTBvU0tlR1Fld1E5TWJ1bUR2a3pxMG5XQ0xaLTdNcHRvcVhlRDAxZ0FfZWljZjBrSy1JbDNWVjliZDl2QzlWX1NBaXpLOGlHekJLZnpKWlRNN2ZVT3BaamJCa1BwdE9VdDdCUGtaMF81cEZDQmgyUTl3RGgybVpKZEt1NkhJYWVrUUFOR2dmd2w5Q0I5Q2FiMHVOa2VtRUlDUjYzMC1zSmdBOXNlX0xXakZlTUNTSmp6MW83VC1oakZXZk1EYTJlaXBiRzVnUEZ0RTZrZ243ZEZPOWx3dXFuM1Q?oc=5",
+          "publisher": "The Cumberland Times-News"
+        },
+        {
+          "title": "Why America's AI data center boom is facing growing resistance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUNtMGtsR3RPbVVHMHZiSWFVSEFVUnF5TVZJZGZ3RDlEaXZBMHRoUHdXRFdidVZSQ21VQWpnXzh0alJCT3BRaWhUNE5lSVU3bDB2ZFduSXNNZ3hpT0VKWnlLOFlPRUJzRTlJQ1owaUJXM1hlUmplUU5QYWhPQmx6S0tJZGN3LVUxTEZuT3hHV2NiQUdTc21qb3h6WF9oU0E?oc=5",
+          "publisher": "DW.com"
+        },
+        {
+          "title": "Hafta 622: The year of protests, Trump’s unpredictability and the rise of AI",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb2V3VVZOSTd6WUhlYUdGVF90eVNucGdneE1MaWpRUExma3pxU2ZLTTVUa2N5UXZ0WVNpdE1WckpDZzd0MWlfVFEzSVRORWpkX2Zrd2I3Rms1ajI0bUFKTDZ2ZUpmdWwzV2p4cjVzUERxblVYckdNRnB3V0xsMTQxT3cyUzhRX1phU1lTT2p5YjFvQ3JTbGZIcmREWHc2dFZudE1vb3QydkRrY2twNDQ2ZjFn?oc=5",
+          "publisher": "Newslaundry"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "LLM Voter Microtargeting"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-02T16:05:11.453419+00:00"
+    },
+    {
+      "id": "disp-2027-01-05909",
+      "slug": "debt-buyer-pra-to-pay-55m-in-37-state-consumer-refund-settle-1798905909",
+      "title": "Debt buyer PRA to pay $5.5M in 37-state consumer refund settlement",
+      "summary": "Debt buyer PRA to pay $5.5M in 37-state consumer refund settlement MLQ.ai. Additional coverage confirmed by Magnolia Reporter.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "state_ags_antitrust_ai",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Debt buyer PRA to pay $5.5M in 37-state consumer refund settlement",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU29SbHMtUEcxS0lsbEwxNlNhSFRJZl9CQl9kbzB5LXJqd3lZUi1KNkxsVW5EczF1cXNRUHF5eGM2bzNSa2U5STlVazlvbG0wS1BNbE5EZ0V6TnJ3QlBGM3YyaUxSeTNhSklpOHdVWG04YXdiY1ZER3pxYVhZX21SRDJGUS1hLUJmMmNoUkdB?oc=5",
+          "publisher": "MLQ.ai"
+        },
+        {
+          "title": "Stateline: From AI to affordability, state attorneys general set to tackle top voter concerns",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGJ1Wk9KNWsxY2hqSzF6aUE3ZkhCVE82TUNkcDdDVl9Jd3pQMGJRTWh3VVJlZjNTZDZ1VVpfWVBTMDdzbmJodUo2cmoyeDdoQ3N4R3Z5azJwQ212ZDFxSDZHMzlwRFdLSFdSWDRhZU1XYUJMR2RfX2lfZGdkRUNWWUQyblhIVHk5YzJESEZxV0d0NmZlbnVlT0tDcE14d2Zoa2JrdW5MdGlabXBBbS1uMzlvSFA?oc=5",
+          "publisher": "Magnolia Reporter"
+        },
+        {
+          "title": "Attorneys General Get Privacy and AI Safety Protections in Character.AI Bankruptcy Sale",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ3JlTXFVSDVpc2lVc3k0STB2QXZqLWRXVDBNbmk0SnhhVVRRVEozbFZlangxNGlOemxBSUk0T2tZZVFJaHhZZm54WExZeEdmQUdIRjVoa3BGNXpvWEhLUDhsYkk4RGRleW5oTjBsS3EyYkVjemFMTnJ2cDF6NElmS3NxM3JiOWs1MjhHRmlYRUJremdTckZvb0hxMmxXQWFNcHBDaDNEa2lBS0NRMmFZQWVYa25JYnBSSVJQdUE0bDc?oc=5",
+          "publisher": "San Jose Inside"
+        },
+        {
+          "title": "4 state attorneys general are suing these top AI companies — and it's a bipartisan coalition",
+          "url": "https://www.theblaze.com/tech/attorneys-general-ai-regulation",
+          "publisher": "theblaze.com"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "State AGs & Tech Antitru"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-02T16:05:09.823675+00:00"
+    },
     {
       "id": "disp-2027-01-80256",
       "slug": "florida-legislative-agenda-gov-elect-donalds-pushes-gun-law--1798880256",
@@ -12111,132 +12237,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-22T10:32:30.482624+00:00"
-    },
-    {
-      "id": "disp-2026-12-35548",
-      "slug": "new-jersey-governor-unveils-ai-safety-framework-with-focus-o-1797935548",
-      "title": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability",
-      "summary": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability StateScoop. Additional coverage confirmed by Newsweek.",
-      "implications": "Directly impacts Iowa regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "IA",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVXNKNy1RRWtReldZczdXRHJUZkxSU2dCdmwyN3dtSWtkOEhFWXBaRlhWa1VMN3kwa2pzdkQwc3VuSk4zNTdTTlFWUERQTUlhUU9hcHYtcnREWS03YmUzMzBFQmNNY1E3Z28zT3VoSlVMOWNvM3E2eVlsSGttZThDU0tSN1RJaGZ5QnlETFVGM1FFd3JfeEZIcFYwdGFjb21ZMkhmUjQtaGEzWDRGT1QwdjJTYjloTnJCbU9fVg?oc=5",
-          "publisher": "StateScoop"
-        },
-        {
-          "title": "Senate's marathon final session brings major wins and setbacks for Trump",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZzZrRXZOeFdBYnlfUEJYcnQ3UktRWHZGcENIR2dqVDMya3VIbDBxQms4RE4tbWU2dVgwZ2xpQnVPQkNnT2twVEItTHNWTms5c1ZiUVQ3TnhZc3g3Q04wU1htSWNHeENsckdBQWhzLV9ROHp5eGJhUXRTNE8xSGk1TGJrZG9Rb1hkdUxodA?oc=5",
-          "publisher": "Newsweek"
-        },
-        {
-          "title": "Chips export controls pass Senate, head to House for votes",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbTRITTJvNTh6bGRyT3lKa1hMOW1hbFVjUTBPN1pIajdPSHFmbW5mMmU0dTN5R1I1bGxUQlRaTjJJQkNZbDM3SHVjTjg1UjNyQ1pvNkVueGFBM1V3U3lkcG9zUEVUYUh5OXRhaG9NTThNZnpYWk5uLW1PMWlCcHA2QmVmLXEtSTROR083ZGFnSUlObVRTeEQwaHJXbTNIM0RtaFVfYTZlMFF4ZHFpRVlDZFVn?oc=5",
-          "publisher": "New Hampshire Union Leader"
-        },
-        {
-          "title": "Delegation for 12.18.26: Water works — Scott — sextortion — Star power — robocalls",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONU8xcXpVNmg1amNyakgyOHZHc1BxSWVOWnhjbG1XSktoNjIxM3FRV2tLbHNQSG13YWRvT0FTc2l3TUN6dl8wTk1Uay1kUTU5cG9Yay1oTl9ZSHFVVzM4dUdvQlNDcVljUTR1TEd2dVZMRk5PbmU3NWVqZjgzT3A5X1N5bHRLaEFVeERZVmg4V3FHQVhiOUIwb3BmRmk4WHBNa205YlNqd0VGSXMyQ3VDd29XMzBQcEt3aUE?oc=5",
-          "publisher": "Florida Politics"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Iowa",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-22T10:32:28.854418+00:00"
-    },
-    {
-      "id": "disp-2026-12-09153",
-      "slug": "how-the-ai-race-is-shifting-foreign-policy-power-to-states-a-1797909153",
-      "title": "How the AI Race Is Shifting Foreign Policy Power to States and Cities",
-      "summary": "How the AI Race Is Shifting Foreign Policy Power to States and Cities The National Interest. Additional coverage confirmed by The New Republic.",
-      "implications": "Directly impacts Washington regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "WA",
-      "topic_family": "washington_ai_politics",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "How the AI Race Is Shifting Foreign Policy Power to States and Cities",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS0drTm5TNk5yQmZrQzh5NzFDYmxWWmVjb2xpeENsSWUxRVRHQjBFMFhlanY4N0dJNzcwVFZLMmpBU1E0eGdvZU03SWJWVVM5bC1KdjdRbHloaExLU2wzSHZmRmJZMWtVeDZ0SDFXdFc5N216RmtnQVJ0bWVVb2F4RHE0WjZmSXdfeHpvaEozTF91aXlUS3MzTFhaeDQzUlcyZDVQTWhSTjJPQjJlYnEzRHln?oc=5",
-          "publisher": "The National Interest"
-        },
-        {
-          "title": "Trump Suggests Building Data Centers in Few Remaining Red States",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xSkpzYkpQeC1iNDJjbDNpdlRfYTh0SjFBdjVabWNwSElpWEdkMWpGVGVZQ1BiRXBHaHI5NXFYR0tRdTRYRFRNRVVWZkRQelRXTDZ6NUo3QXl2UW04UkV3?oc=5",
-          "publisher": "The New Republic"
-        },
-        {
-          "title": "House Democrats want AI agents to say up front whose side they're on",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEZaS3BRLUYtRkU4WUFsRzQxZWxwcXNmTU5pZ0NVenMycVJBd21QX29OQVZBTnV0Z3FaQm1VS0YwVEhha21admNULU1PRGYyOG9kUXVYS05wRHppY2tWMUViOWR5djNKVDNwd2RmMUVWVjRIVDBmQ2tvR1NlTl9JWElFeEN3SUs1VTQyRUJB?oc=5",
-          "publisher": "PPC Land"
-        },
-        {
-          "title": "Anthropic is starting to look like the bad guy",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGg4V1pyRElvb2RhUkdjRE14WEdXYng1bnRpUkc0cm1RbHhFM1FTaHMzOFJFYTV4UFFVbUthTHB6SG0tTldkZ0pRZkRfenNOXzVGU1hlRGJBaV9rQTFSNHhBZ3djd2ZhaEo3RWZrV2taRk83ei1rNU0tdlBkNldkbk12WjBuVnhWZzMtNjcwYUZMRzdkRmFB?oc=5",
-          "publisher": "Transformer | Substack"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Washington",
-        "Washington State AI Task"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-22T03:12:33.744354+00:00"
-    },
-    {
-      "id": "disp-2026-12-09153",
-      "slug": "illinois-will-require-ai-safety-reports-and-outside-audits-s-1797909153",
-      "title": "Illinois will require AI safety reports and outside audits starting January 1",
-      "summary": "Illinois will require AI safety reports and outside audits starting January 1 Superpower Daily. Additional coverage confirmed by ABC7 Chicago.",
-      "implications": "Directly impacts Illinois regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "IL",
-      "topic_family": "illinois_ai_politics",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Illinois will require AI safety reports and outside audits starting January 1",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVlDcFdHcmlERGVlZkFKQ2FDM0VnX2hQRlpUWnNENWpTZWtINzdZdXV4cmQ4RnhxUlhhSTVVSVhjUEVQbnBUSW8yMW93bEQ5YlZZenRBYW5JTFlYaUtvQWRnSUVEdkgxTnRlT1JpdEFFZW9pa1Mzb281c0hUb05RRGJLdlZ1S0ZTTTFlbVNPUWRpcTBNc3NFd1UyVGxQSUQ4OTA5ajVzaEcxdkszeU5XVA?oc=5",
-          "publisher": "Superpower Daily"
-        },
-        {
-          "title": "New 2027 Illinois laws address e-bike regulation, fair ticket access, school emergency response, AI safety, healthcare, insurance",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVDN2aFZfRVVVNGFubzFuM0tjbW56aEFxRFc2UnZYWkx4OFJLZWc1NFhPRDM1bVdnRjNUSW12NHJYRHUtbkxxdTZkNi1ISkRBdGJRTlhITGl3RmVJZ0RYUlcyZVMwTVdVYmZmQi0xdG44dllDY3daUnRQUDRQZWhBdU96V2g2b3dZamlpSm1NWVF3UEU3TUxvZklwWk5wYjNlcWUxT1RVenloMFQ1bjB6RUlySHZ3S0ZaQm5vc2N5M1p3ZngzWThFWEIxUk1sZkdpaWZ6ZXNZcVh1N2pJR2xCZHBYSE1kQUJTU1pIa2h6Q2IteTTSAfgBQVVfeXFMTjBwSGdPZ0N0M1AtS2VzbVI5MHhmQVdKR2Q1UG94Y1lpMU1KYVJQTmVrbjJlWXRNSTRxZGpXTE9YOXA2enJqMFZHaFh1TF8zSHVEVTJRY3ZjYWV0SnlJNmpDR3A4VXQtUHVIS0FGdmQ1S2pzUEtqTy1WRUozOXlMbWxGX3ZzRzA5VFcyMTdROWI1SmZzLTNIMFRPWUNZRlpWZTVXZktfSTVxb0Y5d2d0ZHN2M01IWHhOSmJCYm1rMm1ibjdZRDdoNUZXUGFQdzB4QURfRVE2NnotSmJuclozSmJVcUh0VDJ0YW1wWERPT2VzU250bWRqWW0?oc=5",
-          "publisher": "ABC7 Chicago"
-        },
-        {
-          "title": "AI regulations, consumer measures among new 2027 laws",
-          "url": "https://www.msn.com/en-us/news/other/ai-regulations-consumer-measures-among-new-2027-laws/ar-AA2k4al3",
-          "publisher": "msn.com"
-        },
-        {
-          "title": "AI regulations, consumer measures among new 2027 laws",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjhuREJLYXpHMEZGUXRFcWJyWDVBTVlQbG8tR3hGV1lzblNNMmZWZ3Nycm54TVRxQUh3Um9CY29jdXlCUldsTXJOMWpJS09OV2I1UHI4VGM3ZTFLbDl5UTVSUWFHTkU2LWIzXzVmaGJRTlB6ZEp4cFF3Tm1xd1hEbElpSXY1eGRuc2kyQzlYdFMxOVBo?oc=5",
-          "publisher": "Capitol News Illinois"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Illinois",
-        "Illinois AI Law & Chicag"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-22T03:12:33.119295+00:00"
     }
   ]
 }
