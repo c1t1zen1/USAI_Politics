@@ -2,6 +2,82 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2027-01-02T16:27:40.223605+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: On cusp of congressional control, Dems ready early action on Cuba, health, oversight",
+      "details": {
+        "slug": "on-cusp-of-congressional-control-dems-ready-early-action-on--1798907260",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T16:27:38.623670+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Massachusetts AI regulations draw lobbying from Google, Microsoft",
+      "details": {
+        "slug": "massachusetts-ai-regulations-draw-lobbying-from-google-micro-1798907258",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T16:27:37.022903+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: ID sources not AI-politics related",
+      "details": {
+        "state": "ID"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T16:27:35.433777+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: View from the Bench",
+      "details": {
+        "slug": "view-from-the-bench-1798907255",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T16:27:32.502772+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: These 5 states have declared emergencies over AI-driven cyberattacks",
+      "details": {
+        "slug": "these-5-states-have-declared-emergencies-over-ai-driven-cybe-1798907252",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T16:27:30.833538+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "TN"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T16:27:29.299696+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: IA sources not AI-politics related",
+      "details": {
+        "state": "IA"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T16:27:27.686013+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: AK sources not AI-politics related",
+      "details": {
+        "state": "AK"
+      }
+    },
+    {
       "timestamp": "2027-01-02T16:05:11.895038+00:00",
       "status": "SUCCESS",
       "topic_id": "state_policy_nv",
@@ -1865,83 +1941,6 @@
       "message": "Synthesized title already in manifest",
       "details": {
         "state": "AZ"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T19:53:59.124695+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "KS"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T19:53:57.473458+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Four US States Sue OpenAI, Anthropic, Meta and Google Over AI Safety",
-      "details": {
-        "slug": "four-us-states-sue-openai-anthropic-meta-and-google-over-ai--1798401237",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T19:53:54.224222+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "OK"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T19:53:52.632427+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "IN"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T19:33:15.494578+00:00",
-      "status": "SUCCESS",
-      "topic_id": "congressional_ai_bills",
-      "message": "Published dispatch: Why an Anthropic Exit Has Congress Talking About Pausing AI",
-      "details": {
-        "slug": "why-an-anthropic-exit-has-congress-talking-about-pausing-ai-1798399995",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T19:33:14.930018+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ohio_ai_politics",
-      "message": "Published dispatch: Old Nuclear Plants Gear Up To Pump Out More Power For AI Data Centers",
-      "details": {
-        "slug": "old-nuclear-plants-gear-up-to-pump-out-more-power-for-ai-dat-1798399994",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T19:33:13.722916+00:00",
-      "status": "SUCCESS",
-      "topic_id": "global_uk_ai_policy",
-      "message": "Published dispatch: China and EU criticise US move to restrict AI chip exports",
-      "details": {
-        "slug": "china-and-eu-criticise-us-move-to-restrict-ai-chip-exports-1798399993",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T14:21:46.067838+00:00",
-      "status": "SUCCESS",
-      "topic_id": "campaign_deepfakes_audio",
-      "message": "Published dispatch: Washington failed on AI safety all year. How Californians in Congress want to change that",
-      "details": {
-        "slug": "washington-failed-on-ai-safety-all-year-how-californians-in--1798381306",
-        "model": "Deterministic Multi-Source Engine"
       }
     }
   ]
