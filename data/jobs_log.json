@@ -2,6 +2,36 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2027-01-02T01:54:05.270637+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_policy_mi",
+      "message": "Published dispatch: Michigan Advance’s 2026 in pictures",
+      "details": {
+        "slug": "michigan-advances-2026-in-pictures-1798854845",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T01:54:04.752051+00:00",
+      "status": "SUCCESS",
+      "topic_id": "data_center_energy_politics",
+      "message": "Published dispatch: City of Brownsville, TX - Municipal Government. . What could Brownsville’s continued growth mean ...",
+      "details": {
+        "slug": "city-of-brownsville-tx-municipal-government-what-could-brown-1798854844",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T01:54:04.153640+00:00",
+      "status": "SUCCESS",
+      "topic_id": "super_pacs_tech_lobbying",
+      "message": "Published dispatch: New artificial intelligence laws go into effect",
+      "details": {
+        "slug": "new-artificial-intelligence-laws-go-into-effect-1798854844",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
       "timestamp": "2027-01-01T23:54:10.708317+00:00",
       "status": "SUCCESS",
       "topic_id": "state_capitol_watch",
@@ -1911,35 +1941,6 @@
       "details": {
         "slug": "white-house-democrats-to-clash-over-ai-policy-in-120th-congr-1798351618",
         "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T06:06:56.517092+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: New Jersey Nurses, Accountants and Other Licensed Workers Would Get AI Rules Under Bill",
-      "details": {
-        "slug": "new-jersey-nurses-accountants-and-other-licensed-workers-wou-1798351616",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T06:06:54.861766+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: Seven Republicans Sink Trump's Ambassador Pick - Tillis: \"How in the Hell Is That the Temperament...",
-      "details": {
-        "slug": "seven-republicans-sink-trumps-ambassador-pick-tillis-how-in--1798351614",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T06:06:53.241314+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "KS"
       }
     }
   ]
