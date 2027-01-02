@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2027-01-02T06:51:24.543239+00:00",
+  "generated_at": "2027-01-02T08:57:36.890163+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1117,
+    "verified_sources_count": 1115,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,80 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2027-01-80256",
+      "slug": "florida-legislative-agenda-gov-elect-donalds-pushes-gun-law--1798880256",
+      "title": "Florida legislative agenda: Gov.-elect Donalds pushes gun law rollback, E-Verify expansion, toll ...",
+      "summary": "Florida legislative agenda: Gov.-elect Donalds pushes gun law rollback, E-Verify expansion, toll reductions NewsBreak: Local News & Alerts. Additional coverage confirmed by New Santa Ana.",
+      "implications": "Directly impacts Arizona regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "AZ",
+      "topic_family": "state_policy_az",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Florida legislative agenda: Gov.-elect Donalds pushes gun law rollback, E-Verify expansion, toll reductions",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZzZMRmo2ajNaZWtMR19qVHpmaHJybEg4anZvWnFPcl9TSVVQVERYUVRYYUNzeV9QbmJ0cmVZSE9BUE1Bem9BMm1vd0p5SENqZFZ3ajd2d09kQlpNb2VSRTltMDNPSmlzSWxCYjVad0xrc1RXLWVWSkFhSndfVVZmc1ZqQ09jaGxvcGlLRUk4REVyR082NUFCZXBIejJjX2Fzc21SMTZma1FOUFZsdGVxaG1LVTZPWjBWZkRiQnY3a1VIUVFmdWdfRTBkbnQtNHdTZ1lvRDg5VkhMQnV6OEhacGpMbEFqcDlCUjBwUld3NHJpbVg5MTlnT3ZFQTNPOTg?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "California Democrats blame Trump for high prices, then approve a new tax on software and AI",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeUJnalBiU3hubExDUXg2SUVsZDZqX0pibTdtUjR2NFl0VFFXQnVlNU9wVzMyakd2QkFFeGlVZ2Q1SVV5UFQ4U0ZCaWcwbDNWUTFUOVg1YjdGbXZTY1pyYXBzMGVyclhWc1M4dGFFbmQzT0NtQloyNDNySndoYjZ4Vk1IbE9EZGEzWHUxVjlLaHBva2djaVR1am5EYTA2NHlfTXNfTU9YaDdiNk9XTnBKSFVJMnd6QQ?oc=5",
+          "publisher": "New Santa Ana"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Arizona",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-02T08:57:36.889829+00:00"
+    },
+    {
+      "id": "disp-2027-01-80255",
+      "slug": "new-colorado-laws-on-artificial-intelligence-rideshare-compa-1798880255",
+      "title": "New Colorado laws on artificial intelligence, rideshare companies begin in 2027",
+      "summary": "New Colorado laws on artificial intelligence, rideshare companies begin in 2027 News From The States. Additional coverage confirmed by The Guardian.",
+      "implications": "Directly impacts Wisconsin regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "WI",
+      "topic_family": "state_policy_wi",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "New Colorado laws on artificial intelligence, rideshare companies begin in 2027",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc2xOXzM4YXVqdFBwS0pwUU5NdDBUWkhvX1AtWGROcHRKaEFfLXBSbW9pZmpwbGlldk5uNUhFNy13S2NzQXdWWUFQWlY3d0VwcTlpZ2lCU0N3TkpKYjVXcmpDS0VfTThBMEo0Y3hCb0pxNnZvSVdrbHN3SkZWc2cxRTZNTDBSSVJSRG9jZXEydmxydzU0ckhSd3M4cUk2T2dFcVA4a3JMbU5QM20zMVpQaDhnMDQ?oc=5",
+          "publisher": "News From The States"
+        },
+        {
+          "title": "Inside the lobbying war over the US AI laws",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQeE14YkpQTmxwbDZVQmdxUHdFUTFUY1Q5SUFYNERWbDhzQXNfT2ZPYUZVbmtzOFl3UVB0cHZ6X05IRmN2cDJydjZwY21wMVczUVZlczl2SFdOZTU0T0VJd0lxUmR4Wlc4d2Vvd3VDWmhRRHNaUUE?oc=5",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Washington failed on AI safety all year. How Californians in Congress want to change that",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONFJxR202N3dXU1NEWk9oV0tXaVptNWpLZEJhTlFoN1lCa05fS1JEalpWN2lfekNEaTk0M3BPS1VZeC1PbXpJY0xrV0lnamthNkZ2d2NPNEVrVG9jeV9yN3V5dzVZTlZTZU9OSXN4bVpmS3RlZTJTY3draFFzdXAzdnBCTWVMTWY2MXZSNUtoSVZGZHR4R1lOaVUzSzd2S0tEWlE?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Watch 2026: A Year in Review",
+          "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPREo5QzdLWnVxbXJrSWhFNkdsNUJTOFB1T0tVT05ZMXV4eWw0emsxTzZwUkJhaUVMWnIzV0VUc2I2ZjJoelp4NTVqazA1LWxOeHV5VkhuUUFfNjBjRzZKVk54OWpjS2xwUnJhNWNpcXlvZ1cxcWpxNkUxX1V2TDNFaUNmVlh5UnAwMjlKZDF0bHJxaVJnM0hwbGwxS3ZDOU1tb05LZVJ4Vml0Qm1JaVg5UEhXQ0FEdkxvaUVtRmJuUEF3MEotZ0l1YzA0eHZES3V3NGV5c254VlJ2Q2ZVT1didUtaWnJIRldEWXlQVmNiNFRRVUJPaEhuR3A2V1dJQjAyMF9Rc1ZGUllfYUs1UkVMZTdNSGlGdVlHTmpPbkIxYXQxYlJvYXlscG9Nb085c2dRWXB4azQ2ZGdvemVvVlZDOElvdmM5c3Zpc1JGQTdnNDFFVEhKSzBWSlJmbEQ0Zw?oc=5",
+          "publisher": "WLUK"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Wisconsin",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-02T08:57:35.979520+00:00"
+    },
     {
       "id": "disp-2027-01-72684",
       "slug": "senator-john-r-curtis-introduces-s-6062-doctors-not-ai-act-1798872684",
@@ -12163,90 +12237,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-22T03:12:33.119295+00:00"
-    },
-    {
-      "id": "disp-2026-12-09152",
-      "slug": "agentic-ai-market-trends-share-analysis-industry-2035-1797909152",
-      "title": "Agentic AI Market Trends, Share, Analysis | Industry 2035",
-      "summary": "Agentic AI Market Trends, Share, Analysis | Industry 2035 Market Research Future. Additional coverage confirmed by Legal 500.",
-      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "usa",
-      "state_code": "US",
-      "topic_family": "federal_procurement_gov",
-      "category": "federal",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Agentic AI Market Trends, Share, Analysis | Industry 2035",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uOWFfOWZVZDJwMUdxSVFFRnE3anJpTGpMcFdsYUM1QnhkZ1JZZEJhTkV6OFJTU25JNk93UGdxZnU1aTh6MW1iTElMc1J3RVBRRW1BS2hFZW00UDRfa3dkaXc2aXhpbHkwVHU1bjVqSnNTRHh4RUFz?oc=5",
-          "publisher": "Market Research Future"
-        },
-        {
-          "title": "White House Finalizes AI Risk Management Standards For Federal Agencies, Hinting At Future Guidelines For Private Sector",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQcTBuZld3ek5QR19vMGJaRUdJM0ZJb0hubjVsX2ZpZEtzamFjc3BpaXpVN20wQllkZ0hYbjVOSU5nM0doR0lEbkFGbW56OUhuTWJVM2xjck10NTVqY0FUcTZ2MW9FODhTMF85N0VXdlJDMmhZbkxFTTY4YTktaFk2UzI2UGRzbjV0Z3RqVlN1WHFYLVQ0WWhhRi1hUHdiY0NGS1lIbWU0V3R6MDNfbFJQWXZ3QjB5c3NZT1F4Uk5sWE9JY1k2VHZfMGhNNnNIZXNuelgyNTR5V1dVQ0szUHVUM09XYUs4OV9IdU9VaDZ4VzlYTlByUTdHQm1PeEtRYWZKNFdGTWhKdWdpVEdlNi02NzI5OWYyel83?oc=5",
-          "publisher": "Legal 500"
-        },
-        {
-          "title": "DCAT-US 3.0 after the deadline: what federal agencies do next",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejNKZHpTaUh0X1hiOGpwdFRkSm1YREZVazVMV0pQdzBiUFJ1TTZ6RjVwZXRmdUdkZDlnUEZUY3NEN0JBQ2RZYk1uSmtTN045TFk1dUxTRHBzWC1LZnR0ZUNUVVd4Y01UUmZBTkRBNUstYXhidjBpVXdtQzdyZ1BVQjBvMXlKRkNWTEs0elhKZEkzZnNEdjdIRm14QlB0YWRjM2NRX0RLb3VIbGJMTTkybG5B?oc=5",
-          "publisher": "Precisely"
-        },
-        {
-          "title": "Accelerating Mission Readiness Under NSPM-19 with Prisma Access",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSTJyanBxVmRtVzNTVG8yMFhJWWxma3hwTGxRQTNkM1FfVm90ZFQ4d2tSLWlzSDBuYnphM20tNlVNMjdRVmZIZ3BGb3dGYUhmTTNaSlhxOE5YYnBkWXduMW0yai1MRTRDNkxkX2VDbnhXNGxkSG1jT2JJaGk1ak5IVjIxUlNaRldscjRzX01WaDZqTFdmdzJKblI1U3VkelJFSlpUQkhPcUY4dXc?oc=5",
-          "publisher": "Palo Alto Networks"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Federal",
-        "Federal AI Procurement &"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-22T03:12:32.447048+00:00"
-    },
-    {
-      "id": "disp-2026-12-07585",
-      "slug": "data-center-developers-bet-texas-democrats-wont-derail-them-1797907585",
-      "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
-      "summary": "Data Center Developers Bet Texas Democrats Won’t Derail Them The New York Times. Additional coverage confirmed by Organiser.",
-      "implications": "Directly impacts Texas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "TX",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcDF1Q2loS2xicW1pdURQUzZRc29zNk5lYzUxNmUxQkVBVVRxQ0VhcmtxVm5IN0h6XzdpU0QycnZObXoxMGo2MjRaOEx0dTFFQlpqVkJqQUREMW9tbWJfbTdLd0hURGRJYkRHcnBzajNTdjR6SkR0TDlMSmVjYk41S2Q1bmhWUlpvbzVrSkR6TkRWVk5NbFg2aUpUMGhlRzNXaXc?oc=5",
-          "publisher": "The New York Times"
-        },
-        {
-          "title": "US Senate unanimously passes bill restricting advanced AI chip exports to China, tightening controls on diversion rules",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNV3pjN3MtbWJjQ2pORVBCRENBTm10SGJGcHZkaTNWMVZVaEVLSkh1bml0aXdxWW1rUXh3bXQwVFc1dGJDRDJVRXZXOEppS0ptRm1hT0tGQnZ5Z0QxX1dkNDZNbGRZZENrTFd4REc5Njg4SUFLYXJKaG9XaFM5SFBGaHc4UkdqTmx2elNuaG9pOHc5cWM5MkY2Ymg2LWNuMHQ1d1pMR3RrREpTZ3pzQjAtcGpEYWNmM2dja1RHSEdhYXlpZlczQUtXWEhYMGVqcngwS2RCeEpua2F5aGltUUtIbmdCTW5EaUozdDhhc25HcldjdG83bWNTX9IB_gFBVV95cUxOSWt3RHowdDVvQjdzS1hxX2RoYVhNMm1HYV85Y1V2NlZCS2ppUW9sbWNKbVlfa0o1RTBBUDVTeTlQUG42Yl9RTVhEc0FwVWdkQ05TQVZJWThnbXlLRXFldlNpdE9SS0tlUF9NclQtbXlQZW9aMkxVR0x6U3dQaTZHeExfQVpTWG9Fd0haZ0syd183YTVhN0Y3Qk1sMHYzNnZxNkcwX1c3VXZVd2wtSFhmdl9VdFBZRTIyQURScWJBVFFjUFNGdkhpM0N4QWg2YzFzS3NDT1dmSWc2ZVJ5SHowQ2xiRVNGUFBaNGVhaXkwWjdfLThucnpNMUh0c3dOZw?oc=5",
-          "publisher": "Organiser"
-        },
-        {
-          "title": "Senate Passes Bill to Tighten Restrictions on AI Chip Sales to China",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcHF1NDBhVGFqREZjcEpZaWg4STk0SjJWWFdpNHRPakJCeTdlU1pmX0hURzFMczc4TVVEaGEtaFZYQl92YlR1aFQ3aWxYVy1JVTdYRWhKVjk1d1lobWtpUk5XdVdGLWhnY0o2SFdFSXlzbjdGR2xsVWZoNWI3aDg4LU56T0RhWjlXRkItNmpUM0NzX2tTc1RGeEF2YWFoRHJHVFAw?oc=5",
-          "publisher": "NTD News"
-        },
-        {
-          "title": "Senators grill Howard Lutnick over Nvidia AI chips reaching China",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMEU0dWRzTUlsNXREZHhON1Q4ZkR1M3Z5RUFMRkEyeEdXRFRnNG9aamw3cE1nV0tiWWd2RW1qVW9GMDdLNFVpcnIwNzVWY09TNk5QUC1nS2p1Mmd6UjNpWjgxVGZIZF9QWlB2ZktNZHpjUGhpdUt6OURLdllQcHFIUElhQkg1dmMxTzlTSTNhX293bUN1enlITWRHU3h0TTI2N2J2Xw?oc=5",
-          "publisher": "CBS News"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Texas",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-22T02:46:25.025412+00:00"
     }
   ]
 }
