@@ -2,10 +2,10 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2027-01-01T23:54:10.696673+00:00",
+  "generated_at": "2027-01-02T01:54:05.253714+00:00",
   "stats": {
     "total_dispatches": 300,
-    "verified_sources_count": 1116,
+    "verified_sources_count": 1117,
     "states_covered": [
       "AK",
       "AL",
@@ -63,6 +63,132 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2027-01-54845",
+      "slug": "michigan-advances-2026-in-pictures-1798854845",
+      "title": "Michigan Advance’s 2026 in pictures",
+      "summary": "Michigan Advance’s 2026 in pictures Michigan Advance. Additional coverage confirmed by NewsBreak: Local News & Alerts.",
+      "implications": "Directly impacts Michigan regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "MI",
+      "topic_family": "state_policy_mi",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Michigan Advance’s 2026 in pictures",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqVDk3allnUGUtQUpUZWJoeC1IaEtWdW50alBqRlF2Mmh5eG9leTVZXzFXNWpjLWxYOGtrbF96QmdqbkRUYzVXWm0tM25EeXdidGw0WHZZdEdHTHdJZUhNQnROSEd3Ml9uRnU5OHNJTDlwZENCRVp1N2ZjNXNIWHc?oc=5",
+          "publisher": "Michigan Advance"
+        },
+        {
+          "title": "States expand AI chatbot regulations heading into 2027",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWXQ5bmRncXhQcWhTQXZ1UHFSSzdpZktNOU1jUVpzc2ZJQkVtMHhoMTZqMmFGclhSVXoyaDl3OTJFYzlVa1RyOGRKRVdhTlVQV3EyMnV6dnh6UWRkVENHSlkxQ2VNb3FUaFZPekRaa1RWVWJXSGtra0dxUllPYW1xeHViZVppVUF4a2JsQVFWUlNZVTRqX1kzTnI4NUwtdGt3a3VIcVJYZlIxZ1lrdnFOMnc1cEIzNmJKOWJn?oc=5",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "An OpenAI model took it upon itself to write poems and plan a wedding. Here’s what to know",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNkJFX2FsZ2Ztd2tycVFZc1JwT2VsOHRzcTlfOHljeHdISVpVczdZM2otYzZvWlFXcVhEaDV0WG9CZEdoMGwzSzZhRFlXU1FGR0JTOTBkMzVhYTk1UGhQQXc3MnNOek4tTUVva0R6OHpMOVROdEJaOVI4VkdlaDVnblliQ1YzWkUxLWpXLVBuM2ctbGwxbjdkS1VJam92SjI3a0hTTTNDT2JZTzIwM1BpMWdIWkVFX03SAbwBQVVfeXFMUGdPNHhSTU1VZHlaWjU5V3ExcUtpNTBBei1Sd0xQLXVYTXNCTjZSSmNNRm01blFqN0gwUXhzb05ndXpmVERFbi0wak5HdjFqNEVjQ1ZnR3A4RjJtSW1ubWYyVHZCeDZkUzd1NHZ4a2FWTHBpY29mVFVjZ2JzN0RvMmtZOG5KWjVLM1NVRGZ5LW5RMFhpd0FSUEFEZXRmZ29ZUzI2MGRaNF93RzBkMTdoX3dwdmhKX2FVZlZDN3o?oc=5",
+          "publisher": "FOX 56 News"
+        },
+        {
+          "title": "Firewood entering Michigan must be heat-treated starting Jan. 1, 2027",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR0s5Q3pDdXpkZmhrOTJtWGxzUmdhYzdiTXBSTG50aTUxVEtQMG5QMnp4TmJmNTRaUm40THpERVdEc2diWXQ1SnIxNHo4TVZEdFNLSEVfa1VwVkhPTzl2cURTMmRvajdRX01lSGZxeDhiTUNzcm51bVBXS1NiZkx0OC1GWl82NmR5bDNxcGlYbERnLTREMkdwbHRUckhHWGF6VkszSEVxdmkzNkhLSFE?oc=5",
+          "publisher": "The Morning Sun"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Michigan",
+        "State Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-02T01:54:05.253388+00:00"
+    },
+    {
+      "id": "disp-2027-01-54844",
+      "slug": "city-of-brownsville-tx-municipal-government-what-could-brown-1798854844",
+      "title": "City of Brownsville, TX - Municipal Government. . What could Brownsville’s continued growth mean ...",
+      "summary": "City of Brownsville, TX - Municipal Government. . What could Brownsville’s continued growth mean for your family? From new job opportunities at Port Alpha to another $30 million toward securing our water supply, investments are shaping our community’s future. We also explore how data centers work and what they could mean for local jobs, water resources and electricity demand. Brownsville TV News Anchor Rudy Mireles takes a closer look. Learn More: https://vist.ly/63fy3 Facebook. Additional coverage confirmed by DW.com.",
+      "implications": "Directly impacts Virginia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "VA",
+      "topic_family": "data_center_energy_politics",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "City of Brownsville, TX - Municipal Government. . What could Brownsville’s continued growth mean for your family? From new job opportunities at Port Alpha to another $30 million toward securing our water supply, investments are shaping our community’s future. We also explore how data centers work and what they could mean for local jobs, water resources and electricity demand. Brownsville TV News Anchor Rudy Mireles takes a closer look. Learn More: https://vist.ly/63fy3",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaHA3dGpTczdmWF9kZGNwVlJva0p3dTF1bml6WlRJSXp0bzk0UXc0V2VZc2VlWTd0TkhkcWJpOUdXaE5uWVBxUXNZdUJ4dDg4QVcyVGkwZUQzWUIxam0zdHJHTlJEeHRscDh6YzNSeGllSEdiQXdQdlE2ZldLeUlxUGlydHk4SEpNOXhZb3dFMk5ydFFJb0FsZGI0WDRYc2E5TUhaWU5tRG1SaE1Va2hIOWpSZ0hEd1RF?oc=5",
+          "publisher": "Facebook"
+        },
+        {
+          "title": "The hidden environmental cost of AI data centers",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUpYbjhCemF4MnFWUVZVY1BoSlIzZGhaMFhoaW5lX01rek9Oc0otYWZhcW0zenZHRWpISjNVUTlONncxSVNRR0pfUE5aZmZpcl9NRjJsRW5TMmZWOTJ5RDEtREdhZndkdWliVU1BN3VuNlhHWjdXS01QX2ZTMWhiS0txaExpclNJ0gGIAUFVX3lxTE14UGg0b2FyUW5pVW1PNF9LYnlkVVhIVElxeHE2bzVwazQ0ZVZGUkRFRHcwcFlZVGx5OWVMTnRwdGlVMThpRkRzd2FzMGZQajNid09wVmxITUwtRjNrVVppaFc5Z2ZuVXk4TnN3aVZIckN5aUFXN3RyV1Z5NHBZWU5YcWVwdURoUGE?oc=5",
+          "publisher": "DW.com"
+        },
+        {
+          "title": "America’s 2027 Data Center Boom—Map Shows Major Projects Starting Across US",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTUNYQmsxN1A2b3ZBY2pEbEx4cEt2MGFlUEkxakJ6NzRLZDRaNTJxVG5RVGVILWNmRjhscDFUZG9VMmJTWnlJSXdQS2JmVXA3T3hhRFYxRG41a1E2WThLZU0yUS1zc1g0by1KRU5vYlhQNmQ1dkdEcmUtUHlMOEtiNDJ4WV84d3Bza1ByUnVOMklKN2lhRDI1TnlFYk1Sb3gxbm1EcHhUdm1DRWdG?oc=5",
+          "publisher": "Newsweek"
+        },
+        {
+          "title": "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers?",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50QXY4N21nUVZ3TEZKY0tSNVhvOGpGNkpyelNfNnl1S0pFNEVkNTVxTlpJMzZNYUp6REwzalNmOFo1RzQ5THVVRVJ4dDBaSVU3Znd2ejhsd2lnOGQwVWF0UlVmaXExdw?oc=5",
+          "publisher": "Electric Choice"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Virginia",
+        "Data Center Politics & G"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-02T01:54:04.733912+00:00"
+    },
+    {
+      "id": "disp-2027-01-54844",
+      "slug": "new-artificial-intelligence-laws-go-into-effect-1798854844",
+      "title": "New artificial intelligence laws go into effect",
+      "summary": "New artificial intelligence laws go into effect Yahoo. Additional coverage confirmed by USA Today.",
+      "implications": "Directly impacts Federal regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "usa",
+      "state_code": "US",
+      "topic_family": "super_pacs_tech_lobbying",
+      "category": "campaigns",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "New artificial intelligence laws go into effect",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS1lWYy1qZHZzRVVxS3FDbUY0X0tvNHFVdkNqNmV4VDA3LTlRX3BaQU9TS0VlU0ZCNEFfcGhuZ0pWV1hYcGEzZE1Ldnhma0pkYzBLb1QwVjdfTXZFeWQwTFhBY2tVdVBaTWhlUGJ3bmNSeThNWktxQnBmOHRXbXFfbE5ONGNPeWZQU0k0Tg?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Hakeem Jeffries calls for pause on advanced AI",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOakF5U2lfcHZKZjBYTUdBVExrZFl0MERQNk9ZWFFZclh3MHBtZ0M3R05ON0FQenBFN1N0VGtaQUNCU2MwNzMtdDNfdXRqRG5UUnZuODBpdVlYYkF1bUVmZkdfSDdxMC1VYmdkZmJkX1FIaF90ZWNzdkdpdHNRY0NFbHgxU3dlQ2VKamY3QnExVHRFNnBNaHZQS1RESjh1LTRIeHF1UXFsZERUZHVmVVNRaTRuN0Y?oc=5",
+          "publisher": "USA Today"
+        },
+        {
+          "title": "Why America's AI data center boom is facing growing resistance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUNtMGtsR3RPbVVHMHZiSWFVSEFVUnF5TVZJZGZ3RDlEaXZBMHRoUHdXRFdidVZSQ21VQWpnXzh0alJCT3BRaWhUNE5lSVU3bDB2ZFduSXNNZ3hpT0VKWnlLOFlPRUJzRTlJQ1owaUJXM1hlUmplUU5QYWhPQmx6S0tJZGN3LVUxTEZuT3hHV2NiQUdTc21qb3h6WF9oU0E?oc=5",
+          "publisher": "DW.com"
+        },
+        {
+          "title": "The most anticipated books of 2027: From artificial intelligence to history, politics and personal memoirs",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRUJNNm1Fa0Qwa0NsUGM0LTAzTGI4TEJyMFFLclhaMzV6c3JrMWhwMUxsckRFMUM2WnpDUUQxSnNRVl92ejc2aGIyNW9lVTV6ekx6aVgzb1p0WTVLZ2k3VWU5Zmg1X1E1YlB4U2tQOFprZmc5WDRPYWRULVNBTERVVVhPSzlqTXdJZ0xUbUY5UVY0Nm9xSi11c1oxTmRqcFQ4YmRON2Rob3pfUENaYmZLZ0RXRExmSnoyTmdFMGFjQ09jQlU4aWx5YXlsNDVlNjJrMHlTS2pn?oc=5",
+          "publisher": "Gazeta Express"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Federal",
+        "Tech Super PACs & AI Lob"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-02T01:54:04.134977+00:00"
+    },
     {
       "id": "disp-2027-01-47650",
       "slug": "developers-across-four-states-texas-ohio-alabama-and-georgia-1798847650",
@@ -12121,127 +12247,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-22T02:46:12.825642+00:00"
-    },
-    {
-      "id": "disp-2026-12-07570",
-      "slug": "bernie-sanders-questions-big-techs-role-in-regulating-advanc-1797907570",
-      "title": "Bernie Sanders Questions Big Tech’s Role In Regulating Advanced Artificial Intelligence",
-      "summary": "Bernie Sanders Questions Big Tech’s Role In Regulating Advanced Artificial Intelligence indica News. Additional coverage confirmed by CNBC.",
-      "implications": "Directly impacts Vermont regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "VT",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Bernie Sanders Questions Big Tech’s Role In Regulating Advanced Artificial Intelligence",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeGZ5VlFyWGxFTHVSdnhlZzhrMS1CNXVzMW4xVy1GMzlYcTU1M3ZhRklNTXliR1VEZHZyS3haaEFURWFpWWQ3OW11aVpqbzlUWkZIU1lFc0JoS1NmMWRnOHNWTGhCQmNPVG9ZRHpUenIxSURPYnp2NF9sTTZsejZkZzZFNDItcnBjTG9GbVcyQjF6dEx1WWNuQ1J0WnYydlpGNlF0X1plUUFsX01jVHRz?oc=5",
-          "publisher": "indica News"
-        },
-        {
-          "title": "AI oversight bill proposes an FDA-like regulatory agency for industry",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYNlBmem5UR1F5UjFNbDRxVVJJV214aEoyOHJCUjRnNGM2SUNfeExmRjlxNTVaeG1ldEVSOFZOZDk0aVk3ckVlT2FUVUo4Y2RiaWdmTkhteGEycFJjSE5FamNJUzVoMmdQZUtxUHJKNlpTZ9IBd0FVX3lxTFBndHRzdkRkX3hFZkNCUzg3VjQ4eGJfVnd3SUF2cVVWelNWd0w0eE8yRmxfTEZVV1FBM3dyZ1BfLWdEaTVNWjJENzVwbDIwVkRyTFVHUEpib1FMZHZnUmwwTE5CWE5PSHBmdFlQUVRveFZxYmVfWHBv?oc=5",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "Senate Dems Outline Plans For Majority — But Are Light On Specifics",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb21Pa2g4akJZUUhSMHBMS0FjSENpZm9ZRUhNMDB2eHJVeldoZHZNMmY4MnB3NmhkeXlhcWt1SFNxT3l2MW10NzBYd2tUekF3dGlYN2M0NHI3cWoydkdlZlE3YUF3TTIxcEtrbkI2TEpCbVV5eUkzUkhTSFBTVy10ZEdORFBteEkwa2xoMFJ6YXE2VklaSGxBTEowTTFnRnJwMTZ3T1lR?oc=5",
-          "publisher": "The Maine Wire"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Vermont",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-22T02:46:10.931823+00:00"
-    },
-    {
-      "id": "disp-2026-12-07569",
-      "slug": "trump-suggests-building-data-centers-in-few-remaining-red-st-1797907569",
-      "title": "Trump Suggests Building Data Centers in Few Remaining Red States",
-      "summary": "Trump Suggests Building Data Centers in Few Remaining Red States The New Republic. Additional coverage confirmed by WHAS11.",
-      "implications": "Directly impacts Georgia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "GA",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Trump Suggests Building Data Centers in Few Remaining Red States",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xSkpzYkpQeC1iNDJjbDNpdlRfYTh0SjFBdjVabWNwSElpWEdkMWpGVGVZQ1BiRXBHaHI5NXFYR0tRdTRYRFRNRVVWZkRQelRXTDZ6NUo3QXl2UW04UkV3?oc=5",
-          "publisher": "The New Republic"
-        },
-        {
-          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb1lBdVIyLXFVZlF4X0tBX2tZN2hxRUxCal9WV3FmY0M3Rzdnbkp1OWJxVDlLQU1wTi1qODE0UXNaVUdLZEhlZHBFNTVhSEZlRjNUeUZwb3o5MXotVVI2dUJOUmxCWjBzTHNuZXpnejZuX19lX09lYWo3UGw4ZjE4OVg0MTFVQnR6SEt4OTNSYmpHdEswQURaV0E5b0MzYTlTRnlXZGhOdnNTQ09QTkNKd1JzSmU5a19DWGFucWpJS2F6NEZPUnNmYkFjaUlMS0VHWF9PWG5BR1RlZHdneG5pcEN4SQ?oc=5",
-          "publisher": "WHAS11"
-        },
-        {
-          "title": "North Georgia lawmaker fined after blaming AI tool for errors on campaign finance filings",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSXppd3g2djJvXzVRSlAwT1F0enFHNE1xOEZpazBnakg3LWJYWDQ4RXM2aWpyb01EQkxEdGVQV3VFZ2c2MEZ4bXlvVEU0NW5zQ0pDUTZ3d2FmQ1pRS0xMR2huT2pHZFRCS05ON0xLTGlzY2JRcFVKNEJZel8xZGtkanNsTnBER2d0aUVtWndXdWtqZHRyVjNQQllEaWhLTmNSN0pSWWVsR1R4RElwb2IzX2tjWS1mWUsxZ05NY1FUT2RNRjRp?oc=5",
-          "publisher": "The Current"
-        },
-        {
-          "title": "North Georgia lawmaker is fined after blaming AI tool for errors on campaign finance filings",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMEJwQzQ3Um5PeWdsc21YT1NHNTlucGhaMk93cVFBY2xRLXpLM1ZkZzhndUtwSXpEVEdPVzdFX3gzN2Z1NHp0dHk4OUVfeHlMVXRncWlhRTlEendhNmdxRG5fWTI1S2Q5WF9NbmlINVc3bnh2czNEdHNEcWljOWNScFRHVVluanJaNG44WXBleXhONXlpMm83QUhyTHBrV2JkSVNWM1pIV0pzd0JSdmlMMjdWRGY1dldsY25ON3lUVU1MWFJlZEtfYkFGZnc?oc=5",
-          "publisher": "Georgia Recorder"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Georgia",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-22T02:46:09.227211+00:00"
-    },
-    {
-      "id": "disp-2026-12-07567",
-      "slug": "ap-news-in-brief-at-904-pm-est-1797907567",
-      "title": "AP News in Brief at 9:04 p.m. EST",
-      "summary": "AP News in Brief at 9:04 p.m. EST Idaho State Journal. Additional coverage confirmed by NJBIZ.",
-      "implications": "Directly impacts Idaho regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "ID",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "AP News in Brief at 9:04 p.m. EST",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdGtGWnRqTU10dmE2U2JuYlc1OHFBZjVkWDJySlhzTGhJTkpKZnkzbWY5SlVXbm1CTW50b3pvcUQyUG1GOGtObjV3VzV0YXl4LWVjbzNuZUZvd3J1ZGN2ZFdtaDVEVndRM1JCaFloY3FWTmY3ZG9fcnViXy1ScmtPOV9hUVkzVkhlTjFjV3dTZ19sSjNlTzZMMFItT0E5LUxPd1JsaG1HTVgtaG9HUVYzQVFDSE9zX2VOX2dCcVFBRlJ2YXNIZXZrYQ?oc=5",
-          "publisher": "Idaho State Journal"
-        },
-        {
-          "title": "New Jersey Assembly passes AI bills on chatbot liability, data privacy",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZTXJjSEMzclpPQnVMRm5JeUV3WUJONUphUXYwaFI1bG9BRlZ6OXFlUVVfb3BiV1ZqYjRRZmxCRDFtQ2tyVXVjOUJNQVFXVkZpMmFGTXFURG9kZ1dCVl9KdDUweGhPdGVxNkFFR1hQcjF6d19DdUhQQ3h3?oc=5",
-          "publisher": "NJBIZ"
-        },
-        {
-          "title": "Senate passes export-control legislation amid Nvidia concerns",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV3dxRHZNUkRDd3JORmtBWGQxSXI5a0ItMzVtN04yX2pJS2VGSjBueWJNUnc1MUo5YjFXT1RYWUlCMm5zZWFYUEYwMm5SUkdsTUtyNXJ0UnVRclBrc1Zzd1QzUnd2VXQwRE1wNER4Slc1dnNOa3JWRDlWSklla3JrRGJFa0VoQQ?oc=5",
-          "publisher": "Idaho Statesman"
-        },
-        {
-          "title": "Last Week In Congress: How Cascadia’s U.S. lawmakers voted (December 14th-18th)",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaEhnNXRkYjQ5eXk3bk14QVJBTzJxaEw1cnRxa3NEMzR0SnEwVHhRSnJra3VIUjBIdF9UZm9VNUFVOVEzUnEtaThIZ1JWVDBzNFZSbjBRZi1FOW5hdWJ6Ul93eGhSb2k3cXRMdFhqdEJPOF9YbXZ4YXZHYndwVDlhUEUzTUJ6M0tQdG9VTGkwb3lNdHlRdWhOXzRYLW1sM096YW5Qb0Z0RzdrMzdreHFLaGFVSV9CTWFWN1d5aE9TUEo0dw?oc=5",
-          "publisher": "Northwest Progressive Institute"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Idaho",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-22T02:46:07.478495+00:00"
     }
   ]
 }
