@@ -2,7 +2,7 @@
   "version": "1.0",
   "name": "USAIPOLITICS.COM Dispatch Manifest",
   "tagline": "The Premiere Place to Follow AI Politics",
-  "generated_at": "2027-01-02T01:54:05.253714+00:00",
+  "generated_at": "2027-01-02T06:51:24.543239+00:00",
   "stats": {
     "total_dispatches": 300,
     "verified_sources_count": 1117,
@@ -63,6 +63,174 @@
     ]
   },
   "dispatches": [
+    {
+      "id": "disp-2027-01-72684",
+      "slug": "senator-john-r-curtis-introduces-s-6062-doctors-not-ai-act-1798872684",
+      "title": "Senator John R. Curtis introduces S. 6062: Doctors Not AI Act",
+      "summary": "Senator John R. Curtis introduces S. 6062: Doctors Not AI Act Quiver Quantitative. Additional coverage confirmed by New Santa Ana.",
+      "implications": "Directly impacts Utah regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "UT",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Senator John R. Curtis introduces S. 6062: Doctors Not AI Act",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWnZ1Tm1TdWtudjBwNDVqaUNwVDNkck1ZbE1qMUlFZUJDS0RySVh6VFNsZHBERl9qSEZGZTNfTHNKZlpkZmh2eU9FUnZmcFJHWHQ3aGVweVBjbVJ5SlBYMGhoaDQzY0hvYmg3aU5qWktvZ3A2cXBSOUh0aURUS09FVURVNmM5SjBiQUtJUjV6eVV2b0Rxdkc0WEZPNGs?oc=5",
+          "publisher": "Quiver Quantitative"
+        },
+        {
+          "title": "California Democrats blame Trump for high prices, then approve a new tax on software and AI",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeUJnalBiU3hubExDUXg2SUVsZDZqX0pibTdtUjR2NFl0VFFXQnVlNU9wVzMyakd2QkFFeGlVZ2Q1SVV5UFQ4U0ZCaWcwbDNWUTFUOVg1YjdGbXZTY1pyYXBzMGVyclhWc1M4dGFFbmQzT0NtQloyNDNySndoYjZ4Vk1IbE9EZGEzWHUxVjlLaHBva2djaVR1am5EYTA2NHlfTXNfTU9YaDdiNk9XTnBKSFVJMnd6QQ?oc=5",
+          "publisher": "New Santa Ana"
+        },
+        {
+          "title": "Opinion: Utah’s top 10 political events of 2026, and why they matter for 2027",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YSllJMElmRC04T2M3enhkejBZdENYamZkWWVKTnU0T3lyMjYwUkIyYnNseGd1RVB4WDBYNXhiN3loQklQbUlJT0s4MWdCSl9UQXpwOUJNMjMwWHpiVVhaYlNuSC1GS3pLWnlYWUowMGttOXZVT3ZwYVN6bFU?oc=5",
+          "publisher": "Deseret News"
+        },
+        {
+          "title": "2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlpIaENOUE9XLVVMYnZDQ0taQVkyREdmUXV5ZzYzZkQxTGhzbkdMMGhCU0JSeDFWWFUtdnc3M3FoS1QtMkdrbHpCZVFtdGdrb3JGLWFsV2t2blZIa0JLMk9TLWtUTE5tUEE?oc=5",
+          "publisher": "Britannica"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Utah",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-02T06:51:24.542927+00:00"
+    },
+    {
+      "id": "disp-2027-01-72682",
+      "slug": "georgia-in-2026-a-landslide-election-data-centers-changes-fo-1798872682",
+      "title": "Georgia in 2026: a landslide election, data centers, changes for education and the environment",
+      "summary": "Georgia in 2026: a landslide election, data centers, changes for education and the environment Capitol Beat. Additional coverage confirmed by Halston Media Group.",
+      "implications": "Directly impacts Georgia regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "GA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Georgia in 2026: a landslide election, data centers, changes for education and the environment",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMENvQlVkREppdG42czJMRE1ETlFmSkJGNEtDbDFfTG9kck5BVmdqTF82VWNUQXh1dm9aamhjVHVFVlU5a25HbVlTaEU1NlppT3dINDJlTm14R01qQUVYbktuZmhncVhoeXFkbHBEbFFlTFBtcHQ4U0NPTFZWdklGSXNiS2xod0RMYjBRUGR0a2kxLWZyZlhkb0taR2pFMEJUbUVoTVpIRXZma05fTHZ4SFExRjFBdDN5R2RJSkVocXRQdmM?oc=5",
+          "publisher": "Capitol Beat"
+        },
+        {
+          "title": "Data centers loomed large over the 2026 midterms. Did their presence make a difference in how voters cast their ballots?",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcUlwbi0wRnVrZHZzT1lsVGtiS05sX2ROLVVzRVdraXJ2VnQ4N0FYTkFObHB6TktHdGdyRmNWRk94VkxWMU45NlBzR3R3bzJ2N1BCa0VRaW1zYXlVYXJwMVpwUkVUWHB6VER5QUI1OExnZ3ZpeHItd2dGX0JnR1hucTU1di1yZ1dhNVpMV3hTYXAzWVltOE02S2FyVWtiM2twenhKSHMwQVEySDZVQWRmWmZldzk5NW9WUmpVaVhKU2tmOFJyamZXTVZTcXc3ekh0cmVGTHVTNkpCeXFEWG9uTDdwZ1dNSEhFeFFzRVdFTTZLNjJkbXRrMlJhc2dRaFNSMVdpQnUzQTQ?oc=5",
+          "publisher": "Halston Media Group"
+        },
+        {
+          "title": "AI Data Centers: US Exits Still Allowed",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmhVUXdPT2J2bkFkeXM0Mmp3TnFHZEduYzhlT080cnVfUHNBOWN1N0dlbDZnU0o1Z05TRnk2NS1oelZRYlc0bXVTYTdOMk1La0RBemVKV29FbVlYU0F3cjJzbUV3Zk5VRnUwcVE5aFctZ3p3RVZoRTd2T1k1Z3cxY2JNdk8tTHUwWmRQRWhheWhBcFZRRnZHSHpLNUJVdw?oc=5",
+          "publisher": "Brief IA"
+        },
+        {
+          "title": "On cusp of congressional control, Dems ready early action on Cuba, health, oversight",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQkFNZmJzWVIyTmNvQ3ViX29USThOYVcxMFpMR2ptU0FfU3ZSNmlvOFRWOGtiZHVqNUxEN1FNdlBGemVaalhxNk1rdE5idnYyNWxjMEg2TkMySEVjT256dVFEalNURG5vZ21IQ2ktNXVxa1RPQXowMEhyR0M3cW00UGxsNkNNWlZpalRyanNRYmhDTzcwNHBDaV9FVDRwY1RYaVlVX2I3Mks?oc=5",
+          "publisher": "Now Georgia"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Georgia",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-02T06:51:22.950477+00:00"
+    },
+    {
+      "id": "disp-2027-01-72681",
+      "slug": "pennsylvania-faces-data-center-protests-and-political-shift--1798872681",
+      "title": "Pennsylvania Faces Data Center Protests and Political Shift in 2026",
+      "summary": "Pennsylvania Faces Data Center Protests and Political Shift in 2026 bsinews.id. Additional coverage confirmed by The Morning Call.",
+      "implications": "Directly impacts Pennsylvania regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "PA",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Pennsylvania Faces Data Center Protests and Political Shift in 2026",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vaGIzMzNzYS1QTjdBN1JqVVljMG1US21FLTZKa2ZaRDNSUGxJT3ExLWhJUXEtUWR2NUxGUUtvTHlfTXg5dU15NkV4eHJpTk5GNG94dWxWU1NiZDJyY0JyZFJQY0Nmdw?oc=5",
+          "publisher": "bsinews.id"
+        },
+        {
+          "title": "Pa.’s biggest stories in 2026 (and what happens next): Booming data centers, ICE detention, a Dem trifecta",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVDVwZDdHNC1rUDh1dFBTTXJaRFpVN1IxWmxDeF9lYXQwT3JFMGN2NVhSSk1jX2xCN2RBcWtJVzFBZXgzTUlvbldmRXBnRm5jbXdiUzNTT0VzNm1YSjNwTGhDTGJBTmJsMDk4ZEJfZ041LUlYRHhOZER5RjFfU1lkWWQxSmNHcnhzRnA3M1JMZTJRbW9qYVNKVmdyLWw4bEgyblJzZGlGRTNJVWJPMzNLR2tWcGJqemRtWkJSQUlvRnlZSThTZXVxMGs1MEFMNWs?oc=5",
+          "publisher": "The Morning Call"
+        },
+        {
+          "title": "New AI Regulations Are Coming to California",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HRERHNDFENVhDY1hvZ2l0ZkFTaF9vU1N0NXNya1Y2WWpCQWN4LWlUMVVVdWJSSGRiV1FTSmlQbks4UFMtemF0MWpEOEZpZ3dZM1VJZUFDNGtfd0Q3UF83M1dmRDE0NEFxd2hF?oc=5",
+          "publisher": "Independent Voter News"
+        },
+        {
+          "title": "2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlpIaENOUE9XLVVMYnZDQ0taQVkyREdmUXV5ZzYzZkQxTGhzbkdMMGhCU0JSeDFWWFUtdnc3M3FoS1QtMkdrbHpCZVFtdGdrb3JGLWFsV2t2blZIa0JLMk9TLWtUTE5tUEE?oc=5",
+          "publisher": "Britannica"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Pennsylvania",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-02T06:51:21.218326+00:00"
+    },
+    {
+      "id": "disp-2027-01-72679",
+      "slug": "republican-hits-trump-for-snubbing-water-project-his-team-ch-1798872679",
+      "title": "Republican hits Trump for snubbing water project his team cheered: 'Deeply disappointed'",
+      "summary": "Republican hits Trump for snubbing water project his team cheered: 'Deeply disappointed' Raw Story. Additional coverage confirmed by bsinews.id.",
+      "implications": "Directly impacts Arkansas regulatory oversight and policy developments heading into the 2027 legislative sessions.",
+      "region_scope": "state",
+      "state_code": "AR",
+      "topic_family": "state_capitol_watch",
+      "category": "states",
+      "is_breaking": false,
+      "confidence_score": 0.95,
+      "sources": [
+        {
+          "title": "Republican hits Trump for snubbing water project his team cheered: 'Deeply disappointed'",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBINWprbHg0VXVxZ0Q0YS13Q084ZjlCTTNnbDdMZTRnUGI4WXRjbHVtUjZjRExPVHMyMDVESHFBdWtNMmNLcXZ2SEVTV3gwRGI1blk40gFmQVVfeXFMUDh2X0RPaU1Kc25CM21GUDhFbUZJbUxyYURRbF80azhiWkZVNkJzSjFrWHNrT1B5SmNxYTB1MGJfby1zM0VHUTJ6QXB4bk5UNDdBRlBPc01ZdWJlMTJPSkFwOFB4RlpB?oc=5",
+          "publisher": "Raw Story"
+        },
+        {
+          "title": "US States Enact New Laws on Wages and AI in 2027",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84alJ3ZUN6WElnQndobzBpOTJRdkFXRFFYQWRaTnpXM2VpeE9QU3R1WG82cE8xaDkzYlRsdkN5ekR0QmRRcDBmV1RURzdaX01lMWEzNGh0SHQ?oc=5",
+          "publisher": "bsinews.id"
+        },
+        {
+          "title": "House panel summons AI chiefs",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaDZIV09OcGU3QUJLU1h6Q2FyRjNydUxod3VmN3VuNFpQRUVwYVB4dlRBU2syMTFOMHEwNWIyaUhmeWxrc09aS290TGxoSUUtZkdaWkJXQVFlVEZtWG9GZnZ6MWFIdnNWSGZJeEFEN3RRVGVKeWxiYlVpMElPZlpYSlc2Sko?oc=5",
+          "publisher": "The Arkansas Democrat-Gazette"
+        },
+        {
+          "title": "The Democrats’ Game Plan: From Day 1 to Day 100",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fUjhiVE5TR2xoZmtPYk1SMlFmcm9rX215ZXFVZjA3V25Rcmx3dkpJMzRCRWxWYl9GTTJlcnpoci1KZVpZR0pZQnI4Z0oxYVVPSWhuODVoTk9qakZnQ3BvakFwU3BxbUN5eHBURFJrRFBXdw?oc=5",
+          "publisher": "The New Republic"
+        }
+      ],
+      "tags": [
+        "AI Politics",
+        "Arkansas",
+        "State Capitol Watch"
+      ],
+      "model_attribution": "Deterministic Multi-Source Engine",
+      "published_at": "2027-01-02T06:51:19.565296+00:00"
+    },
     {
       "id": "disp-2027-01-54845",
       "slug": "michigan-advances-2026-in-pictures-1798854845",
@@ -12079,174 +12247,6 @@
       ],
       "model_attribution": "Deterministic Multi-Source Engine",
       "published_at": "2026-12-22T02:46:25.025412+00:00"
-    },
-    {
-      "id": "disp-2026-12-07583",
-      "slug": "thousands-of-kaiser-nurses-across-california-begin-48-hour-s-1797907583",
-      "title": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns",
-      "summary": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns 104.5 WOKV. Additional coverage confirmed by NBC Palm Springs.",
-      "implications": "Directly impacts California regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "CA",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQVFSQTc5eDVSUi1PTUdqSlg5UWU0VHFhbm16QTByamZlQ0dYRlBwREdKNS1EX05wcmczRk1vc3BwU2JjY1FaUGM0TVpEM09jSTJDYUpqR0JoMDVvbXlVM3haSGcwS2xNRDc2VVJzVFBjY2ZlbHVLUVZqOHNZRVhGSm00SGk2UdIBmgFBVV95cUxPUGtsUW9XeXpwSFJUVEdzWXZrblN4M0I2Y0Y5MG1QRU5tQTU3ZExsdTdDRzFqVTRkMmVOZW55Q3diajc1bkpZamNXRFMtRVhGTWh3dzRZckU1SFpDTG93ZkJvYjI0NzhrblZLcW1yWWlxaVJXemxmaDc2UFBKc2xjcE9LLUZxMHNjMDI1QXlaUHlNVEtNTXBkcnNB?oc=5",
-          "publisher": "104.5 WOKV"
-        },
-        {
-          "title": "Senate Passes College Sports Overhaul and Surveillance Extension, Fails to Advance Defense Bill",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUnVVSzUzQ0ZwNzRVejNLSGNqMy1uMVdRck05MjBvLVdFZjVaMFdYbndWN2dQNGFtLTM4T2M5Z29zN3JCdXhLY2JIQmJrelotSXZrN3lMeWJSNGxoblNhYXNkZl9selprdlRNU1dfN3JBd2lFRkhhTEY1bF8wckYxWHdHRmRwMWFRbzJGS1NhNTFuVTNoRUZ6RWJnU1B2NVVaQTNBQy1OMEwtQ2dKVWNHeTEweERQT0pUNXhKTFZicUlMVEJqOWR4SEVseXBBSDR2QzdrNXJUMGpicnBnQ3lGRXVvM0tsRDA?oc=5",
-          "publisher": "NBC Palm Springs"
-        },
-        {
-          "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81YnpXejVUc3pXTnJaNUo1WFlFd0h2NGJCXzdrdER4eWJYQzZ2RGNwcVFhRGlxTWhCVWtYQjNfbl8wUkRlVG1iUzJHMDI5WXRYemp1WURMMU9ncW4zQnJCaVN6TVVxcHpQVWZuUVN6R3Ffc3c?oc=5",
-          "publisher": "Daily Freeman"
-        },
-        {
-          "title": "California Voice: The workforce can get ahead of AI’s impact",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPejR2ckhmWjdYVnNVZEFiV001TkZqVHExZ2U0OFlfaURpR0NIX0hGZExxRVUwY21EcHl0R2lydEpuRkgzRmlSQXM0Z0hfd3p0Y3NwWXFJYkZEQTlWU1VxektIUlZDb2FmSEZENE1pYjM4TW1IZ1Vra1pHNUFqcmZ5X2ZuamFsb3RDVmkxODlUWjdjOFZuaG1LcEhnSkpxSFlaNjFmaWpZMkk4THM?oc=5",
-          "publisher": "Marin Independent Journal"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "California",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-22T02:46:23.262219+00:00"
-    },
-    {
-      "id": "disp-2026-12-07581",
-      "slug": "uh-mnoa-wins-47m-nsf-grant-to-create-ai-disaster-tool-1797907581",
-      "title": "UH Mānoa wins $4.7M NSF grant to create AI disaster tool",
-      "summary": "UH Mānoa wins $4.7M NSF grant to create AI disaster tool KHON2. Additional coverage confirmed by CONAN Daily.",
-      "implications": "Directly impacts Hawaii regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "HI",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "UH Mānoa wins $4.7M NSF grant to create AI disaster tool",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUUhUeFF0T0JDMVZfOER0MFpFVWVicFNud3JnYWZVM0FocjEyWU9PWXZEN2dXUTBhbG9SWDdBWUtOUmdyVTYzRWRVSWdoRHVIbmFNSXpydUJJcmE4a0J2M1Yta3drR3lFZURWSEFsMWtObWFESkZaLVZtQjBPLVlZSjE1eml6QVZ5NXdpcDJFcGJ3Z9IBlwFBVV95cUxOOEdNWmQ1MVNJYkJpYk8zQnB5WkVhSlhJYUJvMF9FN2RVeU0teFZQYUxSQWtScDVnejR2VGh6MVE5NHdzc3AxRG1OYmVCTlV0TldqQlVqOFJxdTdMM21lSVYtT0ZtVzlUM09iNENiOHFDUEgzb1I5T1JZRlY2OEVRU2NUWEdDQS1Qd1VTTjdoSXFfNERPM3Jz?oc=5",
-          "publisher": "KHON2"
-        },
-        {
-          "title": "AI concerns spark 2-day strike by 25,000 California Kaiser Permanente nurses",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZzMyUUJPbFR6VmVLTlhrT1NsVkVWR3RPY3VXbGs1SDFzUHJhSEZNSTNZVEtObzJRcDgtUEVobk5XQ1Z0Sll6eFdZZ0JYNldzT01YbW5GRWtaUVlkX0VLdVNfRUE2UGswTjBfcDllMmh6TXNhamJiWkdKTHJuU1g4bGZLT2dXcGgyV0kyaW5BRUprZVZXQWxxWjlxTDVIcXQwZmhWOEUtOS1vTUg3UTJZ?oc=5",
-          "publisher": "CONAN Daily"
-        },
-        {
-          "title": "UH Mānoa leads $4.7M project to develop AI technology for disaster response",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZlBaZTgxZ2p0UGpnRVV1MnY1WnhhTXM3bWllWE5FdXJDVklkRXpIaGpWdFVmSmU1d2RYTlZ2SHlDZk9wOE8xeG5wR2JSOEhJYVhLd2lSVUJjOXlaSnhCNl81WGVSMzdFR1dleGFiN2xWZ0x5bDRvMVpCM3NKUFgtcEtZQ2o4M2tsWnlFRkNmSHVXWTk5cHhoSXNOUUFvallreXgzSGg5WHpxN1FRRDhMVkVycllETWdyNE1LUktPV2prT2dZdXF0MTNmek1FMjd3SnprMUl2aElLT3dJUlB6LWtYYWdCcE01M290Sw?oc=5",
-          "publisher": "KITV"
-        },
-        {
-          "title": "AI leaders say the ‘singularity’ may have already begun",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVNybnlfRzdKb1p5ZVhZZVJGUlFPcjYybldBaF9QdVI1UVFuN0xOX19SbjRINVFPODlPUEl3WEF5aFMwSlRPZ012ZS14Yy03dWlrSjJhTzhyR0paczdxTHVJZzkzNXpLQlVBaWtVZ05PSVBiT0VPU2ZGM1hzVl9GZ0NXUTdvamJYMVlPdm01dnJCc2J6T2tFeXI2TFZJYk56VUlvWkFuTENzcDBocE1j?oc=5",
-          "publisher": "Honolulu Star-Advertiser"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Hawaii",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-22T02:46:21.443548+00:00"
-    },
-    {
-      "id": "disp-2026-12-07574",
-      "slug": "cbia-adds-technology-policy-advocate-1797907574",
-      "title": "CBIA Adds Technology Policy Advocate",
-      "summary": "CBIA Adds Technology Policy Advocate CBIA. Additional coverage confirmed by The Hill.",
-      "implications": "Directly impacts Connecticut regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "CT",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "CBIA Adds Technology Policy Advocate",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjljSl9hR1VQQkpfVTBkbnhQUVBPbFdYU0U4bWNaSkNWRzdmaUhEa19HRk13TjMybjdzcU5paU0tbTdUVXJ0ajB0S2xjNjV3VGp1cDA1ODZaNzdZTjFOZmgyYzBhWXJJOE1ZaTZrYXFTTlRIYVRkOXc2c1pLMVFWYQ?oc=5",
-          "publisher": "CBIA"
-        },
-        {
-          "title": "Lawmakers must urgently protect healthcare data in the AI sandbox",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVFRieHdxQ0xRZGItYTdVaW1YU2F5T195TjNFVDFmbzdMQnBsTzB2VHctNG5kMzF6dk1Rc1VtcTdvRC00QUlHbzdfNXQ1SmF4N0VQREpEOVIwUzhLeGdULXNGVkN4b083dVNlc2otZVFFMWE0a3ZtSkF2M05SMnpNM0FpdTVYT3oxYlhV?oc=5",
-          "publisher": "The Hill"
-        },
-        {
-          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSGFxaVN5ZFZkU3gxbkFZWnIxYUpWRndJN0txNFd0dnI1QjRPVVpaQ2Q5RDhpRWhFYTV0ZmVyeFlHUTY2OW5UOGVXTnV6TDhEbEhMai1xOVo3NHk0N1RtS3R2bFQyenphOFNOV2Fqa3NZLXRJVkFHNGNHa2FYZ0pYZE1rZ2hKbVdDVTZGQzhxMjVTSFBZYkVUcE5ZSG9CVmhFTEREbUt1M3ZCVGt5eWxEQVBReXl2TC0y?oc=5",
-          "publisher": "Stamford Advocate"
-        },
-        {
-          "title": "New laws going into effect for Connecticut on Jan. 1, 2027",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZUtHOUpnNkttaHhaUWt5RTlLN3ZqMks3Mjg0dG43SWZteVZRNXFkbldkWTZZMDVSamJReWwwam84ckVKNjFHZ3lSYWdPU3N1cGVoZGZueDFOQmV2bWw3V2lLaEFNbkh0UThxZFVBb1ViZ0JMalNBdWZtVDN1bUViS2NTZEFYbUtUeWZN0gGTAUFVX3lxTE1fYzY5cnl3V2t5ellINDgyWmdrM2tXQlYybWRyZXdnSi15RHhJLThCMV9yejN3Y3NkbmVJMk5kRHBRZl94aGVxYjBZU0Y5Y05FYU9Gd2taUUlRVUxwSEhEaFVnTDB0UWpwX0dGRDVkbFZhSHdPS3I3SmJGWkdUZ1RqWXBYRU1ZV3BJYnhqNWVFNlVoUQ?oc=5",
-          "publisher": "NBC Connecticut"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Connecticut",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-22T02:46:14.523610+00:00"
-    },
-    {
-      "id": "disp-2026-12-07572",
-      "slug": "fairbanks-school-district-begins-work-on-ai-policy-with-comm-1797907572",
-      "title": "Fairbanks school district begins work on AI policy with community conversation",
-      "summary": "Fairbanks school district begins work on AI policy with community conversation Alaska's News Source. Additional coverage confirmed by Britannica.",
-      "implications": "Directly impacts Alaska regulatory oversight and policy developments heading into the 2027 legislative sessions.",
-      "region_scope": "state",
-      "state_code": "AK",
-      "topic_family": "state_capitol_watch",
-      "category": "states",
-      "is_breaking": false,
-      "confidence_score": 0.95,
-      "sources": [
-        {
-          "title": "Fairbanks school district begins work on AI policy with community conversation",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeFZjdGhyanZKT3pRT0E1TFVjRURiSjR0VnFqWXc3V0Vld2dXS01VT3psT0VTelpiUVJjRkt6c0lDVXBVTFVIS0JDN1B6U1Q5SHpWV1h6aDRrTEJOaG9sem1Cb3lyWDRETnRRajZFdjdHWjJ4TFFqTVhlYk5hN2l0UTdwOGk4SkhPeDcxMXB4TkFkaEthaWloZXZFdXlNT2NHajd2UlFudkxSUHVsdV84RV9EWE0yUFhVWHZoN3VB0gHSAUFVX3lxTE1odDUtNEZEeGdMNUotLUhIdTNvekdGell4cVVCSmtiTkc2VVJ4Sl9aSVZqTlhLZkxtRnhxN2F4Q2YwaWdLTzdwNmFzVWk4c2R4c3Y3bFVSQ0NIMDYybFhDWkhpZVFtLTZYMEJ2dTlrcFg0dDExRk5oejhMZzlsMXo3VGNrdlRrYWdoRnhrRFI1elZ6M3N2UkZqQlR5dl9KaVo0c0RTbkpHLXJZRWc4eEl1eWxvR3FMX1VXdTdXTWpoTTV0eDRQUHJCMjVOaHJ2TjE2dw?oc=5",
-          "publisher": "Alaska's News Source"
-        },
-        {
-          "title": "2026 U.S. midterm elections | Key Races, Historic Precedents, Results, Gerrymandering, & Blue Wave",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EYlpIaENOUE9XLVVMYnZDQ0taQVkyREdmUXV5ZzYzZkQxTGhzbkdMMGhCU0JSeDFWWFUtdnc3M3FoS1QtMkdrbHpCZVFtdGdrb3JGLWFsV2t2blZIa0JLMk9TLWtUTE5tUEE?oc=5",
-          "publisher": "Britannica"
-        },
-        {
-          "title": "Alaska officials close investigation into US Senate race, find no criminal laws broken",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQVI0M3Z4elZmeVp4ZHl4eXk4NlQ2ek5EblpPVVNUSVo4d21oaXBsQ0VSNEI2eWZ0TktnSUxqaXFCZ0tUaE1Rc0M5ODdhbk5kdlFMYUlmXzEtb0Fla0luMnN3Wmh4TTEwam43SUFqM3JYMWI1YngyX1o1OGpiZmQyTjRhZktHNjAwVV9JU05RTm5FeVI2WjJad0gzWkNrdWFwV3A1NzhqWURKY2JCRk1WenJqM3Y4UGh1SDNpeFdkWUlxNDhvOG5yMWpMRQ?oc=5",
-          "publisher": "KSAT"
-        },
-        {
-          "title": "New Alaska House leaders look to list of vetoed bills for their 2027 playbook",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONWlNcHlYUWNYOVlqYUJPdGh1R21SYnF6V25RaDJMUEhISVdlM3A4OGZqZDVFTW5zQWZUWHJqM01aTkpsRzFUV2FfSkZuR3MxaFNMc3VpQU81Sk92Sk9zcGRrVFZTU01wYk45WTBwU1VxYU1Ccy1KZkgzM3oxR3RzdGNzU1c4azNoc21md0h6VnpGVjRBYS12S0NVS21va05SZzRpYUVGNXdzRUQtcTNEdjN0eHhZY1ZhQ3V6bHQxZS0?oc=5",
-          "publisher": "Chilkat Valley News"
-        }
-      ],
-      "tags": [
-        "AI Politics",
-        "Alaska",
-        "State Capitol Watch"
-      ],
-      "model_attribution": "Deterministic Multi-Source Engine",
-      "published_at": "2026-12-22T02:46:12.825642+00:00"
     }
   ]
 }

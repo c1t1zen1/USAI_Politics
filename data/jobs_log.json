@@ -2,6 +2,82 @@
   "version": "1.0",
   "runs": [
     {
+      "timestamp": "2027-01-02T06:51:26.230817+00:00",
+      "status": "SKIPPED_DUP",
+      "topic_id": "state_capitol_watch",
+      "message": "Synthesized title already in manifest",
+      "details": {
+        "state": "TN"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T06:51:24.551563+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Senator John R. Curtis introduces S. 6062: Doctors Not AI Act",
+      "details": {
+        "slug": "senator-john-r-curtis-introduces-s-6062-doctors-not-ai-act-1798872684",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T06:51:22.959298+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Georgia in 2026: a landslide election, data centers, changes for education and the environment",
+      "details": {
+        "slug": "georgia-in-2026-a-landslide-election-data-centers-changes-fo-1798872682",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T06:51:21.227392+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Pennsylvania Faces Data Center Protests and Political Shift in 2026",
+      "details": {
+        "slug": "pennsylvania-faces-data-center-protests-and-political-shift--1798872681",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T06:51:19.573616+00:00",
+      "status": "SUCCESS",
+      "topic_id": "state_capitol_watch",
+      "message": "Published dispatch: Republican hits Trump for snubbing water project his team cheered: 'Deeply disappointed'",
+      "details": {
+        "slug": "republican-hits-trump-for-snubbing-water-project-his-team-ch-1798872679",
+        "model": "Deterministic Multi-Source Engine"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T06:51:17.957770+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: WI sources not AI-politics related",
+      "details": {
+        "state": "WI"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T06:51:16.300669+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: IA sources not AI-politics related",
+      "details": {
+        "state": "IA"
+      }
+    },
+    {
+      "timestamp": "2027-01-02T06:51:14.707634+00:00",
+      "status": "ABORTED_OFF_TOPIC",
+      "topic_id": "state_capitol_watch",
+      "message": "Sweep: AK sources not AI-politics related",
+      "details": {
+        "state": "AK"
+      }
+    },
+    {
       "timestamp": "2027-01-02T01:54:05.270637+00:00",
       "status": "SUCCESS",
       "topic_id": "state_policy_mi",
@@ -1867,79 +1943,6 @@
       "message": "Published dispatch: Michigan Sen. Elissa Slotkin Warns Of A ‘Cyber Or AI 9/11’ Within 18 Months, Reveals She’s A Prepper",
       "details": {
         "slug": "michigan-sen-elissa-slotkin-warns-of-a-cyber-or-ai-911-withi-1798378964",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T13:42:42.892311+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "KS"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T13:42:41.321052+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "state_capitol_watch",
-      "message": "Sweep: RI sources not AI-politics related",
-      "details": {
-        "state": "RI"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T13:42:39.741866+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "OK"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T13:42:38.190716+00:00",
-      "status": "SKIPPED_DUP",
-      "topic_id": "state_capitol_watch",
-      "message": "Synthesized title already in manifest",
-      "details": {
-        "state": "IN"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T06:58:20.553253+00:00",
-      "status": "ABORTED_OFF_TOPIC",
-      "topic_id": "global_elections_ai_democracy",
-      "message": "Sources not AI-politics related",
-      "details": {}
-    },
-    {
-      "timestamp": "2026-12-27T06:58:19.461991+00:00",
-      "status": "SUCCESS",
-      "topic_id": "global_un_oecd_governance",
-      "message": "Published dispatch: Global AI Governance: From Advancements in 2026 to Collaboration Needs in 2027",
-      "details": {
-        "slug": "global-ai-governance-from-advancements-in-2026-to-collaborat-1798354699",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T06:58:18.816816+00:00",
-      "status": "SUCCESS",
-      "topic_id": "ai_education_curriculum_politics",
-      "message": "Published dispatch: How Is India ChatGPT’s Biggest Market? Overtakes United States and Crosses OpenAI’s 1.2 Billion U...",
-      "details": {
-        "slug": "how-is-india-chatgpts-biggest-market-overtakes-united-states-1798354698",
-        "model": "Deterministic Multi-Source Engine"
-      }
-    },
-    {
-      "timestamp": "2026-12-27T06:06:58.238378+00:00",
-      "status": "SUCCESS",
-      "topic_id": "state_capitol_watch",
-      "message": "Published dispatch: White House, Democrats to clash over AI policy in 120th Congress",
-      "details": {
-        "slug": "white-house-democrats-to-clash-over-ai-policy-in-120th-congr-1798351618",
         "model": "Deterministic Multi-Source Engine"
       }
     }
